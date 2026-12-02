@@ -5,6 +5,8 @@ K
 Ask AI
 Experimentation Strategy docs
 Release notes for Experimentation Strategy
+Experimentation Data docs
+Experimentation Data API
 Experimentation strategy
 Get started
 Measure and analyze results
@@ -19,6 +21,7 @@ Experimentation strategy
 Experimentation MCP server
 Optimizely Experimentation MCP server overview
 8 min
+Copy
 Optimizely Web Experimentation
 Optimizely Personalization
 Optimizely Feature Experimentation
@@ -26,17 +29,16 @@ Optimizely Performance Edge
 The
 Model Context Protocol (MCP)
 is an open standard that lets agents connect to external tools and data sources. Instead of copying data into prompts or writing API scripts, MCP gives your AI client structured access to live systems.
-The Optimizely Experimentation MCP server is a hosted service that connects your agent to Optimizely Experimentation. Use it to query projects, flags, and experiment results in the AI tools you already use. Generate SDK implementation code and create and manage experiments, flags, and audiences through natural language.
+The Optimizely Experimentation MCP server is a hosted service that connects your agent to Optimizely Experimentation. Use it to query projects, flags, and experiment results in your AI tools. Generate SDK implementation code and create and manage experiments, flags, and audiences through natural language.
 Benefits
-The MCP server brings Optimizely into the tools you already work in. Ask questions like
+The MCP server brings Optimizely into the tools you work in. Ask questions like
 What experiments are running in my project?
 or
 Show me the results for the checkout redesign test
-directly in your IDE, terminal, or browser-based AI client instead of navigating dashboards or writing API calls.
+in your integrated development environment (IDE), terminal, or browser-based AI client. You do not need to go to dashboards or write API calls.
 Log in with your Optimizely account. The server sees exactly what your account has access to: the same projects, experiments, and data as the Optimizely UI.
 Prerequisites
 To use the Experimentation MCP server, you need the following:
-An Opti ID account.
 An Optimizely account with
 Mark (Optimizely Agent Platform)
 ﻿
@@ -45,7 +47,7 @@ An AI client that supports remote MCP.
 During authentication, you connect to your
 Mark
 ﻿
-instance, and the MCP server automatically has access to any experimentation instances linked to it.
+instance, and the MCP server has access to any experimentation instances linked to it.
 About Opti ID
 Opti ID
 ﻿
@@ -58,10 +60,7 @@ Mark
 is an agent orchestration platform that helps you work smarter across Optimizely One. The MCP server authenticates through your
 Mark
 ﻿
-instance, which connects it to your Experimentation data. See
-Product connections
-﻿
-. During configuration, you are asked to select your
+instance, which connects it to your Experimentation data. During configuration, select your
 Mark
 ﻿
 instance as part of the Open Authorization (OAuth) flow.
@@ -73,7 +72,7 @@ Manage
 – Create and update flags, experiments, and audiences. Configure targeting rules and rollouts.
 Implement
 – Search Feature Experimentation SDK documentation. Get implementation guidance for your language and framework. Generate SDK integration code.
-Creating or updating flags, experiments, and audiences modifies live Optimizely data. The agent always confirms the target project, environment, and details before committing any changes. Review the agent's confirmation carefully before approving.
+Creating or updating flags, experiments, and audiences modifies live Optimizely data. The agent confirms the target project, environment, and details before committing any changes. Review the confirmation before approving.
 Available tools
 Tool
 Category
@@ -92,7 +91,7 @@ Query
 Surface top-performing experiments across your program. Returns reporting data for paused and concluded experiments.
 exp_program_reporting_execute_query
 Query
-Runs custom queries on results data for paused, concluded, and archived experiments: lift, significance, confidence intervals, conversion rates, and visitor counts. Use it when you want your own slice, like one metric or one variation across many experiments.
+Run custom queries on results data for paused, concluded, and archived experiments. Query lift, significance, confidence intervals, conversion rates, and visitor counts. Use it to slice results, such as one metric or one variation across many experiments.
 exp_search_fx_sdk_docs
 Implement
 Search
@@ -107,36 +106,38 @@ Manage
 Retrieve templates and required fields for creating or updating entities.
 Most tools return live data. The
 exp_program_reporting_top_experiments
-tool returns data from the reporting tool, which is most relevant for paused and concluded experiments rather than active ones.
+tool returns reporting data instead, which is most useful for paused and concluded experiments.
+Note
+For Web Experimentation, you can use the MCP server to query projects, experiments, campaigns, audiences, and other entities. While the MCP server accepts properly formatted variation-level payloads, it applies those changes directly without live page context or render validation.
+To build or edit variations with AI, use the
+AI variation development agent
+in the
+Visual Editor
+, which inspects the live document object model (DOM), applies native Visual Editor changes, and validates updates on the page.
 Who this is for
-Developers working in AI-powered editors
-If you use
-Cursor
-,
-Claude Code
-, or
-Visual Studio Code with Copilot
-, the MCP server lets you query your experiment and flag configurations, look up SDK docs, and check experiment results without leaving your editor.
-Technical PMs using browser-based AI
-If you use
-Claude Desktop
-,
-Claude.ai
-, or
-ChatGPT
-, you can query your experimentation program, pull results, and ask questions about experiment performance in natural language.
-Experimentation leads scaling programs
+Developers in AI-powered editors
+If you use Cursor, Claude Code, or Visual Studio Code with Copilot, the MCP server lets you query your experiment and flag configurations, look up SDK docs, and check experiment results without leaving your editor.
+Technical product managers in browser-based AI clients
+If you use Claude Desktop, Claude.ai, or ChatGPT, you can query your experimentation program, pull results, and ask questions about experiment performance in natural language.
+Experimentation leads with large programs
 If you manage a large number of flags and experiments, the MCP server gives you a faster way to get answers, such as
 Which experiments ended last week?
 or
 Show me all flags in the payments project.
-Note
-For Web Experimentation, you can query experiments, create experiments, campaigns, audiences, and other entities in projects. Variation-level code changes (custom HTML, CSS, and JavaScript) are not supported through MCP. Instead, use the
-Visual Editor
-﻿
-.
 Supported AI clients
-The MCP server works with any AI client that supports remote MCP. See
+The MCP server works with any AI client that supports remote MCP, including
+Cursor
+,
+Claude Code
+,
+Visual Studio Code with Copilot
+,
+Claude Desktop
+,
+Claude.ai
+, and
+ChatGPT
+. See
 Optimizely Experimentation MCP server quickstart
 ﻿
 for the fastest path to your first query, or
@@ -144,7 +145,7 @@ Install Optimizely Experimentation MCP server
 ﻿
 for step-by-step setup for the most common clients.
 Updated
-05 Nov 2026
+16 Nov 2026
 PREVIOUS
 Filter bot and spider traffic from results
 NEXT

@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -36,6 +35,8 @@ Get started
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Set up AgentControl configs
@@ -55,6 +56,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -138,9 +141,9 @@ Targeting rule/audience
 Experimentation
 Managing experiments
 Experiment health checks
+This topic explains how to use health checks for experiments to verify that you set up your experiment correctly and fix any problems with your configuration.
 Developer
 This topic explains how to use health checks for experiments to verify that you set up your experiment correctly and fix any problems with your configuration.
-​
 What experiment health checks evaluate
 Experiment health checks evaluate five conditions:
 Exposures
@@ -155,7 +158,6 @@ Config
 : Whether the flag or config is receiving evaluations, is toggled on, and is not archived or deprecated.
 Targeting rule/audience
 : Whether the targeting rule’s context kind matches the experiment’s randomization unit.
-​
 Health check statuses
 When you create an experiment, LaunchDarkly provides a health check status at the top of the
 Design
@@ -176,7 +178,6 @@ Health errors
 Hover over the status to view your experiment’s health checks:
 an experiment with a health warning.
 The individual health checks are explained below.
-​
 Exposures
 When you create an experiment, you will select a context kind to use as a
 randomization unit
@@ -186,13 +187,11 @@ update the randomization unit for the experiment
 or
 adjust the flag or config targeting rule
 to target the correct context kind.
-​
 Sample ratio mismatch (SRM)
 In an experiment, the sample ratio is the ratio between end users or other contexts in each of your experiment variations. An SRM is a mismatch between the number of contexts expected and the actual number of contexts included in each variation.
 The sample ratio mismatch check alerts you to any detected SRMs. To learn how to correct these, read
 Sample ratio mismatch
 .
-​
 Metrics
 Any metrics you use in the experiment must use the same randomization unit that you selected for your experiment configuration.
 The metrics health check displays the following statuses:
@@ -200,7 +199,6 @@ Whether or not each metric is tracking the context kind you selected as the expe
 change the randomization unit for the metric
 .
 Whether or not each metric has seen any events in the last 90 days. If a metric has not seen any events in the last 90 days, you may want to confirm that your metric is configured to look for the correct event key.
-​
 Flag or AgentControl config
 The flag or config health check displays the following statuses:
 Whether or not the flag or config is receiving evaluations from your SDK. If the flag or config is new, it may not be receiving evaluations yet. However, if it is not receiving evaluations and you expect it to be, we recommend that you review your SDK configuration. This check counts every evaluation of the flag or config for the context kind you chose as the randomization unit, even if they are not included in the experiment.
@@ -210,7 +208,6 @@ toggled on
 experiment iteration
 .
 Whether or not the flag or config is archived or deprecated. If the flag or config is archived or deprecated, you must restore it to live status, or use a different flag or config.
-​
 Targeting rule/audience
 The targeting rule/audience health check displays whether the targeting rule’s context kind matches the experiment’s randomization unit. If they do not match, you may need to
 update the randomization unit for the experiment

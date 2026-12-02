@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -50,6 +49,8 @@ Getting started in different roles
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Set up AgentControl configs
@@ -69,6 +70,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -148,17 +151,16 @@ Get started
 Developer tools
 LaunchDarkly MCP server
 LaunchDarkly local MCP server
+This topic describes how to get started with the LaunchDarkly local Model Context Protocol (MCP) server.
 Developer
 The local Model Context Protocol (MCP) server is for federal and European Union (EU) environments
 LaunchDarkly provides the local MCP server for use in federal or EU environments, where the hosted MCP server is not available. We strongly recommend using the LaunchDarkly hosted MCP server where available. To learn more, read
 LaunchDarkly hosted MCP server
 .
 This topic explains how to get started with the LaunchDarkly local Model Context Protocol (MCP) server, for use with the LaunchDarkly federal and EU environments.
-​
 Get started
 To get started, you need an API access token with permission to execute any of the MCP tools available. Then, you need to add the MCP server definition to your AI client.
 You also need a JavaScript runtime that supports ECMAScript 2020 or newer.
-​
 Authentication
 First, create an API access token:
 Click the
@@ -191,7 +193,6 @@ To learn more, read
 Creating API access tokens
 .
 Expand Example roles recommended for MCP server access tokens
-​
 Example roles recommended for MCP server access tokens
 Customers on select plans can
 create their own roles
@@ -242,7 +243,6 @@ Recommend role for MCP server access tokens
 }
 ]
 See all 17 lines
-​
 Installation methods
 You can install the LaunchDarkly MCP server in any AI client that supports the MCP protocol. For most AI clients, this means creating or updating an MCP server JSON configuration file. LaunchDarkly customers on the EU or Federal instances of LaunchDarkly may want to use this method so they can include the correct server URLs.
 Here’s what the JSON file looks like:
@@ -287,20 +287,20 @@ COPILOT_MCP_
 in the JSON file to import secrets from your environment.
 Follow the instructions below to install the MCP configuration to Cursor, Claude, or Copilot. For other IDEs, refer to your client’s instructions to learn where this configuration is located.
 Expand Cursor installation instructions
-A quick installer for the LaunchDarkly MCP server is available on Cursor’s website.
-Here’s how to find and use it:
-Navigate to Cursor’s list of
-supported MCP servers
-and scroll to “LaunchDarkly.”
-Click
-Add to Cursor
-. On your local machine, Cursor launches and the “Cursor Settings” page opens, preconfigured to install LaunchDarkly’s MCP server.
-Replace the example API key
-api-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx
-with your LaunchDarkly API access token.
-Click
-Install
+To install to Cursor:
+Create or update
+.cursor/mcp.json
+in your project root to include the LaunchDarkly MCP server JSON configuration.
+Navigate to
+Settings
+>
+Cursor Settings
+>
+Tools & Integrations
+>
+MCP Tools
 .
+Toggle on the LaunchDarkly server.
 Expand Claude installation instructions
 To install to Claude:
 Update the
@@ -322,11 +322,10 @@ Navigate to the “MCP configuration” section and add the LaunchDarkly MCP ser
 Click
 Save
 .
-​
 Run the MCP server from a local build
-Optionally, you can run LaunchDarkly’s MCP server from a local build instead of from your AI client.
+Optionally, you can run the LaunchDarkly MCP server from a local build instead of from your AI client.
 First, install and build the MCP server:
-Install LaunchDarkly's MCP server locally
+Install the LaunchDarkly MCP server locally
 git
 clone
 git@github.com:launchdarkly/mcp-server.git
@@ -359,13 +358,11 @@ Configure MCP server definition
 }
 }
 }
-​
 Enable the MCP server
 Depending on your client, after you update your JSON configuration file, you may have additional steps to enable the LaunchDarkly MCP server:
 Restart your AI client. This ensures the updates to the configuration file take effect. Most AI clients read their list of MCP servers when they start and do not pick up servers added while they are running.
 You may need to toggle on the LaunchDarkly MCP server configuration. For example, in Cursor you must enable each MCP server separately:
 A list of MCP servers in Cursor, with the LaunchDarkly MCP server toggled on.
-​
 Restrict usage
 You can specify additional options in your server configuration if you want to restrict the MCP server’s access to your LaunchDarkly account.
 To give the MCP server only read-only access, we recommend using both of the following options:

@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -36,6 +35,8 @@ Get started
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Set up AgentControl configs
@@ -55,6 +56,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -134,10 +137,10 @@ Use open source LaunchDarkly components with FIPS 140-3 encryption
 Infrastructure
 LaunchDarkly in federal environments
 LaunchDarkly in federal environments
+This topic explains how LaunchDarkly is different in a domain controlled by the United States government.
 Developer
 This topic explains how the version of LaunchDarkly that is available on domains controlled by the United States government is different from the version of LaunchDarkly available to the general public. If you are an employee or contractor for a United States federal agency and use LaunchDarkly in your work, you likely use the federal instance of LaunchDarkly. This instance is compliant with the United States government’s Federal Risk and Authorization Management Program (FedRAMP).
 To maintain FedRAMP compliance, the LaunchDarkly federal instance uses enhanced infrastructure and security configurations compared to the generally available instance of LaunchDarkly. Many components that function automatically in the generally available instance instead use encryption, authentication, or require authorization to perform functions in the federal instance. In addition, third-party components that are federally compliant, such as AWS and Datadog, have policies and agents enabled to maintain compliance when connecting to LaunchDarkly.
-​
 The federal version of this docs site
 You can view a federal instance-specific version of this documentation site.
 The federal version of the docs site is different from the standard version in the following ways:
@@ -151,10 +154,8 @@ Supported features
 .
 To open or review the federal instance-specific version of this documentation site, change the site version menu to “Federal docs”:
 The site version menu with "Federal docs" selected.
-​
 Features available in the federal instance
 The LaunchDarkly federal instance has near-parity with the generally available LaunchDarkly instance. There are some exceptions, which are explained below.
-​
 Supported features
 The federal instance supports the following features:
 Core flagging features through the LaunchDarkly application and
@@ -181,22 +182,25 @@ AgentControl
 Collecting user feedback
 Debugging guarded rollout errors
 Edge SDKs
+The
+Events
+tab
 Data Export to destinations other than Amazon Kinesis
 Inbox notifications for approval requests
 Launch Insights
-Live events
 The hosted MCP server
 Migration flags
 Some mobile lifecycle features are partially supported. Federal customers cannot target based on supported or unsupported status, and do not have applications created automatically. To learn more about these features, read
 Applications and application versions
 .
 Observability
+Release Autopilot
+package features
 The Roku SDK
 Snowflake native Experimentation
 The
 support chatbot
 Vega
-​
 Supported integrations
 Integrations connect LaunchDarkly to other systems and move data between them. However, not all of the following connected systems are FedRAMP-authorized, so you may need additional approvals from your FedRAMP sponsor to use them. It is your responsibility as a LaunchDarkly customer to ensure that any systems you connect to LaunchDarkly are authorized appropriately.
 The federal instance supports the following integrations:
@@ -219,7 +223,6 @@ Splunk Observability Cloud
 Terraform
 Twilio Segment
 The federal instance does not support any other LaunchDarkly integrations.
-​
 Federal instance URLs
 The federal instance, including the LaunchDarkly application, the federal instance API, and some SDK initialization option settings, does not use the standard
 .com
@@ -236,7 +239,6 @@ https://stream.launchdarkly.us
 To learn how to configure your SDK correctly using these endpoints, read
 Service endpoint configuration
 .
-​
 Initialize an SDK for the federal instance
 You can initialize an SDK for the federal instance using the initialization options for the SDK.
 Depending on the SDK, you may need to configure multiple service endpoints in the initialization options. These could include the base and polling endpoint, streaming endpoint, and events endpoint. Server-side SDKs normally require streaming and events settings, not polling. For a list of available service endpoints, read
@@ -245,7 +247,6 @@ Federal instance URLs
 The details of how to set these options differ between SDKs, as LaunchDarkly respects each language’s URI and URL naming conventions and supported services. For this reason, it is critical to reference the documentation for each individual SDK.
 Configure your SDK:
 Service endpoint configuration
-​
 Use open source LaunchDarkly components with FIPS 140-3 encryption
 If you are using the LaunchDarkly
 Relay Proxy

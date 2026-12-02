@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ Setting Up ClickHouse as a Data Source
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Choose Your Data Path
@@ -86,7 +83,6 @@ and the destination is behind a firewall, allow inbound traffic from
 . That is the only address GrowthBook Cloud connects out from — see
 IP addresses
 .
-​
 SSL and client certificates
 Enable
 Require SSL
@@ -113,7 +109,6 @@ WITH
 ssl_certificate CN
 'growthbook.example.com'
 ;
-​
 Certificate file paths (self-hosted only)
 On a self-hosted GrowthBook with a single organization, you can point GrowthBook at PEM files on its server instead of pasting certificates. Open
 Certificate file paths

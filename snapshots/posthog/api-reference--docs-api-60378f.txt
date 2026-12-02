@@ -38,9 +38,13 @@ Overview
 Personal API keys
 Project secret API keys
 OAuth integration
+CI authentication with OIDC
 API scopes
+Removing state-dependent requests
+Terraform provider
 Popular
 Capture
+Capture (v1)
 Flags
 Queries
 More endpoints
@@ -49,12 +53,16 @@ Alerts
 Activity log
 Annotations
 Batch exports
+Broadcasts
 Cohorts
 Dashboards
 Dashboard templates
 Dataset items
 Datasets
 Early access features
+Email logs
+Email subscriptions
+Email templates
 Endpoints
 Error tracking
 Evaluation runs
@@ -83,22 +91,13 @@ Session recording playlists
 Sessions
 Subscriptions
 Surveys
+Transactional email
 Users
 Web Analytics
+Workflows
 Data model
 Copy page
 API overview
-Contents
-Authentication
-Rate limiting
-Responses
-Status code: 200
-Status code: 400
-Status code: 401
-Status code: 503 (Deprecated)
-Pagination
-Tips
-GitHub secret scanning
 PostHog has a powerful API that enables you to capture, evaluate, create, update, and delete nearly all of your information in PostHog. You can use it to
 pull information into your app
 , update metadata programmatically,
@@ -108,7 +107,9 @@ The API is available for all users and instances. It contains two types of endpo
 Public POST-only endpoints
 such as
 /i/v0/e
-and
+, the
+capture v1 endpoints
+, and
 /flags
 are used for capturing events, batching events, updating person or group information, and evaluating feature flags. These don't require authentication, but use
 your project token
@@ -124,7 +125,9 @@ DELETE
 endpoints
 are used for
 querying
-, creating, updating, or deleting nearly all data in PostHog. They give the same access as if you were logged into your PostHog instance, but require authentication with your personal API key.
+, creating, updating, or deleting nearly all data in PostHog. They require
+authentication
+and the scopes for the operation.
 You must make API requests to the correct domain. On US Cloud, these are
 https://us.i.posthog.com
 for public endpoints and
@@ -137,10 +140,12 @@ for private ones. For self-hosted instances, use your self-hosted domain. Confir
 Authentication
 Private endpoints require authentication. There are three ways to authenticate, and which one you should use depends on who the integration is for:
 Personal API keys
-– Use these when you're using PostHog from your own scripts, automations, or any integration tied to your own account. This is the right choice if you're just building something for your own project.
+– Use these when you're using PostHog from your own scripts, automations, or any integration tied to your own account.
 Project secret API keys
-(beta) – Use these for server-to-server access that isn't tied to a user, such as a backend service executing
+(beta) – Use these for server-to-server access that isn't tied to a user, such as executing
 Endpoints
+or running
+offline evaluations
 . They're scoped to a single project and only have the scopes you grant them. They're rolling out gradually, so they may not be available in your organization yet.
 OAuth
 – Use this when you're building an app that other PostHog users will install or connect to. OAuth lets users grant your app scoped access without sharing their personal API key.
@@ -227,6 +232,15 @@ per-distinct-ID ingestion protection
 response but are processed without strict ordering and without person profile updates for the duration of the spike. PostHog logs an
 ingestion warning
 when this happens.
+The
+capture v1 endpoints
+answer differently: an event over a billing quota gets a
+drop
+result that names the quota, and a request with no event left to store gets
+402
+. See
+status codes
+.
 Most of these limits count
 per personal API key
 , not per team. For example, if a script using one personal API key hits the rate limit, another user calling the persons API with a different personal API key is unaffected.

@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ GrowthBook and BigQuery
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Choose Your Data Path
@@ -78,7 +75,6 @@ Create a BigQuery service account, grant read access, and connect it to GrowthBo
 Copy page
 Copy page
 This document outlines the steps needed to add your BigQuery database to GrowthBook.
-​
 1. Create a service account for GrowthBook
 Within your
 Google Cloud console account
@@ -99,7 +95,6 @@ Auto-discovery from environment variables or GCP metadata (only available when s
 Upload a JSON key file for the service account
 We’re going to show how to do the JSON key file method. On the keys page, add a new key, and select JSON.
 This will cause the JSON key to be downloaded to your computer.
-​
 2. Connect GrowthBook to BigQuery
 From the Metrics and Data → Data Source page, click on add new data source and select the event tracker you’re using. If your event tracker is not listed, or you’re using something custom, click on the “Custom” button at the bottom.
 Selecting an event tracker here will pre-populate the experiment exposure query which is needed to determine which user saw which experiment variation. Depending on your needs, you may still need to adjust these queries to match your specific schema.
@@ -115,18 +110,15 @@ Google Cloud explorer
 experiment_viewed
 if you use Segment or Rudderstack).
 When you click save, GrowthBook will test the connection to make sure the credentials are correct. If the connection is successful, you should see a success message on the next page.
-​
 Enabling Data Pipeline Mode
 Pipeline mode can reduce query costs if you grant the GrowthBook service account write permissions in your data warehouse.
 More details can be found here.
-​
 Monitoring GrowthBook query cost
 Whenever we query your BigQuery database we add
 { integration: "growthbook" }
 as a label to the query job to make it easy for you to monitor cost or filter GrowthBook query jobs by label for other use cases.
 Read more about how to
 group by label value for a specific key here.
-​
 Troubleshooting
 For help debugging missing experiment data in your BigQuery instance, please see our
 Google BigQuery (BQ) Troubleshooting Guide

@@ -45,7 +45,7 @@ Overview
 Use cases
 MCP tools reference
 FAQ and advanced setup
-Enterprise auth (ID-JAG)
+Enterprise-managed authorization
 Claude Code
 Claude Desktop
 Codex
@@ -55,6 +55,7 @@ Windsurf
 Zed
 Lovable
 Replit
+Superhuman
 v0
 CLI
 Concepts
@@ -76,11 +77,6 @@ Pricing
 FAQ
 Copy page
 Model Context Protocol (MCP)
-Contents
-Get started in 30 seconds
-What can you do with the PostHog MCP?
-Go deeper
-Next steps
 The PostHog
 Model Context Protocol (MCP)
 server is a free, hosted endpoint that lets your AI agent use PostHog – with just plain text questions your agents can ship a feature flag from a prompt, dig into a stack trace without leaving your editor, run a HogQL query through Claude, triage a support ticket, set up a CDP destination, and much more.
@@ -137,6 +133,7 @@ Zed
 Platforms
 Lovable
 Replit
+Superhuman
 v0
 The server URL is
 https://mcp.posthog.com/mcp

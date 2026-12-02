@@ -123,7 +123,6 @@ cog icon
 in the PBX sidebar. To return to the prompting view, click the
 pencil icon
 .
-​
 Configure targeting
 In the targeting step, select who to expose to the experiment. Choose one of the following options:
 All visitors
@@ -141,7 +140,6 @@ Mobile users
 Returning visitors
 Users from the United States
 Visitors who viewed a product page
-​
 Reference existing assets with @ mentions
 To reuse an existing asset in your prompt, type
 @
@@ -161,7 +159,6 @@ segment as part of the new segment.
 PBX checks for duplicates against existing assets in the project scope and reuses a matching asset by name rather than creating a new one.
 A checkbox lets you save the created segment for future reuse across the project. Without saving, the segment is scoped to this experiment only.
 If PBX cannot confidently interpret part of your prompt, it will ask for clarification before generating the segment.
-​
 Configure triggers
 In the trigger step, choose when to activate the experiment. Choose one of the following options:
 When webpage is reached
@@ -188,7 +185,6 @@ Reference existing assets with @ mentions
 .
 A checkbox lets you save the created trigger for future reuse across the project. Without saving, the trigger is scoped to this experiment only.
 If PBX cannot confidently interpret part of your prompt, it will ask for clarification before generating the trigger.
-​
 Combine segment and trigger instructions in one prompt
 When you provide a prompt that contains both audience and activation instructions, PBX identifies what belongs to the segment and what belongs to the trigger, then splits the prompt across both configurations. PBX handles this bifurcation regardless of which step (segment or trigger) you are currently in.
 The following scenarios describe how PBX responds to different prompt inputs:
@@ -210,7 +206,6 @@ Trigger
 /shop
 , and the visitor has not converted the Add to Cart goal.
 Review both the segment and trigger configurations after PBX processes your prompt to confirm that each condition lands in the expected step.
-​
 Configure traffic allocation
 In the traffic allocation step, choose how PBX distributes visitors between the control and the variation. Choose one of the following allocation methods:
 Manual
@@ -225,7 +220,6 @@ control to set the percentage of eligible visitors who participate in the experi
 After you configure traffic allocation, click
 Apply Traffic
 .
-​
 Configure goals
 Goals determine how Kameleoon measures experiment performance. In the goals step, you can:
 Search for and select one or more existing goals from your project.
@@ -261,11 +255,9 @@ If PBX cannot confidently interpret part of your prompt, it will ask for clarifi
 After you select your goals, click
 Apply Goals
 .
-​
 Configure integrations
 In the integrations step, select the integrations that receive experiment data. The available integrations depend on your project configuration.
 Toggle on each integration you want to receive experiment data, then continue to the review step.
-​
 Review the experiment configuration
 PBX displays a full summary of your experiment configuration before launch.
 Review each configured item. To make changes, click the relevant section to return to it.
@@ -276,7 +268,6 @@ Schedule
 : Set a future start date and time for the experiment.
 Launch
 : Start the experiment immediately.
-​
 Launch the experiment
 Click
 Launch

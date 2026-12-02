@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -50,6 +49,8 @@ Getting started in different roles
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Set up AgentControl configs
@@ -69,6 +70,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -151,6 +154,7 @@ Get started
 Developer tools
 LaunchDarkly MCP server
 LaunchDarkly MCP server
+This topic explains how to get started with the LaunchDarkly Model Context Protocol (MCP) server.
 Developer
 This topic explains how to get started with the LaunchDarkly Model Context Protocol (MCP) server.
 MCP
@@ -166,10 +170,8 @@ quickstart
 to create your first flag, or read
 SDK onboarding
 if you’re integrating an SDK into your own application.
-​
 Get started
 To get started with the LaunchDarkly MCP server, you enable the server, then use it to manage flags, AgentControl configs, and observability data with natural language. The following sections walk through each step.
-​
 Enable the MCP server
 LaunchDarkly provides a hosted MCP server that covers multiple product areas: feature management for managing feature flags, AgentControl for managing configs, and observability for querying logs, traces, errors, and the
 Dashboards
@@ -186,7 +188,6 @@ LaunchDarkly in the European Union (EU)
 To configure the MCP server manually, read
 LaunchDarkly hosted MCP server
 .
-​
 Use the MCP server
 After you enable the LaunchDarkly MCP server, you can prompt your agent to create or manage your flags, AgentControl configs, and observability data. In your AI client, click
 Run tool
@@ -202,7 +203,6 @@ Show me error groups from the last 24 hours
 For additional examples of prompts and responses, read the tutorial
 Create a feature flag in your IDE in 5 minutes with the LaunchDarkly MCP server
 .
-​
 Available MCP tools
 The LaunchDarkly MCP server exposes MCP tools for different product areas, including feature management, AgentControl, experimentation, and observability. The server groups its tools into toolsets. For a full list, open the
 install page
@@ -221,7 +221,6 @@ Vega for auto-remediation
 , read
 Vega and the LaunchDarkly MCP server
 .
-​
 Use agent skills with the MCP server
 For complex, multi-step workflows,
 LaunchDarkly agent skills
@@ -238,7 +237,6 @@ guides
 toolset. To find out which skills the server provides, ask your agent to call
 get-skills
 .
-​
 Install agent skills
 You can browse all LaunchDarkly agent skills at Vercel’s
 skills.sh
@@ -249,10 +247,8 @@ npx
 skills
 add
 launchdarkly/ai-tooling
-​
 How skills and MCP tools work together
 Skills help AI agents facilitate common workflows, while MCP tools give the agent direct access to manage and understand your LaunchDarkly resources.
-​
 Example: Flag cleanup workflow
 When you tell an AI agent to “clean up the old-checkout flag,” the
 launchdarkly-flag-cleanup
@@ -270,7 +266,6 @@ blocked
 Code references: The skill directs the agent to check where the flag appears in code.
 Action: If safe, the skill guides the agent to make the code change, hardcoding the winning variation and opening a pull request (PR).
 Without the skill, the agent might call the right tools but in the wrong order, miss the code reference check, or skip the readiness assessment. The skill encodes best practices so the agent follows the same procedure every time.
-​
 Additional resources
 For additional information on the LaunchDarkly local MCP server, or to file issues for our team, visit the
 LaunchDarkly MCP server GitHub repository

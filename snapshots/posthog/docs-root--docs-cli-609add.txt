@@ -42,6 +42,8 @@ Slack
 Web app
 MCP
 CLI
+Overview
+Migrate from posthog-cli
 Concepts
 The self-improving loop
 Anatomy of a pull request
@@ -61,21 +63,10 @@ Pricing
 FAQ
 Copy page
 PostHog CLI
-Contents
-Installation
-Updating
-Authentication
-Command reference
-Global options
-Using the CLI with a coding agent
-When to use the CLI
-When to use the MCP
-Setup for agents
-Skills
-FAQ
-My agent doesn't know about the CLI
-The api command is unavailable
-The tool list looks outdated
+posthog-cli is deprecated
+posthog-cli is deprecated and has been replaced by hog. You can upgrade by following
+Migrate from posthog-cli to hog
+. We're rewriting these docs for hog.
 The PostHog CLI lets you use PostHog from your terminal, your coding agents, local scripts, and CI/CD pipelines.
 API
 : Use

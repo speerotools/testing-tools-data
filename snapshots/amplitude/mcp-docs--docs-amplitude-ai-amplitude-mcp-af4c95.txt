@@ -13,10 +13,19 @@ Amplitude AI
 /
 Amplitude MCP Server
 Amplitude MCP Server
+Amplitude MCP, not Docs MCP
+The Amplitude MCP Server connects AI clients to your Amplitude organization through OAuth and exposes your analytics data, taxonomy, and content as tools.
+If you only need to search or retrieve public Amplitude documentation, use the
+Docs MCP server
+instead. To compare the two servers, refer to
+Amplitude MCP and Docs MCP compared
+.
 Amplitude MCP exposes Amplitude analytics, taxonomy, and content as tools that an AI client (Cursor, Claude, ChatGPT, Codex, Gemini, and others) can call over OAuth. It reads and writes charts, dashboards, experiments, cohorts, events, and properties from natural-language prompts, so you query and edit product data without SQL or the Amplitude UI. Setup takes about two minutes per client.
 Use Amplitude MCP when you want an AI client to read and modify Amplitude content with your account permissions. For read-only access to Amplitude's public documentation, use the Docs MCP server instead. For production event ingestion, use an Amplitude SDK or the HTTP V2 API. Amplitude MCP isn't an ingestion endpoint. For scripted or CI workflows where a conversational interface isn't the right fit, use the
 Amplitude CLI
-instead. It's a scriptable command-line client for the same platform primitives.
+instead. It's a scriptable command-line client for the same platform primitives. To measure how people use an MCP server you built yourself, use
+MCP Analytics
+instead.
 Any existing Amplitude customer can use Amplitude MCP from an MCP-capable client such as Cursor, Claude Code, ChatGPT, Lovable, or Kiro.
 The
 official MCP Registry
@@ -35,7 +44,7 @@ What the MCP is for
 Use the Amplitude MCP for these jobs:
 Search and read Amplitude content: charts, dashboards, notebooks, experiments, cohorts, events, and properties.
 Query analytics, run ad-hoc segmentation, funnels, and retention, and analyze experiment results.
-Manage taxonomy: create, update, delete, and restore events and properties, manage tracking-plan branches, and read transformations and group types.
+Manage taxonomy: create, update, delete, and restore events and properties, manage tracking-plan branches, merge events and properties, rename or hide property values, read and dismiss Data Assistant suggestions, and read transformations and group types.
 Create and edit objects: charts, dashboards, notebooks, experiments, cohorts, feature flags, and metrics.
 Check data warehouse and cloud storage connections: list import sources and export destinations, and review import and export job history.
 Don't use the Amplitude MCP for these jobs:
@@ -49,6 +58,9 @@ tool registers event definitions in the tracking plan; it doesn't stream event d
 Reading public documentation in an AI client. Use the read-only
 Docs MCP server
 instead.
+Measuring an MCP server you built yourself. Amplitude MCP is the server Amplitude runs for you to query, so it reports nothing about your own server. To instrument your server and analyze how people use it, go to
+MCP Analytics
+.
 Choose an interface for AI agents
 When you build an AI agent that integrates with Amplitude, match each job to the right interface:
 Job
@@ -73,6 +85,93 @@ Read-only and unauthenticated.
 Anything the interfaces above don't cover
 Browser UI
 Use the Amplitude UI for the remaining gaps.
+Amplitude MCP and Docs MCP compared
+Amplitude runs two MCP servers. The Amplitude MCP Server reads and writes your organization's data with your account permissions. The Docs MCP server serves public documentation only and needs no sign-in.
+Amplitude MCP Server
+Docs MCP server
+Primary purpose
+Query, create, and edit Amplitude analytics, taxonomy, and content from an AI client.
+Search and retrieve public Amplitude documentation from an AI client.
+Endpoint
+https://mcp.amplitude.com/mcp
+(US) or
+https://mcp.eu.amplitude.com/mcp
+(EU). Refer to
+Regions
+.
+https://amplitude.com/docs/api/mcp
+Authentication
+OAuth sign-in with your Amplitude account, or
+service accounts
+for non-interactive agents.
+None. The server is public.
+Data access
+Your organization's analytics, taxonomy, charts, dashboards, notebooks, cohorts, experiments, and other content, limited to the projects and role your account grants.
+Public English Amplitude documentation only.
+Read and write
+Read and write. Write calls require the
+Use MCP (write)
+RBAC action.
+Read-only.
+Tools
+Refer to
+Amplitude MCP Tools
+.
+get_page
+,
+list_pages
+, and
+search_docs
+.
+Supported clients
+MCP-capable clients such as Cursor, Claude, ChatGPT, Codex, and Gemini. Refer to
+Connect Amplitude MCP to your AI client
+.
+Clients that support Streamable HTTP and accept a direct URL, such as Claude Code, Cursor, and Codex CLI.
+Workflow boundaries
+Amplitude MCP creates and edits most Amplitude content, but it doesn't publish guides or surveys, ingest events, or manage custom agents. Use this table to check where each workflow ends.
+Workflow
+Supported through Amplitude MCP
+Where to finish or alternative
+Create and edit charts
+Yes.
+Amplitude MCP.
+Create and edit cohorts
+Yes, including syncing a cohort to a destination.
+Amplitude MCP.
+Create a guide or survey
+Yes.
+run_amp
+with
+guides create
+or
+surveys create
+creates an unpublished draft.
+Open the admin URL the response returns to set the audience. Refer to
+Guides and Surveys use cases
+.
+Publish, schedule, or test a guide or survey
+No.
+The Amplitude UI. Publishing, scheduling, and testing remain in Amplitude.
+Send production event data
+No.
+manage_amp_events
+registers event definitions in the tracking plan; it doesn't ingest events.
+An
+Amplitude SDK
+or the
+HTTP V2 API
+.
+Create, configure, publish, schedule, or share a custom agent
+No.
+The agent builder in Amplitude. Refer to
+Custom Agents
+.
+Search or read public Amplitude documentation
+No.
+The
+Docs MCP server
+.
 AI Context and reference files
 get_amplitude_context
 returns your markdown AI Context text from
@@ -110,50 +209,6 @@ AI Context text holds the rules the naming settings can't express, such as descr
 Set casing in
 Data > Settings
 , and keep the remaining rules in AI Context text instructions rather than an uploaded file.
-Tracking plan changes
-Amplitude MCP exposes tools to read and write your project's tracking plan taxonomy. Create, update, delete, and restore calls require the
-Use MCP (write)
-RBAC action. Changes to events and properties also require the Update Tracking Plan permission in Amplitude Data. Changes to custom events require the Manage Data Enrichments permission instead.
-Read tools
-get_amp_taxonomy
-reads events, properties, the changes on a branch, the activity history of who changed what, and workspace context for a Data project or portfolio: governance settings, environments, and tracking-plan branches.
-get_transformations
-and
-get_group_types
-cover transformations and group types.
-Write tools
-manage_amp_events
-: Create, update, delete, and restore events, custom events, and labeled events, and add ingested unexpected events to the plan.
-manage_amp_properties
-: Create event, user, and group properties, and update, delete, and restore event and user properties.
-manage_amp_branches
-: Run the branch workflow to create, update, merge, delete, review, and refresh tracking-plan branches.
-These tools modify tracking plan definitions in Amplitude Data. They don't send production event data. For the UI-based workflow, refer to
-Create a tracking plan
-.
-Delete and restore events and properties
-Delete and restore tools let an AI client finish a taxonomy cleanup without leaving the conversation. Ask your client to delete redundant events, event properties, or user properties, and to restore anything you deleted by mistake.
-manage_amp_events
-handles events and
-manage_amp_properties
-handles properties.
-What happens to an item depends on whether Amplitude has ingested it:
-Ingested events and properties
-: Amplitude marks them as deleted and stops ingesting them. You can restore them later with the matching restore action.
-Planned events and properties
-: Amplitude removes items that you added to the tracking plan but never ingested. You can't restore a removed item. Create it again if you need it.
-Custom and labeled events
-: Amplitude deletes them permanently, the same as in the Amplitude UI. You can't restore them.
-Every delete is a two-step action. The first call returns a confirmation that lists the affected items, project, and branch. Your client relays that summary and asks you to confirm before it calls the tool again with
-confirmed
-set to true. Deletes on the main branch take effect immediately. Deletes on any other tracking-plan branch don't affect ingestion until you merge the branch into main.
-For an event property, you can delete the property from a single event or plan-wide across every event. Tell your client which scope you mean. A plan-wide delete of a planned property removes it entirely, so ask for the single-event scope when you only want to detach it from one event.
-Restoring an event or property on main resumes ingestion right away. On any other branch, Amplitude stages the restore until you merge. To find items you can restore, ask your client to list deleted events or properties.
-get_amp_taxonomy
-returns them when you set
-includeDeleted
-.
-You can't delete or restore Amplitude-owned user properties. Deleting an unexpected event or property that Amplitude has already ingested marks it as deleted, so you can restore it.
 Remote server
 Regions
 Region
@@ -164,11 +219,14 @@ EU Residency Server
 https://mcp.eu.amplitude.com/mcp
 Use the US server URL unless your Amplitude data resides in the EU region.
 Available tools and capabilities
-The Amplitude MCP provides comprehensive access to your analytics through these tools:
-The tools listed here are the full Amplitude MCP server catalog, available to Cursor, Claude, and most other clients. ChatGPT connects through a curated subset of these tools. To reach the wider catalog from ChatGPT, add
+For a complete reference of all tools organized by capability, refer to
+Amplitude MCP Tools
+.
+Write operations require the
+Use MCP (write)
+RBAC action and any permissions required by the underlying product. ChatGPT uses a curated tool subset by default; add
 ?discovery=progressive
-to the MCP URL.
-Available tools
+to the MCP URL to enable full access.
 Progressive tool discovery
 If you connect to Amplitude MCP manually and want to reduce token spend, add
 ?discovery=progressive
@@ -333,220 +391,16 @@ OpenAI Codex CLI and IDE extension.
 ⌁
 Other clients
 Any MCP-compatible client that supports HTTP and OAuth.
-Query examples
-Analytics and charts
-What were the daily active users over the last 7 days?
-Show signup conversion rates by traffic source this month.
-Create a chart showing weekly active users broken down by platform.
-Why did this metric spike last week? [paste chart URL]
-Dashboards and notebooks
-Build an executive dashboard for our product launch.
-Summarize this dashboard for my exec meeting. [paste dashboard URL]
-Add a retention chart to the KPI dashboard.
-Remove the DAU chart from the overview dashboard.
-Update the title of the KPI notebook to "Q2 Growth Metrics".
-Move the funnel chart to the top of the onboarding dashboard and add a section header above it.
-Experiments and feature flags
-Create an experiment to test the new checkout flow with a 50/50 split.
-Should we ship the new onboarding experiment? Analyze the results.
-Check on all running experiments and flag anything stale or missing metrics.
-Create a feature flag for the redesigned settings page.
-Session Replay and debugging
-Show me session replays where users rage-clicked on the checkout page.
-A user reported a bug on the billing page. Find their session and walk me through what happened.
-Audit the onboarding flow for UX friction using session replays.
-Feedback and opportunities
-What are the top customer complaints this month?
-How has feedback about the mobile app trended over the last 90 days?
-Find me the biggest product opportunities. Where are we losing users?
-AI agent analytics
-How are our AI agents performing? Show quality, cost, and error rates.
-What topics are users asking the AI assistant about?
-Investigate the low-quality AI sessions from yesterday. What went wrong?
-Build a dataset from last week's failed agent sessions and run the refund-policy evaluator against it.
-Taxonomy and tracking plan
-What branches exist in my project?
-Create a branch called "q3-cleanup" for tracking plan changes.
-Create an event called "Checkout Started" on the q3-cleanup branch.
-Add unexpected events "app_opened" and "checkout_completed" to the tracking plan.
-Create a user property called "plan_type" for my project.
-Delete the events "old_checkout" and "legacy_signup" from the tracking plan.
-Remove the "page_url" property from the "Page Viewed" event only.
-Restore the deleted user property "plan_type".
-Merge the q3-cleanup branch into main.
-Guides and Surveys
-What are the published guides with the highest priority in my project?
-Which guides are live on the pricing page right now?
-Show me the full targeting and trigger configuration for guide 15731.
-Users, cohorts, and metrics
-Create a cohort of power users who completed 10+ sessions in the last 30 days.
-Create a "revenue per user" metric for the checkout experiment.
-Compare user behavior between converters and drop-offs in the onboarding flow.
-Sync my "High-intent buyers" cohort to Iterable.
-Data warehouse
-What warehouse import sources are configured for my project?
-Show me the recent import jobs for my Snowflake source. Which ones failed or completed with errors?
-Where does this project export its data, and when did each destination last succeed?
-Show me the manual backfill export jobs for my Snowflake destination.
-Typical workflows
-Analysis workflow
-Most analysis questions follow this pattern:
-Search
-: Find relevant charts, dashboards, or experiments.
-Retrieve
-: Get full definitions and metadata.
-Query
-: Execute data queries and return results.
-Analyze
-: Ask follow-up questions and dive deeper.
-Example conversation:
-You:
-Why did weekly active users drop last Tuesday?
-AI:
-[Searches for WAU charts, queries the data, identifies the drop]
-AI:
-Looks like WAU dropped 12% on Tuesday. Let me check if any experiments or deployments landed that day.
-AI:
-[Cross-references deployments and experiment launches]
-AI:
-A deployment shipped Monday evening that changed the session timeout. That likely caused the drop.
-You:
-Show me session replays from affected users.
-AI:
-[Finds replays, extracts interaction timelines, summarizes friction patterns]
-Creation and editing workflow
-You can create and edit Amplitude content directly through conversation:
-Create
-: Build new charts, dashboards, notebooks, experiments, cohorts, flags, or metrics.
-Configure
-: Specify parameters and settings conversationally.
-Refine
-: Edit and adjust layouts, metrics, or variants. For dashboards and notebooks, use
-use_amp_dashboards
-or
-use_amp_notebooks
-to add or remove charts, reorder content, and update metadata.
-Deploy
-: Save and use the content in Amplitude.
-Example conversation:
-You:
-Set up an A/B test for the new pricing page.
-AI:
-[Creates a "revenue per user" metric and a "checkout completion" guardrail metric]
-AI:
-[Creates the experiment with control and variant, attaches both metrics]
-You:
-Add the product team as testers so they can preview it.
-AI:
-[Updates the flag with testers for the variant]
-You:
-Build a dashboard so we can monitor results.
-AI:
-[Creates a dashboard with experiment results, conversion funnel, and revenue charts]
+Examples and workflows
+For example prompts with expected results, plus multi-step workflows covering analytics, experiments, session replay, feedback, taxonomy, and more, refer to
+Amplitude MCP use cases
+.
 Plugins
 The
 Amplitude MCP Marketplace
-is the official open-source plugin repository for Amplitude MCP. It provides a curated set of reusable skills, agents, and commands that extend what you can do with the Amplitude MCP server in Claude Code, Cursor, Claude, and Codex.
-Install the plugin
-bash
-Copy
-# Add the Amplitude marketplace (one-time)
-/plugin
-marketplace
-add
-amplitude/mcp-marketplace
-# Install the plugin
-/plugin
-install
-amplitude@amplitude
-Available skills
-The skills table uses seven areas: core analytics, product insights, session replay and debugging, AI agent analytics, analytics instrumentation, briefings, and bonus.
-Core analytics
-Skill
-Description
-create-chart
-Create Amplitude charts from natural language, with automatic event discovery, filters, groupings, and visualization.
-create-dashboard
-Build dashboards from requirements or goals, organizing charts into logical sections with appropriate layouts.
-analyze-chart
-Analyze a specific chart in depth to explain trends, anomalies, and likely drivers.
-analyze-dashboard
-Synthesize an entire dashboard into talking points, surface concerns, and connect quantitative data to qualitative insights.
-Product insights
-Skill
-Description
-analyze-experiment
-Design A/B tests, monitor running experiments, and interpret results with statistical rigor.
-monitor-experiments
-Triage all active and recently completed experiments by importance.
-analyze-feedback
-Synthesize customer feedback into grouped themes such as feature requests, bugs, pain points, and praise.
-analyze-account-health
-Summarize B2B account health with usage patterns, risk signals, and expansion opportunities.
-discover-opportunities
-Find product opportunities by cross-referencing analytics, experiments, replays, and feedback.
-compare-user-journeys
-Compare two user groups side-by-side to surface behavioral differences.
-Session Replay and debugging
-Skill
-Description
-debug-replay
-Turn bug reports into numbered reproduction steps by extracting the interaction timeline from Session Replay.
-replay-ux-audit
-Watch multiple session replays for a flow and synthesize a ranked friction map.
-diagnose-errors
-Triage product issues across network failures, JavaScript errors, and error clicks.
-monitor-reliability
-Generate a proactive reliability report from auto-captured error data so issues surface before users report them.
-AI agent analytics
-Skill
-Description
-analyze-ai-topics
-Analyze what users ask AI agents about and how well the agent answers each topic.
-investigate-ai-session
-Deep-dive specific AI agent sessions or failure patterns for root-cause analysis.
-monitor-ai-quality
-Deliver a proactive health report on AI agents covering quality, cost, performance, and errors.
-review-agent-insights
-Retrieve, synthesize, and prioritize all recent AI agent results across agent types into a unified narrative.
-Analytics instrumentation
-Skill
-Description
-diff-intake
-Read a PR or branch diff and output a structured change brief for analytics planning.
-discover-event-surfaces
-List candidate analytics events from a change brief for PM prioritization.
-discover-analytics-patterns
-Map how analytics is already implemented in the codebase (SDK calls, naming, imports).
-instrument-events
-Build a concrete instrumentation plan and JSON tracking plan from prioritized event candidates.
-add-analytics-instrumentation
-End-to-end workflow: read code, decide what to track, and produce a full instrumentation plan in one pass.
-A typical flow runs
-diff-intake
-→
-discover-event-surfaces
-→
-instrument-events
-, with
-discover-analytics-patterns
-to align new tracking with existing conventions.
-Briefings
-Skill
-Description
-daily-brief
-Morning briefing of the most important changes across your Amplitude instance.
-weekly-brief
-Weekly recap of trends, wins, and risks to share with your team or leadership.
-Bonus
-Skill
-Description
-taxonomy
-Generate, validate, audit, and score event tracking plans, naming conventions, and data governance best practices.
-Skills activate automatically based on your request. For example, asking "Why did this metric spike last week?" triggers the
-analyze-chart
-skill, and asking "Summarize this dashboard for my exec meeting" triggers
-analyze-dashboard
+is the official open-source plugin repository for Amplitude MCP. It provides reusable skills, agents, and commands that extend what you can do with the Amplitude MCP server in Claude Code, Cursor, Claude, and Codex.
+For installation steps and the full skills catalog, refer to
+Amplitude MCP Marketplace
 .
 Security and compliance
 Data access
@@ -651,13 +505,13 @@ enterprise-managed auth
 for Claude through your identity provider.
 Related
 :
-Common Amplitude MCP tasks
+MCP Analytics event reference
 ·
 MCP Connectors for Global Agent
 ·
-Agent Analytics FAQ and troubleshooting
+Privacy and Security
 ·
-Global Agent Overview
+Global Agent in Slack, Microsoft Teams, and Discord
 Was this helpful?
 For AI agents: a documentation index is available at
 /docs/llms.txt
@@ -666,12 +520,10 @@ On this page
 Plan availability
 What the MCP is for
 Choose an interface for AI agents
+Amplitude MCP and Docs MCP compared
+Workflow boundaries
 AI Context and reference files
 Tracking standards
-Tracking plan changes
-Read tools
-Write tools
-Delete and restore events and properties
 Remote server
 Regions
 Available tools and capabilities
@@ -681,23 +533,8 @@ Connect Amplitude MCP to your AI client
 Authentication and regions
 Verify the connection
 Setup guides for other clients
-Query examples
-Analytics and charts
-Dashboards and notebooks
-Experiments and feature flags
-Session Replay and debugging
-Feedback and opportunities
-AI agent analytics
-Taxonomy and tracking plan
-Guides and Surveys
-Users, cohorts, and metrics
-Data warehouse
-Typical workflows
-Analysis workflow
-Creation and editing workflow
+Examples and workflows
 Plugins
-Install the plugin
-Available skills
 Security and compliance
 Data access
 Privacy considerations
@@ -713,12 +550,10 @@ On this page
 Plan availability
 What the MCP is for
 Choose an interface for AI agents
+Amplitude MCP and Docs MCP compared
+Workflow boundaries
 AI Context and reference files
 Tracking standards
-Tracking plan changes
-Read tools
-Write tools
-Delete and restore events and properties
 Remote server
 Regions
 Available tools and capabilities
@@ -728,23 +563,8 @@ Connect Amplitude MCP to your AI client
 Authentication and regions
 Verify the connection
 Setup guides for other clients
-Query examples
-Analytics and charts
-Dashboards and notebooks
-Experiments and feature flags
-Session Replay and debugging
-Feedback and opportunities
-AI agent analytics
-Taxonomy and tracking plan
-Guides and Surveys
-Users, cohorts, and metrics
-Data warehouse
-Typical workflows
-Analysis workflow
-Creation and editing workflow
+Examples and workflows
 Plugins
-Install the plugin
-Available skills
 Security and compliance
 Data access
 Privacy considerations
@@ -799,13 +619,17 @@ Analyze agent results
 Evaluators
 Reference
 FAQ and troubleshooting
+MCP Analytics
+Early Access
+MCP Analytics
+Event reference
 Amplitude MCP
 Amplitude MCP Server
+Amplitude MCP Tools
+Use cases
+Plugins
 Enterprise-managed auth
 Service accounts
-Common tasks
-Guides and Surveys MCP
-Data warehouse MCP tools
 Clients
 Docs MCP server
 AI Visibility

@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -36,6 +35,8 @@ Get started
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Set up AgentControl configs
@@ -55,6 +56,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -131,6 +134,7 @@ The Multi-armed bandits list
 Experimentation
 Multi-armed bandits
 Multi-armed bandits
+This section contains documentation on multi-armed bandits, which are a type of experiment that uses a decision-making algorithm that dynamically allocates traffic to the best-performing variation of a flag based on a metric you choose.
 Developer
 This section contains documentation on multi-armed bandits (MABs), which are a type of experiment that uses a decision-making algorithm that dynamically allocates traffic to the best-performing variation of a flag based on a metric you choose.
 Unlike traditional A/B experiments, which split traffic between variations and waits for performance results, MABs continuously evaluate variation performance and automatically shift traffic toward the best performing variation. MABs are useful when fast feedback loops are important, such as optimizing calls to action, pricing strategies, or onboarding flows.
@@ -140,9 +144,8 @@ Creating multi-armed bandits
 and
 Multi-armed bandit results
 .
-​
 Methodology
-LaunchDarkly’s multi-armed bandit implementation uses
+The LaunchDarkly multi-armed bandit implementation uses
 Thompson Sampling
 . Thompson Sampling is a Bayesian algorithm that balances exploration, which gathers data by allocating traffic across variations, and exploitation, which shifts more traffic toward the better-performing variation.
 Thompson Sampling works by estimating posterior distributions for the mean of each variation. Then, LaunchDarkly estimates the probability that each variation is the best using the
@@ -151,7 +154,6 @@ Monte Carlo method
 To learn more about Thompson Sampling, read
 A Tutorial on Thompson Sampling
 .
-​
 The Multi-armed bandits list
 You can view information about your new, running, and stopped multi-armed bandits on the
 Multi-armed bandits
@@ -189,7 +191,7 @@ tab in the right sidebar
 View MAB data over set periods of time from the
 Iterations
 tab
-Filtering experiment results
+Slice results by event property
 Previous
 Creating multi-armed bandits
 Next

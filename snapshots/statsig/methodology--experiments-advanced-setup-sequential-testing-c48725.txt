@@ -16,13 +16,19 @@ Frequentist Sequential Testing
 Frequentist Sequential Testing
 Learn how sequential testing addresses the peeking problem in A/B tests and enables early decision making with statistical rigor.
 Sequential testing adjusts p-values and confidence intervals so you can read experiment results before the target sample size without inflating the false positive rate. Statsig implements it as a mixture sequential probability ratio test (mSPRT): each metric's confidence interval widens by an amount that shrinks as data accumulates. Use it on frequentist experiments when you need to catch regressions early or ship early on a statistically significant result.
-Statsig offers three analysis methods, which you choose with the
+Sequential testing is an option within frequentist analysis, which is one of three analysis methods Statsig offers. Choose the method with the
 Analytics Type
-setting under Advanced Settings on the experiment Setup tab. Use frequentist analysis with sequential testing for standard p-values and confidence intervals that stay valid when you read results early. Use
+setting under
+Advanced Settings
+on the experiment's
+Setup
+tab:
+Frequentist
+(default): Reports p-values and confidence intervals. Turn on sequential testing to keep them valid when you read results before the experiment reaches its target sample size.
 SPRT
-when you want unlimited peeking and the option to accept the null hypothesis as well as reject it. Use
-Bayesian mode
-for chance-to-beat and expected-loss readouts, with optional priors from past experiments.
+: Lets you read results at any time with no peeking penalty, and can accept the null hypothesis as well as reject it. SPRT requires a minimum detectable effect for each metric before the experiment starts, and takes each metric's baseline mean and standard deviation from the control group unless you enter them yourself.
+Bayesian
+: Reports each metric's chance to beat control and expected loss instead of a p-value, with optional priors from past experiments.
 Why peeking inflates false positives
 Traditional A/B tests (t-tests and z-tests) are fixed-horizon tests. When you design the experiment, you set the number of units to observe, and you read the metrics once, after you reach that target sample size. Sequential testing lets you read results and make valid decisions before that point.
 Continuous monitoring of an experiment, or peeking, inflates the false positive rate above the significance level you chose. Every time you consider ending an experiment early, you decide whether to reject the null hypothesis, and that decision can be wrong. Metric values and p-values fluctuate because of noise from random unit assignment and unpredictable user behavior, so results can move into and out of statistical significance even when there is no real effect. Noise levels vary by test and decrease over time as more users join and you observe them longer.
@@ -67,7 +73,22 @@ Early decisions often produce underpowered lift estimates with high uncertainty.
 Kohavi, Deng, and Vermeer, A/B Testing Intuition Busters
 .
 How Statsig implements sequential testing
+Statsig's sequential test keeps the standard estimate of each metric's delta and its variance. It changes only how wide the confidence interval is and how Statsig computes the p-value.
+Confidence interval
+: Statsig replaces the standard z-critical value with a larger sequential value,
+Z
+∗
+Z^*
+Z
+∗
+, so each interval is wider than the fixed-horizon interval. The interval's width scales with the standard error, so the extra width shrinks as more units enter the experiment.
+p-value
+: Statsig evaluates the observed z-statistic against a wider distribution, so the p-value agrees with the expanded interval. A metric is statistically significant under the p-value exactly when its interval excludes zero.
+The formulas in this section cover two-sided tests, which Statsig runs by default, and
+one-sided tests
+, which you can choose for each metric.
 Two-sided tests
+A two-sided test detects a change in either direction. Statsig adjusts both the confidence interval and the p-value.
 Confidence intervals
 Statsig uses mSPRT based on the approach that
 Zhao et al.
@@ -1115,12 +1136,12 @@ Agent Experimentation
 Overview
 Setup
 AI Configs
-Graders
+Evaluators
 Datasets
-Evals
+Runs
 Playground
-Offline Evals
-Online Evals
+Offline Evaluation
+Online Evaluation
 AI Traces
 Other Features
 Low-Code Experiments
@@ -1138,3 +1159,39 @@ Ingesting Open Telemetry Data
 Testing your Gates/Experiments
 Migration Guides
 FAQ
+Platform
+Feature Management
+Experimentation
+Data Warehouse
+Product Analytics
+Session Replay
+Marketing Experiments
+Web Analytics
+Test Drive Now
+Why Statsig
+Product Observability
+How It Works
+Build vs Buy
+Pricing
+Customer Stories
+Testimonials
+Resources
+Docs
+Code
+Blog
+Product Updates
+A/B Test Calculator
+Integrations
+Join Community
+Events
+Feedback
+Status
+Company
+About Us
+Careers
+Pets
+Terms
+Privacy Policy
+Contact Us
+© 2026 Statsig, LLC
+Hello from Bellevue, WA

@@ -104,9 +104,9 @@ Repository navigation
 Code
 Issues
 Pull requests
-14
+26
 (
-14
+26
 )
 Actions
 Projects
@@ -119,14 +119,14 @@ Public
 Notifications
 You must be signed in to change notification settings
 Fork
-3
+4
 (
-3
+4
 )
 Star
-26
+31
 (
-26
+31
 )
 You must be signed in to star a repository
 About
@@ -137,13 +137,13 @@ MIT license
 Activity
 Custom properties
 Stars
-26
+31
 stars
 Watchers
 0
 watching
 Forks
-3
+4
 forks
 Report repository
 main
@@ -154,8 +154,8 @@ Code
 Open more actions menu
 Latest commit
 History
-96 Commits
-96 Commits
+102 Commits
+102 Commits
 Folders and files
 Name
 Name
@@ -165,6 +165,10 @@ Last commit date
 .claude-plugin
 .cursor-plugin
 .cursor-plugin
+.github/
+workflows
+.github/
+workflows
 scripts
 scripts
 skills
@@ -433,9 +437,9 @@ surfaces explicitly rather than retrying.
 How it works
 The plugin bundles a small Node helper (
 scripts/gb-call
-) that handles auth, API base URL, trusted app-origin resolution, and error reporting. Each of the four skill directories also contains a
+) that handles auth, API base URL, trusted app-origin resolution, and error reporting. Each of the four skill directories also contains a copy at
 scripts/gb-call
-symlink so agents installed via
+so agents installed via
 npx skills install
 (Cursor, Codex, etc.) can resolve it relative to the skill directory. Skills call it via Bash:
 gb-call GET /api/v2/features
@@ -459,7 +463,7 @@ See
 scripts/README.md
 for the full usage reference.
 Repository layout
-.claude-plugin/ marketplace.json plugin.json scripts/ gb-call # Node REST helper (zero deps, Node 18+) README.md # gb-call usage, config sources, error catalog skills/ <domain>/ SKILL.md # router: description, workflow index, shared conventions scripts/gb-call # symlink → ../../../scripts/gb-call (for npx-installed agents) references/<workflow>.md # one workflow: steps, guardrails, endpoints, handoffs feature-flags/ SKILL.md references/ flag-create.md flag-search.md flag-graph.md flag-toggle.md flag-targeting.md flag-rules.md flag-experiment.md flag-schedule.md flag-ramp.md flag-monitoring.md flag-prerequisites.md flag-default-value.md flag-metadata.md flag-revisions.md flag-review.md flag-publish.md flag-cleanup.md experiments/ SKILL.md references/ experiment-brainstorm.md experiment-design.md experiment-launch.md experiment-analyze.md experiment-stop.md learnings.md analytics/ SKILL.md references/ metric-search.md metric-create.md analytics-explore.md dashboard-create.md dashboard-edit.md gb-setup/ SKILL.md # one-time onboarding; no references/ CLAUDE.md # authoring conventions for contributors .gitignore README.md LICENSE CHANGELOG.md
+.claude-plugin/ marketplace.json plugin.json scripts/ gb-call # Node REST helper (zero deps, Node 18+) sync-gb-call.mjs # copies gb-call into each skills/<domain>/scripts/ README.md # gb-call usage, config sources, error catalog skills/ <domain>/ SKILL.md # router: description, workflow index, shared conventions scripts/gb-call # copy of scripts/gb-call (for npx-installed agents) references/<workflow>.md # one workflow: steps, guardrails, endpoints, handoffs feature-flags/ SKILL.md references/ flag-create.md flag-search.md flag-graph.md flag-toggle.md flag-targeting.md flag-rules.md flag-experiment.md flag-schedule.md flag-ramp.md flag-monitoring.md flag-prerequisites.md flag-default-value.md flag-metadata.md flag-revisions.md flag-review.md flag-publish.md flag-cleanup.md experiments/ SKILL.md references/ experiment-brainstorm.md experiment-design.md experiment-launch.md experiment-analyze.md experiment-stop.md learnings.md analytics/ SKILL.md references/ metric-search.md metric-create.md analytics-explore.md dashboard-create.md dashboard-edit.md gb-setup/ SKILL.md # one-time onboarding; no references/ CLAUDE.md # authoring conventions for contributors .gitignore README.md LICENSE CHANGELOG.md
 Security & secrets
 Where the key lives.
 gb-setup
@@ -512,13 +516,13 @@ MIT license
 Activity
 Custom properties
 Stars
-26
+31
 stars
 Watchers
 0
 watching
 Forks
-3
+4
 forks
 Report repository
 Releases

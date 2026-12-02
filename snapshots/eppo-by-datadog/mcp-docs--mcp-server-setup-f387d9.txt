@@ -21,6 +21,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
@@ -329,12 +330,16 @@ Infrastructure Modes
 Agent Data Plane
 Fleet Automation
 Fleet View
+Access Control
 Configure Agents
 Supported datadog.yaml Fields
 Configure Agent Integrations
 Configure Custom Logs
+Modify Tags
+Configuration Policies
 Upgrade Agents
 Upgrade SDKs
+OpenTelemetry Collectors
 Troubleshooting
 Container Hostname Detection
 Debug Mode
@@ -392,17 +397,15 @@ Libraries
 Guides
 OpenTelemetry
 Getting Started
-Datadog Example Application
-OpenTelemetry Demo Application
 Feature Compatibility
 Instrument Your Applications
-Using OTel SDK
-Using Datadog SDK
+DDOT SDKs
+Upstream OpenTelemetry SDKs
 Send Data to Datadog
-DDOT Collector (Recommended)
-OpenTelemetry Collector
-OTLP Ingest in the Agent
+DDOT Collector
+Upstream OpenTelemetry Collector
 Direct OTLP Ingest
+Datadog Agent
 Semantic Mapping
 Resource Attribute Mapping
 Metrics Mapping
@@ -420,6 +423,7 @@ Apache Metrics
 Apache Spark Metrics
 Collector Health Metrics
 Datadog Extension
+OpAMP Extension
 Docker Metrics
 HAProxy Metrics
 Host Metrics
@@ -436,10 +440,11 @@ Redis Metrics
 Runtime Metrics
 SQL Server Metrics
 Trace Metrics
+Fleet Automation
 Troubleshooting
 Guides and Resources
+OpenTelemetry Demo Application
 Produce Delta Temporality Metrics
-Visualize Histograms as Heatmaps
 Instrument Unsupported Runtimes
 Migration Guides
 Reference
@@ -523,6 +528,8 @@ Scheduled Reports
 Notebooks
 Analysis Features
 Getting Started
+Markdown Format
+API Guide
 Guides
 DDSQL Editor
 Reference Tables
@@ -571,8 +578,7 @@ Distributions
 Overview
 Explorer
 Metrics Units
-Summary
-Volume
+Catalog
 Advanced Filtering
 Nested Queries
 Reference Table Joins with Metrics
@@ -589,29 +595,29 @@ Faulty Cloud & SaaS API Detection
 Bits AI
 Bits Agent Builder
 Improve agents using traces
+Bits Autonomous Operations
+Bits Detection
+Bits Investigation
+Bits Remediation
 Bits Chat
 Use Bits Chat
+Bits CLI
 Bits Code
 Setup
 Automations
 Code Channels in Slack
 Bits Data Analysis
 Bits Database Optimization
-Bits Detection
-Bits Investigation
-Investigate Issues
-Integrations and Settings
-Knowledge Sources
-Chat with Bits Investigation
-Improve Bits Investigation Accuracy
-MCP, API, CLI
 Bits Live Debugger
+Bits Maintenance
+Setup
+Campaigns and Plans
+Upgrade Instructions and Memories
 Bits Release
-Bits Remediation
-Infrastructure Actions
-Bits Guardrails
 Bits Security Analyst
+Bits AI Settings
 Skills Library
+AI Credit Limits
 Internal Developer Portal
 Catalog
 Set Up
@@ -718,6 +724,7 @@ Response Team
 Notification
 Timeline
 Incident AI
+Meeting Summaries and Transcripts
 Setup and Configuration
 Information
 Property Fields
@@ -753,8 +760,10 @@ Schedules
 Handover automation
 Notification Preferences
 Supported Countries
+Analytics
 Integrations
 ServiceNow
+Jira
 Guides
 Status Pages
 Components
@@ -822,15 +831,17 @@ Integration Connections
 Google Workspace
 GitHub App Connection
 Private Action Credentials
+Execution Policies
 Private Actions
 Getting Started
 Set Up in the Datadog Agent
 Set Up a Standalone Runner
 Enrollment and Ownership
 Authorize Private Actions
-Execution Policies
 Run a Script
 Reference
+Integrations
+Slack
 Infrastructure
 Cloudcraft
 Overlays
@@ -840,6 +851,7 @@ Security
 Cloud Cost Management
 Monitors
 APM
+Logs
 Resource Catalog
 Cloud Resources Schema
 Policies
@@ -970,9 +982,11 @@ Setup
 List View
 Path View
 Autonomous Systems View
+On-Demand Tests
 Monitors
 Guides
 Terms and Concepts
+L1 to L7 Map
 Storage Management
 Amazon S3
 Google Cloud Storage
@@ -1010,6 +1024,7 @@ Planning
 Budgets
 Forecasting
 Commitment Programs
+Outcomes
 Cost Changes
 Monitors
 Anomalies
@@ -1117,7 +1132,6 @@ Ruby
 Node.js
 .NET
 PHP
-C/C++/Rust
 Guides
 Database Monitoring
 Set Up DBM
@@ -1146,6 +1160,7 @@ Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
 Database Monitoring PR Reviews
+Role Observability
 Troubleshooting
 Guides
 Data Streams Monitoring
@@ -1184,6 +1199,7 @@ Tableau
 Sigma
 Metabase
 Power BI
+Monitors
 Guides
 Jobs Monitoring
 Databricks
@@ -1200,6 +1216,7 @@ AWS Glue
 Azure Data Factory
 Custom Jobs (OpenLineage)
 Datadog Agent for OpenLineage Proxy
+Monitors
 CI/CD
 Integration Overhead
 Digital Experience
@@ -1361,6 +1378,7 @@ Minimum Detectable Effects
 Multiple Testing Correction
 Global Lift
 Lift and Interval Calculations
+Expected Regret and EVSI
 Break Out Metrics by Property
 Troubleshooting
 Experiments MCP Tools
@@ -1398,7 +1416,6 @@ Guides
 Software Delivery
 CI/CD Optimization
 CI Visibility
-CI Pipeline Setup
 AWS CodePipeline
 Azure Pipelines
 Buildkite
@@ -1412,16 +1429,7 @@ Other CI Providers
 Custom Commands
 Custom Tags and Measures
 Test Optimization
-Test Suite Setup
-.NET
-Go
-Java and JVM Languages
-JavaScript and TypeScript
-Python
-Ruby
-Swift
-JUnit Report Uploads
-Bazel
+Language Setup
 Network Settings
 Tests in Containers
 Correlate Logs and Tests
@@ -1433,15 +1441,14 @@ Search Pipeline Executions
 Export
 Saved Views
 Search and Manage
-Flaky Test Management
-Working with Flaky Tests
 Features
-Automatic Job Retries
-Early Flake Detection
 Auto Test Retries
+Automatic Job Retries
+Developer Workflows
+Early Flake Detection
+Flaky Management
 Test Impact Analysis
 Test Parallelization
-Developer Workflows
 Legacy Features
 Monitors
 Guides
@@ -1502,25 +1509,28 @@ PHP
 Python
 Ruby
 Concepts
-Environments
-Variants and Flag Types
-Evaluation Context
-Targeting Rules and Filters
-Targeting Attributes
-Evaluation Tester
-Scheduled Rollouts
-Saved Filters
-Traffic Splitting and Randomization
-Experiments
-Distribution Channels
-Configuration Sources
-Monthly Flag Configuration Requests
-Flag History
-Feature Flag Graphs
-Stale Flags
-Flag Key Obfuscation
-Permissions and Access Control
 Approvals
+Cloning Feature Flags
+Configuration Sources
+Distribution Channels
+Environments
+Evaluation Context
+Evaluation Results
+Evaluation Tester
+Experiments
+Feature Flag Graphs
+Flag Evaluation and Experimentation Opt-Out
+Flag History
+Flag Key Obfuscation
+Monthly Flag Configuration Requests
+Permissions and Access Control
+Saved Filters
+Scheduled Rollouts
+Stale Flags
+Targeting Attributes
+Targeting Rules and Filters
+Traffic Splitting and Randomization
+Variants and Flag Types
 Workflow Automation
 Use Cases
 Progressive Rollouts and Canaries
@@ -1548,7 +1558,8 @@ Ruby
 OpenTelemetry
 Other Languages
 Resource Mapping
-Features
+Code Snippets and Context Links
+PR Comments
 IDE Plugins
 JetBrains IDEs
 Code Security
@@ -1570,6 +1581,7 @@ Set Due Date Rules
 Add to Security Inbox
 Create Tickets
 Security Inbox
+Remediation Inbox
 Threat Intelligence
 Events Forwarding
 Audit Trail
@@ -1589,6 +1601,7 @@ Open Cybersecurity Schema Framework
 Detect and Monitor
 OOTB Rules
 Custom Detection Rules
+Migrate Detection Rules
 Version History
 Suppressions
 Dynamic Severity
@@ -1600,6 +1613,7 @@ Entity Risks
 User Inventory
 IOC Explorer
 Investigator
+Group Signals into Cases
 Respond and Report
 Security Operational Metrics
 Guides
@@ -1637,6 +1651,7 @@ GitHub Actions
 Rules
 IaC Custom Rules
 IaC Custom Rule Reference
+Prioritize Findings with Runtime Context
 Developer Tool Integrations
 Pull Request Comments
 PR Gates
@@ -1653,6 +1668,7 @@ Agentless Scanning
 Deploy the Agent
 Container Image Scanning in CI/CD
 Set Up CloudTrail Logs
+Link Images to Dockerfiles
 Set Up without Infrastructure Monitoring
 Deploy using Cloud Integrations
 Security Graph
@@ -1710,8 +1726,10 @@ Set Up AI Guard
 Automatic Integrations
 Manual Integrations
 SDK
+HTTP API
 Manage Policies
 Redact Sensitive Data
+Control Evaluations in Code
 Triage and Investigate Signals
 Workload Protection
 Setup
@@ -1745,6 +1763,12 @@ Library Rules
 Custom Rules
 Guides
 Troubleshooting
+Data Security
+Setup
+Snowflake
+PostgreSQL
+Amazon S3
+Findings
 AI Observability
 Agent Observability
 Quickstart
@@ -1777,21 +1801,35 @@ Prompt Experimentation
 Configure
 Prompt Management
 Automation Rules
-AI Gateway
 Data Governance
 Data Access Control
 Lapdog
 Guides
 GPU Monitoring
 Setup
+Dynamic Resource Allocation
 Summary
 Explorer
 Capacity Planning
 Training
 Inference
+Benchmarks
 Continuous Tracing
+MCP Tools
 Agent Console
 Setup
+AI Gateway
+Get Started
+Connect Providers
+Send Requests
+Connect Applications
+Route Requests
+Control Model Access
+Control Spend and Usage
+Security and Data Capture
+Observe AI Gateway Activity
+Best practices
+Troubleshooting
 Log Management
 Observability Pipelines
 Configuration
@@ -1804,7 +1842,9 @@ Live Capture
 Update Existing Pipelines
 Export Pipeline
 Network Traffic
+Version History
 Access Control
+Manage Pipelines with AI Agents
 Sources
 Akamai DataStream
 Amazon Data Firehose
@@ -1843,14 +1883,15 @@ Enrichment Table
 Filter
 Generate Metrics
 Grok Parser
-Integration Pipelines
 Parse JSON
 Parse XML
 Quota
 Reduce
 Remap to OCSF
 Sample
+Sawmill
 Sensitive Data Scanner
+Spike Protection
 Split Array
 Tag Allow/Block List
 Tags
@@ -1887,6 +1928,7 @@ Sumo Logic Hosted Collector
 Syslog
 Packs
 Replay
+Log Anomaly Detection
 Search Syntax
 Scaling and Performance
 Buffering and Backpressure
@@ -2000,6 +2042,7 @@ Production Best Practices
 Disk Buffer Durability
 Releases and Updates
 Troubleshooting
+Rename a Cluster
 Guides
 Release Notes
 Administration
@@ -2022,6 +2065,7 @@ Granular Access
 Permissions
 Data Access
 Request Access
+MCP Access
 SSO with SAML
 Configuring SAML
 Renewing SAML Certificates
@@ -2170,6 +2214,7 @@ Semantic Mapping
 Ingestion Sampling
 Correlate Data
 Integrations
+Fleet Automation
 Troubleshooting
 Guides and Resources
 Reference
@@ -2219,6 +2264,8 @@ Guides
 Sharing
 Notebooks
 Analysis Features
+Markdown Format
+API Guide
 Guides
 DDSQL Editor
 Reference Tables
@@ -2251,8 +2298,7 @@ Metrics Types
 Distributions
 Overview
 Explorer
-Summary
-Volume
+Catalog
 Advanced Filtering
 Nested Queries
 Reference Table Joins with Metrics
@@ -2268,17 +2314,16 @@ Faulty Deployment Detection
 Faulty Cloud & SaaS API Detection
 Bits AI
 Bits Agent Builder
+Bits Autonomous Operations
 Bits Chat
 Bits Code
 Bits Data Analysis
 Bits Database Optimization
-Bits Detection
-Bits Investigation
 Bits Live Debugger
+Bits Maintenance
 Bits Release
-Bits Remediation
 Bits Security Analyst
-Skills Library
+Bits AI Settings
 Internal Developer Portal
 Catalog
 Scorecards
@@ -2333,6 +2378,7 @@ Escalation Policies
 Schedules
 Handover automation
 Notification Preferences
+Analytics
 Integrations
 Guides
 Status Pages
@@ -2388,7 +2434,9 @@ Responses
 Guides
 Action Catalog
 Connections
+Execution Policies
 Private Actions
+Integrations
 Infrastructure
 Cloudcraft
 Overlays
@@ -2428,6 +2476,7 @@ DNS Monitoring
 Network Device Monitoring
 NetFlow Monitoring
 Network Path
+L1 to L7 Map
 Storage Management
 Amazon S3
 Google Cloud Storage
@@ -2479,6 +2528,7 @@ Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
 Database Monitoring PR Reviews
+Role Observability
 Troubleshooting
 Guides
 Data Streams Monitoring
@@ -2497,6 +2547,7 @@ Data Lakes
 Transactional Databases
 ELT Integrations
 Business Intelligence Integrations
+Monitors
 Guides
 Jobs Monitoring
 Databricks
@@ -2508,6 +2559,7 @@ Spark on Google Dataproc
 AWS Glue
 Azure Data Factory
 Custom Jobs (OpenLineage)
+Monitors
 CI/CD
 Integration Overhead
 Digital Experience
@@ -2596,11 +2648,8 @@ Guides
 Software Delivery
 CI/CD Optimization
 CI Visibility
-CI Pipeline Setup
 Test Optimization
-Test Suite Setup
 Explorer
-Flaky Test Management
 Features
 Monitors
 Guides
@@ -2640,7 +2689,8 @@ Source Code Integration
 Source Code Management Providers
 Service Mapping
 Resource Mapping
-Features
+Code Snippets and Context Links
+PR Comments
 IDE Plugins
 JetBrains IDEs
 VS Code & Cursor
@@ -2651,6 +2701,7 @@ Notifications
 Suppressions
 Automation Pipelines
 Security Inbox
+Remediation Inbox
 Threat Intelligence
 Events Forwarding
 Audit Trail
@@ -2674,6 +2725,7 @@ Software Composition Analysis (SCA)
 Secret Scanning
 Runtime Code Analysis (IAST)
 Infrastructure as Code (IaC) Security
+Prioritize Findings with Runtime Context
 Developer Tool Integrations
 Troubleshooting
 Guides
@@ -2703,6 +2755,7 @@ AI Guard
 Set Up AI Guard
 Manage Policies
 Redact Sensitive Data
+Control Evaluations in Code
 Triage and Investigate Signals
 Workload Protection
 Setup
@@ -2717,6 +2770,9 @@ Setup
 Scanning Rules
 Guides
 Troubleshooting
+Data Security
+Setup
+Findings
 AI Observability
 Agent Observability
 Quickstart
@@ -2735,9 +2791,23 @@ Explorer
 Capacity Planning
 Training
 Inference
+Benchmarks
 Continuous Tracing
+MCP Tools
 Agent Console
 Setup
+AI Gateway
+Get Started
+Connect Providers
+Send Requests
+Connect Applications
+Route Requests
+Control Model Access
+Control Spend and Usage
+Security and Data Capture
+Observe AI Gateway Activity
+Best practices
+Troubleshooting
 Log Management
 Observability Pipelines
 Configuration
@@ -2746,6 +2816,7 @@ Processors
 Destinations
 Packs
 Replay
+Log Anomaly Detection
 Search Syntax
 Scaling and Performance
 Monitoring and Troubleshooting
@@ -2819,81 +2890,115 @@ Datadog site
 Learn how to set up and configure the Datadog MCP Server, which lets you retrieve telemetry insights and manage platform features directly from AI-powered clients. Select your client:
 Install the Datadog plugin from the Antigravity marketplace. The plugin packages the Datadog MCP Server with bundled skills. For more details, see the
 plugin repository
+. For a full walkthrough with troubleshooting steps, see the
+plugin installation guide
 .
 Note
 : If you previously installed the Datadog MCP Server manually (for example, a
 datadog
 entry in your
 mcp_config.json
-file), remove or disable it to avoid conflicts.
-Install the Datadog plugin from the Antigravity marketplace, using either the CLI or the app:
-CLI
-: Run the following command:
-agy plugin install datadog
-If you’re prompted to choose a marketplace, specify it directly with
-agy plugin install datadog@antigravity-plugins-partners
-. Run
-agy plugin list
-to confirm that the plugin is installed and enabled. Plugins installed with the CLI are also available in the Antigravity app and IDE.
+file), remove or disable it. Otherwise, the agent might call that server instead of the plugin’s
+datadog-antigravity
+server.
+Install the Datadog plugin from the Antigravity marketplace:
 App or IDE
-: In the left sidebar, select
-Skills & Customizations
-(or go to
-Settings
->
+: In the sidebar, click
 Customizations
-). Open the
+. On the
 Marketplace
 tab, search for
 Datadog
-, and click
-Install
-. If prompted, restart Antigravity to load the plugin’s MCP server and skills. You can also open the plugin controls by typing
-/plugin
-in the chat input.
+, then click the
+Add
+button (
++
+) to add the plugin. The plugin’s
+Accounts
+tab shows an MCP error until you select your site and restart the Datadog MCP Server in the following steps.
+CLI
+: Run the following command:
+agy plugin install datadog@antigravity-plugins-partners
+Run
+agy plugin list
+to confirm that the plugin is installed and enabled. Plugins installed with the CLI are also available in the Antigravity app and IDE.
 Run
 /ddsetup
-in Antigravity to connect the plugin to your Datadog account. During setup, select your
+in the Antigravity chat and select your
 Datadog site
 .
-Follow the agent’s instructions to refresh the MCP servers, then complete the OAuth login flow in your browser.
+Restart the Datadog MCP Server so that it uses the selected site:
+In
+Customizations
+, select the Datadog plugin on the
+Installed
+tab.
+On the plugin’s
+MCP
+tab, click the
+More Options
+menu (
+⋮
+) next to
+datadog-antigravity
+and select
+Restart
+.
+Sign in to Datadog. When the
+Sign in required
+banner appears, click
+Go to Accounts
+, then click
+Sign in
+. Log in to Datadog in your browser and approve the access request. When sign-in succeeds, the account shows a
+CONNECTED
+badge.
 Run
 /ddtoolsets
 to enable or disable groups of
 product-specific MCP tools
 .
-After making any configuration change, refresh the MCP servers for the new setting to take effect. If the plugin stops working after a plugin update, run
-/ddsetup
-again to reconnect.
 Verify that you have the required
 permissions
 for the Datadog resources you want to access.
+After any configuration change, restart the Datadog MCP Server from the plugin's
+MCP
+tab for the change to take effect.
+Plugin updates reset the plugin's configuration, including your Datadog site. After an update, run
+/ddsetup
+again, restart the Datadog MCP Server, and sign in again.
+To change your site, or to troubleshoot a server that stopped responding, run
+/ddconfig
+. After changing your site, restart the Datadog MCP Server and sign in again.
+To switch to another organization on the same site, click
+Sign out
+on the plugin's
+Accounts
+tab, then click
+Sign in
+and choose the organization in your browser.
 See the
 plugin repository
 for all available slash commands and configuration options.
 Datadog MCP Server is not supported for your selected site (
 ).
 Connect Datadog to ChatGPT by installing the
-Datadog app
-from ChatGPT’s app directory. The app authenticates with your Datadog organization through an OAuth flow.
-The Datadog ChatGPT app is in Preview. During the Preview, it is available for US1 customers only.
-In ChatGPT, go to
-Settings
->
-Apps
->
-Browse Apps
-and search for
-Datadog
-. If the Datadog app is not available, contact your organization’s ChatGPT administrator for approval.
-Select the app, click
+Datadog plugin
+. The plugin authenticates with your Datadog organization through an OAuth flow.
+In ChatGPT, open the
+Datadog plugin
+. If the plugin isn’t available in your workspace, ask your ChatGPT workspace admin to add it.
+Click
 Connect
-, and follow the guided setup.
-Complete the OAuth login flow when prompted.
+and follow the guided setup.
+When prompted, select your
+Datadog site
+(
+) and complete the OAuth login flow.
 Verify that you have the required
 permissions
 for the Datadog resources you want to access.
-The Datadog ChatGPT app is not supported for your selected
+Datadog MCP Server is not supported for your selected
 Datadog site
 (
 ).
@@ -2957,7 +3062,9 @@ For first-time setup, either run
 /ddsetup
 or enter any Datadog-related prompt. During setup, select your
 Datadog site
-and complete OAuth login. Alternatively, set the MCP Server domain (and optionally Datadog API and application keys) as environment variables before starting Claude Code.
+and complete OAuth login. Alternatively, set the MCP Server domain as an environment variable before starting Claude Code. To connect without OAuth, such as in a CI environment, use the
+manual configuration
+with an access token instead of the plugin.
 Run
 /ddtoolsets
 to enable or disable groups of
@@ -2987,6 +3094,11 @@ Alternatively, add to
 :
 { "mcpServers": { "datadog": { "type": "http", "url": "
 " } } }
+To connect without OAuth, pass a
+Personal or Service Access Token
+as a header:
+claude mcp add --transport http datadog-mcp
+--header "Authorization: Bearer <YOUR_ACCESS_TOKEN>"
 To enable
 product-specific tools
 , include the
@@ -3050,7 +3162,9 @@ For first-time setup, either run
 /ddsetup
 or enter any Datadog-related prompt. During setup, select your
 Datadog site
-and complete OAuth login. Alternatively, set the MCP Server domain (and optionally Datadog API and application keys) as environment variables before starting Copilot.
+and complete OAuth login. Alternatively, set the MCP Server domain as an environment variable before starting Copilot. To connect without OAuth, such as in a CI environment, use the
+manual configuration
+with an access token instead of the plugin.
 Run
 /ddtoolsets
 to enable or disable groups of
@@ -3078,6 +3192,13 @@ Alternatively, add to
 :
 { "mcpServers": { "datadog": { "type": "http", "url": "
 " } } }
+To connect without OAuth, add a
+headers
+object to the JSON configuration with
+"Authorization": "Bearer <YOUR_ACCESS_TOKEN>"
+. Use a
+Personal or Service Access Token
+.
 To enable
 product-specific tools
 , include the
@@ -3130,7 +3251,6 @@ Select your Datadog site for the
 Server URL
 ; for example, your selected site is
 .
-Enter your Datadog API and application keys.
 Install and enable the server, and complete the OAuth login flow when prompted.
 Verify that you have the required
 permissions
@@ -3252,9 +3372,22 @@ Tools
 AI Assistant
 >
 Model Context Protocol (MCP)
-and add the following block:
+and add the following block. Replace
+<YOUR_ACCESS_TOKEN>
+with a
+Personal or Service Access Token
+scoped to the permissions you need:
 { "mcpServers": { "datadog": { "url": "
-", "headers": { "DD_API_KEY": "<YOUR_API_KEY>", "DD_APPLICATION_KEY": "<YOUR_APP_KEY>" } } } }
+", "headers": { "Authorization": "Bearer <YOUR_ACCESS_TOKEN>" } } } }
+Replace
+<YOUR_ACCESS_TOKEN>
+with a
+Personal Access Token (PAT)
+or
+Service Access Token (SAT)
+. For other header-based options, see
+Authentication
+.
 To enable
 product-specific tools
 , include the
@@ -3394,9 +3527,50 @@ query parameter at the end of the endpoint URL. For example, this URL enables
 only
 APM and Agent Observability tools:
 ?toolsets=apm,llmobs
-To enable all generally available toolsets, use
+To enable all generally available toolsets (except for the [
+chat
+toolset][2]), use
 toolsets=all
 . This works best for clients that support tool filtering.
+Datadog MCP Server is not supported for your selected site (
+).
+Install the
+Datadog Pi plugin
+to connect the
+Pi coding agent
+to the Datadog MCP Server. The plugin handles sign-in, connections to one or more Datadog organizations, and
+toolset
+selection.
+Install the plugin:
+pi install npm:@datadog/pi-plugin
+Restart Pi.
+Run
+/datadog
+in Pi to open the connection screen. Select your
+Datadog site
+and complete the OAuth login flow in your browser. Your first connection becomes the default.
+Run
+/datadog toolsets
+to enable or disable groups of
+product-specific MCP tools
+.
+Verify that you have the required
+permissions
+for the Datadog resources you want to access.
+To connect another Datadog organization, run
+/datadog
+and select
+Connect another organization
+. If your authorization expires, run
+/datadog
+and select
+Sign in again
+. After updating the plugin, run
+/reload
+in Pi.
+See the
+plugin repository
+for all available commands, API key authentication for headless usage, and configuration options.
 Datadog MCP Server is not supported for your selected site (
 ).
 For Copilot, install the
@@ -3448,7 +3622,10 @@ query parameter at the end of the endpoint URL. For example, this URL enables
 only
 APM and Agent Observability tools (use
 toolsets=all
-to enable all generally available toolsets, best for clients that support tool filtering):
+to enable all generally available toolsets (except for the
+chat
+toolset
+), best for clients that support tool filtering):
 ?toolsets=apm,llmobs
 Click
 Start
@@ -3480,7 +3657,10 @@ query parameter at the end of the endpoint URL. For example, this URL enables
 only
 APM and Agent Observability tools (use
 toolsets=all
-to enable all generally available toolsets, best for clients that support tool filtering):
+to enable all generally available toolsets (except for the
+chat
+toolset
+), best for clients that support tool filtering):
 ?toolsets=apm,llmobs
 Verify that you have the required
 permissions
@@ -3537,9 +3717,22 @@ remote authentication
 only).
 Use
 toolsets=all
-to enable all generally available toolsets at once. Enabling all toolsets increases the number of tool definitions sent to your AI client, which consumes context window space.
+to enable all generally available toolsets (except for the
+chat
+toolset
+) at once. Enabling all toolsets increases the number of tool definitions sent to your AI client, which consumes context window space.
 toolsets=all
 works best with clients that support tool search.
+Tools in Preview and the
+chat
+toolset
+are not included in
+toolsets=all
+. To use them, explicitly add the toolset to the
+toolsets
+parameter (for example,
+?toolsets=all,apm,chat
+).
 For example, based on your selected
 Datadog site
 (
@@ -3551,7 +3744,10 @@ Retrieve only Synthetic Testing-related tools:
 ?toolsets=synthetics
 Retrieve core, Synthetic Testing, and Software Delivery tools:
 ?toolsets=core,synthetics,software-delivery
-Retrieve all generally available tools:
+Retrieve all generally available tools (except for the
+chat
+toolset
+):
 ?toolsets=all
 For the Codex CLI, use the
 X-Datadog-MCP-Toolsets
@@ -3582,13 +3778,13 @@ These toolsets are generally available. See
 Datadog MCP Server Tools
 for a complete reference of available tools organized by toolset, with example prompts.
 core
-: The default toolset for logs, metrics, traces, dashboards, monitors, incidents, hosts, services, events, and notebooks.
+: The default toolset for logs, metrics, traces, dashboards, monitors, incidents, hosts, services, events, notebooks, and code execution.
 alerting
 : Tools for validating and creating monitors, searching monitor groups, retrieving monitor templates, analyzing monitor coverage, and searching SLOs.
 apm
 : Tools for
 APM
-, including checking service health, investigating errors and latency, finding optimization opportunities, and managing sampling and service remapping rules. Some tools in this toolset are in Preview and are available only when you request
+, including investigating errors and latency across services and traces, finding optimization opportunities, and reviewing ingestion and retention configuration. Some tools in this toolset are in Preview and are available only when you request
 apm
 by name and have Preview access (
 sign up
@@ -3611,8 +3807,16 @@ chat
 : Tools for interacting with
 Bits Chat
 , including sending messages, retrieving conversation history, and listing conversations.
+cloud-resources
+: Tools for looking up cloud resources and their relationships, and for diagramming cloud infrastructure. Some tools in this toolset are in Preview and are available only when you request
+cloud-resources
+by name. See
+Datadog MCP Server Tools
+for details.
 code-exec
-: Tools for running agent-authored JavaScript in a Datadog-managed sandbox with direct access to Datadog APIs, for multi-signal investigation and ad-hoc data exploration in one call. See
+: Tools for running agent-authored JavaScript in a Datadog-managed sandbox with direct access to Datadog APIs, for multi-signal investigation and ad-hoc data exploration in one call. These tools are also included in the default
+core
+toolset. See
 Code Execution with the MCP Server
 for more information.
 cost
@@ -3641,6 +3845,10 @@ derived metrics
 from formulas and named metric queries.
 documentation
 : Tools for searching and reading published Datadog documentation, with source URLs your agent can cite.
+ecs
+: Tools for searching and describing
+Amazon ECS
+resources and retrieving task definitions that Datadog monitors, across all AWS accounts and regions.
 error-tracking
 : Tools for interacting with Datadog
 Error Tracking
@@ -3656,7 +3864,9 @@ Governance Console
 investigator
 : Tools for triggering, searching, and steering
 Bits Investigation
-investigations for monitor alerts, incidents, and general troubleshooting.
+investigations for monitor alerts, incidents, and general troubleshooting, and for managing
+Bits Detection
+scopes that triage and investigate alerts automatically.
 kubernetes
 : Tools for searching and describing
 Kubernetes
@@ -3695,6 +3905,10 @@ Observability Pipelines
 , including inspecting existing pipelines and building, validating, and creating new pipelines.
 onboarding
 : Agentic onboarding tools for guided Datadog setup and configuration.
+processes
+: Tools for searching recent
+Live Processes
+observations on your hosts.
 product-analytics
 : Tools for interacting with
 Product Analytics
@@ -3707,6 +3921,8 @@ reference-tables
 : Tools for managing
 Reference Tables
 , including listing tables, reading rows, appending rows, and creating tables from cloud storage.
+remote-actions
+: Tools for on-host diagnostics, including reading files, listing directories, and running safe read-only shell commands directly on instrumented hosts through the Agent.
 rum
 : Tools for
 Real User Monitoring
@@ -3747,14 +3963,24 @@ all
 alias; request them explicitly by name. Access requirements vary by toolset, as noted below. Where a Product Preview form is listed, sign up through it or contact
 Datadog support
 to request access.
+fleet-automation
+: (
+Sign up
+) Tools for monitoring and managing Datadog Agent deployments, upgrade schedules, and Agent and package versions across an organization’s fleet of hosts with
+Fleet Automation
+.
+gpu-monitoring
+: Tools for
+GPU Monitoring
+, including listing self-hosted LLM inference deployments, measuring their serving performance, inspecting their configuration, profiling their forward passes, and ranking and tracking GPU kernels. Contact your Customer Success Manager for access.
 live-debugger
 : Tools for debugging running applications with
 Live Debugger
 logpoints, which instrument code to capture runtime variables and execution state without a redeployment.
-remote-actions
-: (
-Sign up
-) Tools for on-host diagnostics, including reading files, listing directories, and running safe read-only shell commands directly on instrumented hosts through the Agent.
+on-call
+: Tools for
+Datadog On-Call
+, including searching and creating pages, finding who is on call for a team or schedule, viewing schedule calendars, managing schedule overrides, and analyzing On-Call activity.
 Supported clients
 Client
 Developer
@@ -3816,6 +4042,11 @@ SST
 Datadog
 OpenCode plugin
 recommended.
+Pi
+Earendil
+Datadog
+Pi plugin
+recommended.
 Cline
 Various
 See the
@@ -3828,6 +4059,9 @@ user role permissions
 and
 organization-wide access
 . See the following sections for details.
+For a complete overview of MCP access controls, including how to restrict the actions an individual AI client can perform, see
+Access Control for MCP
+.
 User role permissions
 MCP Server tools require the following
 Datadog user role permissions
@@ -3890,7 +4124,7 @@ To control which networks can connect to the Datadog MCP Server, enable the
 IP allowlist
 . This prevents users from connecting to the MCP Server from unapproved origins, even if they have the required permissions.
 Authentication
-For most users, OAuth 2.0 is the recommended authentication method, and your MCP client handles it during setup. Use one of the header-based methods below only when you cannot complete the OAuth flow, for example on a server or in a CI environment.
+For most users, OAuth 2.0 is the recommended authentication method, and your MCP client handles it during setup. Use a Personal or Service Access Token only when you cannot complete the OAuth flow, for example on a server or in a CI environment.
 OAuth 2.0 (recommended)
 Most clients complete the OAuth 2.0 flow automatically during setup. Select your client at the top of this page for instructions. With OAuth, you don’t manage long-lived credentials directly. For details, see the
 MCP authorization specification
@@ -3926,12 +4160,17 @@ Find the MCP client you want to disconnect and hover over it to show a removal i
 Click the removal icon and from the modal, revoke the authorization.
 Repeat for each client and each organization you authorized from.
 Revoking an authorization has no effect on Personal Access Tokens, Service Access Tokens, or API and application keys. Delete or rotate those in their own management pages.
+Administrators can disable an AI client or remove specific scopes from it for the entire organization. To do this, use the
+Mobile and Third-Party Access
+page. See
+Restrict actions for a specific AI client
+.
 Personal or Service Access Token
-For header-based authentication, a Datadog
+For header-based authentication, use a Datadog
 Personal Access Token (PAT)
 or
 Service Access Token (SAT)
-is the preferred option. Pass the token as a bearer token in the
+. Pass the token as a bearer token in the
 Authorization
 header. No API key is required.
 For example, based on your selected
@@ -3940,30 +4179,38 @@ Datadog site
 ):
 { "mcpServers": { "datadog": { "type": "http", "url": "
 ", "headers": { "Authorization": "Bearer <YOUR_ACCESS_TOKEN>" } } } }
-Use a PAT for an individual user or a SAT for a
+Use a PAT for an individual user. For shared or automated workflows, use a SAT from a
 service account
-. For scopes, token management, and other authentication methods, see the
+that has only the required permissions. For scopes, token management, and other authentication methods, see the
 PAT
 and
 SAT
 documentation.
+To limit what a token-based connection can do:
+Select only the scopes the agent needs. Scopes are required for PATs and SATs.
+Set an expiration date. PATs always expire. SATs can be created with no expiration, so set an expiration date unless the workflow requires a long-lived token.
+Enter the token in your MCP client’s configuration yourself. Never paste it into a prompt or ask the agent to write it into a file. If your client can read header values from environment variables, reference the token from an environment variable or secrets manager instead of storing it in plaintext. See
+Keep credentials out of AI agent conversations
+.
+Note
+: An AI client’s
+OAuth application scopes
+do not apply to token-based connections. These connections have the access of the token. See
+Access Control for MCP
+.
 API and application keys
-Alternatively, provide a Datadog
-API key and application key
-as
-DD_API_KEY
+Datadog does not recommend API and application keys for MCP Server connections. Application keys are unscoped by default and never expire. Use a
+Personal or Service Access Token
+instead.
+The MCP Server still accepts
+dd-api-key
 and
-DD_APPLICATION_KEY
-HTTP headers:
-For example, based on your selected
-Datadog site
-(
-):
-{ "mcpServers": { "datadog": { "type": "http", "url": "
-", "headers": { "DD_API_KEY": "<YOUR_API_KEY>", "DD_APPLICATION_KEY": "<YOUR_APPLICATION_KEY>" } } } }
-For security, use a scoped API key and application key from a
-service account
-that has only the required permissions.
+dd-application-key
+headers for existing configurations. To migrate, create a PAT or SAT with the scopes your agent needs, replace both headers with an
+Authorization: Bearer
+header, and then revoke the
+application key
+if nothing else uses it.
 Adding OAuth clients
 To allow-list a redirect URL, open
 MCP OAuth Redirect URLs
@@ -4033,6 +4280,10 @@ Omitted tools
 : Confirm that the tool is not listed in the
 omit_tools
 query parameter.
+OAuth application scopes
+: If an administrator removed a scope from your AI client, you cannot use that client for actions that need the scope. This applies even if your role includes the permission. See
+Restrict actions for a specific AI client
+.
 After you change any of these settings, refresh the tool list in your AI client. Reconnecting the client is a typical way to do this, but some AI clients provide other ways to refresh the tool list.
 Further reading
 Additional helpful documentation, links, and articles:
@@ -4041,6 +4292,8 @@ DOCUMENTATION
 Datadog MCP Server Tools
 DOCUMENTATION
 Code Execution with the MCP Server
+DOCUMENTATION
+Access Control for MCP
 DOCUMENTATION
 Investigate Kubernetes resources with Datadog MCP tools
 BLOG
@@ -4102,6 +4355,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
@@ -4207,6 +4461,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring

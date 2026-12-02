@@ -1,5 +1,5 @@
 # https://posthog.com/docs/libraries
-PostHog SDK comparison - Docs - PostHog
+Choosing a PostHog SDK - Docs - PostHog
 Products
 Pricing
 Docs
@@ -34,25 +34,26 @@ Store
 Careers
 Trash
 SDKs
-SDK comparison
-SDK bootstrapping
+Choosing an SDK
 JavaScript Web
 Popular
 Android
 Popular
+C/C++
+Beta
 Capacitor
 3rd party
+Electron
+Beta
 Elixir
 Flutter
 Go
 Godot
-Experimental
+Beta
 iOS
 Popular
 Java
-Beta
 Kotlin Multiplatform
-Beta
 Node.js
 PHP
 Python
@@ -66,14 +67,67 @@ Ruby
 Rust
 Unity
 C#/.NET
+SDK bootstrapping
 Frameworks
 Services
 Copy page
-PostHog SDK comparison
-Contents
-Developer tools
-PostHog provides a number of both official and community maintained libraries to help you easily integrate with your preferred language or framework.
-This document outlines all of our current client-side and server-side libraries, as well as which features each of them currently supports.
+Choosing a PostHog SDK
+PostHog has official SDKs for web, mobile, desktop, and server-side languages, plus libraries the community maintains. Use the SDK for the language or framework your app runs on.
+SDK versions and capture v1
+PostHog is moving to the
+capture v1
+API to improve performance.
+The SDKs below support it in their latest major version. Each of these major versions has breaking changes, so read its migration guide before you upgrade.
+We suggest you migrate as soon as possible, but the older major versions keep working and stay supported.
+SDK
+Moves to capture v1 in
+Migration guide
+Python
+8.0.0
+7.x.x
+to
+8.0.0
+Go
+2.0.0
+1.x.x
+to
+2.0.0
+Rust
+1.0.0
+0.x.x
+to
+1.0.0
+Node.js
+6.0.0
+5.x.x
+to
+6.0.0
+iOS
+4.0.0
+3.x.x
+to
+4.0.0
+Android
+4.0.0
+3.x.x
+to
+4.0.0
+Flutter
+6.0.0
+5.x.x
+to
+6.0.0
+Kotlin Multiplatform
+0.12.0
+(Android, iOS, macOS, JVM)
+0.11
+to
+0.12
+Every other SDK, including the JavaScript Web SDK and React Native, stays on legacy capture for now.
+For how capture v1 handles events, see the
+Capture API (v1)
+.
+Feature comparison
 Note:
 Session recording and autocapture are not possible in server libraries.
 Library
@@ -86,37 +140,41 @@ Group analytics
 Error tracking
 Logs
 Tracing
-Capacitor
 .NET
-Elixir
-Godot
 Android
-iOS
+C and C++
+Capacitor
+Electron
+Elixir
+Flutter
 Go
+Godot
+iOS
 Java
-Next.js
 JavaScript web
 Kotlin Multiplatform
-Flutter
+Next.js
 Node.js
-Python
 PHP
+Python
+React
+React Native
+React Router
+Roblox
+Ruby
+Rust
 Unity
 Vue.js
-React Router
-React Native
-React
-Ruby
-Roblox
-Rust
 Developer tools
 In addition to SDKs, PostHog offers tools for managing your analytics infrastructure programmatically:
 Terraform provider
-- Manage dashboards, insights, and other PostHog resources as infrastructure-as-code.
+: Manage feature flags, dashboards, insights, and other PostHog resources as infrastructure-as-code.
 Still have questions?
 Ask PostHog AI
 Was this page useful?
 Helpful
 Could be better
 Jump to:
+SDK versions and capture v1
+Feature comparison
 Developer tools

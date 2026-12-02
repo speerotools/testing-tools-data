@@ -27,7 +27,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 SDKs
 SDK concepts
 SDK features
@@ -50,12 +49,12 @@ Edge SDKs
 OpenFeature providers
 Supported features
 SDKs
+This topic lists the available LaunchDarkly SDKs.
 Developer
 This topic lists the available LaunchDarkly SDKs.
 You must create a LaunchDarkly account before you set up an SDK for the first time
 A LaunchDarkly account is required to configure any LaunchDarkly SDK. To create an account, sign up for a trial. Your 14-day free trial begins as soon as you sign up.
 Start a trial.
-​
 Getting started with LaunchDarkly SDKs
 The SDK types have different security considerations, as well as behavioral and architectural differences. They handle flag evaluations differently, utilize different kinds of SDK keys, and support different languages. Consider your use case carefully before you decide which SDKs to use.
 To learn more, read
@@ -64,26 +63,19 @@ Getting started with SDKs
 The SDKs are designed to evaluate feature flags in your application. If you want to interact programmatically with the LaunchDarkly product, for example to create or update account members, projects, or environments, or to search for existing flags, you’ll need to use the
 LaunchDarkly API
 . To learn more about the differences between these offerings, read
-Comparing LaunchDarkly’s REST API and SDK
+Comparing LaunchDarkly SDKs and REST API
 .
-​
 Available SDKs
 If you already know which SDKs you want to use, choose from the list of supported SDKs below.
 If the language or framework you use is not listed here, we may provide a
 sample application
 to help you get started. Sample applications demonstrate that an SDK is compatible with a particular language or framework. However, LaunchDarkly only provides full support for those languages or frameworks that have a dedicated SDK.
 We provide the following SDKs:
-​
 Client-side and mobile SDKs
-​
 Server-side SDKs
-​
 AI SDKs
-​
 Edge SDKs
-​
 OpenFeature providers
-​
 Supported features
 This section includes tables of minimum SDK versions required to support the listed features. Open each section to view minimum version requirements.
 All versions of the server-side, client-side, mobile, and edge SDKs support evaluating feature flags.
@@ -121,10 +113,6 @@ Contexts and context kinds
 7.0
 3.0
 2.0
-Data saving mode
-4.9
-10.19
-4.2
 Experimentation
 (including
 holdouts
@@ -185,6 +173,10 @@ Relay Proxy in proxy mode
 1.0
 1.0
 2.20.2
+Runtime Delivery Network
+4.9
+10.19
+4.2
 Secure mode
 1.5
 2.17
@@ -254,8 +246,6 @@ Contexts and context kinds
 2.0
 8.0
 2.0
-Data saving mode
-5.13
 Experimentation
 (including
 holdouts
@@ -324,6 +314,9 @@ Relay Proxy in proxy mode
 1.0
 1.0
 1.0
+Runtime Delivery Network
+5.13
+4.20
 Secure mode
 Tracking custom events
 (incl.
@@ -380,11 +373,6 @@ Contexts and context kinds
 6.0
 4.0
 6.0
-Data saving mode
-8.11
-3.12
-7.11
-7.11
 Experimentation
 6.1
 1.1
@@ -480,6 +468,11 @@ Relay Proxy in proxy mode
 2.0
 1.0
 1.0
+Runtime Delivery Network
+8.11
+3.12
+7.11
+7.11
 Secure mode
 2.0
 2.0
@@ -544,11 +537,6 @@ Contexts and context kinds
 8.0
 7.0
 1.0
-Data saving mode
-9.10
-9.13
-8.12.0
-3.3
 Experimentation
 1.0
 6.1
@@ -638,6 +626,11 @@ Relay Proxy in proxy mode
 2.0
 2.0
 1.0
+Runtime Delivery Network
+9.10
+9.13
+8.12.0
+3.3
 Secure mode
 3.0
 1.0

@@ -1,5 +1,5 @@
 # https://amplitude.com/security-and-privacy
-Trust, Security and Privacy
+Security and Privacy | Amplitude
 Platform
 AI
 Wave
@@ -150,10 +150,36 @@ Pricing
 Login
 Sign Up
 Trust
-Security and privacy come first
+Security and privacy at Amplitude
 Amplitude safeguards your data and your customers with comprehensive and transparent programs.
 Request demo
 Get started
+Security at a glance
+Find the controls, hosting options, and agreements you need for your security review. Follow each link for supporting documentation and setup requirements.
+Security certifications
+Amplitude has a SOC 2 Type II report and ISO 27001, 27017, and 27018 certifications. Request reports and certificates through the Customer Trust Portal; document access may require an NDA.
+Request reports and certificates
+Request reports and certificates
+US and EU data hosting
+Amplitude uses AWS-hosted data centers in the United States and Frankfurt, Germany. Review your organization's data center and regional configuration before sending data.
+Review data hosting
+Review data hosting
+Single sign-on
+Amplitude supports SAML 2.0 single sign-on on Growth and Enterprise plans. Connect your identity provider and require organization members to sign in through SSO.
+Read the SSO guide
+Read the SSO guide
+Audit logs
+Organization admins can review authentication activity, user access changes, and configuration changes. Audit logs retain up to 90 days of data and are accessible through the UI and API.
+Explore audit logs
+Explore audit logs
+HIPAA and BAAs
+Amplitude can enter a Business Associate Agreement (BAA) with Growth and Enterprise customers that process protected health information. BAAs are unavailable on Free and Plus plans. Contact your account team to start the process.
+Review BAA availability
+Review BAA availability
+Privacy and data processing
+Amplitude provides tools to support your GDPR and CCPA obligations, including data access and deletion requests. Its Data Processing Addendum applies to paying and non-paying customers.
+Read the DPA
+Read the DPA
 Trust starts with transparency
 Amplitude provides a secure and compliant platform for customers around the globe. Learn more in our
 Customer Trust Portal
@@ -218,7 +244,7 @@ requests. Our
 data processing addendum (DPA)
 sets out our role as a Service Provider, to provide you assurance that your use of our platform meets your CCPA and other US privacy law compliance needs.
 HIPAA
-For our customers that are covered entities or business associates under the Health Insurance Portability and Accountability Act (HIPAA), we recognize that the protection of protected health information is of paramount importance. Amplitude can enter a Business Associates Agreement to help you maintain your HIPAA compliance.
+Amplitude can enter a Business Associate Agreement (BAA) with customers on the Growth and Enterprise plans that process protected health information. A BAA is not available on Free or Plus plans. Contact your account team to start the process.
 Data Residency
 Amplitude maintains data centers hosted by AWS in the US and in the EU so that our diverse customer base can utilize our AI Analytics Platform while meeting their data storage and processing preferences and needs. We chose Frankfurt, Germany for our EU data center because it has some of the most stringent privacy and technology standards in the world.
 AWS’ data centers are data neutral and agnostic, compliant with privacy regulations including General Data Privacy Regulations (GDPR) and certified in ISO 27001 and SOC 2 Type II.
@@ -268,21 +294,17 @@ However, it is important to note that Amplitude’s AI partners never use custom
 How does Amplitude protect and govern data used by Amplitude’s AI features?
 Amplitude applies the same enterprise-grade security, privacy, and governance controls to Amplitude’s AI features that we use across the rest of the platform. All our AI partners sign enterprise-level agreements with Amplitude and must meet security measures at least as protective as our own.
 For features powered by AWS Bedrock, your customer data does not leave our secure AWS environment, and the model providers themselves do not access or receive your data. Your data remains within AWS and under AWS’s security controls.
-For workflows that leverage OpenAI and Google Vertex, we use the provider's Zero Data Retention endpoints and features for applicable use cases, ensuring that the provider does not retain your data after processing.
+For workflows that leverage OpenAI, Google Vertex, Fireworks, Digital Ocean, and Vercel, we use the provider's Zero Data Retention endpoints and features for applicable use cases, ensuring that the provider does not retain your data after processing.
 Under no circumstance will any AI partner use your data to train or improve their models.
 Do Amplitude's AI features respect the existing permissions and access controls set up in my account?
 Yes, Amplitude's AI features respect the existing permissions and access controls set up in your account. No new data access is granted to a user when using an AI feature.
 If I use Amplitude’s EU data center, is my data ever sent to the U.S. when I use Amplitude’s AI capabilities?
 No. If your organization is provisioned in Amplitude’s EU data center, your data never leaves the EU when using Amplitude’s AI capabilities. When you use Amplitude’s AI capabilities, the data is processed entirely within the EU and is not transferred to any AI partners in the United States.
 How do you mitigate any bias or discrimination in Amplitude’s AI features?
-As mentioned above, Amplitude’s AI features use third-party models (listed
-here
-), all of which have built-in processes to test and reduce bias, such as evaluation frameworks, fairness testing, and safety filters. In addition, Amplitude continuously monitors model performance and applies guardrails and policies to help ensure outputs are appropriate, fair, and aligned with our customers’ expectations.
+As mentioned above, Amplitude’s AI features use third-party models. The developers of these models are responsible for and have built-in processes to test and reduce bias, including measures such as evaluation frameworks, fairness testing, and safety filters. In addition, Amplitude continuously monitors model performance and applies guardrails and policies to help ensure outputs are appropriate, fair, and aligned with our customers’ expectations.
 Moreover, we believe that the potential for bias or discrimination in connection with Amplitude’s AI features is very limited because the intended use cases are focused on product analytics and experimentation rather than high risk decision-making processes like credit scoring, hiring, or medical diagnosis. Furthermore, these features are typically used by customers for internal business purposes, and rely on aggregated, non-sensitive data, thus inherently mitigating individual impact.
 How do you monitor and evaluate the performance / accuracy of Amplitude’s AI features?
-As mentioned above, Amplitude’s AI features use third-party models (listed
-here
-), all of which regularly evaluate their models using metrics such as accuracy, reliability, robustness, and safety. These providers use a mix of automated testing, human evaluation, and guardrails to track how models perform. In addition, Amplitude continuously monitors the quality of responses within our AI features to ensure they meet customer needs and adjusts models or configurations when needed. However, customers are still responsible for reviewing their own outputs and Amplitude does not guarantee that all outputs will be error-free.
+As mentioned above, Amplitude’s AI features use third-party models, the developers of which regularly evaluate their models using metrics such as accuracy, reliability, robustness, and safety. These providers use a mix of automated testing, human evaluation, and guardrails to track how models perform. In addition, Amplitude continuously monitors the quality of responses within our AI features to ensure they meet customer needs and adjusts models or configurations when needed. However, customers are still responsible for reviewing their own outputs and Amplitude does not guarantee that all outputs will be error-free.
 Are Amplitude’s AI features considered “high risk” under the EU AI Act or other emerging AI laws?
 No, none of Amplitude’s AI features are classified as "high risk" under the EU AI Act or other emerging AI laws. Amplitude’s AI features are designed for business intelligence and product optimization. They are not intended for (and should not be used for) any purpose that would pose a significant risk of harm to the health, safety or fundamental rights of natural persons.
 Our company has a Business Associate Agreement (“BAA”) with Amplitude. Can we still use your AI features?

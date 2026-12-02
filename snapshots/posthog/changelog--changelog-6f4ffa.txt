@@ -41,6 +41,333 @@ and
 Markdown
 .
 November 2026
+Use PostHog from C and C++
+November 27, 2026
+· Client Libraries Team
+· SDKs
+New Rust-backed C and C++ bindings provide capture, batching, retries, feature flags, and local evaluation without calling the HTTP API by hand. Static and shared libraries, a C header, and packaging for common platforms are included.
+Read the docs
+Mobile SDK major releases
+November 27, 2026
+· Client Libraries Team
+· SDKs
+Android, iOS, Flutter, and Kotlin Multiplatform SDKs receive coordinated major releases with Capture v1, per-event controls, AI capture, and updated feature flag APIs.
+Android SDK 4.0 adds Capture v1, per-event options, and AI capture.
+iOS SDK 4.0 adds Capture v1, per-event options, AI capture, and Swift Package Manager support.
+Flutter SDK 6.0 adopts the new native SDK foundations.
+Kotlin Multiplatform 0.12 adopts the native 4.0 releases and their new capabilities.
+Kotlin Multiplatform 1.0 introduces configuration builders and stable API foundations.
+Read the docs
+Run offline evaluations in Go
+November 27, 2026
+· Client Libraries Team
+· Feature flags
+The Go SDK can run offline evaluations with pinned dataset revisions, versioned scorers, and resumable experiment-score uploads. Corrections after a run closes are revision-checked, so conflicting edits do not quietly win.
+Read the docs
+Offline evaluations are available
+November 26, 2026
+· AI Observability Team
+· AI observability
+Offline evaluations are now generally available! Run your evals locally or in your CI, and upload the results to PostHog to see how they evolve over time. Optionally, use those results in your CI to gate underperforming changes from being merged!
+Read the docs
+Capture React Router server errors
+November 26, 2026
+· Error Tracking Team
+· Error tracking
+Capture React Router server errors in
+Error Tracking
+with page, request, session, and person context using the Node SDK’s experimental handler. It respects visitors’ capture consent, too.
+Read the docs
+Project keys for offline evals
+November 26, 2026
+· AI Observability Team
+· AI observability
+Project secret keys can create and manage datasets, scorers, offline evaluations, and trace reviews without a personal API key tied to a user.
+Read the docs
+Query ai_events with people
+November 26, 2026
+· AI Observability Team
+· AI observability
+Queries joining ai_events to person properties no longer fail on missing person columns. They return the requested data instead.
+Read the docs
+Large trace queries keep working
+November 26, 2026
+· AI Observability Team
+· AI observability
+The query-llm-trace tool returns the first 1,000 events plus complete trace totals instead of timing out on huge traces. It also tells you how to retrieve the rest.
+Read the docs
+C/C++ and Electron SDK visibility
+November 26, 2026
+· Growth Team
+· SDKs
+C/C++ and Electron SDKs appear in SDK health checks and usage reports. Electron flag requests are counted as a client runtime, and its errors are grouped with Node.js.
+Read the docs
+Safer browser remote config
+November 20, 2026
+· Client Libraries Team
+· SDKs
+The browser SDK fetches remote config as JSON when site apps are off, rather than executing generated configuration JavaScript. If you load PostHog directly under a CSP, allow the assets host in
+connect-src
+.
+Read the docs
+GPU capture for iOS replay
+November 20, 2026
+· Client Libraries Team
+· Session replay
+Session Replay
+can use an experimental, opt-in GPU screenshot capture path on iOS and Mac Catalyst to reduce main-thread capture work. It is off by default and uses more memory.
+Read the docs
+Scouts can write account notes
+November 19, 2026
+· Self-Driving Team
+· Inbox
+Grant scouts permission to add tagged notes directly to Customer Analytics accounts. They can read context notes to avoid repeating work, but cannot edit or delete account notes.
+Read the docs
+50 new Inbox sources
+November 19, 2026
+· Self-Driving Team
+· Inbox
+Teams can turn records already synced to
+Data Warehouse
+into Self-driving Inbox signals from 50 additional sources.
+GitHub Dependabot, code-scanning, and secret-scanning alerts
+Intercom tickets and Pylon issues
+Feedback, NPS responses, and product reviews from 12 services
+Monitoring alerts and errors from New Relic, CloudWatch, LogicMonitor, Airbrake, Mux, and AppSignal
+Security findings from 11 code, cloud, and secret scanners
+Incidents and on-call alerts from eight incident-management and uptime services
+SEO site-audit issues from Bing, Ahrefs, and Semrush
+App Store reviews and Sentry user feedback
+Read the docs
+Add object storage tables by path
+November 19, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+object storage sources can add a table from a specific path or URL, format, and name. No more scanning an entire bucket just to sync one folder.
+Read the docs
+Query unsynced tables live
+November 19, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+tables can be queried live from a connected source before they are synced. Enable it per table when you need the data now, not after the next import.
+Read the docs
+31 new warehouse sources
+November 19, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+can now pull data from 31 more services.
+Commerce and payments: SamCart, Holded, Cin7, Moneybird, Bexio, Wise, Creem, and Memberful
+Customer, sales, and support: Virtuous, Userback, HighLevel, SmartRecruiters, Planning Center, Circle, Missive, Cyberimpact, BoldDesk, Helpin, and Common Room
+Operations and media: Fathom, Dialpad, Simpro, Deputy, Wistia, Toggl, PennyLane, Bird, NewsBreak, and AWS End User Messaging
+Read the docs
+Manage CDC from MCP
+November 19, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+MCP agents can check, enable, disable, resume, and configure CDC for
+Data Warehouse
+Postgres sources. The web UI can take a breather.
+Read the docs
+Eleven sources reach general availability
+November 19, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Eleven
+Data Warehouse
+sources have moved from beta to general availability.
+Pexels and Tenjin
+Adapty, Koyeb, Linode, PennyLane, Pingdom, and Wise
+Lovable and Depot
+Read the docs
+More source tables available
+November 19, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+sources gained more tables for marketing, sales, product, and communication data.
+Shopify orders now include attribution data
+Amplitude adds retention, composition, and revenue LTV tables
+OpenAI adds six tables
+Google Ads adds ad policy-topic entries
+Zoho CRM adds territories, pipelines, deal timelines, and custom modules
+Zoom adds instances, groups, host reports, and recordings
+MailerLite adds six tables
+Twilio adds message media and alerts
+Read the docs
+Claude enterprise authentication setup
+November 19, 2026
+· Growth Team
+· Configuration
+Organization admins can let an approved Claude connector set up enterprise-managed authentication through a consent screen, rather than manually entering an issuer URL.
+Claude registers the approved issuer and PostHog shows the resulting configuration as client-managed.
+OAuth metadata now advertises the setup scope so Claude can offer the flow.
+Server SDKs move to capture v1
+November 19, 2026
+· Client Libraries Team
+· SDKs
+New major releases move Node, Python, Go, and Rust capture to the v1 pipeline, with migration guides for the breaking changes.
+Node 6 separates analytics and AI capture lanes, adds per-event publish results, partial batch retries.
+Python 8 separates analytics and AI capture lanes, adds per-event publish results, partial batch retries.
+Go v2 separates analytics and AI capture lanes, adds per-event publish results, partial batch retries.
+Rust 1.0 separates analytics and AI capture lanes, adds per-event publish results, partial-batch retries.
+Read the docs
+Send transactional email from SDKs
+November 17, 2026
+· Client Libraries Team
+· Workflows
+Send transactional emails directly from PostHog SDKs across the server-side languages we support.
+Send email content and check delivery status from Python, Go, Ruby, PHP, .NET, Rust, Elixir, and Node.
+Node can also render React Email elements before sending.
+Read the docs
+Queue Laravel event delivery
+November 17, 2026
+· Client Libraries Team
+· SDKs
+Laravel apps can hand PostHog event batches to their existing queue workers instead of sending them from web processes. It is opt-in, keeps SDK batching, and preserves event metadata through retries.
+Read the docs
+More Rails observability
+November 17, 2026
+· Client Libraries Team
+· SDKs
+Rails apps get broader opt-in error and log coverage.
+Capture unhandled exceptions from Action Cable, streaming responses, and terminating
+rails runner
+commands.
+Report Active Job retries and choose which Sidekiq failures to report.
+Manually report controller exceptions with request context, and export selected framework notifications as structured logs.
+Avoid duplicate Sidekiq error reports.
+Read the docs
+Manage personal API keys centrally
+November 16, 2026
+· Platform Features Team
+· Platform features
+Organization admins can roll or permanently revoke individual personal API keys from the Security page. Changes are logged, and key owners get an email.
+Fixed billing for local evaluation cache hits
+November 13, 2026
+· Feature Flags Team
+· Feature flags
+Local evaluation cache hits (
+304 Not Modified
+responses) now count as 1 flag request instead of no usage. This fixes a bug where cache hits were never billed. The
+Feature Flags
+Usage tab shows them under local evaluation.
+Read the docs
+Send attachments to LLM judges
+November 13, 2026
+· AI Observability Team
+· AI observability
+LLM judges can send images, PDFs, audio, and video from the evaluated event as attachments. It is available on self-hosted projects too, and you can opt out per evaluation.
+Read the docs
+Smoother evaluation creation
+November 13, 2026
+· AI Observability Team
+· AI observability
+Creating an evaluation has been reworked around clearer choices, reusable starting points, and fewer surprises along the way.
+Keep prompts and code while changing methods, cover recent matching traffic on creation, and pause or resume from the evaluation page.
+Choose an evaluation method and output shape with pass-rule examples before saving.
+Start LLM judges and Hog evaluations from templates, use starter code, or ask for help adapting a snippet.
+Read the docs
+Sources update: Move data from anywhere to anywhere
+November 12, 2026
+· Warehouse Pipelines Team
+· Warehouse
+Sources used to have one destination: PostHog. Nice place, great hedgehogs. Now, pull from Stripe, HubSpot, Postgres, Salesforce and 1400 other sources, and sync it into PostHog or your own warehouse.
+It’s fully managed; we handle:
+Schema changes
+Incremental syncs
+Retries and rate limits
+Credentials are encrypted, and access is read-only.
+Connect a source from the data warehouse tab, or run npx @posthog/wizard warehouse in your project, and the wizard will find your databases and APIs for you.
+Sync Circleback data
+November 12, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Connect Circleback as a
+Data Warehouse
+source to sync its data into PostHog.
+Read the docs
+Postgres CDC is generally available
+November 12, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+change data capture for Postgres is now generally available, so eligible Postgres tables can keep syncing changes without a feature-flag gate.
+Read the docs
+Delete CDC history tables
+November 12, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Delete unneeded CDC history tables from
+Data Warehouse
+schema configuration instead of keeping old history around indefinitely.
+Read the docs
+Smarter incremental sync defaults
+November 12, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+setup now recommends incremental fields that prioritize update timestamps, helping database syncs capture changed rows instead of quietly missing them.
+Read the docs
+Track interrupted property syncs
+November 12, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+person-property sync runs now show their progress when interrupted, so you can see how far a run got before it stopped.
+Read the docs
+Expanded warehouse source coverage
+November 12, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+Data Warehouse
+sources gained a large batch of new tables across marketing, commerce, engineering, and operations tools.
+CRM, marketing, and sales data: ServiceM8, Ruddr, Salesloft, Semrush, Segment, SendGrid, SendOwl, Sequenzy, Similarweb, Singular, Smartlead, Smartreach, Smaily, and more.
+Commerce and customer operations: Shipmail, ShipStation, ShopWired, Shippo, Squarespace, Skio, Stigg, SurveyMonkey, SurveySparrow, and TeamUp Fitness.
+Developer, security, and infrastructure data: Semgrep, Sourcegraph, SonarCloud, SonarQube, Snyk, Splunk Observability Cloud, Skyvern, Split.io, Tailscale, Terraform Cloud, TeamCity, and Swarmia.
+Communications and support data: Gong, SpeedCurve, Stack Overflow for Teams, Statuspage, Telnyx, Tawk.to, Tavus, and Svix.
+Extra coverage for analytics and specialist sources including Steam, StreamElements, Shutterstock, Spot.io, SparkPost, Thinkific, Thinkific Courses, TestRail, and TestDino.
+Read the docs
+More warehouse sources reach GA
+November 12, 2026
+· Warehouse Pipelines Team
+· Data pipelines
+More
+Data Warehouse
+sources are now generally available.
+Object storage: Amazon S3, Azure Blob Storage, Cloudflare R2, and Google Cloud Storage.
+Databases and infrastructure: Aiven, PlanetScale MySQL, and Azure Cosmos DB.
+Business and analytics tools: Guru, Umami, Plane, Workable, and AWS Cost and Usage Report.
+Read the docs
+Set up PostHog Support
+November 12, 2026
+· Conversations Team
+· wizard
+Run
+wizard support
+to enable
+PostHog Support
+, configure its web widget, and check your SDK initialization.
+Read the docs
+Toolbar extension launch
+November 12, 2026
+· Growth Team
+· Toolbar
+Rather than using the Toolbar, you can now use our Chrome Toolbar extension instead
+Available at
+https://chromewebstore.google.com/detail/posthog/khajokjedaapggnioajbdaoaaedaaoeg
+Read the docs
+New PostHog Web UI
+November 11, 2026
+· Surfaces Team
+· Platform features
+Same PostHog, fewer places to get lost. The looonng product sidebar is now a five-item rail, and each item opens the products and saved work for that job. Your dashboards live in Analytics, flags in Release and persons in People.
+Home got a redesign too. It leads with the metrics you’ve pinned, then lists what changed in your product today.
+Opt in
+here
+, switch back anytime (we’ll ask why, and read the answer).
 Trace Firebase Genkit flows
 November 9, 2026
 · AI Observability Team
@@ -63,11 +390,6 @@ Python services can turn on
 Metrics
 autocapture for HTTP requests, database operations, and runtime health. It uses OpenTelemetry instrumentors and excludes raw URLs, query paths, headers, and SQL statements.
 Read the docs
-Review public links before offboarding
-November 6, 2026
-· Platform Features Team
-· Platform features
-When removing a member, admins can review the public dashboards they shared and choose which links to disable. It helps prevent a departure from quietly leaving data on the internet.
 PostHog for Laravel
 November 6, 2026
 · Client Libraries Team
@@ -97,6 +419,11 @@ Cross-project dashboards
 tab on the Dashboards page to create one.
 Docs
 Read the docs
+Review public links before offboarding
+November 6, 2026
+· Platform Features Team
+· Platform features
+When removing a member, admins can review the public dashboards they shared and choose which links to disable. It helps prevent a departure from quietly leaving data on the internet.
 Materialize endpoints with conditional functions
 November 5, 2026
 · Data Modeling Team
@@ -151,14 +478,14 @@ for your top inbox reports and get a ranking based on your activity, priority, f
 Read the docs
 Mask sensitive source columns
 November 5, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 tables can mask selected source columns as deterministic hashes before they are stored. You can still join and count matching values without keeping the original emails, passwords, or card numbers in plaintext.
 Read the docs
 Resume person property syncs
 November 5, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Interrupted
 Data Warehouse
@@ -166,7 +493,7 @@ person-property syncs continue from the last confirmed chunk instead of sending 
 Read the docs
 Catch missing source webhooks
 November 5, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -174,7 +501,7 @@ setup wizard no longer lets webhook-synced tables quietly proceed without a webh
 Read the docs
 Complete agent destination setup
 November 5, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Agents setting up a
 Data Warehouse
@@ -182,7 +509,7 @@ destination can securely check which integration a user connected from the origi
 Read the docs
 14 warehouse sources reach GA
 November 5, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Data Warehouse
 sources for these services have graduated from beta and are ready for production use.
@@ -202,7 +529,7 @@ Dovetail
 Read the docs
 More reliable source resumes
 November 5, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Data Warehouse
 syncs can now hand off safely during empty API pages instead of waiting for a worker to time out.
@@ -258,28 +585,28 @@ Read the docs
 October 2026
 Complete Help Scout conversation syncs
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 now imports Help Scout conversations in every status, including closed and pending. Incremental conversation and customer syncs also use fields Help Scout actually returns.
 Read the docs
 More marketing reporting data
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 sources for Meta Ads, LinkedIn Ads, Ahrefs, and HeyReach gained requested reporting data. That includes video engagement, conversion and reach metrics, landing page URLs, daily site metrics, and sender-level campaign stats.
 Read the docs
 More Hookdeck sync data
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 Hookdeck sources can now import ignored request events, transformation executions, and destination queue metrics. More to query when a webhook delivery looks suspicious.
 Read the docs
 Easier Amazon S3 source setup
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 accepts common Amazon S3 URL formats, including
@@ -288,14 +615,14 @@ URIs and bucket URLs without an explicit region. Delta Lake tables also default 
 Read the docs
 Complete Auth0 user imports
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 Auth0 user imports no longer stop at the API's 1,000-result search cap. Larger directories now sync in full instead of quietly arriving incomplete.
 Read the docs
 Hundreds more warehouse source tables
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -310,7 +637,7 @@ Many existing sources now cover previously missing API endpoints, so more of the
 Read the docs
 More reliable property backfills
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 person-property syncs recover more cleanly from interrupted workers and deployments.
@@ -319,7 +646,7 @@ Backfills retry routine shutdowns and heartbeat timeouts before asking for manua
 Read the docs
 Keep Stripe data available
 October 30, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 keeps serving a Stripe table's previous complete version while it rebuilds. Dashboards, insights, and materialized views no longer see a partial table for the duration of a refresh.
@@ -513,22 +840,22 @@ Work items from Asana, monday.com, Plane, and Azure DevOps
 Read the docs
 Import SharePoint file contents
 October 19, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Data Warehouse
 can turn selected CSV, TSV, and Excel files in SharePoint into queryable tables. Turn on file imports, optionally filter paths with a pattern, and each file or worksheet will sync as a full-refresh table.
 Read the docs
 Track Google Ads changes
 October 19, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Data Warehouse
 Google Ads sources can now sync account change events into an incremental history table. Query who changed what, when, without spelunking around Google Ads.
 Read the docs
 Ten new warehouse sources
 October 19, 2026
-· Warehouse Sources Team
-· Data pipelines
+· Warehouse Pipelines Team
+ · Data pipelines
 Data Warehouse
 can now pull in data from ten more services.
 Auth0: tenant users, logs, organizations, roles, and more
@@ -544,7 +871,7 @@ The table has room for more sources now
 Read the docs
 Ten new warehouse sources
 October 19, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Data Warehouse
 can now pull in data from ten more services.
@@ -561,7 +888,7 @@ The table has room for more sources now
 Read the docs
 Six sources reach general availability
 October 19, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Six
 Data Warehouse
@@ -575,7 +902,7 @@ Ramp
 Read the docs
 More reliable warehouse syncs
 October 19, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Warehouse imports are less likely to stall, lose data after a resume, or leave partial rows behind after an interruption.
 Interrupted append runs are cleaned up before the next load
@@ -588,7 +915,7 @@ All source requests receive a default timeout
 Read the docs
 More reliable warehouse syncs
 October 19, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Data pipelines
 Warehouse imports are less likely to stall, lose data after a resume, or leave partial rows behind after an interruption.
 Interrupted append runs are cleaned up before the next load
@@ -799,6 +1126,7 @@ MCP clients using non-rotating refresh tokens stay connected as long as they kee
 Read the docs
 Use date interval placeholders in HogQL batch exports
 October 1, 2026
+· Batch Exports Team
 · Batch exports
 HogQL queries powering a batch export can now include
 {data_interval_start}
@@ -812,6 +1140,7 @@ For scheduled batch exports, the schedule automatically populates the placeholde
 Read the docs
 Set HogQL modifiers for batch export queries
 October 1, 2026
+· Batch Exports Team
 · Batch exports
 HogQL-model batch exports can now use their own HogQL modifiers when you create or update them, instead of inheriting every setting from the team. Include a
 hogql_modifiers
@@ -819,6 +1148,7 @@ key in your request to keep them fixed without needing to change modifiers for a
 Read the docs
 Export events with person IDs
 October 1, 2026
+· Batch Exports Team
 · Batch exports
 Event batch exports may now include
 person_id
@@ -853,28 +1183,28 @@ Read the docs
 September 2026
 BigQuery service account imports
 September 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 imports from BigQuery can use a shared Google Cloud service account instead of an uploaded JSON key. Existing BigQuery sources keep working, and you can switch an existing source to the shared integration.
 Read the docs
 Backfill App Store analytics
 September 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can backfill App Store Connect analytics from account inception or January 2024 when you first sync, resync, or fully refresh a table. No more connection-date data cliff.
 Read the docs
 Finish large Metronome imports
 September 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can import large Metronome usage datasets by processing customers in parallel. Choose how much daily or hourly usage history to include during setup.
 Read the docs
 Safer incremental sync setup
 September 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 warns when an incremental table lacks a usable key, takes you to the setting that needs attention, and keeps managed sources from being asked for keys they already define.
@@ -884,7 +1214,7 @@ Lets managed sources use their declared keys when switching to incremental sync
 Read the docs
 More warehouse source coverage
 September 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 sources gained a large set of new tables across development, CRM, billing, collaboration, finance, and operations tools.
@@ -894,7 +1224,7 @@ Newly added tables include usage, subscriptions, activities, analytics, financia
 Read the docs
 More sources ready for production
 September 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 More
 Data Warehouse
@@ -939,6 +1269,7 @@ Python MCP SDK
 Read the docs
 HogQL-model batch exports are now in closed beta
 September 25, 2026
+· Batch Exports Team
 · CDP
 Batch exports now support a new "hogql" model which is powered by a HogQL query: Users can now export the results of any SELECT HogQL query to any supported batch exports destination. For batch exports that trigger on a schedule, the optional placeholders
 {data_interval_start}
@@ -960,7 +1291,6 @@ Flutter
 Read the docs
 Filter insight chart annotations by scope
 September 24, 2026
-· Product Analytics Team
 · Product analytics
 Product Analytics
 insight options can now show annotations from one selected scope, all scopes, or none. Keep the context you need without crowding the chart.
@@ -995,6 +1325,7 @@ Request a stamphog review
 Read the docs
 Use standard Parquet file names
 September 24, 2026
+· Batch Exports Team
 · Batch exports
 New Parquet batch exports to object storage use
 .parquet
@@ -1010,7 +1341,7 @@ OAuth connections skip the region picker when you're signed in to just one regio
 Read the docs
 More sources are generally available
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Twelve
 Data Warehouse
@@ -1048,20 +1379,21 @@ Cover the full height of growing text fields.
 Read the docs
 More reliable file download exports
 September 18, 2026
+· Batch Exports Team
 · Batch exports
 File download exports
 now split into roughly 1 GB files by default, so large downloads are less likely to expire mid-transfer. Completed exports also report their row count.
 Read the docs
 Metronome usage by period
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 sources for Metronome can now import daily and hourly usage tables alongside lifetime totals. Use them to track each customer's billable usage over time, with incremental updates to the current period.
 Read the docs
 Eight warehouse sources reach GA
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Eight
 Data Warehouse
@@ -1076,14 +1408,14 @@ WooCommerce
 Read the docs
 Sync Gainsight CS data
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can now sync Gainsight CS companies, people, relationships, activities, calls to action, and email logs. Add custom objects too, and their discovered fields come along for the ride.
 Read the docs
 OpenAI Ads enters beta
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -1091,7 +1423,7 @@ OpenAI Ads source has moved from alpha to beta, so more teams can try syncing it
 Read the docs
 Expanded source table coverage
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Dozens of existing
 Data Warehouse
@@ -1104,7 +1436,7 @@ Braze, Algolia, ActiveCampaign, and many more: expanded analytics and operationa
 Read the docs
 Set sync methods in bulk
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Choose multiple
 Data Warehouse
@@ -1112,7 +1444,7 @@ tables and set them all to full refresh or append in one go. The menu explains t
 Read the docs
 Anthropic source enters beta
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -1120,7 +1452,7 @@ Anthropic source has moved from alpha to beta, including its activity, usage, an
 Read the docs
 Choose App Store apps
 September 18, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 App Store Connect sources can sync only the apps you select, instead of everything tied to the account.
@@ -1226,6 +1558,7 @@ Suggested scouts are prepared in the background for eligible projects, so a fres
 Read the docs
 Snowflake exports use integrations
 September 10, 2026
+· Batch Exports Team
 · Batch exports
 New Snowflake batch exports must use an integration instead of inline credentials. Existing exports were migrated automatically.
 Read the docs
@@ -1261,42 +1594,42 @@ setup guides now include Go OpenTelemetry instructions, from installing the brid
 Read the docs
 Incremental Firestore collection syncs
 September 7, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can incrementally sync Firestore collections using a timestamp or integer field you choose. Collections without a suitable field keep using full refreshes.
 Read the docs
 Connect Shopify with access tokens
 September 7, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 Shopify sources can authenticate with an Admin API access token, helping stores that cannot use the existing client-credentials flow.
 Read the docs
 Sync Metronome billing data
 September 7, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 has a new Metronome source for customers, contracts, invoices, products, rate cards, and more. Connect it with an API token.
 Read the docs
 Sync data from Lovable
 September 7, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 has a new Lovable source for workspaces, projects, members, credit usage history, and security scans. Tables unavailable on your Lovable plan stay out of the way.
 Read the docs
 Import Rokt Ads reports
 September 7, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 has a new Rokt Ads source for account data and campaign, creative, audience, demographic, and transaction performance reports.
 Read the docs
 More tables across warehouse sources
 September 7, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 sources gained more tables to sync:
@@ -1318,7 +1651,7 @@ Zonka Feedback survey links
 Read the docs
 More warehouse sources available
 September 7, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 expanded source availability:
@@ -1378,7 +1711,7 @@ Inbox data and report details load faster, particularly in Desktop.
 Read the docs
 19 new MCP tools
 September 3, 2026
-· Developer Experience Team
+· Batch Exports Team
 · MCP
 Nineteen tools landed in PostHog's
 MCP server
@@ -1414,6 +1747,7 @@ List governed metrics
 Read the docs
 created_at field added to Databricks batch exports
 September 3, 2026
+· Batch Exports Team
 · Batch exports
 Databricks event batch exports now include
 created_at
@@ -1422,6 +1756,7 @@ Note that new fields will not be added to destination tables automatically; they
 Read the docs
 Filter batch export runs by status
 September 3, 2026
+· Batch Exports Team
 · Batch exports
 It is now possible to filter batch export runs by
 status
@@ -1429,6 +1764,7 @@ status
 Read the docs
 Role-based authentication for AWS Redshift batch exports
 September 3, 2026
+· Batch Exports Team
 · Batch exports
 Redshift batch exports can now use short-lived temporary credentials obtained by assuming an AWS role configured for PostHog to assume. With this authentication method, long-lived credentials no longer need to be stored in PostHog.
 For Redshift batch exports using COPY, separate roles may be used for the S3 bucket we stage the files in, and for Redshift itself.
@@ -1452,25 +1788,27 @@ Read the docs
 August 2026
 Redshift short-lived credentials for batch exports
 August 28, 2026
+· Batch Exports Team
 · Batch exports
 Batch exports
 can now utilize Redshift short-lived credentials from an assumed AWS role. This is the preferred method of authentication for new batch exports, as it avoids having to share long-lived credentials. For Redshift COPY batch exports, an assumed AWS role is also supported for S3 authentication.
 Read the docs
 Long-running AWS exports
 August 28, 2026
+· Batch Exports Team
 · Batch exports
 S3 and file-download batch exports using short-lived AWS role authentication refresh their credentials while they run. This avoids any timeouts caused by short-lived credentials expiring. This will help some of the more longer running batch exports to successfully complete.
 Read the docs
 WorkOS webhook sync
 August 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 WorkOS sources can keep supported tables up to date from webhooks after their initial backfill. Create, update, and delete events are reflected in the imported data.
 Read the docs
 54 new Data Warehouse sources
 August 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 gained 54 new sources, spanning finance, sales, marketing, public data, and a few pleasantly niche corners of the internet.
@@ -1490,14 +1828,14 @@ You can now see how your issue is broken down my releases
 Read the docs
 App Store attribution reports
 August 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 App Store Connect sources can import four Detailed report variants, including campaign, source, and page-title attribution fields. Less need for a second pipeline just to find out where an install came from.
 Read the docs
 Custom REST source beta
 August 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The Custom REST source is now available in beta for
 Data Warehouse
@@ -1505,7 +1843,7 @@ Data Warehouse
 Read the docs
 More Gong call content
 August 28, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can bring more of your Gong conversations into the warehouse.
@@ -1538,7 +1876,6 @@ product
 tours
 Show complete previous-period trends insights
 August 27, 2026
-· Product Analytics Team
 · Product analytics
 Trends comparisons now render the full previous day, week, or month instead of stopping partway through the chart. Rolling windows such as “Last 24 hours” keep their existing comparison behavior.
 Read the docs
@@ -1705,19 +2042,18 @@ Scout reports turn referenced insights, flags, and error issues into links on th
 Read the docs
 Set trend chart y-axis ranges
 August 20, 2026
-· Product Analytics Team
 · Product analytics
 Product Analytics
 trend charts can use a custom Y-axis range. Set the bounds when the default scale makes the change you care about hard to see.
 Read the docs
 Slack alerts for batch exports
 August 20, 2026
+· Batch Exports Team
 · Batch exports
 Batch exports can send a Slack notification when they fail. Keep up with batch export alerts directly on your Slack channel of choice.
 Read the docs
 SQL as scatter plots
 August 20, 2026
-· Product Analytics Team
 · Product analytics
 Product Analytics
 SQL insights can plot two numeric measures against each other, with optional trend lines to make the relationship easier to read.
@@ -1726,6 +2062,7 @@ Add a per-series least-squares line of best fit, including on logarithmic axes.
 Read the docs
 Person properties in every export
 August 14, 2026
+· Batch Exports Team
 · Batch exports
 Batch exports now include
 person_properties
@@ -1733,6 +2070,7 @@ by default across destinations, so your exported events carry the person context
 Read the docs
 More complete session batch exports
 August 14, 2026
+· Batch Exports Team
 · Batch exports
 Batch exports pick up late-arriving sessions more reliably. An increase in the number of session model exported rows is expected, as we now catch more updates. This is mostly affecting users with late-arriving events.
 Read the docs
@@ -1744,6 +2082,7 @@ Advanced activity logs can be polled in a stable order and returned in OCSF form
 Read the docs
 S3 exports use integrations
 August 14, 2026
+· Batch Exports Team
 · Batch exports
 New AWS S3 and S3-compatible batch exports must use a team-scoped integration for their credentials. Existing exports were migrated automatically. Integrations support additional authentication methods, like role-based authentication for AWS S3.
 Read the docs
@@ -1835,28 +2174,28 @@ Publish current canvas version
 Read the docs
 More Reddit Ads tables
 August 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can sync 13 more Reddit Ads tables, expanding the campaign and account data available for analysis.
 Read the docs
 Sync Checkout.com report files
 August 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can import Checkout.com report files as tables alongside payment data.
 Read the docs
 Reliable incremental Sentry events
 August 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 uses Sentry's dateReceived field to incrementally sync event endpoints, keeping subsequent imports on the right cursor.
 Read the docs
 Customer.io source is generally available
 August 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -1864,14 +2203,14 @@ Customer.io source has graduated from beta and is available to every team.
 Read the docs
 Choose your PlanetScale engine
 August 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 separates PlanetScale connections into MySQL and Postgres sources, so you can configure the right engine for your database.
 Read the docs
 Expanded Decagon data coverage
 August 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 imports can keep Decagon conversations current and include more of the operational data around them.
@@ -1880,7 +2219,7 @@ Agent Assist actions, knowledge articles, usage, tags, admin logs, team members,
 Read the docs
 28 new warehouse sources
 August 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can now bring in data from 28 more services.
@@ -1898,7 +2237,7 @@ is out of beta. It now supports metadata management and fetching by labels.
 Read the docs
 Vercel source enters beta
 August 6, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -1906,7 +2245,7 @@ Vercel source is now available in beta for syncing your Vercel data.
 Read the docs
 Control warehouse table access
 August 6, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Set access permissions per table within a warehouse schema, so teammates see only the data they should.
 Edit prompt configurations
@@ -1918,7 +2257,7 @@ can now edit JSON configuration alongside prompt text. Review configuration diff
 Read the docs
 Import all Bing Ads campaigns
 August 6, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Bing Ads sources now import Performance Max, Shopping, App, Audience, Dynamic Search Ads, Hotel, and Search campaigns. Marketing analytics can include spend that was previously missing from non-Search campaigns.
 Scout feedback closes the loop
@@ -1930,7 +2269,7 @@ Send a question through Discuss and save it for the report's authoring scout.
 Send written thumbs-up or thumbs-down feedback to that same scout.
 161 new source tables
 August 6, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Existing
 Data Warehouse
@@ -1947,7 +2286,7 @@ Google Search Console: 5 tables
 Read the docs
 More sources reach general availability
 August 6, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -1957,7 +2296,7 @@ Google Analytics source
 Read the docs
 23 new warehouse sources
 August 6, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Import data into
 Data Warehouse
@@ -2100,19 +2439,19 @@ Read the docs
 July 2026
 Import GitHub deployment data
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 GitHub sources can import deployment and deployment-status records alongside the rest of your repository data.
 Read the docs
 Add new tables to the Mailchimp source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added 28 tables to the Mailchimp source
 Brevo source enters beta
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 The
 Data Warehouse
@@ -2120,7 +2459,7 @@ Brevo source has moved from alpha to beta after a clean run with active users. S
 Read the docs
 Nine new warehouse sources
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can now import data from nine additional services:
@@ -2136,26 +2475,26 @@ Zoho CRM customer data
 Read the docs
 Query ClickHouse sources directly
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 can run live, read-only HogQL queries against ClickHouse and ClickHouse Cloud sources. No import required when you need the current data.
 Read the docs
 More Cloudflare source tables
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 Cloudflare sources can now import 33 additional tables, giving you more of your Cloudflare data to query.
 Read the docs
 Add tables to the Clerk source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added 23 tables to the Clerk source
 Add tables to Sentry source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added 23 tables to the Sentry
 Data Warehouse
@@ -2163,7 +2502,7 @@ source
 Read the docs
 Add HubSpot leads table
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Add leads table to HubSpot
 Data Warehouse
@@ -2171,7 +2510,7 @@ source
 Read the docs
 Add tables to Zendesk source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added 25 tables to the Zendesk
 Data Warehouse
@@ -2179,7 +2518,7 @@ source
 Read the docs
 Add Marketo source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added a Marketo
 Data Warehouse
@@ -2187,7 +2526,7 @@ source
 Read the docs
 Add Qualtrics source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added a Qualtrics
 Data Warehouse
@@ -2195,7 +2534,7 @@ source
 Read the docs
 Add Pardot source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added a Pardot
 Data Warehouse
@@ -2203,7 +2542,7 @@ source
 Read the docs
 Add tables to Klaviyo source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added 24 tables to the Klaviyo
 Data Warehouse
@@ -2211,7 +2550,7 @@ source
 Read the docs
 Added Adobe Analytics source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added an Adobe Analytics
 Data Warehouse
@@ -2219,7 +2558,7 @@ source
 Read the docs
 Added Adobe Commerce source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added an Adobe Commerce
 Data Warehouse
@@ -2227,7 +2566,7 @@ source
 Read the docs
 Add Adyen source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added an Adyen
 Data Warehouse
@@ -2235,7 +2574,7 @@ source
 Read the docs
 Add BILL.com source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added a BILL.com
 Data Warehouse
@@ -2243,7 +2582,7 @@ source
 Read the docs
 Add Workday source
 July 31, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Added a Workday
 Data Warehouse
@@ -2266,6 +2605,7 @@ July 30, 2026
 Create a Scout with AI guidance or fill out the prompt, schedule, and Slack destination yourself. Daily schedules can run at a chosen time in your project timezone.
 Retries for batch exports with less duplicates
 July 30, 2026
+· Batch Exports Team
 · Batch exports
 Batch Exports
 resume interrupted reads from staging storage at the last completed batch, rather than restarting the file and potentially duplicating rows at the destination.
@@ -2285,7 +2625,7 @@ You can now store more than just a prompt inside Prompt Management. Metadata lik
 Read the docs
 New "AI" channel type in web analytics
 July 28, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Traffic from AI assistants like ChatGPT, Claude, Gemini and Perplexity is now classified under a new "AI" channel type instead of "Referral" or "Organic Search". Channel type is computed at query time, so historical sessions reclassify too: if you filter or alert on "Organic Search" or "Referral", counts may shift. No data is changed or lost, only how sessions are classified.
 Read the docs
@@ -2349,7 +2689,6 @@ Built-in Hog evaluation templates now work for both individual generations and w
 Read the docs
 Capture dead swipes
 July 24, 2026
-· Product Analytics Team
 · Product analytics
 Autocapture
 can record touch swipes that do not cause a visible change as
@@ -2415,20 +2754,17 @@ definition using its readable flag key, without looking up the numeric ID first.
 Read the docs
 Accurate cohorts after person merges
 July 24, 2026
-· Product Analytics Team
 · Product analytics
 Realtime cohort membership now follows the surviving person when profiles are merged. That keeps cohort-based targeting and cohort calculations from hanging onto the old profile.
 Read the docs
 Send customer Slack announcements
 July 24, 2026
-· Product Analytics Team
 · Product analytics
 Customer Analytics
 has an Announcements tab for writing a message, choosing customer Slack channels, and sending it without double-posting. Delivery history shows what reached each channel and what did not.
 Read the docs
 More accurate long-bucket trends
 July 24, 2026
-· Product Analytics Team
 · Product analytics
 Monthly, quarterly, and yearly
 Trends
@@ -2436,7 +2772,6 @@ insights now exclude events from before your chosen start date. Short ranges no 
 Read the docs
 Dashboard templates for MCP
 July 24, 2026
-· Product Analytics Team
 · Product analytics
 MCP dashboard-building tools
 can search and inspect official dashboard templates before creating a dashboard.
@@ -2542,7 +2877,7 @@ stay tied to the session that triggered them. An un-dismissed survey will not fo
 Read the docs
 Estimate reach for URL targeting
 July 24, 2026
-· Surveys
+ · Surveys
 URL targeting in the full
 Survey
 editor now shows an estimated audience size, matching the wizard. You can sanity-check how many people a condition may reach before publishing.
@@ -2685,7 +3020,7 @@ MCP Analytics
 Read the docs
 Upload files to Data Warehouse
 July 24, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Upload CSV, JSON, or Parquet files directly into
 Data Warehouse
@@ -2693,7 +3028,7 @@ as self-managed tables. No separate sync pipeline required.
 Read the docs
 Automatically sync new schemas
 July 24, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse
 sources can automatically enable and sync newly discovered tables or channels. Use glob patterns such as
@@ -2702,7 +3037,7 @@ to limit which schemas join in.
 Read the docs
 Sync multiple GitHub repositories
 July 24, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 One GitHub
 Data Warehouse
@@ -2710,7 +3045,6 @@ source can now sync multiple repositories. New repositories keep separate schema
 Read the docs
 Filter accounts by custom properties
 July 24, 2026
-· Product Analytics Team
 · Product analytics
 Filter
 Customer Analytics
@@ -2718,7 +3052,7 @@ accounts using custom account properties. Filters are saved with views and inclu
 Read the docs
 AI traffic gets its own channel
 July 24, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Visits from AI assistants such as ChatGPT, Claude, and Perplexity are classified in a dedicated
 Web Analytics
@@ -2726,7 +3060,7 @@ AI traffic channel instead of being mixed into Direct, Referral, or Search.
 Read the docs
 Recognize more AI agent traffic
 July 24, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Electron desktop apps such as Claude and ChatGPT, plus self-declared AI crawlers, are classified as AI agents in
 Web Analytics
@@ -2734,7 +3068,7 @@ Web Analytics
 Read the docs
 Query Core Web Vitals with MCP
 July 24, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 The new
 query-web-vitals
@@ -2743,7 +3077,7 @@ returns Core Web Vitals path breakdowns with metric, percentile, and threshold o
 Read the docs
 22 new warehouse sources
 July 24, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Data Warehouse can now import data from 22 additional services, ready to join with the rest of your tables.
 Microsoft Clarity
@@ -2779,7 +3113,6 @@ Search views by name
 Keep sorting when using a saved view
 More dashboard filter control
 July 24, 2026
-· Product Analytics Team
 · Product analytics
 Product Analytics
 dashboards and individual tiles give you more control over how filters affect the data you see:
@@ -3330,7 +3663,6 @@ June 22, 2026
 Capture logs from your mobile application directly in PostHog
 Send insights alerts to Discord
 June 20, 2026
-· Product Analytics Team
 · Uncategorized
 You can now send
 Product Analytics
@@ -3418,7 +3750,6 @@ to get started.
 Read the docs
 Show percentages on lifecycle series
 June 16, 2026
-· Product Analytics Team
 · Product analytics
 Product Analytics
 lifecycle insights now have a
@@ -3467,7 +3798,6 @@ Set a targeting property and it's sent inline with the next flag evaluation, so 
 Read the docs
 Search and filter the alerts list
 June 16, 2026
-· Product Analytics Team
 · Product analytics
 The alerts list in
 Product Analytics
@@ -3555,7 +3885,6 @@ giving you a one-shot setup for OAuth, secure API key storage, and full build pi
 Read the docs
 Subscriptions available on free tier
 June 5, 2026
-· Product Analytics Team
 · Product analytics
 Insight and dashboard subscriptions
 are now available on the free tier. Paid plans get unlimited subscriptions.
@@ -3570,7 +3899,6 @@ symbol sets page now has a search box. Filter server-side by reference, release 
 Read the docs
 Path cleaning for funnel breakdowns
 June 5, 2026
-· Product Analytics Team
 · Product analytics
 Product Analytics
 funnels now respect path cleaning rules when breaking down by event properties. Consistency: achieved.
@@ -3696,7 +4024,6 @@ Settings > Session replay> Recording conditions
 Read the docs
 Custom axis labels for trends charts
 May 28, 2026
-· Product Analytics Team
 · Product analytics
 Product Analytics
 trends line and bar charts now support custom X-axis and Y-axis labels. Set them in the chart's
@@ -3890,6 +4217,7 @@ May 15, 2026
 pganalyze is now a signal source. Actionable Postgres findings – missing indexes, vacuum lag, schema problems – get routed into the same signals grouping and report pipeline alongside your customer-facing sources like Zendesk, Linear, and GitHub.
 File download batch export API
 May 15, 2026
+· Batch Exports Team
 · CDP
 Batch Exports
 now has a dedicated API for programmatic file downloads on demand. Three new endpoints let you create a run, check its status, and download the resulting file – without needing to set up a recurring batch export or a destination.
@@ -4001,7 +4329,6 @@ Session Replay
 Read the docs
 Partial person splitting
 May 4, 2026
-· Customer Analytics Team
 · People & properties
 The split person modal now lets you extract specific distinct IDs from a merged profile instead of blowing the whole thing apart. Useful when a handful of IDs got accidentally merged into one mega person and the rest should stay together.
 Read the docs
@@ -4042,7 +4369,7 @@ May 4, 2026
 Searching in the filter bar now matches attribute values, not just attribute names. This makes it much easier to search for values which you know are present somewhere without having to know the exact attribute name it belongs to.
 Resend source for data warehouse
 May 4, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 Resend is now available as a beta source in the
 Data Warehouse
@@ -4061,7 +4388,6 @@ evals
 Read the docs
 Create usage metrics from data warehouse tables
 May 4, 2026
-· Customer Analytics Team
 · Product analytics
 Enables creation of usage metrics directly from
 Data Warehouse
@@ -4113,7 +4439,7 @@ now lets you configure multiple Slack channels for ticket creation – previousl
 Read the docs
 ClickHouse as a source for Data Warehouse
 April 23, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 You can now connect
 ClickHouse
@@ -4128,7 +4454,7 @@ April 23, 2026
 The SQL editor in PostHog now supports pie charts as a visualization option.
 Weekly web analytics summary via MCP
 April 23, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Web Analytics
 summary data is now accessible via
@@ -4177,7 +4503,7 @@ Works with batch triggers that target by person, or a new schedule trigger for c
 Read the docs
 Weekly email digest for Web Analytics
 April 17, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Your
 Web Analytics
@@ -4246,7 +4572,6 @@ Pinned
 category.
 Customer journey
 April 10, 2026
-· Customer Analytics Team
 · Web analytics
 Customer journeys let you visualize how users move through key conversion steps in your product. They combine
 funnels
@@ -4259,7 +4584,6 @@ in the customer journeys docs
 Read the docs
 Subscription improvements
 April 10, 2026
-· Product Analytics Team
 · Product analytics
 Subscriptions are difficult to understand, so we made these changes to make them clearer:
 Next delivery date both in the overview and edit modal.
@@ -4347,7 +4671,6 @@ You can now copy experiments across different projects in your organization.
 Read the docs
 Manage subscriptions
 April 10, 2026
-· Product Analytics Team
 · Product analytics
 There’s now
 a new subscriptions page
@@ -4355,12 +4678,12 @@ for you to manage all of your subscriptions from any insight or dashboard.
 Read the docs
 Generate insight names and descriptions with AI
 April 3, 2026
-· Product Analytics Team
 · Product analytics
 Insights can now automatically generate names and descriptions with AI. Click the ✨ button to give it a try.
 Read the docs
 History tab for batch exports
 April 3, 2026
+· Batch Exports Team
 · CDP
 Batch Exports
 now have a
@@ -4377,7 +4700,6 @@ Data Warehouse
 Read the docs
 Recently used events and properties in insight filters
 April 3, 2026
-· Product Analytics Team
 · Product analytics
 Insights now have a
 Recent
@@ -4430,7 +4752,6 @@ now support decimal rollout percentages, so you can roll out to 0.5%, 0.1%, or w
 Read the docs
 Right-click to toggle series in trends
 March 27, 2026
-· Product Analytics Team
 · Product analytics
 Right-click any label in a
 trends insight
@@ -4477,7 +4798,6 @@ to a specific major, minor, or exact version. Update on your own terms, not ours
 Read the docs
 Data warehouse support in funnel and lifecycle insights
 March 27, 2026
-· Product Analytics Team
 · Product analytics
 You can now use data warehouse sources directly in
 funnel
@@ -4565,7 +4885,6 @@ MCP tool.
 Read the docs
 Breakdown funnels by cohort
 March 21, 2026
-· Product Analytics Team
 · Product analytics
 You can now break down your funnels by
 cohorts
@@ -4593,7 +4912,7 @@ You can also choose to sample some percent of a frequently occurring error to tr
 Read the docs
 Typeform support
 March 21, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · Warehouse
 TypeForm is now available as a Data Warehouse source to pull your forms and answers into PostHog.
 Timestamp bucketing for materialized queries
@@ -4626,7 +4945,6 @@ There's an interactive 2D scatter plot chart to visualize clusters. Click any of
 Read the docs
 View persons for session-based funnels
 March 13, 2026
-· Product Analytics Team
 · Product analytics
 You can now view persons for funnel insights that are aggregated by sessions. Select a funnel step to explore which users converted or dropped off at each stage.
 Read the docs
@@ -4649,7 +4967,6 @@ to get started.
 Read the docs
 Box plot charts for insights
 March 13, 2026
-· Product Analytics Team
 · Product analytics
 You can now visualize numeric property distributions over time using box plot charts in
 Product Analytics
@@ -4710,7 +5027,7 @@ view.
 Read the docs
 Pinterest Ads as a marketing data source
 March 13, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 You can now connect your Pinterest Ads account as a
 Marketing Analytics
@@ -4719,7 +5036,7 @@ See cost, impressions, clicks, conversions, and more.
 Read the docs
 Sentry data source
 March 13, 2026
-· Warehouse Sources Team
+· Warehouse Pipelines Team
 · CDP
 You can now add Sentry as a new data source for
 Data Warehouse
@@ -4757,7 +5074,6 @@ backfill, you can now see an estimated row count so you know what you're getting
 Read the docs
 Hide weekend data from charts
 March 5, 2026
-· Product Analytics Team
 · Product analytics
 B2B product? Your weekends probably look like a ghost town. Toggle
 Hide weekend data
@@ -4784,7 +5100,6 @@ product (in private alpha). Finally, a filing system you actually designed yours
 Read the docs
 See which project a dashboard belongs to
 March 5, 2026
-· Product Analytics Team
 · Product analytics
 The Product Analytics
 dashboards
@@ -4794,7 +5109,6 @@ column, so you can see exactly where each dashboard lives at a glance.
 Read the docs
 Short number formatting for charts
 March 5, 2026
-· Product Analytics Team
 · Product analytics
 Large numbers in data visualizations can now be displayed in short format. Think "1.2K" instead of "1,200" or "1.5M" instead of "1,500,000". Find it under the formatting options in
 Product Analytics
@@ -4814,7 +5128,7 @@ February 27, 2026
 You can now recover your support tickets when you move across browsers by sending a recovery link through email.
 Live world map view in Web Analytics
 February 27, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 See the location of your visitors in real time on your Web Analytics dashboard.
 Read the docs
@@ -4859,7 +5173,6 @@ This helps your team pick up user behavior patterns and is more fun than watchin
 Read the docs
 Suggested filters
 February 27, 2026
-· Product Analytics Team
 · Product analytics
 You can filter by nearly
 any
@@ -4868,7 +5181,7 @@ PostHog now suggests the most commonly accessed filters, like URL, email, and sc
 Read the docs
 Last seen on user profiles
 February 27, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Adds a "last seen" column to the persons list, person profiles, and notebook nodes, allowing users to quickly see and sort by a person's last activity time.
 Read the docs
@@ -4910,7 +5223,6 @@ Pull new schemas
 button to pipelines. Users can now instantly refresh schema updates, grabbing the latest changes without waiting for a scheduled sync to kick in.
 Combine events inline for funnels
 February 27, 2026
-· Product Analytics Team
 · Product analytics
 You can combine multiple events into a single funnel step using inline combination. This lets you treat several events as one step without creating a custom
 action
@@ -4931,7 +5243,6 @@ February 27, 2026
 You can now clearly see the access levels granted to each role and member in access control settings. This reduces confusion when configuring access controls at multiple levels.
 Manage dashboard layouts with Terraform
 February 27, 2026
-· Product Analytics Team
 · Product analytics
 You can now
 manage dashboard layouts
@@ -5203,7 +5514,6 @@ Adds a visualization tool to make survey branching logic easier to understand an
 Read the docs
 Hide pie chart totals
 February 6, 2026
-· Product Analytics Team
 · Product analytics
 Now you see me, now you don’t.
 Read the docs
@@ -5239,6 +5549,7 @@ repo
 and add the browser extension.
 Databricks batch exports in beta
 January 29, 2026
+· Batch Exports Team
 · CDP
 Databricks
 officially in open beta for
@@ -5259,7 +5570,6 @@ now tracks time to first token (TTFT) for streaming responses, so you can see ho
 Read the docs
 Combine events in trends
 January 29, 2026
-· Product Analytics Team
 · Product analytics
 You can combine multiple events into a single series using inline combination, allowing you to analyze trends without creating custom actions.
 Select the events to include, and they will be treated as a single series in your analysis. The combination uses a logical OR, so any occurrence of the selected events will count toward the series.
@@ -5286,6 +5596,7 @@ for all users. You can add tags to dashboards, insights, actions, and even featu
 Read the docs
 Schedule batch exports
 January 29, 2026
+· Batch Exports Team
 · CDP
 Batch exports
 can now be scheduled. You can set the timezone and start time for daily exports, or choose a weekly schedule with a specific day and hour.
@@ -5312,7 +5623,6 @@ ship a variant
 Read the docs
 Power Users table shows revenue data
 January 23, 2026
-· Customer Analytics Team
 · Uncategorized
 The Power Users table in
 Customer Analytics
@@ -5334,7 +5644,6 @@ January 23, 2026
 Passkeys now work for two-factor authentication. Use them for login instead of typing codes like it’s 2015.
 View MRR and LTV in group profiles
 January 23, 2026
-· Customer Analytics Team
 · Uncategorized
 Group profiles now show Monthly Recurring Revenue (MRR) and Lifetime Value (LTV) pulled directly from
 Revenue Analytics
@@ -5342,7 +5651,6 @@ Revenue Analytics
 Read the docs
 View total record counts in persons and groups lists
 January 23, 2026
-· Customer Analytics Team
 · Uncategorized
 Persons and groups lists now show total record counts and how many match your current filters in
 Customer Analytics
@@ -5438,6 +5746,7 @@ Stop stashing SQL in Typescript comments. Save materialized queries as code inst
 Read the docs
 Azure Blob Storage available in Batch Exports
 January 16, 2026
+· Batch Exports Team
 · CDP
 Azure Blob Storage
 is now available as a Batch Exports destination, with built-in validation and connection testing to help you configure exports confidently.
@@ -5470,7 +5779,6 @@ January 16, 2026
 Logs are going down in history! Or your queries at least. Your last 10 logs queries are now saved in a handy-dandy history bar.
 Customize customer profiles
 January 16, 2026
-· Customer Analytics Team
 · Product analytics
 You can now configure and customize which tiles appear on person and group profiles.
 Click the edit button on any profile to toggle tiles on or off: properties, events, related records, whatever you need. Your layout is saved project-wide. Hit reset to return to discard your changes.
@@ -5519,7 +5827,7 @@ Control who can view your shared experiment metrics through a new access managem
 Read the docs
 Average time on page
 January 8, 2026
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 You can now find average time on page metrics under
 Web Analytics
@@ -5540,7 +5848,7 @@ Switch tabs and come back to your replay without losing your place in the video.
 Read the docs
 Activity log notifications
 January 8, 2026
- · Warehouse Team
+· Warehouse Team
 · CDP
 Get real-time alerts when changes occur in your PostHog project. Send activity log updates to Slack, Discord, Microsoft Teams, or a custom webhook. Filter to see only the events you care about.
 This feature is available on Scale and Enterprise plans.
@@ -5601,7 +5909,6 @@ January 2, 2026
 You can now reorder pinned log columns by clicking a column, then clicking move left or move right.
 Add custom goal lines to retention insights
 January 2, 2026
-· Product Analytics Team
 · Product analytics
 You can now track retention performance against custom goals set by your team. When editing an insight, you can find the new goal lines under
 Advanced options
@@ -5658,7 +5965,7 @@ Settings > Access
 in your PostHog project to set resource-level permissions.
 Marketing Analytics is GA 🔔
 December 23, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Marketing Analytics
 is now available to everyone. Track campaigns, costs, and conversions across multiple advertising platforms, all in one dashboard with pre-built insights that help you understand your data and performance.
@@ -5774,7 +6081,6 @@ dashboard to automatically compute crash-free user and session rates to help you
 Read the docs
 Configure Customer Analytics with PostHog AI
 December 19, 2025
-· Customer Analytics Team
 · Uncategorized
 PostHog AI can now help you automatically configure Customer Analytics events that correlate to user behavior – like daily activity, signing up, subscribing, and completing a payment.
 The manual process can be tedious, so why not let PostHog AI help?
@@ -5800,7 +6106,6 @@ and try starting multiple tabs and conversations.
 Read the docs
 Pin columns in breakdowns
 December 19, 2025
-· Product Analytics Team
 · Product analytics
 You can now pin breakdown columns when viewing insights so you can keep track of the breakdown values as you scroll horizontally through the table.
 Read the docs
@@ -5850,7 +6155,7 @@ a few dozen keystrokes.
 Read the docs
 Map campaigns to non-integrated sources
 December 12, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Non-integrated conversions (those with UTM parameters that don’t match any integrated campaign data) are now shown in a separate table in
 Marketing Analytics
@@ -5859,7 +6164,7 @@ You can map sources or campaigns using cell actions, or map both together using 
 Read the docs
 Installation health for Web Analytics
 December 12, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 There’s a new
 Health
@@ -5877,7 +6182,6 @@ Logs
 Read the docs
 Add last seen column to power users table
 December 12, 2025
-· Customer Analytics Team
 · People & properties
 The power users table in
 customer analytics and person profiles
@@ -5894,7 +6198,7 @@ It’s useful when planning experiments before launch.
 Read the docs
 Reported conversion value and ROAS trend lines
 December 12, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 You can now view reported conversion value and ROAS (return on ad spending) directly on
 Marketing Analytics
@@ -5937,7 +6241,6 @@ React Native error tracking
 Read the docs
 Auto-filter person feeds in notebooks
 December 4, 2025
-· Customer Analytics Team
 · People & properties
 When viewing a person’s feed in a notebook, PostHog now automatically filters events to show only those related to that person. No more manually setting up filters every time you want to analyze a user’s journey.
 Read the docs
@@ -5960,7 +6263,6 @@ TL;DR: It asks better questions before diving into your sessions, which means mo
 Read the docs
 Python typed schema exporter
 December 4, 2025
-· Product Analytics Team
 · Product analytics
 You can now generate strongly typed Python event definitions straight from your PostHog schemas. Get autocomplete and type checking for your events, so you never have to guess if it’s
 user_signed_up
@@ -6019,7 +6321,6 @@ persons profiles
 Read the docs
 Dive deeper section
 November 27, 2025
-· Product Analytics Team
 · Product analytics
 New dive deeper section introduced below insights.
 Use the recommended related insights to explore and understand your data better.
@@ -6033,7 +6334,7 @@ activity feed
 Read the docs
 Bing ads support
 November 27, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 You can now add
 Bing Ads
@@ -6266,7 +6567,7 @@ You can now schedule workflows to be triggered for a later date and time.
 Read the docs
 Copy web analytics data
 November 14, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 You can copy web analytics data directly to your clipboard in multiple formats, including CSV, JSON, and XLS.
 Read the docs
@@ -6283,12 +6584,12 @@ for more details.
 Read the docs
 Plot specific time periods in retention insights
 November 14, 2025
-· Product Analytics Team
 · Product analytics
 You can now plot specific time periods in retention insights. Select individual weeks or months to visualize and quickly see how retention is improving over time.
 Read the docs
 Sessions model for batch exports
 November 14, 2025
+· Batch Exports Team
 · CDP
 The sessions model for batch exports is now generally available. You can now export session-level data to destinations like S3, Snowflake, Postgres, BigQuery, and more.
 Read the docs
@@ -6320,7 +6621,6 @@ Filter your event definitions by specific tags for easier, more streamlined even
 Read the docs
 Custom time brackets for retention insights
 November 14, 2025
-· Product Analytics Team
 · Product analytics
 You can now define custom time brackets for retention insight, enabling you to specify your own intervals for analyzing user engagement.
 Read the docs
@@ -6423,7 +6723,6 @@ audit logs
 You’ll also be able to see logs when a member logs in or out.
 Import saved insights into notebooks
 November 7, 2025
-· Customer Analytics Team
 · Product analytics
 You can now (finally) import a saved insight into your notebooks.
 Try it by typing
@@ -6480,7 +6779,7 @@ October 31, 2025
 · Error tracking
 Base currency conversion
 October 31, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Updated chat UI
 October 31, 2025
@@ -6522,7 +6821,6 @@ October 24, 2025
 · Surveys
 Filter overrides for dashboard tiles
 October 24, 2025
-· Product Analytics Team
 · Dashboards
 New changelog layout
 October 24, 2025
@@ -6558,7 +6856,7 @@ October 24, 2025
 · CDP
 Choose your attribution mode
 October 17, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 PostHog AI can navigate PostHog
 October 17, 2025
@@ -6569,7 +6867,6 @@ October 17, 2025
 · Feature flags
 Issues section on person profiles
 October 17, 2025
-· Customer Analytics Team
 · People & properties
 Sync company data from PostHog to HubSpot
 October 17, 2025
@@ -6577,15 +6874,14 @@ October 17, 2025
 · CDP
 RBAC for web analytics
 October 17, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Retention rolling time windows
 October 17, 2025
-· Product Analytics Team
 · Product analytics
 Marketing analytics overview dashboard
 October 17, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Limit how often users can enter a workflow
 October 17, 2025
@@ -6605,7 +6901,7 @@ October 10, 2025
 · PostHog AI
 Better UI for path cleaning rules
 October 9, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Scheduled feature flag updates
 October 9, 2025
@@ -6649,7 +6945,6 @@ October 2, 2025
 · Feature flags
 Unstacked bar charts
 October 2, 2025
-· Product Analytics Team
 · Product analytics
 Export session replays as GIFs or MP4s
 October 2, 2025
@@ -6681,7 +6976,6 @@ September 19, 2025
 · Session replay
 Optional funnel steps
 September 19, 2025
-· Product Analytics Team
 · Product analytics
 Automatically generate GitHub issues from error tracking
 September 19, 2025
@@ -6734,7 +7028,6 @@ September 5, 2025
 · CDP
 Marketing analytics now in beta
 September 5, 2025
-· Product Analytics Team
 · Dashboards
 Revenue analytics is now in open beta
 September 5, 2025
@@ -6768,7 +7061,6 @@ August 26, 2025
 · Session replay
 Dashboard query parameters
 August 13, 2025
-· Product Analytics Team
 · Dashboards
 Stripe webhook template now available
 August 8, 2025
@@ -6866,7 +7158,7 @@ June 30, 2025
 · Error tracking
 You can now breakdown by initial channel in web analytics
 June 20, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Max AI peppiness reduced, easter egg added
 June 20, 2025
@@ -6946,7 +7238,7 @@ April 14, 2025
 · Session replay
 Page reports
 April 14, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Surveys for iOS now in beta
 April 11, 2025
@@ -6960,7 +7252,6 @@ April 11, 2025
 · Uncategorized
 Sortable funnel tables
 April 9, 2025
-· Product Analytics Team
 · Product analytics
 Error tracking now available, out of beta
 April 8, 2025
@@ -6968,7 +7259,6 @@ April 8, 2025
 · Error tracking
 Group overview and editable properties added
 April 3, 2025
-· Product Analytics Team
 · Groups
 SQL variables now available
 April 3, 2025
@@ -6996,7 +7286,7 @@ March 20, 2025
 Early access now supports roadmap items
 March 20, 2025
 · Website Team
- · Uncategorized
+· Uncategorized
 BigQuery now available as a CDP source
 March 15, 2025
 · Warehouse Team
@@ -7031,7 +7321,7 @@ February 21, 2025
 · Surveys
 Open web vitals as insights
 February 21, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Max AI can now help you with regex and path-cleaning
 February 21, 2025
@@ -7054,11 +7344,11 @@ February 11, 2025
 · Session replay
 Web vitals added to toolbar
 February 11, 2025
-· Web Analytics Team
+· Analytics Team
 · Toolbar
 Path cleaning UI/UX improved
 February 5, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Assign groups in error tracking
 February 5, 2025
@@ -7078,14 +7368,14 @@ February 5, 2025
 · Pricing & billing
 LLM observability now supports Anthropic and Vercel AI SDK
 February 5, 2025
-· Product Analytics Team
 · Product analytics
 Property filters added for batch exports
 February 5, 2025
+· Batch Exports Team
 · CDP
 Web Vitals on toolbar
 February 1, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 January 2025
 Multiple environments beta
@@ -7093,18 +7383,17 @@ January 29, 2025
 · Configuration
 Key-pair authentication now available for Snowflake batch exports
 January 29, 2025
+· Batch Exports Team
 · CDP
 Independent filters on retention insights
 January 29, 2025
-· Product Analytics Team
 · Product analytics
 Web vitals beta in web analytics
 January 29, 2025
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Our new LLM observability beta is now open
 January 24, 2025
-· Product Analytics Team
 · Product analytics
 Improvements to avoid duplicate identify events
 January 23, 2025
@@ -7163,6 +7452,7 @@ January 15, 2025
 · Experiments
 S3 batch exports can now split files by size
 January 15, 2025
+· Batch Exports Team
 · Uncategorized
 Improved detail overview for replays
 January 15, 2025
@@ -7186,7 +7476,6 @@ January 9, 2025
 · Apps
 Threshold-based alerting
 January 2, 2025
-· Product Analytics Team
 · Product analytics
 December 2024
 You can now pin intervals when creating insights
@@ -7206,11 +7495,11 @@ December 11, 2024
 · Events & actions
 Previous period comparisons in web analytics
 December 11, 2024
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Web analytics is now even easier to use than GA4
 December 5, 2024
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 iOS replay now masks all sandbox views
 December 5, 2024
@@ -7218,7 +7507,6 @@ December 5, 2024
 · Session replay
 Alerts for Trends insights
 December 5, 2024
-· Product Analytics Team
 · Product analytics
 Session replay for Flutter mobile apps
 December 3, 2024
@@ -7230,7 +7518,7 @@ November 27, 2024
 · Surveys
 Timezones now available in web analytics
 November 27, 2024
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Experiments now on HogQL in new invisible-to-users update
 November 27, 2024
@@ -7242,7 +7530,7 @@ November 27, 2024
 · Session replay
 Custom channels for web analytics
 November 27, 2024
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Breakdowns now available in warehouse visualizations
 November 13, 2024
@@ -7344,15 +7632,12 @@ October 2, 2024
 September 2024
 Long dashboard lists will now load 93% faster
 September 24, 2024
-· Product Analytics Team
 · Dashboards
 A slimmer `.` in headings and buttons
 September 24, 2024
-· Product Analytics Team
 · Product analytics
 Persons modal now available on dashboards
 September 24, 2024
-· Product Analytics Team
 · Dashboards
 Filter replays by most clicks, key presses, and more
 September 24, 2024
@@ -7372,7 +7657,6 @@ September 24, 2024
 · Session replay
 Insights now highlight dashboard filters
 September 17, 2024
-· Product Analytics Team
 · Dashboards
 Replays now work with omnisearch properly
 September 17, 2024
@@ -7388,7 +7672,7 @@ September 17, 2024
 · Web analytics
 Web analytics launched
 September 16, 2024
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 iOS gets 'Is identified' support to filter anonymous users.
 September 11, 2024
@@ -7400,7 +7684,6 @@ September 3, 2024
 · Configuration
 Trends queries now support first-time events and actions
 September 3, 2024
-· Product Analytics Team
 · Product analytics
 Azure SQL now available as a data source
 September 2, 2024
@@ -7425,7 +7708,6 @@ August 16, 2024
 · Migration
 You can now add a logo to your organization
 August 14, 2024
-· Product Analytics Team
 · Configuration
 Android SDK now sets `Is Emulator` automatically
 August 14, 2024
@@ -7433,7 +7715,6 @@ August 14, 2024
 · Session replay
 $os_name is now an alias of $os for iOS, Android, and React Native
 August 14, 2024
-· Product Analytics Team
 · People & properties
 iOS SDK gets new `propertiesSanitizer` callback
 August 14, 2024
@@ -7441,7 +7722,6 @@ August 14, 2024
 · Session replay
 Rolling retention added to retention insights
 August 14, 2024
-· Product Analytics Team
 · Product analytics
 Even more formatting options added to SQL insights
 August 14, 2024
@@ -7453,7 +7733,6 @@ August 9, 2024
 · HogQL
 Multiple breakdowns now supported
 August 9, 2024
-· Product Analytics Team
 · Product analytics
 We're now SOC 2 Type 2 compliant (if you care)
 August 9, 2024
@@ -7462,14 +7741,12 @@ August 9, 2024
 July 2024
 You can now share detailed results publicly
 July 31, 2024
-· Product Analytics Team
 · Product analytics
 Surveys now support 7-point Likert scale responses
 July 31, 2024
 · Surveys
 You can now make area charts with SQL
 July 31, 2024
-· Product Analytics Team
 · Product analytics
 Customizable sync rates added to data warehouse
 July 25, 2024
@@ -7477,7 +7754,7 @@ July 25, 2024
 · Warehouse
 Session attribution explorer beta
 July 24, 2024
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 Core Web Vitals tracking
 July 24, 2024
@@ -7519,22 +7796,19 @@ July 16, 2024
 · Warehouse
 Confidence values added to GeoIP data
 July 9, 2024
-· Product Analytics Team
 · Product analytics
 Refreshing for individual insights on dashboards
 July 9, 2024
-· Product Analytics Team
 · Dashboards
 Live user count added to web analytics
 July 9, 2024
-· Web Analytics Team
+· Analytics Team
 · Web analytics
 New data pipelines UI
 July 9, 2024
 · CDP
 Switching between a linear and logarithmic scale
 July 9, 2024
-· Product Analytics Team
 · Product analytics
 Branching questions added to surveys
 July 5, 2024
@@ -7553,11 +7827,9 @@ June 25, 2024
 · Session replay
 Loading bar and longer runtimes for insights and dashboards
 June 21, 2024
-· Product Analytics Team
 · Product analytics
 Independent time comparisons for trend insights
 June 21, 2024
-· Product Analytics Team
 · Product analytics
 Real-time events view
 June 21, 2024
@@ -7590,7 +7862,6 @@ May 31, 2024
 · Product analytics
 HogQL now supports f-string
 May 31, 2024
-· Product Analytics Team
 · HogQL
 T&Cs updated (in a good way)
 May 30, 2024
@@ -7614,7 +7885,6 @@ May 30, 2024
 · Uncategorized
 Exports side panel now in private beta
 May 30, 2024
-· Product Analytics Team
 · People & properties
 Window visibility support added for session replays
 May 30, 2024
@@ -7641,7 +7911,7 @@ May 29, 2024
 · Events & actions
 Session properties
 May 27, 2024
-· Web Analytics Team
+· Analytics Team
 · People & properties
 Hedgehog mode 2.0 launched
 May 22, 2024
@@ -7665,7 +7935,6 @@ April 26, 2024
 · Product analytics
 All insights rebuilt in editable HogQL
 April 26, 2024
-· Product Analytics Team
 · HogQL
 Enterprise Mode launches
 April 26, 2024
@@ -7673,7 +7942,6 @@ April 26, 2024
 · Uncategorized
 HogQL autocomplete added
 April 26, 2024
-· Product Analytics Team
 · HogQL
 Teams plan launched, so you don't need to “talk to sales”
 April 22, 2024
@@ -7700,7 +7968,6 @@ April 2, 2024
 · Replay Team
 HogQL-powered insights
 April 2, 2024
-· Product Analytics Team
 · Product analytics
 March 2024
 Customizable feature flag timeouts
@@ -7709,7 +7976,6 @@ March 20, 2024
 · Feature flags
 Exports now available as .xlsx (Excel format)
 March 15, 2024
-· Product Analytics Team
 · Product analytics
 Improved session replay filters and ordering
 March 12, 2024
@@ -7722,7 +7988,6 @@ March 6, 2024
 February 2024
 Smarter tile sizing for dashboards
 February 27, 2024
-· Product Analytics Team
 · Dashboards
 User agent detection improved
 February 27, 2024
@@ -7738,7 +8003,6 @@ February 23, 2024
 · Experiments
 PostHog Cloud SQL access
 February 20, 2024
-· Product Analytics Team
 · Events & actions
 Toolbar bundle size reduced by 61%
 February 18, 2024
@@ -7750,7 +8014,7 @@ February 12, 2024
 · SDKs
 Path cleaning added to web analytics
 February 12, 2024
-· Web Analytics Team
+· Analytics Team
 Recordings added to groups view
 February 8, 2024
 · Replay Team
@@ -7761,7 +8025,6 @@ February 8, 2024
 · Feature flags
 Mobile analytics template added
 February 8, 2024
-· Product Analytics Team
 PostHog becomes HIPAA compliant
 February 8, 2024
 · New Business Sales Team
@@ -7775,7 +8038,6 @@ February 1, 2024
 · SDKs
 More informative error messages added
 February 1, 2024
-· Product Analytics Team
 · Product analytics
 React Native SDK now supports macOS target
 February 1, 2024
@@ -7835,11 +8097,9 @@ December 19, 2023
 · More
 PostHog 3000 launched
 December 19, 2023
-· Product Analytics Team
 · More
 BI visualization beta released
 December 13, 2023
-· Product Analytics Team
 · Product analytics
 PostHog Unwrapped 2023
 December 13, 2023
@@ -7878,7 +8138,7 @@ November 21, 2023
 · Replay Team
 Web analytics public beta
 November 14, 2023
-· Web Analytics Team
+· Analytics Team
 · Product analytics
 Android and iOS SDKs released for preview
 November 8, 2023
@@ -7905,7 +8165,6 @@ October 17, 2023
 · Session replay
 Query debugger added
 October 17, 2023
-· Product Analytics Team
 Survey templates added
 October 17, 2023
 · Surveys
@@ -7928,7 +8187,6 @@ September 20, 2023
 · Replay Team
 Markdown support added for descriptions
 September 19, 2023
-· Product Analytics Team
 Session replays moved from ClickHouse to blob storage
 September 18, 2023
 · Replay Team
@@ -7941,10 +8199,8 @@ September 13, 2023
 August 2023
 Customize whether weeks start on Monday or Sunday
 August 31, 2023
-· Product Analytics Team
 Breakdowns now editable with HogQL
 August 30, 2023
-· Product Analytics Team
 · HogQL
 Enriched analytics and autocapture for feature flags now available
 August 22, 2023
@@ -7956,17 +8212,14 @@ August 18, 2023
 · Feature flags
 New insight UI launched
 August 15, 2023
-· Product Analytics Team
 · Product analytics
 Sticky columns available in breakdowns
 August 14, 2023
-· Product Analytics Team
 Multiple choice surveys released
 August 8, 2023
 · More
 PostHog is now available on Raycast
 August 1, 2023
-· Product Analytics Team
 PostHog AMAs now available
 August 1, 2023
 · Website Team
@@ -8011,7 +8264,7 @@ July 3, 2023
 June 2023
 Reduced pricing for product analytics
 June 27, 2023
-· Product Analytics Team
+· Growth Team
 · Pricing & billing
 Filter session replays by console log
 June 23, 2023
@@ -8019,7 +8272,6 @@ June 23, 2023
 · Session replay
 Sparklines for HogQL
 June 20, 2023
-· Product Analytics Team
 · HogQL
 Surveys beta released
 June 20, 2023
@@ -8038,7 +8290,6 @@ June 15, 2023
 · HogQL
 HogQL public beta launched
 June 8, 2023
-· Product Analytics Team
 · HogQL
 New changelog
 June 2, 2023
@@ -8051,7 +8302,6 @@ June 2, 2023
 May 2023
 Analyze all events
 May 31, 2023
-· Product Analytics Team
 · Product analytics
 Housewatch for ClickHouse released
 May 31, 2023
@@ -8070,7 +8320,6 @@ May 12, 2023
 · Session replay
 View funnels by session
 May 12, 2023
-· Product Analytics Team
 · Product analytics
 Override server side properties for feature flags
 May 5, 2023
@@ -8098,7 +8347,6 @@ April 28, 2023
 · People & properties
 View insight sources
 April 28, 2023
-· Product Analytics Team
 · Product analytics
 DOM explorer released
 April 28, 2023
@@ -8135,7 +8383,6 @@ March 24, 2023
 · Events & actions
 Query sampling added
 March 17, 2023
-· Product Analytics Team
 · Product analytics
 New docs navigation
 March 17, 2023
@@ -8147,7 +8394,6 @@ March 17, 2023
 · More
 Lightning mode public beta
 March 17, 2023
-· Product Analytics Team
 · Product analytics
 Notification Bar app
 March 10, 2023
@@ -8166,7 +8412,6 @@ March 3, 2023
 · SDKs
 New toolbar element selector
 March 3, 2023
-· Product Analytics Team
 · Toolbar
 Hedgehog Mode launched
 March 3, 2023
@@ -8211,11 +8456,9 @@ October 11, 2022
 September 2022
 Revamped persons modals
 September 26, 2022
-· Product Analytics Team
 · Sparks joy
 Redesigned calendar and annotations
 September 26, 2022
-· Product Analytics Team
 · Sparks joy
 Turbo feature flags released
 September 26, 2022
@@ -8224,16 +8467,13 @@ September 26, 2022
 August 2022
 Beta: Combining persons and events
 August 29, 2022
-· Product Analytics Team
 · People & properties
 New big number insight type
 August 29, 2022
-· Product Analytics Team
 · Product analytics
 July 2022
 Insight subscriptions
 July 1, 2022
-· Product Analytics Team
 · Product analytics
 June 2022
 Rapid ingestion pipeline
@@ -8242,7 +8482,6 @@ June 1, 2022
 May 2022
 Accessible colour palette added
 May 1, 2022
-· Product Analytics Team
 · Sparks joy
 April 2022
 Console log tracking in replays
@@ -8274,12 +8513,10 @@ January 1, 2022
 December 2021
 Group analytics launched
 December 1, 2021
-· Product Analytics Team
 · Product analytics
 November 2021
 Correlation analysis released
 November 1, 2021
-· Product Analytics Team
 · Product analytics
 October 2021
 Multivariate feature flags available
@@ -8305,7 +8542,6 @@ August 1, 2021
 July 2021
 Funnels 2.0
 July 1, 2021
-· Product Analytics Team
 · Product analytics
 Added to YC's top valued companies
 July 1, 2021
@@ -8319,7 +8555,6 @@ June 1, 2021
 May 2021
 New query builder
 May 1, 2021
-· Product Analytics Team
 · Product analytics
 April 2021
 S3, Snowflake intergrations released
@@ -8328,7 +8563,6 @@ April 1, 2021
 March 2021
 Filter internal / test users
 March 1, 2021
-· Product Analytics Team
 · Product analytics
 February 2021
 Redesigned product
@@ -8349,7 +8583,6 @@ December 1, 2020
 · More
 Lifecycle analysis
 December 1, 2020
-· Product Analytics Team
 · Product analytics
 November 2020
 Session Replays
@@ -8364,7 +8597,6 @@ October 1, 2020
 September 2020
 PostHog FOSS launched
 September 3, 2020
-· Product Analytics Team
 · Deployment
 August 2020
 3,000 stars on GitHub

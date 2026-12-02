@@ -1,6 +1,6 @@
 # https://www.harness.io/blog/harness-to-acquire-split
 Split Acquisition: Harness Adds Feature Flags
-Runtime Configuration
+Feature Management & Experimentation
 For the complete documentation index, see
 llms.txt
 . A Markdown version of this page is available by requesting this URL with the header "Accept: text/markdown".
@@ -50,7 +50,7 @@ Incidents
 Developer Portal
 Resilience Testing
 AI Evals
-Runtime Configuration
+Feature Flags
 Why Harness
 Pricing
 Customers
@@ -81,6 +81,12 @@ Legal
 Partners
 Government
 Contact Us
+EN
+English (United States)
+EN
+English (United States)
+JP
+Japanese (Japan)
 Sign in
 See a Demo
 Start for Free
@@ -127,7 +133,7 @@ More products
 Incidents
 AI Evals
 Developer Portal
-Runtime Configuration
+Feature Flags
 Resilience Testing
 Why Harness
 Pricing
@@ -163,11 +169,11 @@ See a Demo
 Start for Free
 Blog
 →
-Runtime Configuration
+Feature Management & Experimentation
 Harness Acquires Split Software to Advance Feature Management and Experimentation
 | Harness Blog
 Harness is acquiring Split Software to deliver the most powerful Feature Management and Experimentation offering in the industry.
-Runtime Configuration
+Feature Management & Experimentation
 Published:
 May 29, 2024
 Last updated:
@@ -212,7 +218,7 @@ Next: →
 FAQs
 Related Resources
 Split Embraces OpenFeature
-Runtime Configuration
+Feature Management & Experimentation
 Split Embraces OpenFeature
 June 1, 2022
 Harness Team
@@ -264,7 +270,7 @@ Incidents
 Developer Portal
 Resilience Testing
 AI Evals
-Runtime Configuration
+Feature Flags
 Resources
 Blog
 Resources Hub
@@ -297,30 +303,16 @@ Feature Flags With Python
 Intelligent & Automated Feature Flags With Harness
 What Is Testing in Production & How to Avoid The Risks
 How Feature Flags Help With Trunk-Based Development
-Feature Flags Best Practices
 What Is Split.io? What is Harness Feature Management and Experimentation? A Look at Features and Use Cases
 In-Depth: Harness Feature Flags Relay Proxy
 Announcing: Public APIs for Feature Flags
-How Chaos Engineering Prevents Production Failures
 What are Feature Flags and How Do We Use Them?
-SRE vs. DevOps: Key Differences, Roles, and How They Work Together
-Harness Chaos Engineering (CE) Key Capabilities
 Announcing Support for Apex in Harness Feature Flags
-Harness Expands Chaos Engineering Resiliency Features with Integrated Continuous Delivery
-Disaster Recovery 101
-Achieving Continuous Resilience with Harness Chaos Engineering
 A/B Testing For Feature Flags, What It Is And What It Shouldn’t Be
-Harness Introduces Four New Modules to Enhance Efficiency, Collaboration, and Security Across the Software Delivery Lifecycle
 Demystifying Trunk-Based Development
 Trunk Based Development with Feature Flags
 Getting Started with the React SDK
-Harness Chaos Engineering Faults Landscape
-Announcing new features of Harness Chaos Engineering at the ChaosCarnival 2024
-Feature Flags and Cloud & AI Cost Management
-Celebrating $150M In New Financing to Accelerate Innovation
 Harness Acquires Split Software to Advance Feature Management and Experimentation
-Harnessing Chaos Safely: An Introduction to ChaosGuard
-Build Resilient Applications with Harness Resilience Testing Free Plan
 Integrating Feature Flags in Next.JS React Applications
 How to Branch by Abstraction with Feature Flags
 Feature Flags vs. Feature Branches
@@ -348,8 +340,6 @@ How to Build a CRUD API Using Node.js and Express: Complete Tutorial
 What Is a Software Rollback? How and When to Use One | Harness
 A Quick Guide to Feature Toggles in a Spring Boot App
 Parity Testing With Feature Flags
-Exploring Chaos Engineering for Kubernetes resilience testing
-The Future is Cloudy: Exploring the Benefits of Cloud Development Environments
 Do You Really Need that Change Advisory Board?
 Kill Your Code Freeze Before Next Holiday Season
 Best practices for effective feature flag management
@@ -373,7 +363,6 @@ Using Split for Quick and Easy Java Feature Flags
 Deploy your React app with Netlify and feature flags
 Migrate from Monolith to Microservices
 Mastering effective REST API design for better usability
-Kubernetes and Split
 Pros and Cons of AI in Software Delivery
 Understanding Different Types of Usability Testing
 Simultaneous Experimentation: Run Multiple A/B Tests Concurrently
@@ -383,10 +372,27 @@ Introducing Switch, Split’s New AI Developer Assistant
 Split + Harness: Unlocking the Future of Software Delivery
 Split and Stable Diffusion: Feature Flags With Generative AI
 Running Harness Feature Flag SDKs in Localhost Mode From JSON
-How AI and Machine Learning Make Chaos Engineering Predictive
 Learn from Sonos: the importance of product experimentation
-Harness Adds 8 New Features to Redefine Resiliency with AI-Powered Chaos Engineering
 Improve AI communication with feature management and DPO
 Feature Management Summit 2025 — Now On Demand
-Linux Resilience Testing with Harness Chaos Engineering
+5 Proven Strategies for Testing in Production with Feature Flags
+Managing a Monolith Breakup – Stateful Services
+Optimize Your DevOps With Feature Flag as a Service
+Understanding canary releases and feature flags in software delivery
+Understanding the Four Shades of Progressive Delivery
+Guide to managing your DIY feature flagging system effectively
+4 Myths, 4 Realities About Experimentation
+Elixir SDK Is Available for Feature Management & Experimentation
+Enhancing control of feature rollouts for enterprise software
+Add Feature Flag Context to OpenTelemetry Spans to Debug Performance Issues Faster
+Decoupling Deploy from Release: An Essential Foundation
+Splitting a Monolith With Feature Flags
+Split’s Simple How-To Guide for A/B Testing
+Add Feature Flags to Your Angular App in 10 Minutes
+Automating Trunk-Based Development With CI/CD
+Why Would You Decouple Deployment from Release?
+Testing in Production with Feature Flags
+10 Tools Every React Developer Needs
+Build an API with Node.js, Express, and TypeScript
+Why You Should Use Undefined Instead of Null in Javascript
 Next

@@ -65,7 +65,6 @@ Model Context Protocol (MCP) servers expose Confidence operations as tools that 
 Set Up Confidence for Your AI Assistant
 .
 The Confidence MCP servers are experimental. Tools and their parameters can change.
-​
 Servers
 All servers use streamable HTTP as the transport.
 Server
@@ -91,7 +90,6 @@ Search the documentation and get SDK integration guides, local resolve guides, a
 For every tool a server exposes, follow the link in the
 Server
 column.
-​
 MCP Servers and the Confidence Agent
 The MCP servers and the in-app Confidence Agent are separate tools:
 The
@@ -102,9 +100,7 @@ Confidence Agent
 runs inside the Confidence app. It covers jobs that MCP doesn’t, such as creating and launching experiments. See
 Work with the Confidence Agent
 .
-​
 Integration Setup
-​
 Set Up the Documentation MCP Server
 The Documentation MCP server gives your AI assistant access to Confidence documentation. It requires
 no authentication
@@ -180,7 +176,6 @@ Start the server
 Click
 Start
 next to the MCP server name in the JSON file to start it.
-​
 Set Up the Flags MCP Server
 The Flags MCP server lets your AI assistant create and manage feature flags. It
 requires authentication
@@ -270,7 +265,6 @@ Start and authenticate
 Click
 Start
 next to the MCP server name in the JSON file and authenticate when prompted.
-​
 Set Up the Experiments MCP Server
 The Experiments MCP server lets your AI assistant explore and analyze A/B tests and rollouts. It
 requires authentication
@@ -360,7 +354,6 @@ Start and authenticate
 Click
 Start
 next to the MCP server name in the JSON file and authenticate when prompted.
-​
 Next Steps
 Follow a recipe in the
 MCP Cookbook

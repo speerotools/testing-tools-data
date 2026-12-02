@@ -4,78 +4,93 @@ Documentation
 Target
 Target Guide
 Target release notes (current)
-Last update: October 16, 2026
+Last update: December 1, 2026
 Topics:
 Implementation
 Administration and configuration
 Explore the latest features, enhancements, and fixes in Adobe Target. These release notes also cover updates to Target APIs, SDKs, the Adobe Experience Platform Web SDK, at.js, and other platform components when applicable.
-(The issue numbers in parentheses are for internal Adobe use.)
-Target Standard/Premium 26.10.2 (October 15, 2026)
+The issue numbers, such as TGT-12345, are for internal Adobe use.
+Target Standard/Premium 26.11.1 (November 12, 2026)
+Coworker entry points added to the Activities list
+If your organization has access to Coworker, the
 Activities
-See details
+list now includes a
+Review my live tests
+button and an
+Ask Coworker
+menu for each activity. Use them to have Coworker review your live activities or answer questions about a specific activity.
+For more information, refer to the
+Activities list
+.
+Issue reference: TGT-56536
+Target Standard/Premium 26.10.2 (October 15, 2026)
+Safari support added to Adobe Target
+Target is now supported in the Safari browser. Note that Visual Experience Composer and Enhanced Experience Composer are not supported in Safari. As a result, an overlay now appears in the VEC to notify users that they must switch to Chrome to use the editor.
+For more information, refer to the
+browser requirements
+.
+Issue reference: TGT-55853
+Area
+Change
+Issue
+Activities
 Incorrect goal settings displayed in the Activity Overview
-. Fixed an issue where the goal settings shown in the
+Fixed an issue where the goal settings shown in the
 Overview
 page of an activity were incorrect. For example,
 https://
 was added to the page URL, and the
 URL contains
-condition was not shown, even though the actual goal configuration was correct. (TGT-56326)
+condition was not shown, even though the actual goal configuration was correct.
+TGT-56326
 Recommendations
-See details
 Backup recommendations displayed after a promotion is updated in a live activity
-. Fixed an issue where editing a promotion in a live Recommendations activity caused Target to create new promotions and recommendation units even though nothing changed in their definition. (TGT-56369)
+Fixed an issue where editing a promotion in a live Recommendations activity caused Target to create new promotions and recommendation units even though nothing changed in their definition.
+TGT-56369
 Reports
-See details
 Reporting presets deleted after two weeks
-. Fixed an issue where the reporting presets that users saved for an activity were deleted automatically after approximately two weeks. (TGT-56374)
-Visual Experience Composer (VEC)
-See details
-Safari support added to Adobe Target
-. Target is now supported in the Safari browser. Note that Visual Experience Composer and Enhanced Experience Composer are not supported in Safari. As a result, an overlay now appears in the VEC to notify users that they must switch to Chrome to use the editor. (TGT-55853)
-Learn more
+Fixed an issue where the reporting presets that users saved for an activity were deleted automatically after approximately two weeks.
+TGT-56374
 Target Standard/Premium 26.10.1 (October 13, 2026)
+Area
+Change
+Issue
 Analytics for Target
-See details
 A4T reporting fails with a “Something went Wrong” error
-. Fixed an issue where A4T activities using a newly added report suite displayed a “Something went Wrong” error in the Target report instead of results. Clicking
+Fixed an issue where A4T activities using a newly added report suite displayed a “Something went Wrong” error in the Target report instead of results. Clicking
 View in Analytics
-also displayed an “Incompatible report suite” message with missing Analytics for Target classification information. (TGT-56389)
+also displayed an “Incompatible report suite” message with missing Analytics for Target classification information.
+TGT-56389
 Visual Experience Composer (VEC)
-See details
 Raw HTML displayed instead of the offer name for Experience Fragments delivered through an mbox
-. Fixed an issue where the
+Fixed an issue where the
 Modifications
-panel displayed raw HTML/code instead of the offer name when an Experience Fragment was delivered through an mbox. (TGT-56241)
+panel displayed raw HTML/code instead of the offer name when an Experience Fragment was delivered through an mbox.
+TGT-56241
 Time-sensitive updates you need to know
 time-sensitive
-[Important]{class="badge informative"}
-For time-sensitive updates related to Adobe Target and your implementation, Adobe provides detailed release notes and documentation through Experience League. Here are some keys highlights relevant to your implementation:
+IMPORTANT
+For time-sensitive updates related to Adobe Target and your implementation, Adobe provides detailed release notes and documentation through Experience League. Review the following key highlights, which are relevant to your implementation.
 Target UI version toggle deprecation
 For more information, see
 Target UI update FAQs
 .
-Additional release notes and version details
+Additional resources
 Resource
 Details
 Release notes: Adobe Target Platform Experience Web SDK
 Details about changes in each version of the Platform Web SDK.
 at.js version details
 Details about changes in each version of the Adobe Target at.js JavaScript library.
-Documentation Changes, Past Release Notes, and Experience Cloud Release Notes
-In addition to the notes for each release, the following resources provide additional information:
-Resource
-Details
 Documentation Changes
-View detailed information about updates to this guide that are not included in these release notes.
+Detailed information about updates to this guide that are not included in these release notes.
 Release notes for previous releases
-.
-View information about new features and enhancements in previous releases of Target Standard and Target Premium.
+Information about new features and enhancements in previous releases of Target Standard and Target Premium.
 Adobe Experience Cloud Release Notes
-View the latest release notes for the Adobe Experience Cloud solutions.
-Prerelease Information
+The latest release notes for the Adobe Experience Cloud solutions.
+Prerelease information
 section_5D588F0415A2435B851A4D0113ACA3A0
-The following resources let you see what’s coming in the next Target release.
+The following resources let you see what is coming in the next Target release.
 Resource
 Details
 Adobe Priority Product Update

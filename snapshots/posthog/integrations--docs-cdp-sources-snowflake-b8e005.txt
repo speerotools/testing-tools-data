@@ -67,18 +67,6 @@ Skip the manual setup — run this in your project and the wizard auto-detects y
 npx @posthog/wizard warehouse
 Learn more
 Let AI connect your sources for you
-Contents
-Direct Snowflake connections
-Creating a direct-only connection
-Enabling live queries on a synced source
-When to use direct connections vs scheduled syncs
-Limitations
-Troubleshooting
-Network policy blocking connection
-Invalid JWT token with key-pair authentication
-Multi-factor authentication enrollment required
-Configuration
-Selecting columns
 The data warehouse can link to data in Snowflake.
 Start by going to the
 Data pipeline page

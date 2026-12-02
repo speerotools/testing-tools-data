@@ -18,6 +18,7 @@ Session Replay
 Web Analytics
 Infra Analytics
 Marketing Experiments
+Agent Experimentation
 PLATFORM
 Warehouse Native
 Infrastructure
@@ -56,6 +57,7 @@ Session Replay
 Web Analytics
 Infra Analytics
 Marketing Experiments
+Agent Experimentation
 PLATFORM
 Warehouse Native
 Infrastructure
@@ -97,6 +99,7 @@ Start for Free
 Get started with:
 A/B tests & experimentation
 Feature flags & config management
+Agent experimentation
 Product and web analytics
 1-year analytics retention
 Session replays
@@ -355,6 +358,46 @@ Custom
 Blocklisting & allowlisting
 Blocklisting & allowlisting
 Securely block or allow specific elements and fields to protect user privacy
+Agent Experimentation
+AI Configs
+AI Configs
+Version prompts, models, and parameters, then promote one version to serve live traffic
+Offline Evals
+Offline Evals
+Grade prompt and model versions against a dataset before you ship
+Online Evals
+Online Evals
+Score sampled production traces and compare versions on live traffic
+Runs
+Runs
+Run one or more versions through a dataset and compare their scores
+Unlimited
+Unlimited
+Unlimited
+Evaluators
+Evaluators
+Score outputs with an LLM judge, string checks, text similarity, or Python
+Unlimited
+Unlimited
+Unlimited
+Scoring
+Scoring
+Grade every row in a run and every sampled production trace
+Unlimited
+Unlimited
+Unlimited
+Datasets
+Datasets
+Upload or build the examples offline evals score each version against
+Playground
+Playground
+Try prompts, models, and inputs and see the output before you save a version
+Traces
+Traces
+Inspect inputs, outputs, tool calls, and agent steps for a single request. Trace allowances are measured in spans, which count as events toward your plan’s shared monthly event allowance.
+2M/month
+10M/month
+Custom
 Governance
 Access Control
 Directory-based Authentication

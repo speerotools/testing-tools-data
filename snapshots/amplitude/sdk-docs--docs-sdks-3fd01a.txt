@@ -58,7 +58,7 @@ npm
 ·
 @amplitude/unified
 v
-1.2.2
+1.2.9
 Analytics
 Capture every event your users generate
 Analytics SDKs send event, identify, and revenue data from your apps into Amplitude. Use them to power funnels, retention, behavioral cohorts, and dashboards across your entire product.
@@ -72,42 +72,42 @@ npm
 ·
 @amplitude/analytics-browser
 v
-2.49.2
+2.50.1
 Android SDK
 Native Android apps with Kotlin. Works with Jetpack Compose, Views, and mixed codebases.
 maven
 ·
 com.amplitude:analytics-android
 v
-1.37.1
+1.37.2
 iOS SDK
 Native iOS apps with Swift. Works with UIKit, SwiftUI, and mixed codebases.
 cocoapods
 ·
 AmplitudeSwift
 v
-1.19.4
+1.20.1
 React Native SDK
 Cross-platform mobile apps for iOS and Android with React Native and TypeScript.
 npm
 ·
 @amplitude/analytics-react-native
 v
-1.13.1
+1.14.1
 Flutter SDK
 Cross-platform mobile, web, and desktop apps with Flutter and Dart.
 pubdev
 ·
 amplitude_flutter
 v
-4.8.2
+4.9.0
 Node.js SDK
 Server-side Node.js services, APIs, and backends with TypeScript or JavaScript.
 npm
 ·
 @amplitude/analytics-node
 v
-1.5.83
+1.5.87
 Python SDK
 Server-side services, scripts, and backends with Python.
 pypi
@@ -124,9 +124,11 @@ v
 v1.3.1
 JVM SDK
 JVM services and backends with Java. Fits Spring, Micronaut, and other Java stacks.
-github
+maven
 ·
-Amplitude-Java
+com.amplitude:java-sdk
+v
+1.13.1
 Unity SDK
 Games and interactive apps built with Unity. Ships as a Unity package.
 github
@@ -199,14 +201,14 @@ gomod
 ·
 github.com/amplitude/experiment-go-server
 v
-v1.13.1
+v1.13.2
 Python SDK
 Experiment feature flag SDK for Python applications.
 pypi
 ·
 amplitude-experiment
 v
-1.13.1
+1.13.2
 PHP SDK
 Experiment feature flag SDK for PHP applications.
 composer
@@ -227,30 +229,30 @@ Web
 Capture session replays from browser-based applications.
 npm
 ·
-@amplitude/session-replay-browser
+@amplitude/plugin-session-replay-browser
 v
-1.51.8
+1.38.2
 iOS
 Capture session replays from native iOS applications.
 cocoapods
 ·
 AmplitudeSessionReplay
 v
-0.17.0
+0.20.0
 Android
 Capture session replays from native Android applications.
 maven
 ·
 com.amplitude:plugin-session-replay-android
 v
-0.33.0
+1.2.0
 React Native
 Capture session replays from React Native applications.
 npm
 ·
 @amplitude/plugin-session-replay-react-native
 v
-0.5.13
+0.5.17
 Flutter
 Capture session replays from Flutter applications on iOS and Android.
 pubdev
@@ -271,35 +273,35 @@ npm
 ·
 @amplitude/engagement-browser
 v
-1.0.12
+1.0.13
 iOS SDK
 Native SDK for embedding Guides and Surveys in iOS applications.
 cocoapods
 ·
 AmplitudeEngagementSwift
 v
-4.3.1
+4.4.0
 Android SDK
 Native SDK for embedding Guides and Surveys in Android applications.
 maven
 ·
 com.amplitude:amplitude-engagement-android
 v
-4.3.1
+4.4.0
 React Native SDK
 SDK for embedding Guides and Surveys in React Native applications.
 npm
 ·
 @amplitude/plugin-engagement-react-native
 v
-4.3.1
+4.4.0
 Flutter SDK
 SDK for embedding Guides and Surveys in Flutter applications.
 pubdev
 ·
 amplitude_engagement_flutter
 v
-4.3.1
+4.4.0
 Products
 Data
 Analytics
@@ -358,6 +360,7 @@ iOS SDK
 Android SDK
 React Native SDK
 Flutter SDK
+Super Debugger
 Mobile SDK changelog
 Agent Analytics
 AI SDK reference
@@ -474,7 +477,7 @@ npm
 ·
 @amplitude/unified
 v
-1.2.2
+1.2.9
 Analytics
 Capture every event your users generate
 Analytics SDKs send event, identify, and revenue data from your apps into Amplitude. Use them to power funnels, retention, behavioral cohorts, and dashboards across your entire product.
@@ -488,42 +491,42 @@ npm
 ·
 @amplitude/analytics-browser
 v
-2.49.2
+2.50.1
 Android SDK
 Native Android apps with Kotlin. Works with Jetpack Compose, Views, and mixed codebases.
 maven
 ·
 com.amplitude:analytics-android
 v
-1.37.1
+1.37.2
 iOS SDK
 Native iOS apps with Swift. Works with UIKit, SwiftUI, and mixed codebases.
 cocoapods
 ·
 AmplitudeSwift
 v
-1.19.4
+1.20.1
 React Native SDK
 Cross-platform mobile apps for iOS and Android with React Native and TypeScript.
 npm
 ·
 @amplitude/analytics-react-native
 v
-1.13.1
+1.14.1
 Flutter SDK
 Cross-platform mobile, web, and desktop apps with Flutter and Dart.
 pubdev
 ·
 amplitude_flutter
 v
-4.8.2
+4.9.0
 Node.js SDK
 Server-side Node.js services, APIs, and backends with TypeScript or JavaScript.
 npm
 ·
 @amplitude/analytics-node
 v
-1.5.83
+1.5.87
 Python SDK
 Server-side services, scripts, and backends with Python.
 pypi
@@ -540,9 +543,11 @@ v
 v1.3.1
 JVM SDK
 JVM services and backends with Java. Fits Spring, Micronaut, and other Java stacks.
-github
+maven
 ·
-Amplitude-Java
+com.amplitude:java-sdk
+v
+1.13.1
 Unity SDK
 Games and interactive apps built with Unity. Ships as a Unity package.
 github
@@ -615,14 +620,14 @@ gomod
 ·
 github.com/amplitude/experiment-go-server
 v
-v1.13.1
+v1.13.2
 Python SDK
 Experiment feature flag SDK for Python applications.
 pypi
 ·
 amplitude-experiment
 v
-1.13.1
+1.13.2
 PHP SDK
 Experiment feature flag SDK for PHP applications.
 composer
@@ -643,30 +648,30 @@ Web
 Capture session replays from browser-based applications.
 npm
 ·
-@amplitude/session-replay-browser
+@amplitude/plugin-session-replay-browser
 v
-1.51.8
+1.38.2
 iOS
 Capture session replays from native iOS applications.
 cocoapods
 ·
 AmplitudeSessionReplay
 v
-0.17.0
+0.20.0
 Android
 Capture session replays from native Android applications.
 maven
 ·
 com.amplitude:plugin-session-replay-android
 v
-0.33.0
+1.2.0
 React Native
 Capture session replays from React Native applications.
 npm
 ·
 @amplitude/plugin-session-replay-react-native
 v
-0.5.13
+0.5.17
 Flutter
 Capture session replays from Flutter applications on iOS and Android.
 pubdev
@@ -687,32 +692,32 @@ npm
 ·
 @amplitude/engagement-browser
 v
-1.0.12
+1.0.13
 iOS SDK
 Native SDK for embedding Guides and Surveys in iOS applications.
 cocoapods
 ·
 AmplitudeEngagementSwift
 v
-4.3.1
+4.4.0
 Android SDK
 Native SDK for embedding Guides and Surveys in Android applications.
 maven
 ·
 com.amplitude:amplitude-engagement-android
 v
-4.3.1
+4.4.0
 React Native SDK
 SDK for embedding Guides and Surveys in React Native applications.
 npm
 ·
 @amplitude/plugin-engagement-react-native
 v
-4.3.1
+4.4.0
 Flutter SDK
 SDK for embedding Guides and Surveys in Flutter applications.
 pubdev
 ·
 amplitude_engagement_flutter
 v
-4.3.1
+4.4.0

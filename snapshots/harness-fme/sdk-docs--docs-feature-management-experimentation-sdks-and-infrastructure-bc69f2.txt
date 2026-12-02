@@ -1,5 +1,11 @@
 # https://developer.harness.io/docs/feature-management-experimentation/sdks-and-infrastructure
-SDKs and Customer-Deployed Components | Runtime Configuration | Harness
+SDKs and Customer-Deployed Components | Feature Flags | Harness
+For the complete documentation index, see
+llms.txt
+. Markdown versions of documentation pages are available by appending
+.md
+to page URLs.
+Skip to content
 ⌘
 Ctrl
 k
@@ -13,6 +19,7 @@ API Reference
 Release Notes
 Roadmap
 University
+Classic Experience
 Feature Management & Experimentation
 New to FME?
 Start FME in Harness
@@ -25,12 +32,15 @@ Client-side SDKs
 Client-side SDK Suites
 Client-side Agents
 Server-side SDKs
+Client-side Configs SDKs
+Server-side Configs SDKs
 Customer-deployed Components
 OpenFeature Providers
 Examples
 Troubleshooting
 Use FME
 Feature Management
+Config Management
 Release Monitoring
 Cloud Experimentation
 Warehouse Native Experimentation
@@ -63,16 +73,12 @@ Split to Harness Migration
 Harness Support
 Powered by GitBook
 On this page
-For the complete documentation index, see
-llms.txt
-. This page is also available as
-Markdown
-.
 Copy
 On this page
 Documentation
 More Products
-Runtime Configuration
+Feature Flags
+Classic Experience
 New to FME?
 SDKs and Customer-Deployed Components
 Overview of SDKs and customer-deployed components for feature management and experimentation.
@@ -270,7 +276,7 @@ Manage the Feature Flag Lifecycle
 Next
 Versioning Policy
 Last updated
-8 days ago
+29 days ago
 Was this helpful?
 Resources
 Sign up

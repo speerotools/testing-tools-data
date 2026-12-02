@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Guides
 Cheatsheets
 Feature flags
@@ -65,6 +64,7 @@ Edge case handling
 Conclusion
 Statistical methodology
 Statistical methodology for frequentist experiments
+This guide explains the statistical methodology LaunchDarkly uses to calculate frequentist experiment variation means, and how these analytics formulas are useful for validating your results.
 Developer
 This guide includes advanced concepts
 This section includes an explanation of advanced statistical concepts. We provide them for informational purposes, but you do not need to understand these concepts to use Experimentation.
@@ -72,7 +72,6 @@ This guide explains the statistical methodology LaunchDarkly uses to calculate f
 For a high-level overview of frequentist and Bayesian statistics, read
 Bayesian versus frequentist statistics
 .
-​
 Data mean formula
 This section applies to metrics that use the
 average (mean) analysis method
@@ -237,7 +236,6 @@ When you hover on the “Conversion rate” and ‘Mean” headings in an experi
 CUPED may affect the exact computation of these results. To learn more, read
 Covariate adjustment and CUPED methodology
 .
-​
 Percentile analysis
 This section applies to metrics using a
 percentile analysis method
@@ -249,7 +247,6 @@ This produces a sequential interval for one arm of an experiment which is optimi
 Because this is a sequential method, LaunchDarkly automatically checks the
 Enable sequential testing
 box when you create an experiment. CUPED is not compatible with percentile metrics.
-​
 Fixed-horizon versus sequential analysis
 At LaunchDarkly, we use two different modes of frequentist analysis:
 Fixed-horizon analysis
@@ -263,7 +260,6 @@ The main difference between the version of these statistics in the fixed-horizon
 Fixed-horizon statistics: You can only act on fixed-horizon statistics at a specific point in time calculated prior to the start of the experiment.
 Sequential statistics: You can act on sequential statistics at any point during the experiment.
 Mean metrics can use either fixed-horizon analysis or sequential analysis. Percentile metrics can use only sequential analysis.
-​
 Fixed-horizon analysis
 LaunchDarkly uses the industry- and scientific-standard z-test for fixed-horizon analyses on metrics based on means. This is because data volumes typical of online experimentation imply that sample means in nearly all cases will be approximately normally distributed.
 LaunchDarkly also computes confidence intervals in the usual way based on the same normal approximation used in the z-test.
@@ -317,7 +313,6 @@ are the sample means of the control and treatment variations, respectively.
 To compute these statistical quantities, LaunchDarkly uses the standard delta method approximation to calculate the variance of the relative difference. For details of the computation, read
 Applying the Delta Method in Metric Analytics: A Practical Guide with Novel Ideas
 .
-​
 Sequential analysis
 For sequential analysis LaunchDarkly uses the method of
 Howard (2021)
@@ -327,7 +322,6 @@ Waudby-Smith et. Al. (2024)
 This method constructs confidence intervals that are similar in structure to the fixed-horizon ones from a z-test, but leverage modern results on concentration inequalities. This provides strong statistical guarantees regarding false positive rate and statistical power for all time, not just a specific fixed point in time.
 From those confidence intervals, we can derive p-values that bring the user experience of sequential testing to parity with the ordinary fixed-horizon test.
 Below, we provide the formulas for the two-sided case. The intervals for the one-sided test are similar, except with all the allowable false positive rates distributed to one side rather than both.
-​
 Confidence intervals
 The general form of a symmetric two-sided confidence intervals is:
 estimate
@@ -367,7 +361,6 @@ N^*
 N
 ∗
 chiefly affects the statistical power of the technique at a given expected sample size for the experiment. When it is roughly equal to the expected magnitude of the sample size of the experiment, then the test has the best performance. At LaunchDarkly, we set this to a reasonable default we expect will work for most use cases, although we give the user the ability to change it if they know in advance to expect significantly higher or lower traffic volume.
-​
 p-values
 p-values are not a primary outcome of the GAVI technique described in the paper above. However, they can be derived from the confidence intervals since p-values and confidence intervals are dual in some sense.
 We define the p-value as the smallest value of the significance level
@@ -403,7 +396,6 @@ This construction guarantees that whenever the sequential confidence interval do
 \alpha
 α
 and vice versa, so that the two measures can be used interchangeably to tell when the comparison is significant.
-​
 Edge case handling
 LaunchDarkly always displays raw exposure counts and metric totals on the results tab. However, certain edge cases require LaunchDarkly to calculate statistical summaries (
 confidence intervals
@@ -413,7 +405,6 @@ p-values
 The edge cases include:
 When the control mean is zero, LaunchDarkly does not show any statistical results. The p-value and confidence interval calculations are based off the relative difference, and the relative difference cannot be calculated when the control mean is zero.
 When the control mean is non-zero, but the estimated variance of the data is zero, then LaunchDarkly uses heuristics to impute a variance until both arms display variation. You might encounter this scenario with binary metrics where the observed rate is 0% or 100%, or with numeric metrics where each unit has the same value.
-​
 Conclusion
 This guide explained the statistical methods LaunchDarkly applies to frequentist experiments. To learn about Bayesian statistical methods in LaunchDarkly, read
 Statistical methodology for Bayesian experiments

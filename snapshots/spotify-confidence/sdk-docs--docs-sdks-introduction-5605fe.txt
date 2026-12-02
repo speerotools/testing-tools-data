@@ -110,7 +110,6 @@ AI assistants and terminals
 MCP Servers
 ,
 CLI
-​
 Feature Flag SDKs
 The Confidence flag SDKs support the
 OpenFeature
@@ -119,7 +118,6 @@ Cloud Native Computing Foundation
 (CNCF) that standardizes feature flagging. Your application calls the OpenFeature API, and a Confidence
 Provider
 connects it to Confidence. This documentation calls the overall setup the “Confidence SDK”.
-​
 Server SDKs
 Confidence offers
 Server SDKs
@@ -148,7 +146,6 @@ Ruby SDK
 .NET SDK (server)
 PHP
 PHP SDK
-​
 Client SDKs
 Client SDKs are a specialized form of local resolve designed for mobile and web applications. They resolve all flags once according to the evaluation context, and flag values are then read from a local cache. This approach works well when the evaluation context doesn’t change often—for example, a mobile client that sets the context on login or app start and maintains it throughout the session.
 iOS (Swift)
@@ -163,7 +160,6 @@ Unity
 Unity SDK
 .NET
 .NET SDK (client)
-​
 Edge Resolve
 The
 WebAssembly based
@@ -172,7 +168,6 @@ Cloudflare Worker
 Edge resolver for Cloudflare Workers
 Fastly Compute
 Edge resolver for Fastly Compute
-​
 Related Resources
 Context
 Configure evaluation context

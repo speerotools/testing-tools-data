@@ -1,7 +1,7 @@
 # https://www.growthbook.io/
 GrowthBook | Experimentation, Feature Flags & Product Analytics Platform
-GrowthBook 5.2 | Interleaving and Human in the Loop for agents →
-See what's new
+Live Group Demo | Led by a GrowthBook technical expert →
+Choose Your Date
 Products
 Product
 Experimentation
@@ -35,10 +35,11 @@ Dropbox uses GrowthBook to safely drive AI product development
 Resources
 Resources
 Blog
-Podcast
 Customer Stories
-Guides
+Podcast
+Games
 Events
+Guides
 Product Updates
 New
 Compare
@@ -49,7 +50,7 @@ Ecosystem
 Community
 Partners
 Explore
-Why migrate from Statsig to GrowthBook
+The Optimizely hack and what it means for experimentation platform security
 Pricing
 Docs
 Sign In
@@ -70,10 +71,11 @@ Product Analytics
 Trusted by 4,000+ companies worldwide
 One platform for your team
 and your agents
-5 Minute GrowthBook Demo
+5-minute GrowthBook demo
 • Ship safely with targeting and guardrails
 • Go deeper with product analytics
 • Run an experiment from a template
+Join a Live Demo
 Experimentation
 Faster results, bigger impact
 Trusted by the world's leading data science teams, GrowthBook is built for your teams and agents to run rigorous tests at scale and learn faster.
@@ -172,15 +174,15 @@ Speed and scale at half the cost
 GrowthBook low-latency feature flags, high-velocity experimentation, and warehouse-native analytics scale with every team, every agent, every release.
 Plans & Pricing
 The latest uplift
-Releases
-GrowthBook 5.2: Interleaving experiments and Human in the Loop for agents
-Interleaving experiments, Human in the Loop for agents, remote saved groups, and a UX overhaul
+Experiments
+The Optimizely hack and what it means for experimentation platform security
+On November 16, attackers injected malicious Javascript into the Optimizely snippets running on some of the biggest websites in the world.
+The Edge Podcast
+What 50 experimentation leaders had to say about the value of being wrong
 Guides
 Why migrate from Statsig to GrowthBook
 Experiments
 Why summing your experiment wins overstates impact
-The Edge Podcast
-Twitch: false negatives are killing your best product ideas
 Framework compatible SDKs
 24+ SDKs designed for modern apps and websites with 50% smaller SDKs, zero network calls, plus server, client, mobile, and edge compatibility. JavaScript, Python, React, iOS.
 Start for Free
@@ -398,6 +400,9 @@ com.github.growthbook:growthbook-openfeature-provider-java:
 JitPack
 Repo
 ‍
+“GrowthBook was a game-changer for our speed. We can launch new test iterations without code changes or app releases, and that has dramatically increased our experimentation velocity.”
+Alejandro Martí
+Engineering Manager, Lingokids
 “GrowthBook gave us a modern experimentation and release platform that actually fits how Dropbox works. We can run analytics directly on our data lake, roll features out safely in stages, and support teams across different stacks without duplicating data or tooling.”
 Alex Kalish
 Engineering Manager, Dropbox
@@ -437,15 +442,15 @@ Head of Insight, TodayTix
 “GrowthBook lets us build experiments exactly how we want. The ability to target based on culture and geography, as granular as needed, is a major win for us.”
 Eslam Samy
 Data Scientist, Floward
+“GrowthBook was a game-changer for our speed. We can launch new test iterations without code changes or app releases, and that has dramatically increased our experimentation velocity.”
+Alejandro Martí
+Engineering Manager, Lingokids
 GrowthBook gives us a way to standardize experimentation while respecting the way Wikimedia projects actually work: open source, self-hosted, privacy-first, and deeply integrated with our existing data infrastructure.
 Adam Baso
 Principal Engineer, Wikimedia
 GrowthBook is the only platform that lets us automate analysis at this level. It gives us the flexibility to measure accurately and the speed to help teams learn every day.
 Andy Thäger
 Founder of Creatistas (toom partner)
-"A/B testing GenAI features has been an absolute game changer. Experimentation went from feeling like a speed bump to becoming a safety net."
-Kelli Hill, Ph.D.
-Senior Director, Data Insights, Khan Academy
 Ready to ship faster?
 No credit card required. Start with feature flags, experimentation, and product analytics — free.
 Get Started
@@ -483,6 +488,7 @@ Podcast
 Events
 Product Updates
 new
+Games
 Slack Community
 Insights
 Customer Stories

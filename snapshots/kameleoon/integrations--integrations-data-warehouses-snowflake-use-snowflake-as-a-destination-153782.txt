@@ -59,7 +59,6 @@ KAMELEOON_EVENTS
 schema that you create in
 Setting up Snowflake
 . Use key-pair authentication for this direction, because the destination doesn’t support password authentication.
-​
 Activate Snowflake as a destination
 Once you have
 enabled the Snowflake integration for your project
@@ -80,7 +79,6 @@ Confirm
 Click
 Validate
 to save and apply your configuration settings.
-​
 What “Use Snowflake as a destination” does
 Enabling
 Use Snowflake as a destination
@@ -212,9 +210,33 @@ BOOLEAN
 );
 Kameleoon populates the
 custom_visitor_id
-field from the Cross Device Reconciliation custom data, if you set it.
+field from the cross-device history reconciliation custom data, if you set it.
 Kameleoon enables experiment exposure events by default. Conversion and custom data event collection is new and may change. You can’t turn it on in the UI. To activate it, contact the Kameleoon support team.
-​
+Read the destination tables
+The destination tables store IDs, not names. A
+variation_id
+of
+NULL
+means the original variation.
+To show names next to the IDs, look them up in the Automation API:
+The
+Get an experiment
+operation returns an experiment’s
+name
+from its
+experimentId
+.
+The
+Get a variation
+operation returns a variation’s
+name
+from its
+variationId
+.
+The Automation API doesn’t list the original variation, so a
+NULL
+variation_id
+has no name in these operations.
 Limits of the destination
 Kameleoon only inserts rows into these tables. It doesn’t read changes back from Snowflake, so a correction or deletion in your tables doesn’t change the events that Kameleoon has already written.
 Kameleoon doesn’t monitor the schema of these tables. If you change a column, Kameleoon doesn’t detect the change.
@@ -227,6 +249,7 @@ On this page
 Back to top
 Activate Snowflake as a destination
 What “Use Snowflake as a destination” does
+Read the destination tables
 Limits of the destination
 Assistant
 Responses are generated using AI and may contain mistakes.

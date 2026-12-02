@@ -285,7 +285,30 @@ M
 ​
 )
 ​
-This gives:
+This gives the following, where
+E
+[
+R
+]
+\mathbb{E}[R]
+E
+[
+R
+]
+is the expected pre-exposure ratio
+E
+[
+X
+M
+]
+\mathbb{E}[\frac{X}{M}]
+E
+[
+M
+X
+​
+]
+:
 Y
 c
 ^
@@ -414,17 +437,7 @@ E
 [
 R
 ]
-is hard to derive, the expectation term is the same for both groups. Substituting
-E
-[
-R
-]
-\mathbb{E}[R]
-E
-[
-R
-]
-with
+is hard to derive and the expectation term is the same for both groups, Statsig substitutes
 X
 c
 M
@@ -437,7 +450,17 @@ X
 c
 ​
 ​
-transforms these two formulas into the following:
+for
+E
+[
+R
+]
+\mathbb{E}[R]
+E
+[
+R
+]
+. This transforms the two formulas into the following:
 Y
 c
 v
@@ -647,7 +670,6 @@ s
 t
 )
 )
-:
 =
 Y
 (
@@ -701,7 +723,7 @@ r
 o
 l
 )
-\frac{Y_{cv}(test)}{N_{cv}(test)} :=\frac{Y(control)}{N(control)} - (\frac{Y(control)}{N(control)} - \theta \frac{X(control)}{M(control)}) + (\frac{Y(test)}{N(test)} - \theta\frac{X(test)}{M(test)}) :=\frac{Y(test)}{N(test)} - \theta\frac{X(test)}{M(test)} + \theta \frac{X(control)}{M(control)}
+\frac{Y_{cv}(test)}{N_{cv}(test)} :=\frac{Y(control)}{N(control)} - (\frac{Y(control)}{N(control)} - \theta \frac{X(control)}{M(control)}) + (\frac{Y(test)}{N(test)} - \theta\frac{X(test)}{M(test)}) =\frac{Y(test)}{N(test)} - \theta\frac{X(test)}{M(test)} + \theta \frac{X(control)}{M(control)}
 N
 c
 v
@@ -815,7 +837,7 @@ t
 )
 ​
 )
-:=
+=
 N
 (
 t
@@ -955,12 +977,12 @@ Agent Experimentation
 Overview
 Setup
 AI Configs
-Graders
+Evaluators
 Datasets
-Evals
+Runs
 Playground
-Offline Evals
-Online Evals
+Offline Evaluation
+Online Evaluation
 AI Traces
 Other Features
 Low-Code Experiments
@@ -978,3 +1000,39 @@ Ingesting Open Telemetry Data
 Testing your Gates/Experiments
 Migration Guides
 FAQ
+Platform
+Feature Management
+Experimentation
+Data Warehouse
+Product Analytics
+Session Replay
+Marketing Experiments
+Web Analytics
+Test Drive Now
+Why Statsig
+Product Observability
+How It Works
+Build vs Buy
+Pricing
+Customer Stories
+Testimonials
+Resources
+Docs
+Code
+Blog
+Product Updates
+A/B Test Calculator
+Integrations
+Join Community
+Events
+Feedback
+Status
+Company
+About Us
+Careers
+Pets
+Terms
+Privacy Policy
+Contact Us
+© 2026 Statsig, LLC
+Hello from Bellevue, WA

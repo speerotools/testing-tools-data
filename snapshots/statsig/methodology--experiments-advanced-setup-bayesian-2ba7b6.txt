@@ -18,30 +18,49 @@ Bayesian Experiments
 Bayesian Experiments
 Learn about Bayesian A/B testing on Statsig, including informative priors and implementation details.
 Bayesian mode reports each metric as a chance to beat control and an expected loss instead of a p-value, and can combine an informative prior with the observed data. Use it when stakeholders need probability readouts, or when you have reliable priors from past experiments. Experiments use frequentist analysis by default.
-Statsig offers three analysis methods, which you choose with the
-Analytics Type
-setting under Advanced Settings on the experiment Setup tab. Use frequentist analysis with
-sequential testing
-for standard p-values and confidence intervals that stay valid when you read results early. Use
-SPRT
-when you want unlimited peeking and the option to accept the null hypothesis as well as reject it. Use Bayesian mode for chance-to-beat and expected-loss readouts, with optional priors from past experiments.
 Turn on Bayesian mode
-To switch an experiment to Bayesian mode, set
+To switch an experiment to Bayesian mode, go to the experiment's
+Setup
+tab, expand
+Advanced Settings
+, and set
 Analytics Type
 to
 Bayesian
-under Advanced Settings on the experiment Setup tab. You can't change the analytics type after the experiment starts.
+under
+Analysis Configuration
+. You can't change the analytics type after the experiment starts.
 Selecting Bayesian reveals
 Bayesian Mode Settings
 , where
 Default Chance to Beat Threshold
 sets the probability a variant must reach for Statsig to call it a winner.
-Scorecard results and deep-dive analysis both reflect Bayesian statistics.
+After the experiment starts, the scorecard on the
+Results
+tab shows a credible interval for each metric. To see a metric's chance to beat control and expected loss, select the metric's bar on the scorecard to open its details, then go to the
+Statistics
+tab. On the
+Time Series
+tab, the
+Chart Type
+setting charts
+Chance To Beat
+or
+Expected Loss
+over time.
 Informative priors
 In Bayesian mode, you can set a prior belief on the relative average treatment effect. Statsig combines the prior distribution with the observed data and displays the prior-adjusted results. To turn on priors, select
 Use Informative Priors
 under
 Bayesian Mode Settings
+. Then choose a
+Metric
+and enter its
+Prior Mean
+and
+Prior Standard Deviation for Relative Lift
+, both in percent. To set a prior on another metric, select
+Add Metric
 .
 Deriving a prior from historical data
 When you use informative priors, make sure your organization understands how the prior influences the experiment results, and base the prior on domain knowledge. Two common patterns:
@@ -562,12 +581,12 @@ Agent Experimentation
 Overview
 Setup
 AI Configs
-Graders
+Evaluators
 Datasets
-Evals
+Runs
 Playground
-Offline Evals
-Online Evals
+Offline Evaluation
+Online Evaluation
 AI Traces
 Other Features
 Low-Code Experiments
@@ -585,3 +604,39 @@ Ingesting Open Telemetry Data
 Testing your Gates/Experiments
 Migration Guides
 FAQ
+Platform
+Feature Management
+Experimentation
+Data Warehouse
+Product Analytics
+Session Replay
+Marketing Experiments
+Web Analytics
+Test Drive Now
+Why Statsig
+Product Observability
+How It Works
+Build vs Buy
+Pricing
+Customer Stories
+Testimonials
+Resources
+Docs
+Code
+Blog
+Product Updates
+A/B Test Calculator
+Integrations
+Join Community
+Events
+Feedback
+Status
+Company
+About Us
+Careers
+Pets
+Terms
+Privacy Policy
+Contact Us
+© 2026 Statsig, LLC
+Hello from Bellevue, WA

@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ AI Visual Editor
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -114,7 +111,6 @@ Edge SDK
 . See
 Running on your site
 .
-​
 Benefits
 Prompt-driven editing
 : Describe changes to text, images, buttons, spacing, and more in
@@ -136,7 +132,6 @@ Join the AI Visual Editor community on Slack
 Connect with the GrowthBook team and other users.
 Join the AI Visual Editor channel on Slack
 .
-​
 Quick start
 Install and connect
 the Chrome extension (~30 seconds).
@@ -150,7 +145,6 @@ on your site so variations render for real users.
 Hitting a snag? See
 Troubleshooting
 .
-​
 Requirements
 Your app must be a
 front-end web app in a browser
@@ -161,7 +155,6 @@ Client-side rendering can interfere with visual changes
 Heavily client-side-rendered apps (React, Vue, Svelte) may flicker or fight the SDK when the framework re-renders the DOM. See
 Running on your site → Strategy 4
 for details and alternatives.
-​
 SDK setup
 Visual experiments only render if your SDK Connection has
 Include Visual Experiments

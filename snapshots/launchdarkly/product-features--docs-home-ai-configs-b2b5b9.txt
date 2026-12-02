@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -36,6 +35,8 @@ Get started
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Quickstart for AgentControl
@@ -56,6 +57,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -135,12 +138,12 @@ Manage AgentControl configs
 AgentControl
 AgentControl
 AgentControl
+The topics in this category explain how to use LaunchDarkly AgentControl to manage your AgentControl configs. You can use AgentControl to customize, test, and roll out new large language models (LLMs) within your generative AI applications.
 Developer
 The topics in this category explain how to use LaunchDarkly AgentControl to manage your configs. You can use AgentControl to customize, test, and roll out new large language models (LLMs) in your generative AI applications.
 An AgentControl config is a single resource that you create in LaunchDarkly to control how your application uses large language models. It lets teams manage prompts, instructions, and model settings outside of application code so they can iterate, experiment, and release changes more safely without redeploying. To learn how to create one, read
 Create configs
 .
-​
 Choose a configuration mode
 When you create a config, you select a configuration mode that defines how the model behaves in your application.
 AgentControl supports two modes:
@@ -184,14 +187,13 @@ To enable AgentControl for your organization, contact your LaunchDarkly account 
 For information about pricing, visit the LaunchDarkly
 pricing page
 or contact your LaunchDarkly account team.
-​
 How AgentControl works
 Every config contains one or more variations. Each variation defines model settings with messages for completion mode or instructions for agent mode. You define
 targeting rules
 to control which variation LaunchDarkly serves to a given
 context
 .
-In your application, you use one of LaunchDarkly’s AI SDKs to evaluate a config for a given context. The LaunchDarkly SDK evaluates targeting rules and selects a variation. The AI SDK plug-in then uses that variation to return the resolved configuration, including model settings and messages or instructions.
+In your application, you use one of the LaunchDarkly AI SDKs to evaluate a config for a given context. The LaunchDarkly SDK evaluates targeting rules and selects a variation. The AI SDK plug-in then uses that variation to return the resolved configuration, including model settings and messages or instructions.
 As part of this evaluation, the AI SDK resolves any variables in your prompts using context attributes and additional variables you provide. This enables you to tailor prompts and model settings for each context at runtime. When you update prompts, instructions, or model configuration in LaunchDarkly, those changes take effect immediately without requiring you to redeploy your application.
 LaunchDarkly does not invoke model providers on your behalf. Your application is responsible for calling the model provider directly using its own credentials and the configuration returned by the AI SDK. LaunchDarkly does not proxy or independently invoke model providers.
 After your application calls the model provider, use the AI SDK to
@@ -200,10 +202,8 @@ such as generation count, token usage, latency, errors, and evaluation scores. L
 Monitoring tab
 .
 The topics in this category explain how to create configs and variations, update targeting rules, monitor related metrics, and incorporate AgentControl into your application.
-​
 Additional resources
 In this section:
-​
 Set up AgentControl configs
 Quickstart for AgentControl
 Create configs
@@ -211,7 +211,6 @@ Create and manage config variations
 Create and manage AI model configurations
 Tools
 Prompt snippets
-​
 Config evaluations
 Playgrounds
 Offline evaluations
@@ -219,17 +218,14 @@ Datasets
 Online evaluations
 Judges
 Run experiments with AgentControl
-​
 Agents
 Agents
 Agent graphs
-​
 Deliver and monitor configs
 Config targeting
 Monitor config performance
 Understand AI impact with AI Insights
 Manually instrument LLM spans
-​
 Manage AgentControl configs
 Manage AgentControl configs
 Compare config variation versions
@@ -243,7 +239,7 @@ Go AI SDK reference
 Node.js (server-side) AI SDK reference
 Python AI SDK reference
 Ruby AI SDK reference
-LaunchDarkly vocabulary
+Release Autopilot FAQ
 Previous
 Quickstart for AgentControl
 Next

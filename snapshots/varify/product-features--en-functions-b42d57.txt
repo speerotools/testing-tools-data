@@ -14,8 +14,14 @@ Research
 Build
 Quality assurance
 Analyze results
+Full platform overview
+Security
+Platform security
+Data protection
+AI & EU AI Act
+Code of conduct
 Varify AI
-Build experiments with one prompt in less than a minute
+Experiments from a single prompt
 Explore AI features
 Add reviews above the fold and make the ATC sticky
 Variation is built and ready to test.
@@ -23,13 +29,27 @@ All features
 Integrations
 Connectors & MCP
 Product roadmap
+Solutions
+For teams
+Agencies
+Growth teams
+Marketing teams
+Engineering teams
+Product teams
+For industries
+E-commerce & retail
+SaaS & software
+B2B & lead generation
+Finance & insurance
+Media & publishing
+Success stories
+See how teams across industries grow with Varify
+Explore success stories
 Pricing
-For agencies
 Resources
 Company
 About Varify
-Success stories
-Partner program
+Career
 Contact
 Learn
 Blog
@@ -52,11 +72,10 @@ Menu
 EN
 Login
 Product
+Solutions
 Pricing
-For agencies
 Resources
 Build experiments with one prompt
-Success stories
 Blog
 Contact
 Docs & help center
@@ -76,16 +95,36 @@ Research
 Build
 Quality assurance
 Analyze results
+Full platform overview
+Security
+Platform security
+Data protection
+AI & EU AI Act
+Code of conduct
 Build experiments with one prompt
 Integrations
 Connectors & MCP
 Product roadmap
 Back to menu:
+Solutions
+For teams
+Agencies
+Growth teams
+Marketing teams
+Engineering teams
+Product teams
+For industries
+E-commerce & retail
+SaaS & software
+B2B & lead generation
+Finance & insurance
+Media & publishing
+Explore success stories
+Back to menu:
 Resources
 Company
 About Varify
-Success stories
-Partner program
+Career
 Contact
 Learn
 Blog
@@ -150,7 +189,7 @@ Expand all
 Collapse all
 Experiment types & setup
 Every kind of experiment you can run, and how traffic is allocated across them.
-15 features
+16 features
 –
 ✓
 A/B Testing
@@ -197,6 +236,9 @@ Prevent visitors from entering two conflicting experiments at the same time.
 ✓
 Server-side testing
 Run experiments in your backend or edge layer instead of the browser.
+✓
+Global JS
+Add JavaScript once and run it on every page where the Varify snippet is loaded, independent of single experiments.
 Editor
 Build variations by clicking in your own page — and drop into code whenever you need to.
 22 features
@@ -543,9 +585,9 @@ Connect HubSpot to link experiments to deals and lifecycle stages.
 ✓
 Custom Tracker
 Push experiment data into any tool via a custom tracking callback.
-Connectors
-Let AI assistants work directly with your experimentation and analytics data.
-2 features
+AI Connectors
+Let AI assistants work directly with your experimentation, analytics and design data.
+3 features
 +
 ✓
 Varify MCP
@@ -555,6 +597,10 @@ Let AI assistants read and act on your Varify data through the Model Context Pro
 GA4 MCP
 AI
 Connect your GA4 data to AI assistants through the Model Context Protocol.
+✓
+Figma MCP
+AI
+Connect your Figma designs to AI assistants through the Model Context Protocol.
 API
 Everything Varify does in the UI is available programmatically.
 2 features

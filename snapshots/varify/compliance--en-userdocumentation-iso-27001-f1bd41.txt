@@ -51,132 +51,99 @@ Further useful content
 Why Varify has no ISO 27001 certification
 On this page
 Why Varify has no ISO 27001 certification
-Last updated on Apr 01, 2026
-6 min read
+Last updated on Nov 19, 2026
+4 min read
 Table of contents
 Purpose of the article
 The short answer
-How Varify's architecture eliminates data risks
-Why ISO 27001 is disproportionate for Varify
+Which data does Varify handle?
+Security measures in place
+Why Varify has no ISO 27001 certification
+Frequently asked questions
 Purpose of the article
 ​
-This document provides the Varify team with a clear, fact-based line of reasoning when customers or prospects ask why Varify does not have ISO 27001 (or equivalent) certification. It explains the architectural reasons why such a certification would be disproportionate, describes the security measures that Varify actually implements and provides ready-made text modules for sales, customer success and purchasing discussions.
+Customers and prospects sometimes ask whether Varify holds an ISO 27001 certification. This article explains how Varify handles data, which security measures are in place today, and where to find the details.
 The short answer
 ​
-Varify does not store or process any personal data. ISO 27001 is designed to manage risks relating to information assets - in particular sensitive or personal data. Since Varify deliberately refrains from storing such data architecturally, the risks addressed by ISO 27001 do not apply to Varify. Instead, Varify relies on proportionate, GDPR-compliant measures and privacy-by-design principles that correspond to the actual risk profile.
-How Varify's architecture eliminates data risks
+Varify does not hold an ISO 27001 certification at the moment. A SOC 2 audit is in preparation. Varify handles little data, and how much depends on which features you use: Varify Realtime Tracking and the Shopify conversion data import each add data. The cases are described separately below. For the measures Varify has in place, see the
+Security features overview
+.
+Which data does Varify handle?
 ​
-Varify separates the experiment delivery from the result measurement. This central architectural decision determines Varify's entire data position.
-What Varify does
+Without Realtime Tracking
 ​
-Delivers a lightweight JavaScript snippet (11.5 KB) that applies visual or code-based changes to a website
-Assigns experiment variations to visitors via localStorage/sessionStorage (not via cookies)
-Sends experiment participation signals to the customer's own analysis tool (GA4, BigQuery, PostHog, Matomo etc.)
-What Varify does NOT do
+Varify delivers a JavaScript snippet that applies visual or code-based changes to your website.
+Varify assigns experiment variations to visitors with localStorage/sessionStorage. Varify does not set cookies.
+Varify sends experiment participation signals to your own analysis tool (GA4, BigQuery, PostHog, Matomo and others). No events are sent to Varify.
+Measurement and storage of results take place in your analysis tool. Varify does not receive conversion data, sales data or customer records in this setup, unless you use the Shopify conversion data import (see below).
+Every page view with the snippet loads the script and your account configuration. As with any web request, the visitor's IP address reaches Cloudflare's network, and in a small share of cases AWS. These requests do not create retained access logs at Varify. Cloudflare keeps sampled security events for requests that trigger a security rule for 24 hours.
+With Realtime Tracking
 ​
-Does not collect, store or process personally identifiable information (PII)
-Does not set cookies and does not use persistent identifiers
-Does not create user profiles and does not track people across sessions
-Does not operate its own analysis database or data warehouse
-Does not receive, store or have access to conversion data, sales data or customer records
-All tracking, measurement and data storage takes place exclusively in the customer's analysis environment. Varify does not see, touch or store this data at any time.
-Why ISO 27001 is disproportionate for Varify
+The Varify SDK sends events (for example page views and goals) to
+w.varify.io
+. See
+Which data does Varify Realtime Tracking collect?
+for the full list.
+Visitors are identified by random IDs. The data is pseudonymous, not anonymous.
+Varify does not read or store IP addresses with these events.
+Events are stored in a database in Frankfurt, Germany. Raw events are kept for 180 days and then deleted.
+Custom properties and
+identify()
+are restricted by default.
+In this setup Varify stores experiment events itself. Whether visitor consent is required for it is part of your own data protection assessment. The consent option of the snippet lets you send events only after consent.
+With Shopify conversion data
 ​
-ISO 27001 is a framework for establishing, implementing and maintaining an information security management system (ISMS). It is aimed at organizations that store, process or transmit sensitive information - in particular personal data, financial data, health data or intellectual property.
-The core controls of ISO 27001 address risks such as:
-Unauthorized access to stored data
-Data breaches and data loss
-Insecure data processing pipelines
-Insufficient access controls to sensitive systems
-Inadequate incident response for data-related incidents
-These risks presuppose that the provider holds data worthy of protection.
-If a provider's architecture is designed in such a way that no personal data is stored or processed, the threat model that ISO 27001 secures is fundamentally reduced.
-This is not an argument for not having any security measures at all - but for taking measures that are proportionate to the actual risk. The GDPR itself enshrines this principle in Article 32, which requires security measures that are „proportionate to the risk”.
-What Varify actually has
+If you connect Shopify to Varify, the custom pixel in your store sends order data to Varify after a completed checkout:
+the order ID and the order revenue,
+the IDs of the purchased products and product variants,
+the store handle and your Varify account ID,
+the IDs of the experiments and variations the visitor saw.
+The pixel does not send personal data such as names or email addresses. See
+Shopify Conversion Data
+for the setup. This import is independent of Realtime Tracking.
+Data location
 ​
-Varify maintains security and compliance measures appropriate to its role as a client-side delivery tool without personal data storage.
-GDPR compliance by design
+Application, account data and experiment configuration are stored in the EU (AWS, Frankfurt). Realtime Tracking events are stored in the EU (Frankfurt). Cloudflare delivers requests through its global network, so each request is handled at the location nearest to the visitor. The sub-processors are listed in Annex 5 of the
+Data Processing Agreement
+.
+Security measures in place
 ​
-Cookie-less architecture - no cookie consent required specifically for Varify
-No personal data stored by Varify
-No personal identifiers for experiment participants
-Privacy-by-design and privacy-by-default as architectural principles
-Data processing agreement (DPA)
+Product
 ​
-Complete DPA in accordance with Art. 28 GDPR, mandatory for all customers
-Documented technical and organizational measures (TOMs) as an annex to the AVV
-Sub-processor list with advance notification of changes
-Procedure defined to support the rights of data subjects
-Audit rights granted to the person responsible
-Infrastructure security (inherited controls)
+Role-based access control and enforceable two-factor authentication (MFA) for your team.
+Login verification
+by email for logins from an unrecognized device, IP address or location.
+Re-authentication for sensitive actions and a login history.
+An activity log that records changes made in the visual editor (including JavaScript and CSS), Experiment JavaScript and CSS, Global JavaScript and Global Tracking JavaScript.
+A Content Security Policy that works without
+unsafe-eval
+. See
+Content Security Policy
+for the domains to allow.
+Incidents
 ​
-Varify's infrastructure runs on providers who themselves have extensive certifications:
-Provider
-Role
-Certifications
-AWS (Frankfurt, eu-central-1)
-Hosting, compute, storage
-ISO 27001, ISO 27017, ISO 27018, SOC 1/2/3, C5, PCI DSS
-Cloudflare
-CDN, DDoS protection, edge delivery
-ISO 27001, SOC 2 Type II, PCI DSS
-All data processing takes place within the EU (Frankfurt). For core operations, no data is transferred outside the European Economic Area.
-Security at application level
+In an emergency, Varify can stop the delivery of the snippet immediately. You can also remove or deactivate the snippet yourself at any time.
+If a security incident affects your data, Varify notifies you within 48 hours of becoming aware of it.
+Contract and organization
 ​
-TLS encryption for all data in transit (HTTPS enforced)
-Role-based access control within the Varify platform
-Secure software development practices
-Regular monitoring of dependencies and vulnerabilities
-Incident response procedure documented in the GCU
-Compliance status
+A Data Processing Agreement under Art. 28 GDPR for all customers, with technical and organizational measures (TOMs) in Annex 4.
+A sub-processor list with advance notice of changes.
+Hosting and delivery on AWS (Frankfurt) and Cloudflare, both of which hold ISO 27001 certifications.
+A SOC 2 audit in preparation.
+Why Varify has no ISO 27001 certification
 ​
-GDPR-compliant (EU data processing, no PII storage, DPA with TOMs)
-CCPA compatible
-Compatible with HIPAA-regulated environments (no PHI processed)
-Compliant with the Swiss revDSG (EU-compliant hosting)
-The proportionality argument
+ISO 27001 certifies an information security management system. Varify's current focus is on measures that apply to its actual setup: a client-side delivery tool with a small data footprint, EU storage, a full DPA with TOMs, and the product security features above. GDPR Art. 32 asks for measures that are appropriate to the risk, and Varify's measures follow that principle. A certificate on its own does not guarantee that no incident happens.
+Frequently asked questions
 ​
-The principle of proportionality is central to both the GDPR (Article 32) and the ISO 27001 standard itself (the selection of Annex A controls is risk-based). Requiring ISO 27001 from a provider that does not hold any personal data creates a compliance mismatch:
-Certification would cover risks that do not exist.
-The value of ISO 27001 lies in the protection of information assets. If there are no personal data assets, the certification addresses an empty threat model.
-The data is stored in the customer's analysis tool.
-The customer's GA4, BigQuery or Matomo instance - not Varify - is the system that stores experiment results and user data. Security assessments should focus on these systems.
-ISO 27001 is no guarantee of security.
-Certification confirms the existence of a management system, not the absence of vulnerabilities. A provider with ISO 27001 can still be affected by data breaches. A provider without can still have strong, appropriate security measures.
-Proportionate measures are more honest.
-Instead of aiming for certification, which would largely consist of „not applicable” controls, Varify invests in measures that are actually relevant to its architecture: secure delivery infrastructure, EU hosting, GDPR-compliant order processing contracts and transparent sub-processor management.
-Comparison: Where ISO 27001 makes sense and where it doesn't
-​
-Scenario
-ISO 27001 appropriate?
-Why
-CRM provider with customer data storage
-Yes
-Stores and processes PII on a large scale
-Cloud storage provider
-Yes
-Stores sensitive documents and files
-Payment service provider
-Yes
-Processes financial data
-Analytics platform with its own data warehouse
-Yes
-Stores behavioral data, potentially PII
-Client-side A/B testing tool without data storage
-Disproportionate
-No PII stored, no data warehouse, pure delivery role
-Frequently asked questions (FAQ)
-​
-Q: Will Varify aim for ISO 27001 in the future?
-A: We regularly evaluate our certification planning. Should our architecture evolve to store personal data, certification would become a priority. For our current architecture, we focus on measures that correspond to our actual risk profile.
-Q: Can you complete our security questionnaire without ISO 27001?
-A: Yes. We regularly respond to vendor security assessments and can provide detailed information on our infrastructure, data processing and compliance setup. Many of the ISO 27001-related questions are answered with „not applicable - no personal data stored” or covered by reference to the certifications of our infrastructure providers.
-Q: What about SOC 2?
-A: The same proportionality argument applies. SOC 2 Type II audits are designed for service providers that store and process customer data. Our infrastructure providers (AWS, Cloudflare) have SOC 2 certifications. For Varify's own operations - where no customer data is stored - SOC 2 would audit a data environment that does not exist.
-Q: Our internal policy requires ISO 27001 from all providers, without exception.
-A: We understand that. In practice, many organizations apply risk-based exemptions for providers that do not store personal data. We recommend discussing with your information security team whether Varify's architecture (no data storage, EU hosting, certified infrastructure providers, full AVV with TOMs) qualifies for such an exemption. We are happy to support this discussion with documentation and a technical walkthrough.
-Last updated: April 2026
-Responsible: Varify Software GmbH
+Will Varify aim for ISO 27001 in the future?
+We review our certification plans regularly. Changes in what Varify stores, for example new products that process more data, are part of that review.
+Can you complete our security questionnaire without ISO 27001?
+Yes. We answer vendor security assessments regularly and can provide details on infrastructure, data processing and security measures.
+What about SOC 2?
+SOC 2 is in preparation. We are happy to share the current status on request.
+Our internal policy requires ISO 27001 from all providers.
+We understand that. Many organizations assess providers individually and accept alternative evidence. We are happy to support your information security team with the DPA, the TOMs and a technical walkthrough.
+Last updated: November 2026. Responsible: Varify Software GmbH
 Notice: Varify assumes no responsibility for the functionality of the code and information.
 It is the user's responsibility to
 test code thoroughly
@@ -188,8 +155,10 @@ Shopify - Perform shipping costs test with Varify.io
 On this page
 Purpose of the article
 The short answer
-How Varify's architecture eliminates data risks
-Why ISO 27001 is disproportionate for Varify
+Which data does Varify handle?
+Security measures in place
+Why Varify has no ISO 27001 certification
+Frequently asked questions
 Platform
 Registration
 Login

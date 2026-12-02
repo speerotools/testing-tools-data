@@ -67,22 +67,6 @@ Skip the manual setup — run this in your project and the wizard auto-detects y
 npx @posthog/wizard warehouse
 Learn more
 Let AI connect your sources for you
-Contents
-Requirements
-Configuring BigQuery
-Configuring PostHog
-Configuration
-Supported tables
-Selecting columns
-How it works
-Costs
-Troubleshooting
-Invalid Project ID or Dataset ID
-Missing required fields in key file
-Corrupted or invalid private key
-Service account credentials rejected
-Dataset not found or wrong region
-Permission denied
 You can connect your BigQuery tables to PostHog by configuring it as a source. You must grant a limited set of permissions so the connector can create, query, and delete temporary tables without exposing your entire BigQuery environment.
 Requirements
 A Google Cloud Service Account
@@ -232,18 +216,19 @@ How it works
 PostHog creates and deletes
 temporary tables
 when querying your data. This is necessary for handling large BigQuery tables. Temporary tables help break down large data processing tasks into manageable chunks. However, they incur storage and query costs in BigQuery while they exist. We delete them as soon as the job is done.
-PostHog requires a unique primary key when importing data and will look for it in this order:
-PostHog will use the
+Incremental syncs need a unique primary key to merge updated rows. Full table syncs don't need one. PostHog uses the first key it finds in this order:
+The primary key columns you select, during source setup or under
+Configure
+for an existing table
+Primary key constraints declared on the table
+The
 id
-column as the primary key if it exists
-If the
-id
-column does not exist, PostHog will use any primary key constraints in the table
-After selecting the primary key, PostHog will query the table to see if the column is unique. If it is not, PostHog will fail the import with a
+column, if the table has one
+BigQuery doesn't enforce primary key constraints, so PostHog queries the table to check that the key is unique. If it isn't, the sync fails with a
 DuplicatePrimaryKeysException
-. If you have no
-id
-column and no primary key constraints, future incremental imports will fail.
+. If PostHog finds no key, every incremental sync after the table's first sync fails. To fix this, select primary key columns for the table. After the first incremental sync, the key is locked. See
+primary key columns
+for details.
 Costs
 We minimize BigQuery costs by keeping queries to a minimum and deleting temporary tables immediately after use. Although the connector automates temporary table management, check
 BigQuery’s pricing

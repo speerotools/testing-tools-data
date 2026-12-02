@@ -70,14 +70,11 @@ Databricks as a destination:
 Kameleoon sends exposure events to Databricks whenever one of your experiments exposes a visitor.
 See how the destination works
 .
-​
 Prerequisites
 To configure this integration, you need the following information:
 Databricks personal access token (PAT)
 Proper access to create Databricks schema and grant access.
-​
 Setup
-​
 1. Create a personal access token (PAT)
 Kameleoon will authenticate to your Databricks SQL warehouse with a personal access token. You should create a Databricks
 service principal
@@ -97,7 +94,6 @@ Id}
 You create the token in your Databricks workspace and then enter it in Kameleoon. For the full procedure, see the Databricks documentation on
 personal access tokens
 .
-​
 2. Create Kameleoon schemas and grant Unity Catalog access
 For both source and destination, give the service principal
 CAN USE
@@ -219,7 +215,6 @@ in these commands with your service principal’s application ID.
 You can omit the
 my_catalog
 prefix when running queries directly in the necessary catalog.
-​
 3. Grant read access to your data
 For Databricks as a source, grant access only to the customer tables or views used by your audience and goal queries. First grant usage on their schema:
 GRANT
@@ -274,7 +269,6 @@ SELECT
 or
 MODIFY
 on your customer-data schema. If you use goals without audience ingestion, Kameleoon only reads your query results and doesn’t create audience snapshots.
-​
 4. Enter your credentials in Kameleoon
 In the Databricks integration settings of your project in Kameleoon, complete the
 Credentials
@@ -296,12 +290,13 @@ After you save, Kameleoon shows the credentials in a summary card. The card disp
 After the credentials are saved, you can send experiment exposure events to Databricks. See
 Use Databricks as a destination
 .
-​
 Network and security
-Kameleoon authenticates to Databricks with a personal access token. Kameleoon supports IP allowlisting. If you implement
+Kameleoon authenticates to Databricks with a personal access token. If your Databricks workspace uses
 IP access lists
-, contact your Kameleoon account manager, so they can provide you with the list of Kameleoon IPs you must authorize.
-​
+, allowlist the following Kameleoon IP addresses:
+65.21.174.173
+95.216.12.185
+95.216.14.244
 Data region
 Kameleoon stores the data from this integration in the Kameleoon data region of your account, which is the US or the EU.
 Was this page helpful?

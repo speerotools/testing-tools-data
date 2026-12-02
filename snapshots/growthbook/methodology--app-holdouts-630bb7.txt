@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ Holdouts
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -81,11 +78,9 @@ Holdout experiments (or simply “holdouts”) measure the long-term impact of f
 Learn more about holdouts in our
 Knowledge Base
 .
-​
 How Holdouts Work in GrowthBook
 In GrowthBook, units (e.g. users) in the holdout group are withheld from new features, experiments, and bandits. Units not in the holdout group will: participate in experiments, receive feature releases, and see all your latest changes. A subset of these units not in the holdout are used for measurement; these units are the same as the rest of the general population, we just select a sub-sample of units to serve as a comparison group for your holdout population.
 This approach measures the cumulative impact of all changes over time by comparing the general population to the holdout group. Under the hood, holdouts work by using prerequisites to divert a selected percentage of traffic away from features and experiments towards default values selected for your feature flags.
-​
 Creating a Holdout
 Navigate to
 Experiments
@@ -113,10 +108,8 @@ Goal Metrics
 Click
 Start Holdout
 to begin
-​
 Adding to a Holdout
 Once your holdout is created, it is selected by default in new feature and experiment creation flows for the selected projects. Whenever someone creates a new feature, experiment, or bandit in a project the holdout was assigned to, a new field for “Holdout” is added to the creation flow and it defaults to the created holdout. If there are multiple holdouts assigned to a project (not recommended), then the feature or experiment creator will have to select the correct holdout to use, as only one can be used at a time per feature or experiment.
-​
 Adding Experiments to a Holdout
 Once created, you can use your holdout in new experiments:
 When creating a new experiment, you’ll see a
@@ -125,16 +118,13 @@ field. Note: Experiments created from a feature that has a holdout applied will 
 Your active holdout for the given project will be selected in the dropdown by default
 Complete the rest of your experiment setup normally
 The experiment will run as usual, with the holdout tracking long-term cumulative effects in the background.
-​
 Holdout Lifecycle
-​
 Active Period
 Throughout the active holdout period, you can use the holdout to measure cumulative impact on your metrics as new features and experiments are launched. However, it’s often best to measure holdout impact for some set period of time after all new changes are frozen in place and the general population has had a chance to experience them together. For this reason, we make it easy to measure impacts over a set analysis period.
 During the active period (often a quarter), you’ll:
 Continue adding new experiments to the holdout
 Launch features as normal
 Let the holdout accumulate data on cumulative impact
-​
 Analysis Period
 After your planned duration, transition to the analysis period:
 Stop adding new experiments
@@ -147,7 +137,6 @@ During analysis, the system:
 Continues to split traffic on features and experiments into your holdout and general population groups if the holdout was already applied.
 Applies the appropriate lookback window to exclude results from before the analysis period
 Uses the minimum of the metric’s lookback window (if it exists) and the analysis lookback window for each metric
-​
 Understanding Holdout Results
 Holdout results show the cumulative impact of all features and experiments included during the holdout period:
 Positive lift
@@ -157,7 +146,6 @@ Negative or neutral lift
 Metric-specific impacts
 : Different metrics may show varying long-term effects
 The analysis compares your general population (who received all features and were experimented on) against the holdout control group (who remained on the baseline), revealing the true long-term value of your product changes.
-​
 API Reference
 You can manage the full holdout lifecycle from the
 REST API
@@ -176,22 +164,16 @@ Start the Analysis Period
 once you stop adding new experiments and are ready to measure.
 Stop the holdout
 when the analysis is complete.
-​
 FAQ
-​
 I don’t see the holdout when creating my feature or experiment, where is it?
 Holdouts must be started and must be in the same project as the feature or experiment to be selected in the dropdown.
-​
 Can I have more than one holdout on a feature or experiment?
 No, you can only have one holdout on a feature or experiment.
-​
 Can I have more than one holdout active at once?
 Yes, but it is not recommended to have multiple holdouts active at once within a project. If there are more than one available at a time, when creating a new feature or experiment, the user will have to select the correct holdout to use.
-​
 How can I add a Holdout to an existing experiment?
 Holdouts can only be added to existing experiments if they are (1) in a draft state, (2) no existing linked feature flags, and (3) no existing holdout on the experiment. You can use the three dot menu in the top right of the experiment to add a holdout to the experiment.
 If there is an existing linked feature flag but the experiment is still in a draft state, you can go to the feature and add the holdout directly to the feature first, and then you can add the holdout to the experiment.
-​
 How can I add a Holdout to an existing feature?
 Holdouts can only be added to existing features if they have no rules set up in the feature and never have had a linked experiment. You can use the three dot menu in the top right of the feature to add a holdout to the feature.
 Was this page helpful?

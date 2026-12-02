@@ -116,7 +116,6 @@ is Kameleoon’s AI-powered experiment editor. You can use it to create AI-power
 For a guided tour of prompt-based experimentation in Kameleoon, click
 here
 .
-​
 Access the creation flow
 In the Kameleoon app, go to
 Experiences
@@ -138,16 +137,13 @@ Create
 If you use PBX without the Kameleoon script installed, refer to the
 PBX FAQ
 for guidance.
-​
 Configure your experiment
-​
 1. Define your prompt
 In the prompt field, describe the modification you want to make using natural language. You can resize the prompt area by clicking and dragging the corner.
 Examples:
 “Update the product listing grid to display 2 products per row instead of 4.”
 “Change the default sorting option to ‘Price, low to high’.”
 By analyzing your website and existing visual assets, Kameleoon automatically detects and maps your brand identity, including your tone of voice, fonts, imagery, and color palette.
-​
 Use images and designs
 To provide visual context or add specific assets (like banners or pop-ups), click
 +
@@ -168,10 +164,8 @@ Import designs from Figma
 For details on prompt limitations, see the
 PBX FAQ
 .
-​
 Use speech-to-text
 Dictate your prompt instead of typing it. Click the microphone icon in the prompt toolbar, say your prompt, then click the checkmark to transcribe it into the prompt field.
-​
 Select elements
 Help the AI identify which elements to modify in the following ways:
 Text description:
@@ -186,7 +180,6 @@ Draw sketch
 and outline the target element on the page. Use the toolbox to draw, erase, or delete your selection.
 PBX can also navigate to other pages on your site or to external sites if your prompt requires it. For example, PBX can reference a design element from another page, or use another website as inspiration.
 You can’t scroll or draw outside your current view when using the drawing tool. Use text descriptions for elements located lower on the page.
-​
 Configure AI settings
 Customize how the AI generates variants and interacts with your website. Click the
 +
@@ -215,19 +208,15 @@ Save
 to keep your changes, or click
 Back to the editor
 to return to the editor interface and discard any changes.
-​
 2. AI workflow
 When you submit a prompt, PBX works through the change in real time. Each action the AI takes appears as it happens, along with its reasoning in plain language, so you can follow what PBX is doing at every step.
-​
 Real-time tracking and reasoning
 As PBX generates your variation, you can see each step it takes and the thinking behind it. PBX highlights elements on the page as it processes your prompt, showing you exactly what the AI is targeting.
 If the tab is inactive during generation, PBX pauses the generation until the tab is active again.
-​
 AI navigation
 PBX can navigate to other pages on your site or to external sites when your prompt requires it. You can reference a feature or design element from a different page, or point the AI at another site to use as inspiration. You can request this directly in your prompt: “Replicate the search filter layout from this travel booking site:
 www.example.com/search
 .”
-​
 Interaction tools
 At key points in the generation process, PBX pauses and presents one of the following interaction tools before continuing:
 Highlight elements validation:
@@ -237,13 +226,11 @@ PBX presents two or more design options for you to choose from. Select the optio
 Confirmation:
 PBX summarizes the action it’s about to take and asks you to confirm before it commits.
 This see-understand-steer loop catches wrong turns early, reducing rework and dead-end generations.
-​
 Choose between variations
 After generation, PBX presents several variation options for you to compare. Select the one that matches your intent and click
 Apply version
 . If none of the options are right, continue prompting to refine the result or provide additional details.
 The AI may also ask clarifying questions (for example, about image preferences or content types) to make sure the result matches what you have in mind.
-​
 Copy a variation to Figma
 Once a variation is ready, you can copy it to your clipboard as editable Figma layers and paste it directly into a Figma file, without rebuilding the design from scratch.
 On the
@@ -265,7 +252,6 @@ The copied layers work well for simple, mostly static variations. Variations wit
 You can also start this flow from the experiment card in the
 Experiments dashboard
 .
-​
 Undo a prompt
 Each prompt’s output includes an
 Undo
@@ -273,7 +259,6 @@ button. Click it to rewind your variation to the state it was in when that promp
 Use this when a follow-up prompt moves the variation in the wrong direction. Rather than starting over, click
 Undo
 on the prompt you want to return to and try a different approach from that point.
-​
 Create from sketches
 Design components like pop-ups or overlays by drawing them directly on the page:
 Click
@@ -288,7 +273,6 @@ Prompt the AI to build it (for example,
 Follow the
 guidelines for writing effective prompts
 for better results.
-​
 3. Review and adjust the generated code
 Click the
 Code
@@ -304,7 +288,6 @@ Once the AI generates content for your experiment, you can refine its output by 
 To refine a variant using prompts instead of code, see the
 FAQ
 .
-​
 4. Compare and simulate
 Use the header buttons to switch between views:
 Website display:
@@ -313,7 +296,6 @@ Code:
 View the technical implementation.
 Compare:
 Compare different variations side-by-side.
-​
 Preview on different devices
 To see how your variant looks on different screen sizes, click the
 mobile
@@ -325,7 +307,6 @@ icons at the top of the page. Switching the device preview doesn’t affect the 
 Click
 Simulate
 to test the experiment live on your website before launching.
-​
 Share your experiment
 Click the
 share icon
@@ -334,7 +315,6 @@ Copy link:
 Share a direct link to the experiment.
 Share on LinkedIn:
 Post your experiment directly to your feed.
-​
 Finalize the experiment
 Once your variation is complete:
 Click
@@ -343,7 +323,6 @@ Finalize
 Set your goals, audience targeting, and traffic allocation.
 Launch your experiment.
 You are now ready to experiment faster than ever, with no code, and no delay.
-​
 FAQ
 Can I use the Graphic editor on an AI-generated variant?
 No, you can’t use the Graphic editor on AI-generated variants. Although some edge cases might benefit from it, prompt-based experimentation handles all scenarios that the Graphic editor covers. To prevent conflicts, Kameleoon disables the Graphic editor for AI-generated experiments.

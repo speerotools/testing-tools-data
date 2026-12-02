@@ -76,7 +76,6 @@ You can use both Web and Feature solutions simultaneously in an approach called
 hybrid experimentation
 . This approach lets you run backend experiments while leveraging the Kameleoon JavaScript app file to automatically capture visitor behavior and conversion data.
 Kameleoon offers APIs and additional tools for integrating with your ecosystem, automating tasks, and ensuring flicker-free A/B experiments.
-​
 Web Experimentation
 Execute tests, including AI-powered PBX, on copy, design, or full pages on your website, including single-page apps, all without affecting performance.
 Start your PBX free trial
@@ -87,12 +86,10 @@ Advanced settings
 Use advanced Kameleoon features, such as cross-device history reconciliation and ITP management.
 Consent management
 Use consent management features to adhere to regulatory requirements while responsibly managing data.
-​
 Feature management and Experimentation
 Roll out new features with confidence, in real time, everywhere in your tech stack. Kameleoon provides more than a dozen SDKs.
 Try a free demo
 to see feature management in action.
-​
 Web SDKs
 C# SDK
 Go SDK
@@ -106,19 +103,16 @@ Ruby SDK
 Rust SDK
 Elixir SDK
 C++ SDK
-​
 Mobile SDKs
 Android SDK
 Flutter SDK
 iOS SDK
 React Native SDK
-​
 Serverless edge compute starter kits
 AWS Lambda
 Cloudflare Workers
 Fastly
 Vercel Edge
-​
 Additional resources
 Overview
 Learn the basics of Feature Experimentation in Kameleoon SDKs and supported features and integrations.
@@ -128,7 +122,6 @@ Tech considerations
 Understand the fundamental technical concepts you need for a successful implementation.
 Web server modules
 If your web server implements caching, use Kameleoon’s web server modules to ensure your A/B testing’s reliability.
-​
 APIs
 Discover APIs to supercharge your experimentation.
 Get started with APIs
@@ -140,7 +133,6 @@ Data API
 Use the Data API (REST) to store, retrieve, and manage data on Kameleoon’s remote servers.
 Recommendation API
 Use the Product Recommendation API (REST) to make AI-driven product recommendations to your visitors.
-​
 Additional tools
 Learn about Kameleoon’s powerful analytics and data collection tools.
 Analytics
@@ -151,7 +143,6 @@ Docs with AI
 Open any page in Claude, ChatGPT, or Cursor, or configure a persistent docs MCP server for your development environment.
 Data collection
 Understand what client-side and SDK data you collect for use in your experiments.
-​
 Support
 Join Kameleoon’s
 Slack Community

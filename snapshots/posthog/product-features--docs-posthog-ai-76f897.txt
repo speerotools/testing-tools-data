@@ -55,9 +55,6 @@ FAQ
 Changelog
 Copy page
 PostHog AI
-Contents
-Where you can use it
-Where its data comes from
 PostHog AI is an AI product analyst that lives inside PostHog. Ask it a question in plain English and it queries your data, builds the insight, writes the SQL, or finds the session replay – then explains what it found. Because it runs on your project's own events, persons, and schema, its answers are about your product, not a generic dataset.
 It also does the work, not just the analysis. PostHog AI creates dashboards, surveys, alerts, and feature flags, edits filters in the UI alongside you, and remembers what it learns about your product between conversations. Ask it for a change that belongs in code and it starts a
 coding task

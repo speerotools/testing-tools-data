@@ -98,6 +98,7 @@ You switched accounts on another tab or window.
 Reload
 to refresh your session.
 Dismiss alert
+This repository was archived by the owner on Nov 18, 2026. It is now read-only.
 webflow
 mcp-server
 Repository navigation
@@ -108,9 +109,9 @@ Issues
 19
 )
 Pull requests
-7
+4
 (
-7
+4
 )
 Actions
 Security and quality
@@ -118,7 +119,7 @@ Insights
 More
 items
 mcp-server
-Public
+Public archive
 Notifications
 You must be signed in to change notification settings
 Fork
@@ -127,9 +128,9 @@ Fork
 39
 )
 Star
-141
+142
 (
-141
+142
 )
 You must be signed in to star a repository
 About
@@ -146,7 +147,7 @@ MIT license
 Activity
 Custom properties
 Stars
-141
+142
 stars
 Watchers
 14
@@ -163,8 +164,8 @@ Code
 Open more actions menu
 Latest commit
 History
-165 Commits
-165 Commits
+167 Commits
+167 Commits
 Folders and files
 Name
 Name
@@ -202,6 +203,37 @@ Webflow JavaScript SDK
 . Enable AI agents to interact with Webflow APIs. Learn more about Webflow's Data API in the
 developer documentation
 .
+📦 This repository — Webflow's open-source (OSS) MCP server — is being archived
+The Webflow MCP is not going away. We're investing in it more than ever.
+The only thing changing is
+how it's distributed.
+This repository,
+webflow/mcp-server
+, is
+Webflow's open-source (OSS) MCP server
+. Webflow also runs a
+hosted, remote MCP server
+at
+https://mcp.webflow.com
+that you connect to directly — and that hosted server is how customers use the Webflow MCP today. Ongoing development happens against the hosted service, in a separate repository.
+Because everyone now connects through the hosted server, we're
+consolidating onto it
+and archiving this open-source repository (it becomes read-only). To be explicit: this is a
+distribution change, not a deprecation
+of the Webflow MCP — the product is actively developed and growing.
+🚀 Use the hosted Webflow MCP (recommended — actively developed)
+Get started, no local setup required:
+https://developers.webflow.com/mcp
+Try the public Beta:
+https://developers.webflow.com/mcp/installing/beta
+📖 Docs & changelog
+MCP docs:
+https://developers.webflow.com/mcp
+Changelog:
+https://developers.webflow.com/home/changelog?filter=MCP
+💬 Bugs, issues & engagement
+GitHub issues on this repository are disabled. Please bring bugs, questions, and feedback to our community:
+https://community.webflow.com
 Prerequisites
 Node.js
 NPM
@@ -529,7 +561,7 @@ MIT license
 Activity
 Custom properties
 Stars
-141
+142
 stars
 Watchers
 14

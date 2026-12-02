@@ -1,5 +1,11 @@
 # https://developer.harness.io/docs/feature-management-experimentation
-Feature Management & Experimentation Documentation | Runtime Configuration | Harness
+Feature Management & Experimentation Documentation | Feature Flags | Harness
+For the complete documentation index, see
+llms.txt
+. Markdown versions of documentation pages are available by appending
+.md
+to page URLs.
+Skip to content
 ⌘
 Ctrl
 k
@@ -13,6 +19,7 @@ API Reference
 Release Notes
 Roadmap
 University
+Classic Experience
 Feature Management & Experimentation
 New to FME?
 Start FME in Harness
@@ -21,6 +28,7 @@ Get Started
 SDKs and Customer-Deployed Components
 Use FME
 Feature Management
+Config Management
 Release Monitoring
 Cloud Experimentation
 Warehouse Native Experimentation
@@ -53,16 +61,12 @@ Split to Harness Migration
 Harness Support
 Powered by GitBook
 On this page
-For the complete documentation index, see
-llms.txt
-. This page is also available as
-Markdown
-.
 Copy
 On this page
 Documentation
 More Products
-Runtime Configuration
+Feature Flags
+Classic Experience
 Feature Management & Experimentation Documentation
 Harness Feature Management and Experimentation (FME) documentation. Manage feature flags, roll out releases safely, monitor impact, and run experiments.
 Harness Feature Management & Experimentation (FME) is a feature management platform that helps you manage feature releases, monitor performance, and run experiments for data-driven development.
@@ -78,6 +82,8 @@ Integrate Harness FME with your preferred languages and platforms, and configure
 Use Harness FME
 Feature Management
 Control feature rollouts with flags, variations, and canary releases.
+Config Management
+Manage runtime application configuration with standalone, versioned configs.
 Release Monitoring
 Track performance, measure KPIs, and receive alerts on feature impact.
 Cloud Experimentation
@@ -106,7 +112,7 @@ Give feedback
 Next
 Start FME in Harness
 Last updated
-5 days ago
+12 days ago
 Was this helpful?
 Resources
 Sign up

@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -36,6 +35,8 @@ Get started
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Set up AgentControl configs
@@ -55,6 +56,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -137,6 +140,7 @@ Warehouse native
 Setting up external warehouses
 Snowflake native Experimentation
 Snowflake native Experimentation
+This category includes documentation about how to connect LaunchDarkly to Snowflake and run LaunchDarkly experiments using metric events from your Snowflake warehouse.
 Developer
 Contact us for help with configuring Snowflake native Experimentation
 If you have both
@@ -155,15 +159,14 @@ Snowflake Data Export
 Setting up the Snowflake integration
 Creating experiments using warehouse native metrics
 Analyzing experiments
-​
 Snowflake native Experimentation architecture
 Configuring Snowflake Data Export and Snowflake native Experimentation sets up the following virtual warehouses in your Snowflake instance:
 LD_EXPORT_WH
 LD_SERVICE_WH
 Using these warehouses for periodic operations helps reduce compute and gives you visibility into where you are using compute.
-The basic data flow process for LaunchDarkly’s Snowflake native Experimentation is as follows:
+The basic data flow process for Snowflake native Experimentation in LaunchDarkly is as follows:
 End users encounter LaunchDarkly experiments and generate flag evaluations, called “assignment data” in Snowflake. LaunchDarkly SDKs send these events to LaunchDarkly.
-Using LaunchDarkly’s Snowflake Data Export integration, the Snowflake
+Using the LaunchDarkly Snowflake Data Export integration, the Snowflake
 LD_EXPORT_WH
 warehouse pulls flag evaluation and experiment metadata into your Snowflake instance.
 LaunchDarkly uses the Snowflake

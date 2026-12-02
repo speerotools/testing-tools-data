@@ -213,6 +213,9 @@ Scheduling
 , with an option to be notified by email when it ends, and
 Excluded hours intervals
 for specific days or times.
+While the experiment is inside an excluded interval, it shows a calendar icon next to
+Active
+. Hover over it to see the excluded days.
 Note
 Scheduling dates and times are interpreted using your account's
 Display Timezone
@@ -222,6 +225,9 @@ Save & Continue
 or
 Publish
 .
+If the start date is in the future, the experiment shows as
+Scheduled
+until then.
 Once your experiment is created, an
 API Settings
 section appears with an example of how to use the SDK. This example uses PHP; the same concepts apply across the other supported languages.
@@ -367,7 +373,7 @@ Mobile App Testing
 Set Up Okta SSO
 Set Up Single-Page Application (SPA) Support
 Updated
-10 November 2026
+17 November 2026
 Article sections
 What is server-side testing?
 Step 1 - Create the experiment

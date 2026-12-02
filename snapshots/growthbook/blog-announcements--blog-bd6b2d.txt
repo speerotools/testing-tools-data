@@ -1,7 +1,7 @@
 # https://www.growthbook.io/blog
 The Uplift - Modern Product Development Blog | GrowthBook
-GrowthBook 5.2 | Interleaving and Human in the Loop for agents →
-See what's new
+Live Group Demo | Led by a GrowthBook technical expert →
+Choose Your Date
 Products
 Product
 Experimentation
@@ -35,10 +35,11 @@ Dropbox uses GrowthBook to safely drive AI product development
 Resources
 Resources
 Blog
-Podcast
 Customer Stories
-Guides
+Podcast
+Games
 Events
+Guides
 Product Updates
 New
 Compare
@@ -49,7 +50,7 @@ Ecosystem
 Community
 Partners
 Explore
-Why migrate from Statsig to GrowthBook
+The Optimizely hack and what it means for experimentation platform security
 Pricing
 Docs
 Sign In
@@ -61,118 +62,92 @@ Book a Demo
 Start for Free
 The Uplift Blog
 Subscribe
-Releases
-Featured
-Product Updates
-GrowthBook 5.2: Interleaving experiments and Human in the Loop for agents
-Interleaving experiments, Human in the Loop for agents, remote saved groups, and a UX overhaul
+Experiments
+The Optimizely hack and what it means for experimentation platform security
+On November 16, attackers injected malicious Javascript into the Optimizely snippets running on some of the biggest websites in the world.
 Jeremy Dorn
-Nov 3, 2026
+Nov 18, 2026
 x
 min read
-TL;DR
-Interleaving experiments (private beta):
-Compare ranking algorithms 50-100x faster by blending results from both into one list.
-Human in the Loop for agents:
-Agents propose risky changes, and a person approves them before they happen.
-Remote saved groups:
-Target flags and experiments at lists of millions of IDs without growing your SDK payload.
-A redesigned experience:
-A new design for experiments, metric creation, data onboarding, and settings, plus smaller improvements across the product.
-We built GrowthBook to enable any engineering or product team to release features and run experiments, and to do so in complex situations. GrowthBook handles the hard work as you release and run experiments across web, mobile, and server-side code; target precise groups of users; and define metrics in your warehouse’s SQL dialect.
-Experimentation, especially, isn’t getting any easier. If you work on search or recommendation algorithms in your product, you’ve probably struggled to run timely A/B tests to compare your algorithms. Your team almost certainly builds software with agents. Someone is (hopefully) watching what they’re doing, and making sure they stay within guardrails. And the lists of users you’re targeting for releases, or experiments, or campaigns are growing into the millions (again, hopefully).
-A lot of teams have built their own answers to these problems, and have bolted solutions onto the platforms they use.
-GrowthBook 5.2 takes them on in the platform, with new support for interleaving, human in the loop controls for agent operations, and scalable saved groups. And we’ve redesigned the commonly used parts of GrowthBook, from connecting your warehouse to setting up an experiment, so they take fewer steps.
-Testing ranking algorithms quickly: Interleaving experiments
-Let’s say you’ve developed a new ranking algorithm for search results, recommendations, or a news feed and you need to see if your users prefer it. If you run a traditional A/B test, you’ll split users between the old and new algorithms and then wait until the experiment reaches valid conclusions. If the difference in the rankers’ quality is relatively small, results could take a long time to show up.
-Interleaving provides a different approach. Rather than assigning each user to a specific algorithm, interleaving blends the results from both rankers into a single list. Each user sees results from both algorithms and acts as their own comparison, which lets you reach a result substantially faster (50-100x faster!) than traditional A/B tests.
-Interleaving merges two rankers' results into one list. Each user sees both rankers' picks, and a click credits the ranker that picked the item.
-GrowthBook is the first experimentation platform to offer interleaving experiments, which are mostly built in-house by teams reading academic papers. Interleaving has been critical at Netflix, DoorDash, and Airbnb, and we’re excited to bring the technique to more companies.
-Interleaving is in private beta for Enterprise customers. To learn more about how interleaving works and why it speeds up testing ranking algorithms, read this
-deep dive
-from our data scientist, Hampus Poppius.
-Building controls for agents: Human in the Loop workflows and API key improvements
-Agent permissions are a major security and reliability concern for anyone driving parts of the flag, experiment, or analytics workflows with AI agents. While we’ve had approval workflows and API permissions that govern both humans and agents, we’ve made significant improvements to agent controls with 5.2.
-We’re excited to introduce
-Human in the Loop mode for API keys
-. It’s like “auto-mode” for agent actions in GrowthBook, and it identifies and restricts actions that agents can do autonomously. It’ll let agents propose risky changes, but flag them for human approval in the GrowthBook application before the change is applied. This mode is available for our
-MCP OAuth server
-and personal access tokens.
-Choose Human in the Loop when you create a personal access token. Risky or destructive actions the agent takes then wait for you to confirm them in GrowthBook.
-We’ve also made it easier to control agent permissions and make agent ownership visible:
-Agent permissions:
-Admins can now turn off a member’s tokens,
-set expiration rules for tokens and keys
-, give tokens fewer permissions than their owners, and set finer-grained permissions.
-See who an agent acted for:
-When an integration such as a Slackbot uses an API key, it can
-name the teammate who asked
-. Revision history, reviews, and webhooks show which actions an agent took and who it was acting for.
-Increased API coverage:
-GrowthBook 5.2 adds 30 new endpoints and updates 60+ more across organization settings, webhooks, audit logs, data source configuration, experiment lifecycle management, and more. We’re continuing to close the gap between what’s possible through the UI and the API.
-Target lists with millions of IDs
-The audience for your feature or experiment could be a list from another tool: a cohort of beta users, the members of a loyalty program, or everyone who received a campaign email. These types of lists can have millions of IDs.
-With
-remote saved groups
-, you can now upload CSV files with millions of IDs for targeting feature flags and experiments. The size of your client payloads won’t increase. Remote saved groups work with the
-GrowthBook Proxy
+On November 16, attackers injected malicious Javascript into the Optimizely snippets running on some of the biggest websites in the world.
+The BBC, CNN, Zoom, Salesforce, and GitLab were all
+reported as affected
+.
+The code skimmed credit cards, swapped crypto wallet addresses, stole cookies, and served iOS exploit kits. Security researcher Scott Helme
+found it in 188 snippets across 178 organizations
+, and that's only the ones he was able to check. It was live for most of a day.
+The worst part is that it came from Optimizely's own CDN. Browsers trusted it. So did every allowlist.
+Optimizely is a competitor of ours, and I'm not writing this to gloat. An attack like this is the nightmare scenario for every
+feature flagging
 and
+A/B testing
+vendor, GrowthBook included. I want to walk through how we think about it and the architectural choices we've made to limit the damage if something goes wrong.
+SOC2 is not enough
+Every vendor in this space is SOC2 compliant. Optimizely is. We are too. Everyone claims to follow security best practices.
+And yet attacks like this are happening more often, not less.
+A SOC2 report tells you a vendor has processes. It doesn't tell you what an attacker can do when one of those processes fails. That part comes down to architecture - what exists to be compromised, and how far a single compromise can reach.
+What we know about the attack
+Optimizely says an attacker exploited a vulnerability in the Experimentation account signup flow and used it to add malicious Javascript to customer projects. The code went into "Project Javascript", a field meant for customers to add their own custom code to every page.
+What they haven't explained is how a bug in signup gave someone write access to hundreds of existing, unrelated customer accounts. I'm not going to guess.
+Instead, here are the four most likely ways I can think of to get malicious content into an SDK payload for a product like ours, and what we've done about each one.
+1. The application that generates SDK payloads
+This is the big one. The application is where payloads are built, so a bug here can touch everything. Based on what Optimizely has said so far, this is where their attack started.
+GrowthBook is
+open source
+. The application, the SDKs, and the proxy server are all public. Anyone can read the exact code that builds and serves your payload.
+That means a lot of people do. We run regular penetration tests and have an active security research team, but we also get audited by our own customers. GrowthBook is used by some of the most security-conscious companies on the planet, in industries like banking, healthcare, and AI. Their security teams don't have to take our word for anything.
+Open source doesn't make code bug-free. It does mean bugs get found by more people, sooner.
+2. The CDN
+A lot of vendors run custom code at the edge to evaluate flags and build per-user responses. It's fast, but it's also another place where code runs, with its own deploy pipeline and its own secrets.
+Our CDN is boring on purpose. It caches JSON and serves it. There are no edge workers and no custom scripts, so there's nowhere for injected code to live.
+If you want
 remote evaluation
-already, and we’ll continue to add support for other back-end SDKs.
-See who’s in your experiments and what your queries cost
-GrowthBook is warehouse-native. It runs your experiments and queries your warehouse. Our 5.2 release gives you better visibility: see who’s in each experiment when you debug, and what’s driving warehouse costs across your queries.
-Experiment diagnostics:
-A new Diagnostics section on an experiment's Health tab lets you filter and view raw exposure events, so you can see exactly who is in an experiment and which variation they saw, without writing a query. When a data quality question comes up during analysis, you can trace it to individual events instead of relying on aggregate counts.
-Exposure logs on the Health tab, filtered to one variation. Expand any row to see the full exposure record.
-Warehouse usage dashboard:
-Each data source now gets a Usage dashboard showing which queries, experiments, and people are driving warehouse costs, with tips for reducing spend.
-GrowthBook, redesigned
-We’ve been gradually updating the user experience of GrowthBook, both in visual design and workflows. Throughout, we’re trying to make tasks in the application happen with fewer steps, while reducing decision fatigue. We’ve accelerated that initiative with 5.2, and made changes across data source setup, metric creation, experiment creation, and settings. We’re rolling this design philosophy out across the product, and would love to hear your thoughts on it!
-Experiments:
-The
-experiment page
-now supports inline editing, shows clear next steps, and has the visual polish we’re introducing throughout the app.
-Metric creation:
-There are now 12 metric types. The 5 new ones include threshold metrics, such as “% of users with at least 2 orders,” and active days. Metric types and settings are more intuitive, and you can preview the result on your warehouse data before you save, so you can verify the metric and catch errors.
-Creating a threshold metric for users with 2+ orders. The preview shows the result on your warehouse data before you save.
-Data onboarding:
-Connecting GrowthBook to your warehouse and configuring queries has been a point of friction. We rebuilt the flow from scratch, simplified each step, and provide better guidance to make onboarding easier.
-Settings:
-GrowthBook gives you a lot of control over how it works, which means a lot of settings to sift through. The settings page is reorganized and redesigned, so you can find what you need faster and make GrowthBook your own.
-Also new in 5.2
-Contextual bandits go visual:
-Create variations in the
-AI Visual Editor
-and use
-contextual bandits
-to determine which one each user gets. Contextual bandits also now have a new Health tab.
-Free tier for the Event Forwarder:
-To lower the barrier to warehouse-native experimentation, we’re offering 1M events per month free with our
-Event Forwarder
-on Starter plans. Pro plans include 2M events per month. You can track exposures and events with the GrowthBook SDK, and deliver them to your BigQuery, Snowflake, or Databricks warehouse without managing your own pipelines.
-dbt Sync:
-A new tool turns your
-dbt models
-into GrowthBook fact tables and metrics, syncs them to GrowthBook, and keeps them up to date as your models change.
-LLM trace integrations:
-A/B test your AI features with experiment metrics that combine business data and
-LLM trace data
-from Langfuse or Arize Phoenix.
-What to try first in 5.2
-Until now, teams that wanted interleaving, approval gates for agents, or targeting lists in the millions built them in-house or went without. With 5.2, that work is in GrowthBook.
-5.2 is live on GrowthBook Cloud and available for self-hosted. Two places to start:
-Turn on Human in the Loop for an agent’s personal access token or MCP connection. The agent can propose a risky change, and you approve it in GrowthBook before it takes effect.
-Open an experiment, create a metric, or connect your warehouse. All three flows have been rebuilt to take fewer steps.
-Interleaving is in private beta for Enterprise customers, and Hampus’s
-deep dive
-explains how it works. The
-release notes
-cover everything else, and you can watch the 2 minute
-5.2 overview video
-to see it in action.
-Give 5.2 a try and tell us how it goes in our
-Github Discussions
-. We’d love to hear what’s working, what isn’t, and what you’d like us to build next.
+, you run it yourself in your own infrastructure, using the same open-source proxy.
+3. A compromised employee
+Support tools are a favorite target. If a vendor's employees can log into customer accounts and make changes, then one phished employee is all it takes.
+GrowthBook employees do not have write access to customer accounts. Even if one of us is compromised, the attacker can't modify your experiments or your SDK payloads.
+4. API keys with write access
+This one is on the customer's side, and it's growing fast. Coding agents need API keys. Those keys end up in config files, CI systems, and chat logs.
+In GrowthBook, both Secret Keys and Personal Access Tokens can be locked down in two ways:
+Read-only
+- every write is blocked
+Human-in-the-Loop
+- risky changes like publishing a feature or starting an experiment are held until a person reviews and confirms them in the GrowthBook UI
+With the second option, your agent can still do all of the prep work. It just can't ship anything without you. A rogue agent, or someone who steals its key, is stuck waiting for an approval that never comes.
+Keys can also be set to expire and can be rotated without downtime.
+Where we're not immune
+No vendor can promise this will never happen to them, and I won't either.
+Most of what GrowthBook serves is data, not code. A feature flag payload is JSON, and our SDKs never execute it. Someone who gets write access to your account could still flip your flags, which is bad, but they can't run a card skimmer on your checkout page.
+The exception is our Visual Editor. It has a custom Javascript option, which is the same kind of feature that was abused in this attack. If you use it, your payload can contain code.
+You have a few ways to shut that down:
+Set
+disableJsInjection
+in the SDK. Experiments with custom Javascript are skipped.
+Leave visual experiments out of your SDK payload entirely if you don't use them.
+Don't allow
+unsafe-inline
+in your Content Security Policy. Injected scripts won't run without it.
+Require approvals, so no single account can publish a change on its own.
+That CSP point applies to every vendor. Helme found that about
+15% of the affected sites
+had a policy strict enough to block the payload. Those sites loaded the infected snippet and nothing happened.
+And if you don't want to trust us at all, you can self-host. Same code, your servers, your network.
+What to do this week
+Whichever vendor you use:
+If you run Optimizely Web, check your Project Javascript for anything you didn't write.
+StepSecurity has the specifics
+.
+List every third-party script on your site and ask what it could do if the vendor was compromised.
+Tighten your CSP. It's the one defense that worked here without anyone having to notice the attack first.
+Audit your API keys. Delete the ones nobody uses and make the rest read-only wherever you can.
+Ask your vendors if their employees can make changes in your account.
+Compliance reports are table stakes. The question worth asking is what happens when something breaks anyway.
+If you want to see how we answer that,
+the code is on GitHub
+. Stay safe out there!
+Questions about experiment security?
+Talk with our experimentation team about what your SDK can run, who can publish changes, and where to put approvals.
+Get in Touch
 Filter results
 Featured
 All Topics...
@@ -189,6 +164,207 @@ Product Updates
 Clear Filters
 Thank you! Your submission has been received!
 Oops! Something went wrong while submitting the form.
+Feature Flags
+See GrowthBook flag changes on your Datadog monitors
+Bryce Fitzsimons
+December 1, 2026
+Topics
+Feature Flags
+Release
+Feature Flags
+Featured
+true
+Analytics
+Platform
+How we brought GitOps to GrowthBook with gbsync
+Nilabhra Patra
+December 1, 2026
+Topics
+Analytics
+Platform
+Release
+Analytics
+Platform
+Featured
+true
+Experiments
+Data Science
+Long-term effects: what I learned from trying the surrogate index
+Hampus Poppius
+November 30, 2026
+Topics
+Experiments
+Data Science
+Release
+Experiments
+Data Science
+Featured
+true
+Experiments
+What teams really want when they build an in-house experimentation platform
+Jake Heier
+November 25, 2026
+Topics
+Experiments
+Release
+Experiments
+Featured
+true
+The Edge Podcast
+When the redesign loses: What Remitly learned about experimentation at scale
+Ashley Stirrup
+November 25, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+GrowthBook
+Behind the scenes: GrowthBook’s internal support console
+Natasha Lee
+November 24, 2026
+Topics
+GrowthBook
+Release
+GrowthBook
+Featured
+true
+Experiments
+Feature Flags
+Everything you can do with GrowthBook for free
+Jack Virag
+November 20, 2026
+Topics
+Experiments
+Feature Flags
+Release
+Experiments
+Feature Flags
+Featured
+true
+The Edge Podcast
+How FLYR helped an airline grow revenue by double digits
+Ashley Stirrup
+November 20, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+The Edge Podcast
+How Albertsons rebuilt trust in its A/B testing platform
+Ashley Stirrup
+November 19, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+Experiments
+The Optimizely hack and what it means for experimentation platform security
+Jeremy Dorn
+November 18, 2026
+Topics
+Experiments
+Release
+Experiments
+Featured
+true
+The Edge Podcast
+From opinion to evidence: How Nishanth Kadiyala made AI creative testable
+Ashley Stirrup
+November 17, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+Building a type-safe SDK with the Register pattern
+Jeremy Dorn
+November 17, 2026
+Topics
+No items found.
+Release
+No items found.
+Featured
+true
+The Edge Podcast
+How Wealthsimple decides what to test and what to just ship
+Ashley Stirrup
+November 17, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+Feature Flags
+Free feature flags for coding agents
+Ashley Stirrup
+November 16, 2026
+Topics
+Feature Flags
+Release
+Feature Flags
+Featured
+true
+Experiments
+What the recent Optimizely attack says about the software we trust
+Jack Virag
+November 16, 2026
+Topics
+Experiments
+Release
+Experiments
+Featured
+true
+The Edge Podcast
+How Andy Denning decides which A/B tests are worth running
+Ashley Stirrup
+November 16, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+Experiments
+Standing on the shoulders of giants: 13 pioneers who made A/B testing possible
+Graham McNicoll
+November 13, 2026
+Topics
+Experiments
+Release
+Experiments
+Featured
+true
+The Edge Podcast
+How GE HealthCare tests for quality leads, not just more clicks
+Ashley Stirrup
+November 13, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+Feature Flags
+AI
+How to dark launch AI features and test them before release
+Ashley Stirrup
+November 12, 2026
+Topics
+Feature Flags
+AI
+Release
+Feature Flags
+AI
+Featured
+true
 Feature Flags
 AI
 How to review feature flag changes made by AI coding agents
@@ -210,6 +386,19 @@ Topics
 Experiments
 Release
 Experiments
+Featured
+true
+Experiments
+AI
+How AI Visual Editing Helps Teams Run More Experiments Without Engineering
+Casandra Campbell
+November 5, 2026
+Topics
+Experiments
+AI
+Release
+Experiments
+AI
 Featured
 true
 The Edge Podcast
@@ -331,6 +520,7 @@ true
 Experiments
 Should you cap outliers? Winsorization in A/B testing
 Hampus Poppius
+GrowthBook team
 October 29, 2026
 Topics
 Experiments
@@ -1137,296 +1327,10 @@ Release
 The Edge Podcast
 Featured
 false
-The Edge Podcast
-Box uncovered these interesting surprises that reshaped how they run e-commerce experiments
-Ashley Stirrup
-July 13, 2026
-Topics
-The Edge Podcast
-Release
-The Edge Podcast
-Featured
-true
-Experiments
-Featured
-How to avoid false positives in high-velocity experimentation
-Casandra Campbell
-July 10, 2026
-Topics
-Experiments
-Featured
-Release
-Experiments
-Featured
-Featured
-true
-Experiments
-Guides
-Data Science
-Featured
-Why summing your experiment wins overstates impact
-Hampus Poppius
-July 9, 2026
-Topics
-Experiments
-Guides
-Data Science
-Featured
-Release
-Experiments
-Guides
-Data Science
-Featured
-Featured
-true
-Experiments
-Guides
-Data Science
-Featured
-What does a holdout test actually measure?
-Hampus Poppius
-July 9, 2026
-Topics
-Experiments
-Guides
-Data Science
-Featured
-Release
-Experiments
-Guides
-Data Science
-Featured
-Featured
-true
-Experiments
-Product Updates
-AI
-Featured
-Rebuilding the GrowthBook AI Visual Editor
-Graham McNicoll
-July 8, 2026
-Topics
-Experiments
-Product Updates
-AI
-Featured
-Release
-Experiments
-Product Updates
-AI
-Featured
-Featured
-true
-The Edge Podcast
-How JP Morgan Chase ships faster, measures better: experimentation in the age of AI
-Ashley Stirrup
-July 8, 2026
-Topics
-The Edge Podcast
-Release
-The Edge Podcast
-Featured
-false
-Feature Flags
-Featured
-8 ways to use feature flags to reduce risk in deployment
-Ashley Stirrup
-July 6, 2026
-Topics
-Feature Flags
-Featured
-Release
-Feature Flags
-Featured
-Featured
-true
-The Edge Podcast
-Twitch: false negatives are killing your best product ideas
-Ashley Stirrup
-July 1, 2026
-Topics
-The Edge Podcast
-Release
-The Edge Podcast
-Featured
-false
-The Edge Podcast
-Squarespace killed Its blank template — and built something better from the wreckage
-Ashley Stirrup
-June 30, 2026
-Topics
-The Edge Podcast
-Release
-The Edge Podcast
-Featured
-true
-AI
-Experiments
-Feature Flags
-Featured
-Your agents shouldn't guess at feature flags and experiments
-Scott Bailey
-June 29, 2026
-Topics
-AI
-Experiments
-Feature Flags
-Featured
-Release
-AI
-Experiments
-Feature Flags
-Featured
-Featured
-true
-Compare
-6 alternatives to Unleash for feature flags (2026)
-Ashley Stirrup
-June 19, 2026
-Topics
-Compare
-Release
-Compare
-Featured
-false
-Compare
-7 best alternatives to Flagsmith for feature flagging (2026)
-Ashley Stirrup
-June 18, 2026
-Topics
-Compare
-Release
-Compare
-Featured
-false
-Feature Flags
-Featured
-Feature flags in AI-led development: how to ship fast without losing control
-Ashley Stirrup
-June 17, 2026
-Topics
-Feature Flags
-Featured
-Release
-Feature Flags
-Featured
-Featured
-true
-Platform
-Experiments
-AI
-Guides
-How to A/B Test AI Features
-Graham McNicoll
-June 10, 2026
-Topics
-Platform
-Experiments
-AI
-Guides
-Release
-Platform
-Experiments
-AI
-Guides
-Featured
-true
-Feature Flags
-Featured
-How engineering teams reduce feature flag technical debt
-Ashley Stirrup
-June 9, 2026
-Topics
-Feature Flags
-Featured
-Release
-Feature Flags
-Featured
-Featured
-true
-Feature Flags
-Featured
-Feature flags in CI/CD: continuous experimentation
-Scott Bailey
-June 8, 2026
-Topics
-Feature Flags
-Featured
-Release
-Feature Flags
-Featured
-Featured
-true
-Experiments
-The Edge Podcast
-The 2% close rate increase that turned Ford Credit's product teams into believers
-Ashley Stirrup
-June 5, 2026
-Topics
-Experiments
-The Edge Podcast
-Release
-Experiments
-The Edge Podcast
-Featured
-false
-Experiments
-Featured
-How to choose the right metrics and KPIs for A/B testing
-Ashley Stirrup
-June 3, 2026
-Topics
-Experiments
-Featured
-Release
-Experiments
-Featured
-Featured
-true
-Feature Flags
-AI
-4.4
-Product Updates
-Featured
-Ship fast with a safety net: Feature flag management for the agentic era
-Elyse Fox
-May 27, 2026
-Topics
-Feature Flags
-AI
-4.4
-Product Updates
-Featured
-Release
-Feature Flags
-AI
-4.4
-Product Updates
-Featured
-Featured
-true
-Releases
-Product Updates
-4.4
-Featured
-GrowthBook 4.4: Product development at AI speed
-Jeremy Dorn
-May 27, 2026
-Topics
-Releases
-Product Updates
-4.4
-Featured
-Release
-Releases
-Product Updates
-4.4
-Featured
-Featured
-true
 Next
 1 / 3
-Subscribe to the Uplift
+Subscribe to the Uplift newsletter
+Stay ahead on experimentation and AI-native development
 Ready to ship faster?
 No credit card required. Start with feature flags, experimentation, and product analytics — free.
 Get Started
@@ -1464,6 +1368,7 @@ Podcast
 Events
 Product Updates
 new
+Games
 Slack Community
 Insights
 Customer Stories

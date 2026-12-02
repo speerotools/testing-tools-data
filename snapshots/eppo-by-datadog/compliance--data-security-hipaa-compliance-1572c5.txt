@@ -21,6 +21,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
@@ -329,12 +330,16 @@ Infrastructure Modes
 Agent Data Plane
 Fleet Automation
 Fleet View
+Access Control
 Configure Agents
 Supported datadog.yaml Fields
 Configure Agent Integrations
 Configure Custom Logs
+Modify Tags
+Configuration Policies
 Upgrade Agents
 Upgrade SDKs
+OpenTelemetry Collectors
 Troubleshooting
 Container Hostname Detection
 Debug Mode
@@ -392,17 +397,15 @@ Libraries
 Guides
 OpenTelemetry
 Getting Started
-Datadog Example Application
-OpenTelemetry Demo Application
 Feature Compatibility
 Instrument Your Applications
-Using OTel SDK
-Using Datadog SDK
+DDOT SDKs
+Upstream OpenTelemetry SDKs
 Send Data to Datadog
-DDOT Collector (Recommended)
-OpenTelemetry Collector
-OTLP Ingest in the Agent
+DDOT Collector
+Upstream OpenTelemetry Collector
 Direct OTLP Ingest
+Datadog Agent
 Semantic Mapping
 Resource Attribute Mapping
 Metrics Mapping
@@ -420,6 +423,7 @@ Apache Metrics
 Apache Spark Metrics
 Collector Health Metrics
 Datadog Extension
+OpAMP Extension
 Docker Metrics
 HAProxy Metrics
 Host Metrics
@@ -436,10 +440,11 @@ Redis Metrics
 Runtime Metrics
 SQL Server Metrics
 Trace Metrics
+Fleet Automation
 Troubleshooting
 Guides and Resources
+OpenTelemetry Demo Application
 Produce Delta Temporality Metrics
-Visualize Histograms as Heatmaps
 Instrument Unsupported Runtimes
 Migration Guides
 Reference
@@ -523,6 +528,8 @@ Scheduled Reports
 Notebooks
 Analysis Features
 Getting Started
+Markdown Format
+API Guide
 Guides
 DDSQL Editor
 Reference Tables
@@ -571,8 +578,7 @@ Distributions
 Overview
 Explorer
 Metrics Units
-Summary
-Volume
+Catalog
 Advanced Filtering
 Nested Queries
 Reference Table Joins with Metrics
@@ -589,29 +595,29 @@ Faulty Cloud & SaaS API Detection
 Bits AI
 Bits Agent Builder
 Improve agents using traces
+Bits Autonomous Operations
+Bits Detection
+Bits Investigation
+Bits Remediation
 Bits Chat
 Use Bits Chat
+Bits CLI
 Bits Code
 Setup
 Automations
 Code Channels in Slack
 Bits Data Analysis
 Bits Database Optimization
-Bits Detection
-Bits Investigation
-Investigate Issues
-Integrations and Settings
-Knowledge Sources
-Chat with Bits Investigation
-Improve Bits Investigation Accuracy
-MCP, API, CLI
 Bits Live Debugger
+Bits Maintenance
+Setup
+Campaigns and Plans
+Upgrade Instructions and Memories
 Bits Release
-Bits Remediation
-Infrastructure Actions
-Bits Guardrails
 Bits Security Analyst
+Bits AI Settings
 Skills Library
+AI Credit Limits
 Internal Developer Portal
 Catalog
 Set Up
@@ -718,6 +724,7 @@ Response Team
 Notification
 Timeline
 Incident AI
+Meeting Summaries and Transcripts
 Setup and Configuration
 Information
 Property Fields
@@ -753,8 +760,10 @@ Schedules
 Handover automation
 Notification Preferences
 Supported Countries
+Analytics
 Integrations
 ServiceNow
+Jira
 Guides
 Status Pages
 Components
@@ -822,15 +831,17 @@ Integration Connections
 Google Workspace
 GitHub App Connection
 Private Action Credentials
+Execution Policies
 Private Actions
 Getting Started
 Set Up in the Datadog Agent
 Set Up a Standalone Runner
 Enrollment and Ownership
 Authorize Private Actions
-Execution Policies
 Run a Script
 Reference
+Integrations
+Slack
 Infrastructure
 Cloudcraft
 Overlays
@@ -840,6 +851,7 @@ Security
 Cloud Cost Management
 Monitors
 APM
+Logs
 Resource Catalog
 Cloud Resources Schema
 Policies
@@ -970,9 +982,11 @@ Setup
 List View
 Path View
 Autonomous Systems View
+On-Demand Tests
 Monitors
 Guides
 Terms and Concepts
+L1 to L7 Map
 Storage Management
 Amazon S3
 Google Cloud Storage
@@ -1010,6 +1024,7 @@ Planning
 Budgets
 Forecasting
 Commitment Programs
+Outcomes
 Cost Changes
 Monitors
 Anomalies
@@ -1117,7 +1132,6 @@ Ruby
 Node.js
 .NET
 PHP
-C/C++/Rust
 Guides
 Database Monitoring
 Set Up DBM
@@ -1146,6 +1160,7 @@ Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
 Database Monitoring PR Reviews
+Role Observability
 Troubleshooting
 Guides
 Data Streams Monitoring
@@ -1184,6 +1199,7 @@ Tableau
 Sigma
 Metabase
 Power BI
+Monitors
 Guides
 Jobs Monitoring
 Databricks
@@ -1200,6 +1216,7 @@ AWS Glue
 Azure Data Factory
 Custom Jobs (OpenLineage)
 Datadog Agent for OpenLineage Proxy
+Monitors
 CI/CD
 Integration Overhead
 Digital Experience
@@ -1361,6 +1378,7 @@ Minimum Detectable Effects
 Multiple Testing Correction
 Global Lift
 Lift and Interval Calculations
+Expected Regret and EVSI
 Break Out Metrics by Property
 Troubleshooting
 Experiments MCP Tools
@@ -1398,7 +1416,6 @@ Guides
 Software Delivery
 CI/CD Optimization
 CI Visibility
-CI Pipeline Setup
 AWS CodePipeline
 Azure Pipelines
 Buildkite
@@ -1412,16 +1429,7 @@ Other CI Providers
 Custom Commands
 Custom Tags and Measures
 Test Optimization
-Test Suite Setup
-.NET
-Go
-Java and JVM Languages
-JavaScript and TypeScript
-Python
-Ruby
-Swift
-JUnit Report Uploads
-Bazel
+Language Setup
 Network Settings
 Tests in Containers
 Correlate Logs and Tests
@@ -1433,15 +1441,14 @@ Search Pipeline Executions
 Export
 Saved Views
 Search and Manage
-Flaky Test Management
-Working with Flaky Tests
 Features
-Automatic Job Retries
-Early Flake Detection
 Auto Test Retries
+Automatic Job Retries
+Developer Workflows
+Early Flake Detection
+Flaky Management
 Test Impact Analysis
 Test Parallelization
-Developer Workflows
 Legacy Features
 Monitors
 Guides
@@ -1502,25 +1509,28 @@ PHP
 Python
 Ruby
 Concepts
-Environments
-Variants and Flag Types
-Evaluation Context
-Targeting Rules and Filters
-Targeting Attributes
-Evaluation Tester
-Scheduled Rollouts
-Saved Filters
-Traffic Splitting and Randomization
-Experiments
-Distribution Channels
-Configuration Sources
-Monthly Flag Configuration Requests
-Flag History
-Feature Flag Graphs
-Stale Flags
-Flag Key Obfuscation
-Permissions and Access Control
 Approvals
+Cloning Feature Flags
+Configuration Sources
+Distribution Channels
+Environments
+Evaluation Context
+Evaluation Results
+Evaluation Tester
+Experiments
+Feature Flag Graphs
+Flag Evaluation and Experimentation Opt-Out
+Flag History
+Flag Key Obfuscation
+Monthly Flag Configuration Requests
+Permissions and Access Control
+Saved Filters
+Scheduled Rollouts
+Stale Flags
+Targeting Attributes
+Targeting Rules and Filters
+Traffic Splitting and Randomization
+Variants and Flag Types
 Workflow Automation
 Use Cases
 Progressive Rollouts and Canaries
@@ -1548,7 +1558,8 @@ Ruby
 OpenTelemetry
 Other Languages
 Resource Mapping
-Features
+Code Snippets and Context Links
+PR Comments
 IDE Plugins
 JetBrains IDEs
 Code Security
@@ -1570,6 +1581,7 @@ Set Due Date Rules
 Add to Security Inbox
 Create Tickets
 Security Inbox
+Remediation Inbox
 Threat Intelligence
 Events Forwarding
 Audit Trail
@@ -1589,6 +1601,7 @@ Open Cybersecurity Schema Framework
 Detect and Monitor
 OOTB Rules
 Custom Detection Rules
+Migrate Detection Rules
 Version History
 Suppressions
 Dynamic Severity
@@ -1600,6 +1613,7 @@ Entity Risks
 User Inventory
 IOC Explorer
 Investigator
+Group Signals into Cases
 Respond and Report
 Security Operational Metrics
 Guides
@@ -1637,6 +1651,7 @@ GitHub Actions
 Rules
 IaC Custom Rules
 IaC Custom Rule Reference
+Prioritize Findings with Runtime Context
 Developer Tool Integrations
 Pull Request Comments
 PR Gates
@@ -1653,6 +1668,7 @@ Agentless Scanning
 Deploy the Agent
 Container Image Scanning in CI/CD
 Set Up CloudTrail Logs
+Link Images to Dockerfiles
 Set Up without Infrastructure Monitoring
 Deploy using Cloud Integrations
 Security Graph
@@ -1710,8 +1726,10 @@ Set Up AI Guard
 Automatic Integrations
 Manual Integrations
 SDK
+HTTP API
 Manage Policies
 Redact Sensitive Data
+Control Evaluations in Code
 Triage and Investigate Signals
 Workload Protection
 Setup
@@ -1745,6 +1763,12 @@ Library Rules
 Custom Rules
 Guides
 Troubleshooting
+Data Security
+Setup
+Snowflake
+PostgreSQL
+Amazon S3
+Findings
 AI Observability
 Agent Observability
 Quickstart
@@ -1777,21 +1801,35 @@ Prompt Experimentation
 Configure
 Prompt Management
 Automation Rules
-AI Gateway
 Data Governance
 Data Access Control
 Lapdog
 Guides
 GPU Monitoring
 Setup
+Dynamic Resource Allocation
 Summary
 Explorer
 Capacity Planning
 Training
 Inference
+Benchmarks
 Continuous Tracing
+MCP Tools
 Agent Console
 Setup
+AI Gateway
+Get Started
+Connect Providers
+Send Requests
+Connect Applications
+Route Requests
+Control Model Access
+Control Spend and Usage
+Security and Data Capture
+Observe AI Gateway Activity
+Best practices
+Troubleshooting
 Log Management
 Observability Pipelines
 Configuration
@@ -1804,7 +1842,9 @@ Live Capture
 Update Existing Pipelines
 Export Pipeline
 Network Traffic
+Version History
 Access Control
+Manage Pipelines with AI Agents
 Sources
 Akamai DataStream
 Amazon Data Firehose
@@ -1843,14 +1883,15 @@ Enrichment Table
 Filter
 Generate Metrics
 Grok Parser
-Integration Pipelines
 Parse JSON
 Parse XML
 Quota
 Reduce
 Remap to OCSF
 Sample
+Sawmill
 Sensitive Data Scanner
+Spike Protection
 Split Array
 Tag Allow/Block List
 Tags
@@ -1887,6 +1928,7 @@ Sumo Logic Hosted Collector
 Syslog
 Packs
 Replay
+Log Anomaly Detection
 Search Syntax
 Scaling and Performance
 Buffering and Backpressure
@@ -2000,6 +2042,7 @@ Production Best Practices
 Disk Buffer Durability
 Releases and Updates
 Troubleshooting
+Rename a Cluster
 Guides
 Release Notes
 Administration
@@ -2022,6 +2065,7 @@ Granular Access
 Permissions
 Data Access
 Request Access
+MCP Access
 SSO with SAML
 Configuring SAML
 Renewing SAML Certificates
@@ -2170,6 +2214,7 @@ Semantic Mapping
 Ingestion Sampling
 Correlate Data
 Integrations
+Fleet Automation
 Troubleshooting
 Guides and Resources
 Reference
@@ -2219,6 +2264,8 @@ Guides
 Sharing
 Notebooks
 Analysis Features
+Markdown Format
+API Guide
 Guides
 DDSQL Editor
 Reference Tables
@@ -2251,8 +2298,7 @@ Metrics Types
 Distributions
 Overview
 Explorer
-Summary
-Volume
+Catalog
 Advanced Filtering
 Nested Queries
 Reference Table Joins with Metrics
@@ -2268,17 +2314,16 @@ Faulty Deployment Detection
 Faulty Cloud & SaaS API Detection
 Bits AI
 Bits Agent Builder
+Bits Autonomous Operations
 Bits Chat
 Bits Code
 Bits Data Analysis
 Bits Database Optimization
-Bits Detection
-Bits Investigation
 Bits Live Debugger
+Bits Maintenance
 Bits Release
-Bits Remediation
 Bits Security Analyst
-Skills Library
+Bits AI Settings
 Internal Developer Portal
 Catalog
 Scorecards
@@ -2333,6 +2378,7 @@ Escalation Policies
 Schedules
 Handover automation
 Notification Preferences
+Analytics
 Integrations
 Guides
 Status Pages
@@ -2388,7 +2434,9 @@ Responses
 Guides
 Action Catalog
 Connections
+Execution Policies
 Private Actions
+Integrations
 Infrastructure
 Cloudcraft
 Overlays
@@ -2428,6 +2476,7 @@ DNS Monitoring
 Network Device Monitoring
 NetFlow Monitoring
 Network Path
+L1 to L7 Map
 Storage Management
 Amazon S3
 Google Cloud Storage
@@ -2479,6 +2528,7 @@ Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
 Database Monitoring PR Reviews
+Role Observability
 Troubleshooting
 Guides
 Data Streams Monitoring
@@ -2497,6 +2547,7 @@ Data Lakes
 Transactional Databases
 ELT Integrations
 Business Intelligence Integrations
+Monitors
 Guides
 Jobs Monitoring
 Databricks
@@ -2508,6 +2559,7 @@ Spark on Google Dataproc
 AWS Glue
 Azure Data Factory
 Custom Jobs (OpenLineage)
+Monitors
 CI/CD
 Integration Overhead
 Digital Experience
@@ -2596,11 +2648,8 @@ Guides
 Software Delivery
 CI/CD Optimization
 CI Visibility
-CI Pipeline Setup
 Test Optimization
-Test Suite Setup
 Explorer
-Flaky Test Management
 Features
 Monitors
 Guides
@@ -2640,7 +2689,8 @@ Source Code Integration
 Source Code Management Providers
 Service Mapping
 Resource Mapping
-Features
+Code Snippets and Context Links
+PR Comments
 IDE Plugins
 JetBrains IDEs
 VS Code & Cursor
@@ -2651,6 +2701,7 @@ Notifications
 Suppressions
 Automation Pipelines
 Security Inbox
+Remediation Inbox
 Threat Intelligence
 Events Forwarding
 Audit Trail
@@ -2674,6 +2725,7 @@ Software Composition Analysis (SCA)
 Secret Scanning
 Runtime Code Analysis (IAST)
 Infrastructure as Code (IaC) Security
+Prioritize Findings with Runtime Context
 Developer Tool Integrations
 Troubleshooting
 Guides
@@ -2703,6 +2755,7 @@ AI Guard
 Set Up AI Guard
 Manage Policies
 Redact Sensitive Data
+Control Evaluations in Code
 Triage and Investigate Signals
 Workload Protection
 Setup
@@ -2717,6 +2770,9 @@ Setup
 Scanning Rules
 Guides
 Troubleshooting
+Data Security
+Setup
+Findings
 AI Observability
 Agent Observability
 Quickstart
@@ -2735,9 +2791,23 @@ Explorer
 Capacity Planning
 Training
 Inference
+Benchmarks
 Continuous Tracing
+MCP Tools
 Agent Console
 Setup
+AI Gateway
+Get Started
+Connect Providers
+Send Requests
+Connect Applications
+Route Requests
+Control Model Access
+Control Spend and Usage
+Security and Data Capture
+Observe AI Gateway Activity
+Best practices
+Troubleshooting
 Log Management
 Observability Pipelines
 Configuration
@@ -2746,6 +2816,7 @@ Processors
 Destinations
 Packs
 Replay
+Log Anomaly Detection
 Search Syntax
 Scaling and Performance
 Monitoring and Troubleshooting
@@ -2872,6 +2943,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
@@ -2977,6 +3049,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring

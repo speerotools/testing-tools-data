@@ -64,7 +64,6 @@ Confidence is a product platform for shipping features, measuring their impact, 
 Copy page
 Copy page
 Run experiments, manage feature flags, track metrics, explore your data, and watch user sessions in one place. Spotify built Confidence to run its own product development: hundreds of teams use it to run thousands of experiments, and the same statistics engine and experimentation workflows power every Confidence account.
-​
 What You Can Do
 Test and ship
 —Run A/B tests and rollouts, release features behind flags, and target the right users with segments. Every decision rests on metrics you define once and reuse.
@@ -74,7 +73,6 @@ Organize
 —Group experiments and flags by product area with Surfaces, so every team sees its own work and the metrics that matter to it.
 Work with AI
 —The Confidence Agent in the app and in Slack creates experiments and rollouts, explains results, and explores your data. It launches anything only after you confirm. MCP servers bring flags, events, metrics, and experiment results into Claude Code, Cursor, VS Code, or any AI assistant that supports MCP.
-​
 Get Started Right Away
 Every new account runs on Confidence Cloud by default. Your account comes with User and Visitor entities, a
 tutorial-feature
@@ -98,7 +96,6 @@ Add a Feature Flag
 —Create a flag with targeting rules and roll it out.
 Migrate to Confidence
 —Move flags and experiments from PostHog, Eppo, Statsig, or Optimizely with AI-powered migration kits.
-​
 Learn More
 Set Up Your Organization
 —For admins: add a second admin and invite your team.

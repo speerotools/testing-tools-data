@@ -30,6 +30,7 @@ Analytics
 Optimizely Analytics MCP serve...
 Optimizely Analytics MCP server overview
 7 min
+Copy
 The
 Model Context Protocol (MCP)
 is an open standard that lets AI agents connect to external tools and live data sources without copy-pasting data into prompts or writing custom API scripts. The Optimizely Analytics MCP server is a hosted service that exposes Optimizely Analytics to MCP-capable AI clients. From a single conversation, your agent can find events and properties, build Funnel, Retention, and Event Segmentation explorations, create and arrange dashboards, and analyze experiment results, all through natural language.

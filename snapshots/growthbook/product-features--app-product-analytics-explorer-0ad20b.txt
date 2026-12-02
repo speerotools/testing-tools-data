@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ Explorer
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -56,7 +53,6 @@ Build ad-hoc charts from your metrics, fact tables, and raw warehouse data. Use 
 Copy page
 Copy page
 The Explorer is an ad-hoc analysis surface for your warehouse data. Use it to chart a metric over time, slice a fact table by a property, query a raw table, or ask a question in natural language.
-​
 Choosing an Explorer
 Open
 Product Analytics
@@ -88,21 +84,17 @@ Build Dataset
 step before that layout — see
 SQL Explorer
 .
-​
 Configuring an Exploration
 The sidebar controls everything that goes into the chart. Whenever you change a setting, the chart goes “stale” — an amber dot appears next to the
 Update
 button. Click
 Update
 to re-run the query with the new configuration.
-​
 Data Source
 Pick the data source you want to query from the dropdown at the top of the chart area. The dropdown is filtered to data sources you have permission to query in the current project.
 If you change the data source mid-exploration and you’ve already configured values, GrowthBook prompts for confirmation since switching clears your current dataset. The Fact Table and Data Source explorers only show tables that belong to the selected data source.
-​
 Values
 Values are the things being measured. The available value types depend on which explorer you’re in.
-​
 Metric Explorer
 Add one or more existing fact metrics. Metrics are grouped in the dropdown:
 Official Metrics
@@ -120,7 +112,6 @@ Quantile metrics
 can’t be combined with other metric types.
 All other metric types can be mixed freely.
 Incompatible metrics show up grayed out in the dropdown with a tooltip explaining the restriction.
-​
 Fact Table Explorer
 Pick a fact table from the dropdown, then add one or more values. Each value has:
 Value type
@@ -137,7 +128,6 @@ Sum
 ) — choose which numeric column to sum. Only
 number
 -typed columns from the fact table are listed.
-​
 Data Source Explorer
 Pick a table from your warehouse, then choose its
 Timestamp Column
@@ -149,7 +139,6 @@ Count
 Sum
 ).
 If you haven’t built an information schema for the data source yet, the explorer prompts you to generate one. Schema building runs in the background; if it takes more than a few minutes, you’re free to leave the page and come back later.
-​
 Row Filters
 Each value in the Fact Table and Data Source explorers can have its own row filters to narrow which events contribute to it.
 A filter has three parts:
@@ -218,7 +207,6 @@ collapsed
 to save space. Each filter card shows a one-line summary like
 country in US, CA
 so you can scan the list at a glance.
-​
 Date Range
 Choose how far back the query should look:
 Today
@@ -231,7 +219,6 @@ N
 hours, days, weeks, or months from now (e.g., “last 14 days”).
 Custom Date Range
 — pick explicit start and end dates.
-​
 Group By
 Add one or more dimensions to break the chart down. The Explorer supports four dimension types:
 Date
@@ -252,7 +239,6 @@ The number of group-by dimensions you can add depends on the chart type — for 
 Big Number
 charts don’t accept any dimensions, while stacked bar charts accept multiple.
 Columns already used by another dimension are filtered out of the column dropdown to prevent duplicates.
-​
 Show As
 For metrics that have a denominator (such as ratio or proportion metrics), the
 Show As
@@ -262,7 +248,6 @@ Event Totals
 Per Unit
 — Divide numerator by denominator (e.g., purchases per active user). The label changes to match the unit (e.g., “Per anonymous_id”).
 Ratio metrics that are defined as numerator/denominator always render as a ratio regardless of this setting.
-​
 Chart Type
 Switch between visualizations from the toolbar. The selector is grouped by chart family:
 Group
@@ -292,7 +277,6 @@ selector only appears for time-series charts.
 Big Number
 doesn’t accept multiple values, dimensions, or group-by columns.
 The chart type drives which dimensions are useful — for example, stacked bar charts need at least one group-by dimension to be meaningful.
-​
 Granularity
 For time-series charts,
 Granularity
@@ -316,7 +300,6 @@ By Day
 By Week
 ).
 Granularities that would produce too many or too few buckets for the selected date range are hidden from the dropdown.
-​
 Funnels
 The Funnel explorer measures how many users complete a sequence of steps and where they drop off. Use it to answer questions like “of the users who viewed a product, how many added it to a cart, and then checked out?”
 Pick
@@ -324,7 +307,6 @@ Funnel
 from the explorer list. A funnel uses the same chart-and-sidebar layout as the other explorers, but instead of a list of values you configure an ordered list of
 steps
 .
-​
 Steps
 A funnel is an ordered list of steps, and it needs at least two. Click
 Add step
@@ -349,13 +331,11 @@ event_name = add_to_cart
 . These work exactly like
 Row Filters
 elsewhere in the Explorer.
-​
 User identifier
 A funnel counts unique units that move through the steps in order, matched by a single identifier that exists on
 every
 step’s fact table. If the steps don’t share an identifier type, GrowthBook shows “No shared user identifier across steps” and the funnel won’t run until the steps have one in common.
 The identifier doesn’t have to be a user. If your fact tables share a session identifier, counting by it turns the funnel into a per-session funnel. To use a value that lives inside a JSON column, expose it as its own identifier column in the fact table’s SQL first.
-​
 Optional steps and conversion windows
 Steps after the first have an
 Advanced Options
@@ -372,12 +352,10 @@ days
 , or
 weeks
 . With no conversion window, a step counts as long as it happens after the previous one.
-​
 Breaking down a funnel
 Add a dimension in the
 Group By
 section to split the funnel by a property, such as country or plan. Funnels use a single, first-touch dimension: each unit is bucketed by the dimension value on its first step.
-​
 Reading the results
 Switch between two views from the toolbar:
 Funnel
@@ -390,20 +368,17 @@ Unit Count
 Percent
 — The share of the starting cohort that reached the step.
 Each step after the first also reports the average time to convert from the previous step.
-​
 Supported data sources
 Funnels run on Postgres, ClickHouse (including the
 Managed Warehouse
 ), BigQuery, Snowflake, Athena, Presto, Databricks, and Redshift.
 Vertica, MySQL, and MSSQL are not yet supported for funnels. The Funnel explorer is hidden for data sources it can’t query.
-​
 Saving and sharing
 Like any other exploration, a funnel can be
 saved to a dashboard
 or
 shared as a link
 .
-​
 SQL Explorer
 The SQL Explorer is for analysis that doesn’t fit a structured metric, fact table, or data source exploration. Write a
 SELECT
@@ -414,7 +389,6 @@ in the left sidebar.
 If your organization still has saved queries from
 Custom SQL Reports
 , a banner on this page links to those legacy reports. Use the SQL Explorer for new queries.
-​
 Build Dataset
 The SQL Explorer has two tabs. Start on
 Build Dataset
@@ -451,7 +425,6 @@ WITH
 clause) can fail when GrowthBook wraps it for filtering and aggregation — these warehouses don’t support the resulting nested
 WITH
 . Use inline subqueries or a database view instead.
-​
 Explore Dataset
 After a successful test query, switch to
 Explore Dataset
@@ -476,7 +449,6 @@ saved to a dashboard
 or
 shared as a link
 .
-​
 Running and Refreshing
 When the configuration is valid, click
 Update
@@ -485,10 +457,8 @@ A clock icon next to the toolbar shows when the chart was last refreshed (e.g., 
 Refresh
 option to manually re-run the query, even if the configuration hasn’t changed.
 GrowthBook caches exploration results: re-opening the same exploration with the same configuration uses the cached result rather than re-querying the warehouse. Forcing a refresh ignores the cache and runs a fresh query.
-​
 Saving and Sharing
 Once an exploration looks the way you want it, you have a few options:
-​
 Save to Dashboard
 Click
 Save to Dashboard
@@ -512,7 +482,6 @@ creating a dashboard from scratch
 Saving requires the
 Product Analytics Dashboards
 commercial feature and permission to create or edit dashboards in the target project.
-​
 Share a Link
 The link icon next to
 Save to Dashboard
@@ -522,12 +491,10 @@ Metric
 explorer can only be opened in the
 Metric
 explorer. If you open a link in the wrong explorer, the Explorer falls back to default settings and tells you what happened.
-​
 AI Chat
 The AI Chat panel at
 /product-analytics/explore/ai-chat
 lets you ask questions about your metrics and data in natural language. It uses the same building blocks as the manual explorers, so any chart it produces can be tweaked, saved to a dashboard, or shared.
-​
 What it can do
 The AI agent has access to a small set of tools and will narrate what it’s doing as it works:
 Search
@@ -540,13 +507,11 @@ Run an exploration
 — produce a chart inline in the conversation. You can click into any chart to open it in the Explorer for further editing.
 Get a snapshot
 — pull recent values when reasoning about your data.
-​
 Conversations and history
 Conversations are persisted, so you can come back later and pick up where you left off. The sidebar lists previous conversations and lets you start a new chat at any time. While the agent is generating a response, you can cancel mid-stream.
 You can also choose which model to use from the dropdown — GrowthBook defaults to the model configured in
 Settings → General → AI
 .
-​
 Requirements
 AI Chat requires both:
 AI features enabled
@@ -557,7 +522,6 @@ The
 AI Suggestions
 commercial feature on your plan.
 If either is missing, the AI Chat input is disabled with an inline explanation.
-​
 Custom SQL Reports
 Custom SQL Reports are deprecated
 Custom SQL Reports at
@@ -571,7 +535,6 @@ and follow the banner to view them, or go directly to
 /sql-explorer
 .
 The Custom SQL Reports page lists saved queries in your organization, scoped to the current project. You can still open an existing report, re-run it, and edit its visualizations, but you should not create new reports there.
-​
 Writing a query
 Clicking
 New SQL Report
@@ -596,7 +559,6 @@ WITH
 The
 Redshift and Microsoft SQL Server CTE limitation
 also applies when a saved report is used in a Product Analytics visualization.
-​
 Visualizations
 Once a query has run successfully, switch to a visualization tab to render the results as a chart. Saved queries can have any number of visualizations attached. Available chart types are:
 Bar
@@ -618,7 +580,6 @@ accounting
 ).
 Pivot Table
 Each visualization configures its own X axis (or X axes for pivot tables), Y axis, optional dimensions, and chart-specific filters.
-​
 Saving and reusing
 Saving a query requires the
 Save SQL Explorer Queries
@@ -630,7 +591,6 @@ Custom SQL Query
 block type. A single saved query can power multiple dashboards. New dashboard blocks should use an
 SQL Explorer
 exploration instead.
-​
 Permissions
 The actions available in the Explorer depend on your role and project assignments:
 Action

@@ -66,15 +66,12 @@ Copy page
 Copy page
 This guide exports Kameleoon experiment results into an Airtable table from a single Claude conversation. It requires no script, no stored API credentials to manage, and no code. Claude connects to Kameleoon’s and Airtable’s own remote MCP (Model Context Protocol) servers, and performs the export when you ask it to in plain language.
 Both MCP servers expose more than read-only tools. The Kameleoon MCP server can also edit experiments, segments, and triggers, and start, pause, stop, or delete experiments and feature flags. The Airtable MCP server can also delete records and tables. Review any action either connector proposes before approving it.
-​
 Prerequisites
 A Kameleoon account with access to the experiment you want to export
 An Airtable account with edit access to the base that will host the results table
 A Claude account with Connectors available
-​
 Step 1: Add the connectors
 Two paths get you to the same result. Use whichever matches how you already work with Claude.
-​
 Connect via a coding tool
 Connect the Kameleoon MCP server to your assistant. See
 Kameleoon MCP server
@@ -87,7 +84,6 @@ inside Claude Code and authorize through the browser. See
 Using the Airtable MCP server
 for Cursor, VS Code, and other client-specific setup steps, and for a personal-access-token alternative to OAuth.
 Start a new conversation so the assistant loads the tools from both servers.
-​
 Connect via the Claude app
 Open your account’s Connectors settings in the Claude app (Customize > Connectors).
 Add the Kameleoon connector and authorize it through OAuth. If it isn’t listed in the connector directory, add it as a custom connector using the URL
@@ -102,7 +98,6 @@ Request
 button instead of
 Add
 means your organization restricts who can add connectors, and an administrator needs to approve the request first.
-​
 Step 2: Prepare the Airtable table
 Create the table before the first run, with this schema. Note the base ID (
 appXXXXXXXXXXXXXX
@@ -190,17 +185,14 @@ Failure
 Inconclusive
 ) before the first write.
 If the table also carries manual-entry fields, such as Assignee, Category, Prediction, Mkt Est, Eng Est, or Attachments, leave them out of the mapping. The prompt in the next step instructs the assistant not to change them.
-​
 Step 3: Prompt the assistant
 The Kameleoon MCP tool returns its own precomputed winner alongside the raw results, but it judges significance against this account’s configured reliability threshold, not this schema’s fixed thresholds. The prompt below works around that gap by asking for the raw numbers instead. Fill in the experiment ID, base ID, and table ID. To fill in a variable, choose it in the Variable list, and enter its value in the Value box. The prompt updates to match.
 A few things to know if you adjust this prompt:
 Don’t ask for the tool’s own winner summary instead of the raw numbers. It judges significance against your account’s own threshold, not this schema’s fixed 95%/80% buckets.
 Keep each experiment’s name unique in your Airtable table. The upsert matches on that name, and fails if it finds more than one record with the same one.
 Kameleoon’s results can repeat the same reliability and improvement numbers elsewhere in the response under a different name or scale. The prompt already specifies which one to use.
-​
 Step 4: Automate it
 To keep the table current without repeating the export manually, set up a recurring scheduled task with the same prompt. Each scheduled run starts a new session with no memory of prior runs, so include the experiment ID (or a request to list all running and recently completed experiments), the base ID, and the table ID every time. A daily or weekly cadence matches how often most teams need this export.
-​
 Notes
 An AI assistant interprets this mapping fresh on every run rather than executing a fixed function. Check the record it writes against the values in Kameleoon, particularly the first few runs.
 The Airtable MCP server can delete records and tables, and the Kameleoon MCP server can edit experiments, segments, and triggers, and start, pause, stop, or delete experiments and feature flags. Review proposed actions before approving them, not just the mapped fields.

@@ -10,7 +10,7 @@ Search docs…
 /
 Full width
 Data
-Trustworthy data, flowing both ways
+Trustworthy data for every decision
 Get clean, governed behavioral data into Amplitude, stitch it to the right users, and push it back out to the tools your team already uses — so every team works from the same numbers.
 Explore Data
 Get every event into Amplitude
@@ -43,6 +43,8 @@ Transform incoming events
 to rename, redact, or reshape data after ingestion.
 Manage data access controls
 to limit access to sensitive events and properties.
+Review limits and quotas
+to learn the ceilings on event volume, instrumentation, and exports before you reach them.
 Forward data to destinations
 to activate behavioral data in downstream tools.
 Amplitude Academy
@@ -75,74 +77,54 @@ SDKs
 APIs
 CLI
 Overview
-Get Started
-Overview of Amplitude Data
 Common Patterns
-Get started
-Getting started with Amplitude
-Autocapture
-Chrome extension
-Settings
-Environment settings
-Migrations
-Backfill
 Plan your data
 Plan your taxonomy
-Privacy and consent
-Planning and instrumentation workflow
-Create a tracking plan
+User and event properties
+End-to-end workflow
+Tracking plans
 Work with branches
-Ampli and developer tools
-Observe
-Protect your schema
-.CSV import and export
-Jira
-Data Access Control
-Limits and quotas
-Organize your data
-Properties
-Descriptions
-Display names
-Event categorization
-Official events and properties
-Activity status
-Property types
-IP, location, device
-Override property
-Revert override
-Using property groups
 Portfolios
+Protect your schema
+Monitor against your plan
+Ingest your data
+Get started
+Autocapture
+Instrumentation essentials
+Load historical data
+Organize your data
+Event and property details
+Govern your data
+Settings
+Data Access Control
+Time to Live (TTL)
+Limits and quotas
+Privacy and consent
 Clean your data
 Data Assistant
-Remove invalid data
-Block bot web traffic
-Change description
+Remove bad data
 Transformations
-Time to Live (TTL)
 Enrich your data
 Custom events
 Object management
-Currency Conversion
 Derived properties
 Lookup Tables
 Channels
-Persisted Properties
-Verify persisted properties
-Aggregated Metrics
-Overview
-Early Access
-Calculations
+Persisted properties
 Integrations
-Data Mutability Features
 Sources
+Warehouse data
 Destinations
 Integration portal
-PII
+Privacy platforms
 Troubleshooting
-Troubleshooting
+Troubleshooting Overview
+Pipeline Status
+Early Access
 Missing or unexpected data
-Instrumentation
-Integrations and sources
+Instrumentation Issues
+Integration issues
+Debug with Chrome Extension
 Language
 🇺🇸
 English

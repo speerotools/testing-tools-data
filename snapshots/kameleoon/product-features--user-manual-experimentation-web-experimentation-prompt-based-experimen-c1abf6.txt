@@ -114,7 +114,6 @@ Copy page
 Use Master Prompts to ensure consistency, quality, and governance across all AI-generated experiments that a project creates with
 PBX Build
 . They serve as a global instruction set that PBX automatically and transparently integrates into every prompt.
-​
 Why use Master Prompts?
 Effortless consistency:
 Establish a singular project-wide standard for brand voice, technical patterns, and data requirements.
@@ -122,12 +121,10 @@ Improved output velocity:
 Reduce the need to repeat recurring instructions, which accelerates experimental cycles.
 Project governance:
 Automate compliance with accessibility, tracking, and architectural standards.
-​
 How it works
 The Master Prompt provides a background instruction layer at the project level. When you use PBX to generate an experiment or variation:
 PBX automatically injects the Master Prompt into the request.
 PBX combines the Master Prompt with your specific prompt and processes the combined input. This process ensures the final output adheres to both your specific request and the global project constraints.
-​
 Typical use cases
 Brand consistency:
 Enforce global rules for voice, tone, and visual styles (for example, standardizing CTA terminology and button behaviors).
@@ -146,7 +143,6 @@ Layout detection:
 Guide the AI to correctly identify real layout containers (for example, flex/grid nodes) rather than outer wrappers.
 Structured output:
 Mandate strict data formats or JSON schemas for configuration-driven elements.
-​
 Configure a Master Prompt
 To set up a Master Prompt for your project:
 Open the
@@ -167,6 +163,9 @@ The Master Prompt accepts up to 10,000 characters.
 You can turn on
 Allow users to skip the master prompt
 . This option lets users ignore the Master Prompt, meaning PBX doesn’t apply your global rules and constraints to their variations.
+If you turn on
+Allow users to skip the master prompt
+, you can also turn off the Master Prompt for a single workflow. The Master Prompt is on by default for each workflow. It applies to the steps that write the experiment specification and generate variations. If the option is off, PBX applies the Master Prompt to every workflow, whatever the workflow setting.
 You can also configure the Master Prompt on the project’s
 PBX
 tab:
@@ -192,10 +191,8 @@ Allow users to skip the master prompt
 , and click
 Save changes
 .
-​
 Roles and permissions
 PBX separates capabilities to ensure proper project governance and guardrails.
-​
 Admin users
 Admins manage the strategic direction of the AI’s behavior within a project. Admins can:
 Access the
@@ -205,12 +202,10 @@ Master Prompt
 interface for any project.
 Define the Master Prompt text and project-level toggle settings.
 Set whether individual users can “skip” the Master Prompt for specific sessions or prompts, or if PBX should strictly enforce it.
-​
 Non-admin users
 Users interact with PBX normally and see a visible Master Prompt indicator when PBX applies global rules.
 Users can view the active Master Prompt content to understand the constraints.
 If an admin permits it, users can bypass the Master Prompt for a specific prompt or session. They can re-attach it at any point.
-​
 Best practices for admins
 Keep it modular:
 Focus on high-level constraints rather than micromanaging every detail. Let the user prompt handle specific session goals. If you notice users consistently overriding certain behaviors, consider formalizing those behaviors within the Master Prompt.

@@ -14,8 +14,14 @@ Research
 Build
 Quality assurance
 Analyze results
+Full platform overview
+Security
+Platform security
+Data protection
+AI & EU AI Act
+Code of conduct
 Varify AI
-Build experiments with one prompt in less than a minute
+Experiments from a single prompt
 Explore AI features
 Add reviews above the fold and make the ATC sticky
 Variation is built and ready to test.
@@ -23,13 +29,27 @@ All features
 Integrations
 Connectors & MCP
 Product roadmap
+Solutions
+For teams
+Agencies
+Growth teams
+Marketing teams
+Engineering teams
+Product teams
+For industries
+E-commerce & retail
+SaaS & software
+B2B & lead generation
+Finance & insurance
+Media & publishing
+Success stories
+See how teams across industries grow with Varify
+Explore success stories
 Pricing
-For agencies
 Resources
 Company
 About Varify
-Success stories
-Partner program
+Career
 Contact
 Learn
 Blog
@@ -52,11 +72,10 @@ Menu
 EN
 Login
 Product
+Solutions
 Pricing
-For agencies
 Resources
 Build experiments with one prompt
-Success stories
 Blog
 Contact
 Docs & help center
@@ -76,16 +95,36 @@ Research
 Build
 Quality assurance
 Analyze results
+Full platform overview
+Security
+Platform security
+Data protection
+AI & EU AI Act
+Code of conduct
 Build experiments with one prompt
 Integrations
 Connectors & MCP
 Product roadmap
 Back to menu:
+Solutions
+For teams
+Agencies
+Growth teams
+Marketing teams
+Engineering teams
+Product teams
+For industries
+E-commerce & retail
+SaaS & software
+B2B & lead generation
+Finance & insurance
+Media & publishing
+Explore success stories
+Back to menu:
 Resources
 Company
 About Varify
-Success stories
-Partner program
+Career
 Contact
 Learn
 Blog
@@ -206,11 +245,13 @@ Source: Claude Research, May 2026. AI capabilities based on official documentati
 Varify.io — AI where it matters: hypothesis generation and variation creation
 While enterprise tools charge €15K–50K/year for AI features,
 Varify.io
-includes AI in every plan from €199/mo, so hypothesis generation and variation creation are part of the price instead of an enterprise add-on.
+offers AI from the Pro plan, billed in AI credits, so hypothesis generation and variation creation don't require an enterprise contract.
 AI CRO Audit:
 Varify's AI analyzes your pages and generates a prioritized list of test hypotheses. Instead of spending hours manually auditing your site for conversion barriers, the AI identifies issues (missing trust signals, unclear CTAs, friction in forms, layout problems) and suggests specific tests ranked by expected impact. This is the highest-value AI feature in any testing tool — it solves the #1 problem teams face:
 knowing what to test
 .
+Prompt-based experiment creation:
+Describe what you want to test in natural language ("make the CTA more urgent", "add social proof below the headline", "test a shorter signup form") and AI generates the variation. This combines the speed of AI with the precision of a visual editor — and makes A/B testing accessible to anyone who can write a sentence.
 AI finds ideas for
 more conversions.
 Enter a page URL. The AI suggests concrete ideas to A/B test.
@@ -224,17 +265,15 @@ Shorten the sign-up form
 Build
 Highlight the main button
 Build
-Prompt-based experiment creation:
-Describe what you want to test in natural language ("make the CTA more urgent", "add social proof below the headline", "test a shorter signup form") and AI generates the variation. This combines the speed of AI with the precision of a visual editor — and makes A/B testing accessible to anyone who can write a sentence.
 AI variation generation:
 Beyond single experiments, AI generates multiple variation options: alternative headlines, CTA copy, layout suggestions. Instead of one brainstorming session producing 3 ideas, AI produces 10–20 options you can evaluate and refine.
 Why Varify wins on AI:
-AI included in every plan
-— no premium add-on, no extra cost. Kameleoon and Optimizely charge €15K+/year before you even access AI features.
+AI from the Pro plan
+— billed in AI credits, no enterprise contract needed. Kameleoon and Optimizely charge €15K+/year before you even access AI features.
 Practical AI, not theoretical AI.
 Varify doesn't promise "AI personalization" that needs millions of visitors. It delivers tools that work with your actual traffic volume: hypothesis generation, variation creation, prompt-based experiments.
 Combined with fundamentals that stand without the AI.
-Cookie-free tracking (100% visitor coverage), GA4 + BigQuery integration, visual editor + code mode, GDPR-compliant hosting in Frankfurt, flat-rate pricing. AI enhances a tool that's already strong — it doesn't paper over weak fundamentals.
+Cookie-free tracking (uses localStorage), GA4 + BigQuery integration, visual editor + code mode, GDPR-compliant hosting in Frankfurt, flat-rate pricing. AI enhances a tool that's already strong — it doesn't paper over weak fundamentals.
 See how AI CRO audit works →
 AI hype vs reality: 4 claims to be skeptical about
 Claim: "AI automatically finds the winning variant."
@@ -256,17 +295,17 @@ AI hypothesis generation saves hours of manual CRO auditing — genuine time sav
 Does the AI require my data to work?
 Tools that need millions of data points for AI personalization won't deliver value for sites under 500K visitors. Tools that use pre-trained LLMs for hypothesis generation (Varify, Kameleoon) work immediately on any site.
 Is the AI a core feature or an add-on?
-If AI is sold as a premium add-on at $500+/mo extra, calculate whether the time savings justify the cost. If it's included in the base plan (Varify), it's a no-risk feature to try.
+If AI is sold as a premium add-on at $500+/mo extra, calculate whether the time savings justify the cost. If it's included in the base plan, it's a no-risk feature to try.
 The practical recommendation:
 Choose your A/B testing tool based on core capabilities first (visual editor, analytics integration, pricing, GDPR compliance). Treat AI features as a bonus, not a deciding factor. A tool with excellent fundamentals and basic AI beats a tool with flashy AI but poor analytics integration.
-AI CRO audits — built into every plan.
-Varify.io: AI hypothesis generation, visual editor, GA4 integration, cookie-free. From €199/mo.
+AI CRO audits — available from the Pro plan.
+Varify.io: AI hypothesis generation (Pro), visual editor, GA4 integration, cookie-free. From €199/mo.
 Start your free trial
 Free 15-day trial — no credit card needed
 Share this article!
 Frequently asked questions about AI in A/B testing
 Which A/B testing tool has the best AI features?
-For enterprise budgets (€15K+/year): Kameleoon has the most comprehensive AI suite (AI Copilot, ML personalization, predictive targeting). For mid-market budgets: Varify.io includes AI CRO audits and variation generation in every plan from €199/mo. For the most honest AI: GrowthBook uses advanced statistics (CUPED, Bayesian) without calling them AI — refreshingly straightforward.
+For enterprise budgets (€15K+/year): Kameleoon has the most comprehensive AI suite (AI Copilot, ML personalization, predictive targeting). For mid-market budgets: Varify.io offers AI CRO audits and variation generation from the Pro plan, billed in AI credits. For the most honest AI: GrowthBook uses advanced statistics (CUPED, Bayesian) without calling them AI — refreshingly straightforward.
 Can AI replace manual CRO?
 Not yet. AI excels at generating hypotheses and creating variations — the ideation phase. But deciding which tests to prioritize, interpreting results in business context, and designing a testing roadmap still requires human judgment. Think of AI as a CRO assistant that makes you faster, not a CRO replacement.
 Is AI personalization worth it for my site?

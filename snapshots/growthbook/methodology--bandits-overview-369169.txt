@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ Bandits
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -81,7 +78,6 @@ Copy page
 Run multi-armed bandits in GrowthBook to shift traffic toward the best variation on a single decision metric while reducing exposure to losers.
 Copy page
 Copy page
-​
 What are Bandits?
 Bandits, also known as multi-armed bandits, are a type of experiment where the traffic assigned to each variation changes during the experiment. This is in contrast to standard experiments, where the percentages of traffic assigned to variations are static during the experiment.
 When your bandit is running, we recalculate the percent of traffic to allocate to each variation based on which variation (or arm) is performing better on a single
@@ -101,13 +97,11 @@ Get started with our Bandit setup guide!
 If you expect the best variation to differ across user segments rather than there being one global winner, see
 Contextual Bandits
 , which learn a separate set of weights per user context.
-​
 When should I run a Bandit?
 You should run a bandit when:
 You want to reduce the cost of experimentation
 You have a clear decision metric you are optimizing for
 You have many arms you want to test against one another, and care less about learning about user behavior on several metrics
-​
 Why should I run a Bandit?
 Bandits can
 reduce the cost of experimentation
@@ -115,7 +109,6 @@ reduce the cost of experimentation
 Bandits can quickly determine which variations are underperforming and direct traffic to the top performers, allowing you to
 identify the best variation more quickly
 than a standard experiment. With ten variations, a bandit may be able to quickly determine that several are poor performers. Sending traffic to the higher performing variations improves your ability to distinguish those high performers.
-​
 Why should I run a standard Experiment instead?
 Bandits require a
 single decision metric
@@ -131,7 +124,6 @@ Bandits can even perform worse at selecting the best variation more quickly than
 If you are not using
 Sticky Bucketing
 , Bandits will cause users to change variations over time, which can be jarring for users if the feature being tested is not ephemeral, or easy to switch on and off for a given user.
-​
 Comparison of Bandits and Experiments
 While Experiments and Bandits can be used in a host of overlapping cases, there are some rough guidelines for when to use each:
 Characteristic
@@ -154,7 +146,6 @@ Yes
 Yes (with
 Sticky Bucketing
 )
-​
 GrowthBook’s Bandit implementation
 GrowthBook’s Bandit uses Thompson sampling, a Bayesian algorithm that balances
 exploration
@@ -170,14 +161,12 @@ exploits
 information about which arms are likely to be best. Sending more traffic to larger revenue arms saves money.
 Exploration vs exploitation is a fundamental tradeoff in adaptive experimentation. Proportional allocation in Thompson sampling nicely balances this tradeoff.
 In practice, GrowthBook ensures that each variation has at least 1% of traffic, in case your user behavior changes over time.
-​
 Weighting results across update periods
 Changing variation weights can make identical variations look different. Suppose users take up to a week to convert, and two variations perform the same. After the first week, noise makes one of them look slightly better, so the bandit starts sending it more new users. A week later, a larger share of that variation’s users arrived in the last few days and might not have converted yet. If GrowthBook pooled all users, that variation would look worse even though the two perform the same.
 To avoid this, GrowthBook groups users into cohorts by the period in which they were first exposed, where a period is the time between two weight updates. Variation weights stay fixed within a period, so within a cohort, users in every variation arrived over the same days and have had the same amount of time to convert. GrowthBook computes each variation’s mean within each cohort and then averages the cohort means, using the same weights for every variation: each cohort’s share of all users in the bandit. Every variation then reflects the same mix of early and recent users, and the shift in traffic no longer makes identical variations look different.
 Weighting does not fix everything. Users in recent cohorts are still inside their conversion window, so each weight update counts only the conversions they have made so far. This matters when a variation changes how quickly users convert. For example, an urgency message might make users buy sooner without making more of them buy. That variation looks better early on, so the bandit sends it more traffic even though its final conversion rate is no higher. This is why we recommend setting the
 update cadence
 based on how long users naturally take to convert.
-​
 FAQ
 Can I run a Bandit using the frequentist engine?
 No. Currently Bandits are available only under the Bayesian engine, where Thompson sampling is easy to employ.

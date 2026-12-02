@@ -1,5 +1,11 @@
 # https://developer.harness.io/docs/platform/authentication/single-sign-on-for-harness-mcp
 Single Sign-On (SSO) for Harness MCP | Harness Platform | Harness
+For the complete documentation index, see
+llms.txt
+. Markdown versions of documentation pages are available by appending
+.md
+to page URLs.
+Skip to content
 ⌘
 Ctrl
 k
@@ -73,6 +79,7 @@ Flex Pricing
 Manage Subscriptions
 Account Information and Alerts
 Usage Analytics
+LIMITED GA
 Cloud Marketplace
 Troubleshooting & Resources
 Tutorials
@@ -86,11 +93,6 @@ Reference Architecture
 Reference Architecture
 Powered by GitBook
 On this page
-For the complete documentation index, see
-llms.txt
-. This page is also available as
-Markdown
-.
 Copy
 On this page
 Documentation
@@ -530,7 +532,7 @@ Single Sign-On (SSO) with OpenID Connect (OIDC)
 Next
 Two-factor authentication
 Last updated
-1 day ago
+22 days ago
 Was this helpful?
 Resources
 Sign up
@@ -553,7 +555,13 @@ Copyright © 2026 Harness Inc.
 What you will learn in this topic
 Before you begin
 Configure SAML for Harness MCP
+Microsoft Entra ID (Azure AD)
+Okta
+Ping Identity (PingOne)
 Configure OIDC for Harness MCP
+Microsoft Entra ID (Azure AD)
+Okta
+Ping Identity (PingOne)
 Verify the configuration
 Frequently asked questions
 Next steps

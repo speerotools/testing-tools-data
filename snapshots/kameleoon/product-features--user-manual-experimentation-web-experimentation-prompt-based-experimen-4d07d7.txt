@@ -107,7 +107,6 @@ Discover how PBX Ideate analyzes your pages using a five-layer reasoning model a
 Copy page
 Copy page
 Kameleoon’s AI-powered PBX Ideate analyzes your website’s interface to identify friction points and automatically generates optimization hypotheses. It transforms raw interface observations into implementation-ready experiments, allowing you to launch tests faster and with higher confidence.
-​
 Overview
 Designed in partnership with Conversion by Gain, a leading experimentation agency, the PBX Ideate engine uses a hierarchical diagnostic structure to analyze your web pages. It mimics the reasoning of a CRO expert by analyzing your site’s visual hierarchy, content, and layout.
 Based on this analysis, the feature provides:
@@ -119,13 +118,10 @@ Experiment suggestions
 : Proposes concrete A/B test ideas to improve performance.
 Wireframe variations
 : Generates specific design changes (copy, layout, styling) ready for implementation.
-​
 How it works
 The system performs the analysis in the background using a five-layer reasoning model, ensuring every suggestion rests on behavioral data rather than guesses.
-​
 Analysis and problem detection
 The system takes a snapshot of your page and maps every component (button, headers, text blocks). It then clusters observations to identify problems: high-level friction that negatively impacts user behavior.
-​
 Root cause diagnosis
 For every problem, the system identifies a root cause that explains the psychological mechanism behind the friction. It classifies issues using the Lever Framework developed by Conversion. This framework organizes friction into five master levers:
 Comprehension
@@ -138,7 +134,6 @@ Cost
 : Is the perceived effort or price too high?
 Usability
 : Can the user interact with the interface easily?
-​
 Lever Framework
 Conversion’s
 Lever Framework
@@ -146,7 +141,6 @@ is a technical taxonomy designed to categorize UX features that influence user b
 For more information on the Lever Framework, see Conversion’s dedicated
 resource
 .
-​
 Cost
 The
 Cost Master Lever
@@ -169,7 +163,6 @@ Effort cost
 : The part of a soft-cost which refers to how “hard” using the product will actually be for a user to benefit.
 Commitment
 : How users contextualize the sense of commitment to the costs associated with a transaction or product.
-​
 Trust
 The
 Trust Master Lever
@@ -198,7 +191,6 @@ Payment Security
 : Refers to ways that sites can demonstrate to users that the site processes their information safely.
 Personal Information Requests
 : How the site handles and presents requests for sensitive information to the user.
-​
 Usability
 The
 Usability Master Lever
@@ -237,7 +229,6 @@ Progress presentation
 : About how the site presents users’ progress to them to demonstrate how far they’ve come in their journey.
 Positive feedback
 : Acknowledging when users take a desirable action on the site.
-​
 Comprehension
 The
 Comprehension Master Lever
@@ -260,7 +251,6 @@ Savings understanding
 : Explains the explicit financial benefits of an offer, such as percentage discounts or total money saved.
 Payment structure
 : Details the terms and timing of payment, including installments, subscription cycles, or fees.
-​
 Motivation
 The
 Motivation Master Lever
@@ -331,7 +321,6 @@ Human Depictions
 : The depiction of people as a means to make a company/product/service seem personable and accessible (friendly).
 Control
 : Users feeling a positive sense that they can adapt the product to their preferences.
-​
 FAQ
 How does PBX Ideate prioritize test ideas?
 PBX Ideate scores ideas based on potential impact using a model trained on more than 20,000 experiments.

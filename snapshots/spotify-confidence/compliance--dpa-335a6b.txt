@@ -1,188 +1,275 @@
 # https://confidence.spotify.com/dpa
-Data Processor Appendix | Confidence by Spotify
+Data Processor Appendix | Spotify Technology
 Skip to content
-Pricing
+About
 Blog
-Bootcamp
-Contact us
-Login
-Start free
-Technology
-DATA PROCESSOR APPENDIX
-This
-Appendix
-is made between you (the "
-Customer
-") and
-Spotify AB
-, and shall apply if and to the extent Spotify collects or otherwise processes
-Personal Data
-on behalf of the
-Customer
-in connection with performance of its obligation under the
-Agreement
-and as further described in
+FAQ
+Contact
+Data Processor Appendix
+Last updated: November 23, 2026
+This Data Processor Appendix (“
+DPA
+”) shall apply if and to the extent Spotify processes Personal Data (including Customer Data constituting Personal Data) on behalf of the Customer in connection with the performance of its obligations under the Agreement and as further described in
 Schedule 1
-to this
-Appendix
-.
-Definitions. For the purposes of this Appendix:
-"
+to this DPA. This DPA also governs Spotify’s use of Customer Data that is not Personal Data, as set out in Section 13. This DPA does not govern any processing of Personal Data for which Spotify acts as a Controller in accordance with its applicable privacy policy. However, where such Personal Data also constitutes Customer Data, the provisions of this DPA applicable to Customer Data shall continue to apply.
+#
+1. Definitions and interpretation
+For the purposes of this DPA, the terms “
 Controller
-", "
+”, “
 Processor
-", "
+”, “
 Data Subject
-", "
+”, “
 Personal Data
-", and "
+”, and “
 Personal Data Breach
-" shall mean as defined in the EU General Data Protection Regulation 2016/679 ("
-GDPR
-");
-"
+” shall have the meanings given in the Data Protection Legislation.
+“
 Affiliate
-" shall mean any entity that directly or indirectly controls, is controlled by, or is under common control with a Party;
-"
+” shall have the meaning given in the Agreement, or if not defined in the Agreement, shall mean any entity or entities that directly or indirectly controls, is controlled by, or is under common control with a Party, where “control” means direct or indirect ownership or control of more than fifty percent (50%) of voting interests;
+“
 Agreement
-" shall mean the Confidence Beta Terms of Service, and any related order forms or other agreement between Spotify and the Customer to which this Appendix is attached;
-"
+” shall mean the
+Master Customer Agreement
+, or another agreement entered into between Spotify and Customer governing Customer’s use of the applicable Services to Customer, which incorporates or references this DPA;
+“
 Business Day
-" shall mean a day (other than a Saturday, Sunday or public holiday) on which commercial banks are open for general banking business in Sweden, other than for Internet banking services only;
-"
+” shall mean a day (other than a Saturday, Sunday or public holiday) on which commercial banks are open for general banking business in Sweden, other than for Internet banking services only;
+“
+Customer
+” shall mean the entity or person that has entered into the Agreement with Spotify;
+“
+Customer Data
+” shall have the meaning given in the Agreement, or if not defined in the Agreement, shall mean all data, content, or information submitted to the Services by Customer or its users in the course of using the Services;
+“
 Data Protection Legislation
-" shall mean all data protection and privacy legislation applicable to the Parties, which for the avoidance of doubt shall include the GDPR;
-"
-Force Majeure
-" shall mean as defined in Section 8;
-"
+” shall mean all data protection and privacy legislation applicable to the Parties, which for the avoidance of doubt shall include the GDPR and the FADP, and applicable U.S. federal and state data protection and privacy laws, in each case as applicable;
+“
+FADP
+” shall mean the Swiss Federal Act on Data Protection;
+“
+GDPR
+” shall mean (i) Regulation (EU) 2016/679 as applicable from time to time; and/or (ii) Regulation (EU) 2016/679 as applicable as part of UK domestic law by virtue of section 3 of the European Union (Withdrawal) Act 2018 and as amended by the Data Protection, Privacy and Electronic Communications (Amendments etc) (EU Exit) Regulations 2019 (as amended);
+“
 Party
-"/"
+”/“
 Parties
-" shall mean the Customer and Spotify separately, or jointly, as the case may be; and
-"
+” shall mean the Customer and Spotify separately, or jointly, as the case may be;
+“
 Service
-" shall mean the Services, as defined by the Agreement.
-Special Undertakings of the Parties
-2.1
-Roles, ownership of Personal Data, processing, and purpose.
-For the purposes of processing Personal Data under the Agreement, the Customer shall be regarded as a Controller and Spotify shall be regarded as a Processor. Spotify may only process the Customer's Personal Data for the purposes and to the extent it is necessary for the fulfilment of Spotify's obligations under the Agreement.
-2.2
-Special undertakings of the Customer.
+” shall mean the products and related services provided by Spotify to Customer under the Agreement;
+“
+Spotify
+” shall mean the Spotify entity that is party to the Agreement;
+“
+Standard Contractual Clauses
+” shall mean: (i) in respect of Personal Data subject to the GDPR as applicable in the European Economic Area, the standard contractual clauses for the transfer of personal data to third countries pursuant to the GDPR, adopted by the European Commission under Commission Implementing Decision (EU) 2021/914, including the text of module two (“
+EU SCCs
+”); (ii) in respect of Personal Data subject to the GDPR as applicable in the United Kingdom, the International Data Transfer Addendum to the EU Commission Standard Contractual Clauses, issued by the Information Commissioner and laid before Parliament in accordance with s.119A of the Data Protection Act 2018 on 2 February 2022 (“
+UK Addendum
+”); and (iii) in respect of Personal Data subject to the Data Protection Legislation in Switzerland, the EU SCCs, provided that any references in the clauses to the GDPR shall refer to the FADP; the term ‘member state’ must not be interpreted in such a way as to exclude Data Subjects in Switzerland from the possibility of suing for their rights in their place of habitual residence in accordance with clause 18(c) of the EU SCCs; the supervisory authority pursuant to clause 13 of the EU SCCs is the Swiss Federal Data Protection and Information Commissioner; and the clauses shall also protect the data of legal persons under the FADP as in force from time to time; and
+“
+Sub-processor
+” shall mean as defined in Section 5 of this DPA.
+#
+2. Roles, ownership of Personal Data, processing, and purpose
+For the purposes of processing the Customer’s Personal Data under the Agreement, the Customer shall be regarded as a Controller and Spotify shall be regarded as a Processor. Spotify may only process the Customer’s Personal Data for the purposes and to the extent it is necessary for the fulfillment of Spotify’s obligations under the Agreement.
+#
+3. Undertakings of the Customer
 The Customer undertakes to:
-Ensure that under the Data Protection Legislation there is a legally valid ground for processing the Personal Data covered by this Appendix;
-Ensure that the Data Subjects, as required by the Data Protection Legislation, have received sufficient information regarding the processing, including information that Spotify may process the Personal Data on behalf of the Customer;
-Immediately after it is brought to the Customer's attention, inform Spotify of any erroneous, rectified, updated, or deleted Personal Data subject to Spotify's processing; and
-In a timely manner, provide Spotify with lawful and documented instructions regarding Spotify's processing of Personal Data.
-2.3
-Special undertakings of Spotify.
+(a) Comply with all requirements of the Data Protection Legislation which are applicable to it in respect of Personal Data processed for it by Spotify pursuant to this DPA;
+(b) Ensure that under the Data Protection Legislation there is a legally valid ground for processing the Personal Data covered by this DPA;
+(c) Ensure that the Data Subjects, as required by the Data Protection Legislation, have received sufficient information regarding the processing, including information that Spotify may process the Personal Data on behalf of the Customer;
+(d) Immediately after it is brought to the Customer’s attention, inform Spotify of any erroneous, rectified, updated, or deleted Personal Data subject to Spotify’s processing; and
+(e) In a timely manner, provide Spotify with lawful and documented instructions regarding Spotify’s processing of Personal Data.
+#
+4. Undertakings of Spotify
 Spotify undertakes to:
-Ensure that such employees (of Spotify or its subcontractors) which process Personal Data on behalf of the Customer have contractually committed themselves to confidentiality;
-Take all measures required pursuant to GDPR, Article 32;
-Taking into account the nature of the processing, assist the Customer by appropriate technical and organisational measures, insofar as this is possible, for the fulfilment of the Customer's obligations to respond to requests for exercising the Data Subject's rights laid down in the Data Protection Legislation;
-Except in cases of Personal Data Breach, upon a timely request by the Customer, assist the Customer in ensuring compliance with the obligations pursuant to GDPR, Articles 32 to 36; and
-Make available to the Customer the information necessary to demonstrate compliance with Spotify's obligations laid down in this Appendix and allow for and contribute to audits, including inspections, conducted by Customer or another third party mandated by it, in accordance with Section 5.
-Spotify shall immediately inform the Customer if, in its opinion, an instruction issued by the Customer infringes the Data Protection Legislation.
-Subcontractors.
-The Customer acknowledges and agrees that Spotify and Spotify's Affiliates respectively may engage third-party subcontractors in connection with the provision of the Service. A current list of all subcontractors for the Service is accessible at Schedule 2.
-Spotify confirms that it has entered (or, for future appointments, will enter) into a written agreement with the subcontractor incorporating terms which are substantially similar to those set out in this Appendix.
-Spotify will give the Customer notice, by email, of any new subcontractors in advance of providing that subcontractor with access to Personal Data. The Customer may reasonably object to Spotify's use of a new subcontractor by notifying Spotify promptly in writing within ten Business Days after Spotify's notice in accordance with above. Such notice shall explain the reasonable grounds for the objection.
-If the Customer's Personal Data is to be transferred to and processed by a subcontractor located outside the EU/EEA, Spotify is obliged to ensure it has implemented a data transfer solution compliant with the Data Protection Legislation prior to transferring such data.
-For the avoidance of doubt, Customer fully and explicitly consents to the use of subcontractors with whom Spotify has agreements in place at the time this Appendix enters into force, including all Spotify Affiliates, regardless if they have been engaged as subcontractors at the time of this Appendix.
-Data Transfers.
-The EU standard contractual clauses adopted by decision of 4 June 2021 document number C/2021/3972 (module 2, controllers to processors) (
-"SCCs"
-) shall apply to any transfers of Personal Data under this DPA from the European Union (
-"EU"
-) and the European Economic Area (
-"EEA"
-) to countries which do not ensure an adequate level of data protection within the meaning of Applicable Laws of the foregoing territories, to the extent such transfers are subject to such Applicable Laws.
-The parties agree that Customer is the "data exporter" and Spotify is the "data importer" as defined in the SCCs.
-For the purposes of Annex I of the Appendix to the SCCs, the following will apply:
-List of Parties. The names and contact details of the parties shall be as set out in the applicable order form or customer Intake form for the Service.
-Description of Transfer.
-Data subjects:
-Users of the Service; customers, employees, contractors and other agents of the Customer.
-Categories of data.
-As provided for in the Agreement.
-Sensitive data:
-None
-Frequency of transfer:
-Continuous
-Nature and purpose of processing:
-To provide the Service under the Agreement.
-Period for which data will be retained
-: To the extent required to provide the Service under the Agreement.
-Competent Supervisory Authority. The relevant competent supervisory authority(ies) for the Customer as data exporter as applicable.
-For purposes of Annex II of the Appendix to the SCCs, the following will apply:
-Data importer shall undertake appropriate technical and organizational security measures to protect personal data against the unauthorized or unlawful processing of personal data and against accidental loss or destruction of, or damage to, personal data. These measures should take into account available encryption technology and the costs of implementing the specific measures and must ensure a level of security appropriate to the harm that might result from a breach of security and the nature of the data to be protected.
-The parties further agree that: (i) option 2 in clause 9 of the SCCs shall apply for the general authorisation for the use of sub-processors with a time period of thirty days for notice of the addition or replacement of sub-processors; (ii) the optional additional clauses of the SCC shall not apply; and (iii) the laws and courts of Sweden shall apply for the purposes of clause 17 of the SCC. Information for the purposes of impact assessments is available if requested.
-Audit Rights.
-Spotify will, during normal business hours and upon reasonable notice make available to the Customer all information necessary to demonstrate compliance with the obligations laid down in this Appendix and the Data Protection Legislation (including processing that may be carried out by Spotify's subcontractors, if any) and allow for and contribute to reasonable audits, including inspections, conducted by the Customer or another auditor mandated by the Customer.
+(a) Ensure that such employees (of Spotify or its subcontractors) which process Personal Data on behalf of the Customer have contractually committed themselves to confidentiality;
+(b) Take all measures required pursuant to applicable Data Protection Legislation regarding security of processing (including measures equivalent to those required under Article 32 of the GDPR), as further described in
+Schedule 2
+to this DPA;
+(c) Taking into account the nature of the processing, assist the Customer by appropriate technical and organisational measures, insofar as this is possible, for the fulfilment of the Customer’s obligations to respond to requests for exercising the Data Subject’s rights laid down in the Data Protection Legislation;
+(d) Except in cases of a Personal Data Breach, upon a timely request by the Customer, assist the Customer in ensuring compliance with its obligations regarding security of processing, data protection impact assessments, prior consultation with supervisory authorities, and notification of Personal Data Breaches pursuant to applicable Data Protection Legislation (including obligations equivalent to those under Articles 32 to 36 of the GDPR);
+(e) Notify Customer without undue delay on becoming aware of a Personal Data Breach, and take reasonable steps to mitigate the impact of any such Personal Data Breach and to reasonably cooperate with Customer to enable Customer to comply with its obligations under Data Protection Legislation. To the extent necessary and reasonably requested by Customer, Spotify will, at Customer's expense, assist Customer with its required notification obligations under Data Protection Legislation;
+(f) Promptly notify Customer if Spotify receives a request from a Data Subject in relation to Customer’s Personal Data, and not respond to such request except on Customer's documented instructions or as required by Data Protection Legislation;
+(g) Make available to the Customer the information necessary to demonstrate compliance with Spotify’s obligations laid down in this DPA and allow for and contribute to audits, including inspections, conducted by Customer or another third party mandated by it, in accordance with Section 8 of this DPA; and
+(h) Immediately inform the Customer if, in Spotify’s opinion, an instruction issued by the Customer infringes the Data Protection Legislation.
+#
+5. Sub-processors
+The Customer approves the third party Processors of Personal Data appointed by Spotify (“
+Sub-processors
+”) as of the effective date of this DPA and gives Spotify a general authorisation to appoint and replace its Sub-processors. A list of all current Sub-Processors is accessible in
+Schedule 3
+to this DPA.
+Spotify will notify Customer in writing of any intended changes concerning the addition or replacement of its Sub-processors, thereby giving Customer the opportunity to, on reasonable grounds, object to such changes within ten (10) Business Days from the receipt of the notice in writing.
+Spotify confirms that it has entered (or, for future appointments, will enter) into a written agreement with each Sub-processor containing data protection obligations substantially similar to those in this DPA with respect to the protection of Customer’s Personal Data to the extent applicable to the nature of the services provided by such Sub-processor. If the Customer's Personal Data is to be transferred to and processed by a Sub-processor located in a country that does not ensure an adequate level of data protection within the meaning of the applicable Data Protection Legislation, Spotify is obliged to ensure it has implemented a data transfer solution compliant with the Data Protection Legislation prior to such transfer.
+For the avoidance of doubt, Customer fully and explicitly consents to the use of subcontractors with whom Spotify has agreements in place at the time this DPA enters into force, including all Spotify Affiliates, regardless of whether they have been engaged as Sub-processors at the time of this DPA.
+#
+6. Data Transfers
+Spotify may transfer Personal Data to countries that do not ensure an adequate level of data protection within the meaning of the applicable Data Protection Legislation where permitted under such legislation.
+For any transfer between Customer and Spotify under this DPA from the European Economic Area, the United Kingdom or Switzerland to countries which do not ensure an adequate level of data protection within the meaning of the Data Protection Legislation of the foregoing territories, the Parties hereby incorporate by reference the Standard Contractual Clauses to form part of this DPA, with the parties and the annexes to the Standard Contractual Clauses being as set out in this Section 6.
+For the purposes of the EU SCCs, the parties agree:
+(a) that Customer is the “data exporter” and Spotify is the “data importer” as defined in the EU SCCs;
+(b) that (i) option 2 in clause 9 of the EU SCCs shall apply for the general authorisation for the use of Sub-processors with a time period of ten (10) Business Days for notice of the addition or replacement of Sub-processors; (ii) the optional additional clauses of the EU SCCs shall not apply; and (iii) the laws and courts of Sweden shall apply for the purposes of clause 17 of the EU SCCs. Information for the purposes of impact assessments is available if requested;
+(c) that the following will apply for the purposes of Annex I of the Appendix to the EU SCCs:
+(i)
+List of Parties
+: The names and contact details of the Parties shall be as set out in the applicable order form or the Agreement.
+(ii)
+Description of Transfer
+:
+Data Subjects: Users of the Service; customers, employees, contractors and other agents of the Customer.
+Categories of data: As provided for in the Agreement.
+Sensitive data: None.
+Frequency of transfer: Continuous.
+Nature and purpose of processing: To provide the Service under the Agreement.
+Period for which data will be retained: To the extent required to provide the Service under the Agreement.
+(iii)
+Competent Supervisory Authority
+: The relevant competent supervisory authority(ies) for the Customer as data exporter as applicable.
+(d) that the following will apply for the purposes of Annex II of the Appendix to the EU SCCs: Data importer shall undertake appropriate technical and organizational security measures to protect personal data against the unauthorized or unlawful processing of personal data and against accidental loss or destruction of, or damage to, personal data. These measures should take into account available encryption technology and the costs of implementing the specific measures and must ensure a level of security appropriate to the harm that might result from a breach of security and the nature of the data to be protected.
+For the purposes of transfers subject to the FADP, the EU SCCs shall apply with the modifications set out in the definition of Standard Contractual Clauses in this DPA. The details of the Parties, the description of transfer, and the technical and organisational measures set out in Annexes I and II of the EU SCCs section above shall apply equally to such transfers.
+For the purposes of the UK Addendum, as permitted by clause 17 of such addendum, the Parties agree to change the format of the information set out in Part 1 of the addendum so that:
+(a) the details of the parties in table 1 shall be as set out in Annex I of the EU SCCs section above (with no requirement for signature);
+(b) for the purposes of table 2, the addendum shall be appended to the EU SCCs (including the selection of modules, the disapplication of such optional clauses, and the selection of the option and timescales for Clause 9 to the EU SCCs, as specified in the EU SCCs section above); and
+(c) the appendix information listed in table 3 shall be as set out in Annexes I and II of the EU SCCs section above.
+#
+7. Transfer of U.S. Personal Data
+This Section 7 applies solely to the extent that the Agreement involves processing that constitutes or may constitute a “covered data transaction” as defined in 28 CFR Part 202. Where this Section 7 applies, capitalized terms not otherwise defined shall have the meanings ascribed to them in 28 CFR Part 202.
+To the extent Spotify Accesses or otherwise processes Sensitive Personal Data in connection with the Agreement, Spotify represents and warrants that it will not do so in a manner that would result in a Restricted Transaction or prohibited Data Brokerage under 28 CFR Part 202.
+Spotify shall promptly notify Customer if Spotify becomes aware of a change in its ownership or corporate structure that would cause Spotify (or a relevant Affiliate processing under this Agreement) to be deemed a Covered Person under 28 CFR Part 202, such that continued processing of Sensitive Personal Data under the Agreement would constitute a Restricted Transaction or prohibited Data Brokerage. Upon such notice, Spotify shall cease further processing of such Sensitive Personal Data, and Customer may terminate the Agreement, in whole or in part, upon written notice.
+Without limitation of Spotify’s other obligations under this DPA, to the extent it Accesses or processes Sensitive Personal Data in connection with the Agreement, Spotify shall:
+(a) not transfer or enable Access to such data to: (i) any Covered Person or Country of Concern except as permitted under 28 CFR Part 202; or (ii) any other Foreign Person unless equivalent contractual protections consistent with this Section 7 are in place;
+(b) not take any action that would cause a violation of 28 CFR Part 202 by either party; and
+(c) promptly notify Customer if it is unable to comply with this Section 7.
+#
+8. Audit Rights
+Spotify will, during normal business hours and upon reasonable notice, make available to the Customer all information necessary to demonstrate compliance with the obligations laid down in this DPA and the Data Protection Legislation (including processing that may be carried out by Spotify’s Sub-processors, if any) and allow for and contribute to reasonable audits, including inspections, conducted by the Customer or another auditor mandated by the Customer.
 Spotify accepts and agrees that supervisory authorities may request information from Spotify, and carry out investigations in the form of data protection audits of Spotify, in accordance with Data Protection Legislation.
-The Customer is responsible for all reasonable costs associated with the audit, save for when the audit concludes a material breach of Spotify's undertakings in violation of this Appendix. If so, Spotify shall compensate the Customer for reasonable and verified costs associated with the audit.
-Termination of the Service.
-Upon termination of the Service provided under the Agreement, Spotify shall, upon the Customer's request, return all Personal Data in Spotify's possession to the Customer or securely destroy such Personal Data and demonstrate to the satisfaction of the Customer that it has taken such measures, unless storage of the Personal Data is required under Data Protection Legislation.
-Liability.
-Each Party shall compensate the other Party for all losses due to claims from third parties resulting from, arising out of, or relating to any breach by such first-mentioned Party of this Appendix. Notwithstanding the above, Spotify shall not be held liable for indirect losses, including damages and/or consequential damages such as loss of profit or revenue, or other economic losses incurred pursuant to this Appendix, except in cases of wilful intent or gross negligence on part of Spotify. Spotify's total liability towards the Customer under this Appendix shall never exceed the greater of 100 EURO or the amounts, if any, paid to Spotify pursuant to the Agreement during the last twelve (12) months' period.
-Force Majure.
-Spotify shall not be liable for any default or delay in the performance of its obligations under this Appendix if and to the extent the default or delay is caused by circumstances that are outside Spotify's control and that Spotify could not reasonably have foreseen or prevented by reasonable precaution ("
-Force
-Majeure
-"). A failure by a subcontractor will be considered a Force Majeure event provided that the underlying reason for the subcontractor's non-performance is an event which, if it had been related directly to Spotify, would have qualified as a Force Majeure event under this Appendix.
-Miscellaneous.
-Spotify may assign this Appendix, and its rights and obligations hereunder, to any Spotify Affiliate without the Customer's consent. The Customer may not assign this Appendix, or any of its rights and obligations hereunder, without Spotify's prior written consent.
-SCHEDULE 1 to DATA PROCESSOR APPENDIX
-- Description of the processing of personal data
-Subject matter
-The subject matter of this agreement concerns Spotify's provision of the Service to the Customer.
-Nature and purpose
+The Customer is responsible for all reasonable costs associated with the audit, save for when the audit concludes a material breach of Spotify’s undertakings in violation of this DPA. If so, Spotify shall compensate the Customer for reasonable and verified costs associated with the audit.
+#
+9. Deletion of Personal Data
+Following expiration or termination of the Agreement, Spotify will delete Personal Data in accordance with the applicable data deletion provisions of the Agreement. If the Agreement does not specify a deletion timeline, Spotify will delete Personal Data within ninety (90) days following expiration or termination. Notwithstanding the foregoing, Spotify may retain Personal Data as required by Data Protection Legislation or in accordance with its standard backup or record retention policies, provided that, in either case, Spotify will maintain the confidentiality of, and otherwise comply with the applicable provisions of this DPA with respect to, retained Personal Data and not further process it except as required by Data Protection Legislation.
+#
+10. Liability
+The liability of each Party under this DPA shall be subject to the limitations and exclusions of liability set out in the Agreement.
+#
+11. Force Majeure
+Spotify shall not be liable for any default or delay in the performance of its obligations under this DPA if and to the extent the default or delay is caused by circumstances that are outside Spotify’s control and that Spotify could not reasonably have foreseen or prevented by reasonable precaution. A failure by a subcontractor, including any Sub-processor, will be considered a Force Majeure event provided that the underlying reason for the subcontractor’s non-performance is an event which, if it had been related directly to Spotify, would have qualified as a Force Majeure event under this DPA.
+#
+12. Miscellaneous
+Spotify may assign this DPA, and its rights and obligations hereunder, to any Spotify Affiliate without the Customer’s consent. The Customer may not assign this DPA, or any of its rights and obligations hereunder, without Spotify’s prior written consent.
+#
+13. Customer Data
+The obligations set out in Sections 4(a), 4(b), 4(e) and 9, and Schedule 2, shall apply with equal force to all Customer Data collected, received or otherwise processed by Spotify under the Agreement, regardless of whether such Customer Data constitutes Personal Data. For the purposes of this Section 13, references to “Personal Data” in Sections 4(a), 4(b) and 9, and Schedule 2, shall be read as references to “Customer Data”, and references to “Personal Data Breach” in Section 4(e) shall be read as including any security incident affecting Customer Data, where security incident means any confirmed unauthorized or unlawful access to, or unauthorized disclosure, acquisition, use, alteration or loss of, Customer Data.
+Schedule 1: Description of the Processing of Personal Data
+The data processing activities carried out by Spotify under the DPA are as follows.
+#
+1. Subject matter
+The subject matter concerns Spotify’s provision of the Service to the Customer under the Agreement.
+#
+2. Nature and purpose
 Spotify will process the Customer’s Personal Data for the purposes of providing the Service to the Customer in accordance with the Agreement.
-Data categories
-Spotify shall process Personal Data relating to individuals provided to Spotify via the Service in accordance with the Agreement.
-Data subjects
-The Personal Data processed concern the following categories of Data Subjects:
-Users of the Service
-Customers, employees, contractors, and other agents of the Customer
-Duration of processing
-Spotify shall process Personal Data during the terms of the Agreement and not thereafter except if specifically instructed to do so by the Customer or if required by law.
-SCHEDULE 2 to DATA PROCESSOR APPENDIX
-- List of subcontractors
-Entity name: Google LLC Subcontractor activity: Cloud Service Provider
-Entity name: Okta, Inc Subcontractor activity: Identity and Access Management Service Provider
-Learn more
-Feature flags
-Confidence Loop
-Product Analytics
-Session Recordings
-About Confidence
-Read our blog
-Take the bootcamp
-See comparisons
-Glossary
-Why not Bayes?
-RFP guides
-Listen to us
+#
+3. Data categories
+Contact details (such as name and email address), user account and profile information, authentication and access data, and any other Personal Data contained in Customer Data submitted to the Service.
+#
+4. Data Subjects
+The Personal Data processed concerns users authorized by Customer to access the Service, and any other individuals whose Personal Data is submitted to the Service by Customer or its Users.
+#
+5. Duration of processing
+Spotify shall process Personal Data during the terms of the Agreement and not thereafter except if specifically instructed to do so by the Customer or if required under applicable law.
+Schedule 2: Security Measures
+Spotify shall implement and maintain the following administrative, technical, and organizational security measures to protect Personal Data. Where a product is designated as “Beta” or “Pre-GA,” Section 13 (Compliance and Attestation) sets out the applicable attestation status.
+#
+1. Security Program
+Spotify shall maintain a comprehensive information security program that includes: (a) written security policies reviewed at least annually; (b) designated security leadership with oversight authority; and (c) enterprise-wide and product-specific risk assessments conducted at least annually.
+#
+2. Personnel Security
+Personnel with access to Personal Data shall: (a) be subject to background screening in accordance with applicable laws; (b) be bound by confidentiality agreements; and (c) complete security awareness training upon hire and at least annually thereafter.
+#
+3. Third-Party Management
+Third-party suppliers and subprocessors that process or access Personal Data shall be subject to (a) a risk-based assessment prior to onboarding; (b) ongoing monitoring; and (c) contractual obligations to maintain appropriate security controls.
+#
+4. Infrastructure
+Spotify Technology Products are hosted on enterprise cloud platforms, which may include Google Cloud Platform (GCP), Amazon Web Services (AWS), and Microsoft Azure. Spotify shall require that each Cloud Provider maintain industry-recognized security attestations or certifications (e.g., SOC 2 Type II, ISO 27001) for the infrastructure services used to host Spotify Technology Products. Spotify is responsible for securing the applications, access controls, and configurations deployed within those environments.
+#
+5. Encryption
+Personal Data shall be encrypted: (a) in transit using TLS 1.2 or higher; and (b) at rest using industry-standard encryption algorithms.
+#
+6. Isolation
+Logical controls shall be implemented to segregate Customer’s Personal Data from the data of other customers.
+#
+7. Access Controls
+Access to systems processing Personal Data shall be: (a) managed through centralized identity and access management; (b) granted on the principle of least privilege, need-to-know basis; (c) protected by Multi-Factor Authentication (MFA) for production environments, source code repositories, and data stores; (d) reviewed periodically; and (e) revoked upon personnel role change or termination.
+#
+8. Secure Development
+Spotify shall maintain a secure Software Development Lifecycle (SDLC) for all Spotify Technology Products that includes: (a) Secure coding principles and guidelines; (b) automated static code analysis and dependency vulnerability scanning in the development pipeline; and (c) formal change management process with peer review, testing, and approval prior to production deployment.
+#
+9. Vulnerability Management
+Spotify shall: (a) perform continuous automated vulnerability scanning across Spotify Technology Products and supporting infrastructure; (b) conduct penetration testing at least annually by a qualified third-party vendor; (c) remediate identified vulnerabilities in accordance with established security policies and timelines; and (d) maintain a bug bounty program for external security vulnerability reporting.
+#
+10. Logging and Monitoring
+Spotify shall maintain automated logging and monitoring of security-relevant events within production environments.
+#
+11. Incident Response
+Spotify shall maintain a written Incident Response Plan (IRP). In the event of a security incident (as defined in Section 13 of the DPA), Spotify shall: (a) take reasonable steps to contain and remediate the incident; (b) notify Customer without undue delay in accordance with the DPA; and (c) conduct a post-incident review.
+#
+12. Business Continuity
+Spotify shall maintain business continuity and disaster recovery plans. The recovery plans shall be tested at least annually.
+#
+13. Compliance and Attestation
+Spotify shall undergo a SOC 2 Type II examination at least annually by an independent third-party auditor for each in-scope GA product.
+Products designated as “Beta”, “Early Access”, “Pre-GA”, or similar designation, are not included in the SOC 2 examination scope until they reach general availability and are incorporated into the production audit boundary for the next annual examination.
+Schedule 3: List of Sub-processors
+The following Sub-processors may be engaged by Spotify in connection with the provision of the Services. The specific Sub-processors applicable to Customer depend on the Services provided under the Agreement.
+Akamai Technologies, Inc.
+AlphaAI Technologies Inc. (Tavily)
+Amazon Web Services, Inc.
+Anthropic, PBC
+Cloudflare, Inc.
+Embedchain, Inc. (Mem0)
+Fastly, Inc.
+Functional Software, Inc. (Sentry)
+Get Turnout, Inc. (Unthread)
+Google LLC
+HubSpot, Inc.
+Intercom, Inc.
+Microsoft Corporation
+Okta, Inc.
+OpenAI, L.L.C.
+Polar Software Inc.
+Tiptap GmbH
+Products
+Portal
 (opens in a new tab)
-Read our docs
-Status page
+Confidence
+Free
 (opens in a new tab)
-Solutions
-Startups
-Scale-ups
-Enterprise
-Engineers
-Data scientists
-Product managers
-Need help
-Contact us
+Xirp
+(opens in a new tab)
+Plugins for Backstage
+(opens in a new tab)
+Company
+About
+Blog
+FAQ
+Contact
+Follow us
+LinkedIn
+(opens in a new tab)
+X
+(opens in a new tab)
 Legal
-Terms of Service
-Data Protection Agreement
 Privacy Policy
+(opens in a new tab)
+Master Customer Agreement
 Security
 Cookie Settings
 (opens in a new tab when cookie preferences are unavailable)
 ©
 2026
 Spotify
+Spotify technology for developer teams.

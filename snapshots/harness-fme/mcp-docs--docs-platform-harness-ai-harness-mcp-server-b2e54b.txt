@@ -1,5 +1,11 @@
 # https://developer.harness.io/docs/platform/harness-ai/harness-mcp-server/
 Harness MCP Server | Harness Platform | Harness
+For the complete documentation index, see
+llms.txt
+. Markdown versions of documentation pages are available by appending
+.md
+to page URLs.
+Skip to content
 ⌘
 Ctrl
 k
@@ -61,6 +67,7 @@ OpenAI Model Connector
 Harness LLM Connector
 Anthropic Connector
 OpenAI Connector
+Grok Bot Connector
 MCP Server
 Configure AI Clients
 Hosted MCP
@@ -82,6 +89,7 @@ Flex Pricing
 Manage Subscriptions
 Account Information and Alerts
 Usage Analytics
+LIMITED GA
 Cloud Marketplace
 Troubleshooting & Resources
 Tutorials
@@ -95,11 +103,6 @@ Reference Architecture
 Reference Architecture
 Powered by GitBook
 On this page
-For the complete documentation index, see
-llms.txt
-. This page is also available as
-Markdown
-.
 Copy
 On this page
 Documentation
@@ -235,11 +238,11 @@ Model Context Protocol specification
 : Understand the underlying protocol.
 Give feedback
 Previous
-OpenAI Connector
+Grok Bot Connector
 Next
 Configure AI Clients
 Last updated
-8 days ago
+29 days ago
 Was this helpful?
 Resources
 Sign up
@@ -263,6 +266,8 @@ What you will learn in this topic
 Before you begin
 Quick start
 Install with an alternative method
+Global install
+Build from source
 CLI usage
 How it works
 Next steps

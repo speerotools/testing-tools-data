@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -39,24 +36,20 @@ Choose a GrowthBook SDK for JavaScript, React, Python, Node.js, mobile, or the e
 Copy page
 Copy page
 GrowthBook SDKs are lightweight libraries that let you use feature flags and run experiments in your application. They handle feature evaluation and assignment logic.
-​
 What SDKs Do
 The SDK has two main responsibilities:
 Fetch features from the API
 : The SDK downloads your feature definitions from GrowthBook and caches them for fast access.
 Evaluate features
 : Using attributes you provide (like user ID, country, or subscription plan), the SDK evaluates your targeting rules and returns the appropriate feature values. This evaluation happens wherever the SDK runs—in the browser, on your server, or at the edge.
-​
 Running Experiments
 To measure experiment results, the SDK needs to log which variation was assigned. This is done through a tracking callback—a function you provide that sends assignment data via your event tracking system (like Segment, Mixpanel, or GA4).
 Without a tracking callback, the SDK will still assign variations and your features will work, but you won’t be able to analyze experiment results in GrowthBook.
 All SDKs use the same assignment logic, so the same attributes always produce the same variation regardless of which SDK you use. Each SDK has documentation on setting up tracking callbacks, and many offer
 pre-built integrations
 with popular analytics tools.
-​
 Choosing the Right SDK
 The main differences between SDK types are where they run and what problems they solve best.
-​
 Client SDKs
 Where they run:
 In the browser or mobile device
@@ -84,7 +77,6 @@ Kotlin
 Flutter
 ,
 React Native
-​
 Server SDKs
 Where they run:
 On your backend infrastructure
@@ -114,7 +106,6 @@ Go
 C#
 ,
 Elixir
-​
 Edge SDKs
 Where they run:
 On edge platforms/CDNs (Cloudflare Workers, Fastly Compute, Lambda@Edge)
@@ -136,10 +127,8 @@ Lambda@Edge
 Not sure which to choose?
 Most users start with a client SDK
 . They’re the easiest to implement and work great for UI changes and experiments.
-​
 Getting Started
 Choose your SDK below to see installation and setup instructions:
-​
 Client
 HTML Script Tag
 Drop-in script for any website or low-code platform
@@ -159,7 +148,6 @@ Swift (iOS)
 Native iOS development
 React Native
 Cross-platform React Native apps
-​
 Server
 Node.js
 Express, Fastify, and Node.js servers
@@ -181,7 +169,6 @@ Rust
 Actix, Axum, Rocket, and more
 Vercel
 Vercel Flags SDK with Edge Config
-​
 Edge
 Cloudflare Workers
 Low-latency edge computing on Cloudflare’s network

@@ -14,8 +14,7 @@ Product Docs
 /
 SRM Checks
 SRM Checks
-Understand how Statsig detects sample ratio mismatch (SRM) and how to debug skewed traffic splits.
-SRM - sample ratio mismatch
+Learn how Statsig detects sample ratio mismatch (SRM) and how to debug skewed traffic splits.
 Sample ratio mismatch (SRM) occurs when the observed allocation of unique users between test groups differs from the expected allocation or split of the test. Refer to the
 Statsig blog post on sample ratio mismatch
 for background.
@@ -24,17 +23,23 @@ SRM checks
 Statsig runs SRM checks on all experiments and feature gates as part of Health Checks (refer to
 Health Checks
 ). Statsig uses a Chi-squared test to identify whether the split of users between groups indicates a sample ratio mismatch.
-Statsig automatically analyzes data by common dimensions that the Statsig SDK logs to identify potential drivers of SRM. These include sdk_type, sdk_version, reason, is_bot, browser_name, browser_version, os, os_version, and region.
+Statsig automatically analyzes data by common dimensions that the Statsig SDK logs to identify potential drivers of SRM. These include sdk_type, sdk_version, reason, is_bot, browser_name, browser_version, os, os_version, and region. When the check reports an imbalance, select
+Open Debugger
+to open the
+Debug SRM
+dialog. The
+P-value Over Time
+tab charts the SRM p-value by day, and the
+P-value By Group
+tab lists the unit count and SRM p-value for each dimension value.
 Was this helpful?
 For AI agents: a documentation index is available at
 /llms.txt
 . Append .md to any page URL for markdown, or send Accept: text/markdown.
 On this page
-SRM - sample ratio mismatch
 SRM checks
 Copy Markdown
 On this page
-SRM - sample ratio mismatch
 SRM checks
 More
 Product Docs
@@ -80,12 +85,12 @@ Agent Experimentation
 Overview
 Setup
 AI Configs
-Graders
+Evaluators
 Datasets
-Evals
+Runs
 Playground
-Offline Evals
-Online Evals
+Offline Evaluation
+Online Evaluation
 AI Traces
 Other Features
 Low-Code Experiments
@@ -103,3 +108,39 @@ Ingesting Open Telemetry Data
 Testing your Gates/Experiments
 Migration Guides
 FAQ
+Platform
+Feature Management
+Experimentation
+Data Warehouse
+Product Analytics
+Session Replay
+Marketing Experiments
+Web Analytics
+Test Drive Now
+Why Statsig
+Product Observability
+How It Works
+Build vs Buy
+Pricing
+Customer Stories
+Testimonials
+Resources
+Docs
+Code
+Blog
+Product Updates
+A/B Test Calculator
+Integrations
+Join Community
+Events
+Feedback
+Status
+Company
+About Us
+Careers
+Pets
+Terms
+Privacy Policy
+Contact Us
+© 2026 Statsig, LLC
+Hello from Bellevue, WA

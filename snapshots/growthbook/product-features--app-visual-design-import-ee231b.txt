@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ Design to Variant: Import from Figma or Image
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -97,7 +94,6 @@ into a self-contained, testable variation. Instead of nudging the existing page 
 scoped component
 (HTML + CSS, occasionally a little JS) and places it on the page as a variation.
 This is the fastest way to test a design your team already mocked up — a new hero, a redesigned pricing card, a promo banner — without hand-coding it.
-​
 When to use it
 ✅ A
 self-contained section or component
@@ -110,7 +106,6 @@ image
 ⚠️
 Not
 for full-page redesigns or whole-navigation overhauls. The AI is tuned to produce one in-page component; if the design is essentially a new page, it will tell you it’s too large and decline rather than produce something broken. Break it into sections instead.
-​
 Open the importer
 Install and connect the
 AI Visual Editor
@@ -122,10 +117,8 @@ Import from Figma or a mockup
 . The
 Design → Variant
 panel opens.
-​
 1. Choose a source
 The panel has two source tabs:
-​
 Figma link
 Paste a link to a
 specific frame
@@ -139,14 +132,12 @@ Connecting Figma
 below). The connection is
 read-only
 and scoped to the file you link — GrowthBook never edits your Figma files.
-​
 Mockup image
 No Figma needed.
 Upload
 a PNG, JPEG, or WebP (up to 8 MB), or
 paste an image URL
 . Anything works: a Figma export, a screenshot of a competitor, a Sketch/Photoshop mockup, even a whiteboard photo.
-​
 2. Place it on the page
 Place it in
 — click
@@ -168,7 +159,6 @@ Replaces everything inside the target. (Can’t target
 /
 <html>
 — that would wipe the page; pick a specific container.)
-​
 3. Add instructions (optional) and generate
 Use
 Extra instructions
@@ -190,7 +180,6 @@ Manual mode
 or
 global CSS
 if needed before saving.
-​
 Connecting Figma
 The first time you use the Figma source, click
 Connect Figma
@@ -211,14 +200,12 @@ If you see
 the Figma integration hasn’t been configured on your server yet. Use a
 mockup image
 instead, or ask an admin to set up the Figma OAuth app. (Self-hosted instances need the Figma OAuth credentials configured; GrowthBook Cloud has this managed.)
-​
 Images and placeholders
 The AI reproduces
 layout, typography, spacing, and color
 from the design. For photographic imagery it can’t recreate, it uses a neutral placeholder (a solid color or gradient from the palette) rather than hot-linking external assets. Swap those for real images afterward with the
 image tools
 — upload, AI-generate, or pick from your library.
-​
 Limitations
 One component per generation.
 Design → Variant produces a single scoped component, not a multi-section page.
@@ -230,7 +217,6 @@ Needs a vision-capable AI model.
 Your org must have a vision-capable model configured in
 AI Settings
 (e.g. Gemini, GPT-4o/5, or Claude). Admins can set the model used for the AI Visual Editor there.
-​
 Next steps
 AI mode
 — describe changes in natural language for element-level edits.

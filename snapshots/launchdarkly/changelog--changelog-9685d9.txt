@@ -1,8 +1,8 @@
 # https://launchdarkly.com/changelog/
 Product Updates | LaunchDarkly
-Introducing Release Autopilot: Automated release control for AI-built code
+Meet us at AWS re:Invent and learn to automate your releases - Booth 1645
 —
-Read the announcement
+Learn more
 Skip to:
 Home
 Content
@@ -49,9 +49,10 @@ Professional services
 Partners
 Get Help
 Help Center
-Explore help topics for everything LaunchDarkly.
 Request support
-Reach out to us for direct answers to your questions.
+Factory
+AI software factory control center
+Automate the entire SDLC.
 Developers
 Docs
 Docs home
@@ -131,9 +132,7 @@ Privacy Policy
 Catamorphic Co.
 Academy
 Help Center
-Explore help topics for everything LaunchDarkly.
 Request support
-Reach out to us for direct answers to your questions.
 Docs home
 Feature flags Quickstart
 AgentControl Quickstart
@@ -144,8 +143,8 @@ Control releases, experiments, and AI behavior in prod.
 Free trial
 Sign in
 Filter by topic
-Feature Flags
 AI Engineering
+Feature Flags
 Experimentation
 Guarded Release
 Product Analytics
@@ -169,6 +168,102 @@ August 2025
 July 2025
 June 2025
 May 2025
+November 16, 2026
+AI Engineering
+Paul Loeb
+AI SDK 1.0 for Go is generally available
+The Go AI SDK has reached 1.0. You call a config by key, and the variation it serves picks the model, provider, prompt, and tools. The SDK runs the call through your handler and reports cost, latency, tokens, and errors back to AgentControl. It includes handlers for OpenAI, Anthropic, and Amazon Bedrock, plus a LangChain-style handler for any other provider, and it supports streaming responses, multi-agent graphs, and online judges.
+Go teams can now run offline evaluations from code. A single call sends each row of a dataset through your own handler and scores the output with checks you write in code, LaunchDarkly judges, or both. Each run returns pass or fail, so a regression can fail your build, and the results appear on the Evaluations page. To learn more, read
+https://launchdarkly.com/docs/home/agentcontrol/evaluations-from-code
+.
+The Go SDK also supports Agent Skills. Skills attached to a config variation are delivered to your agent at runtime, so you can change an agent's instructions without shipping code. To learn more, read
+https://launchdarkly.com/docs/home/agentcontrol/agent-skills
+.
+To upgrade, install
+https://github.com/launchdarkly/go-ai-sdk
+1.0.0 or later with Go 1.26 or later. To learn more, read
+https://launchdarkly.com/docs/sdk/ai/go
+.
+For help or feedback, contact your LaunchDarkly account team or email
+product@launchdarkly.com
+.
+Share link copied!
+November 13, 2026
+Kristi Teplitz
+A new navigation for LaunchDarkly
+LaunchDarkly has a new navigation. Feature and agent pages now share one nav, so there's no more switching between Code and Agents, and pages are grouped into six sections.
+The new navigation is rolling out now and turns on automatically. You’ll see an announcement in the app when it reaches your account. You can switch back in Feature preview, under your profile, until January 15, 2027.
+What's changing
+One navigation for features and agents. The Code/Agents switcher is gone.
+New section:
+Audiences
+holds
+Contexts
+and
+Segments
+.
+Renamed sections:
+Features
+is now
+Feature management
+,
+Agents
+is now
+Agent management
+,
+Telemetry
+is now
+Observability
+, and
+Data
+is now
+Measurement
+.
+Agent management is reorganized into Agents, Evaluations, Insights, and Library.
+Observability is reorganized into Dashboards, Explore, and Alerts.
+New page:
+Releases
+, under Feature management.
+“Search or jump to” now opens a command palette.
+Approvals
+,
+Shortcuts
+, and
+Create
+are pinned below Search.
+Section icons stay visible when you collapse the navigation.
+Renamed sections and pages
+Features → Feature management
+Agents → Agent management
+Telemetry → Observability
+Data → Measurement
+Live events → Events
+Event explorer → Metric events
+Data sources → Warehouse data sources
+Where pages live now
+Feature management
+Flags
+Releases
+Agent management
+Agents: All, Agents, Completions, Judges, Multi-agent graphs
+Evaluations: Dataset evals, Ad hoc evals, Evals from code
+Insights
+Library: Models, Tools, Skills, Snippets, Datasets
+Experimentation
+Experiments
+Multi-armed bandits
+Holdouts
+Observability
+Explore: Sessions, Errors, Logs, Traces, Observability metrics, Events
+Dashboards
+Alerts
+Audiences
+Contexts
+Segments
+Measurement
+Metrics, including Metric events
+Warehouse data sources
+Share link copied!
 November 10, 2026
 Feature Flags
 Seth Payne
@@ -238,42 +333,6 @@ Michael Knighten
 Schedule changes to segments
 You can now schedule segment changes for a future date and time. Choose when a change applies from the segment's targeting page, then edit or cancel it under Pending changes. In environments that require approvals, the change is scheduled once approved.
 Docs ->
-Share link copied!
-October 30, 2026
-AI Engineering
-Paul Loeb
-Run offline evaluations from code, plus Agent Skills and AI SDK 1.0 are generally available
-Run evaluations from code
-You can now run AgentControl offline evaluations from a script or a CI job, against the same code your application runs in production. A single `run()` call in the Python or Node.js AI SDK sends each row of a dataset through your own handler. That handler calls your model provider and your real tools, the same way your app does. The SDK records every tool call, so a judge can check that your agent called the right tools, in the right order, with the right arguments.
-You can score each output with checks you write in code, LaunchDarkly judges, or both. Each run returns pass or fail, so a regression can fail your build, and the results appear on the Evaluations page in LaunchDarkly. Evaluations from code is included in AgentControl at no extra cost, and model calls use your own provider credentials.
-To get started, click Evaluations, then Run evaluations, then From code. To learn more, read
-https://launchdarkly.com/docs/home/agentcontrol/evaluations-from-code
-.
-Agent Skills is generally available
-Agent Skills is out of beta. You can manage your agents' instruction files in the AgentControl Library, version them, and attach them to config variations without shipping code. To learn more, read
-https://launchdarkly.com/docs/home/agentcontrol/agent-skills
-.
-AI SDK 1.0 for Python and Node.js
-The Python and Node.js AI SDKs have reached 1.0. Evaluations from code and Agent Skills need them, so upgrade to `launchdarkly-ai-server` 1.0.0 or later with Python 3.12 or later, or `@launchdarkly/ai-node` 1.0.0 or later with Node.js 22 or later. To learn more, read
-https://launchdarkly.com/docs/sdk/ai
-.
-For help or feedback, contact your LaunchDarkly account team or email
-product@launchdarkly.com
-.
-Share link copied!
-October 9, 2026
-AI Engineering
-Paul Loeb
-Manage your agent skills in AgentControl
-Agent skills are now available in beta. A skill is a Markdown file that tells an agent how to do a specific job. You can now write, version, and roll out those files from AgentControl instead of keeping them in your codebase and redeploying every time one changes.
-Create a skill in the Library under Agents, attach it to a config variation, and the SDK delivers it to your running application. Because the skill is attached to a config, it picks up the targeting, rollouts, approvals, version history, and audit trail you already use everywhere else in AgentControl. You can see every config that references a skill before you change it, and publishing a new version never changes a running agent until you choose to.
-The SDK can write skills to disk where runtimes such as the Claude Agent SDK expect to find them, hand the content to your own code, or pass the pinned references through to a model provider that hosts skills itself.
-The beta works with the Python and Node.js AI SDKs.
-To get started, read
-https://launchdarkly.com/docs/home/agentcontrol/agent-skills
-and
-https://launchdarkly.com/docs/sdk/features/agent-skills
-.
 Share link copied!
 Load more
 Explore our docs.

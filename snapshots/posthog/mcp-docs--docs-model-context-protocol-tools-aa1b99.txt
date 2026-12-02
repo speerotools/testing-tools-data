@@ -45,7 +45,7 @@ Overview
 Use cases
 MCP tools reference
 FAQ and advanced setup
-Enterprise auth (ID-JAG)
+Enterprise-managed authorization
 Claude Code
 Claude Desktop
 Codex
@@ -55,6 +55,7 @@ Windsurf
 Zed
 Lovable
 Replit
+Superhuman
 v0
 CLI
 Concepts
@@ -76,9 +77,6 @@ Pricing
 FAQ
 Copy page
 PostHog MCP tools reference
-Contents
-Available MCP tools
-Keep exploring
 The PostHog MCP server exposes function-calling MCP tools across every PostHog product – from feature flags and experiments to error tracking, logs, surveys, and SQL. Your agent picks the right MCP tool based on the goals and context already in the conversation.
 MCP tool names are stable and can be used with the
 tools
@@ -144,20 +142,48 @@ actions-get-all
 Get all actions
 AI citation tracking
 (
-13
+40
 MCP
 tools
 )
+aeo-brands-create
+Add a brand to the AI citation catalog
 aeo-brands-get
 Get a brand from the AI citation catalog
 aeo-brands-list
 List brands in the AI citation catalog
 aeo-brands-update
 Update a brand in the AI citation catalog
+aeo-engines-list
+List the AI citation answer engines
+aeo-engines-update
+Update an AI citation answer engine
+aeo-keywords-create
+Add keywords to track in AI answers
+aeo-keywords-delete
+Remove a tracked keyword
+aeo-keywords-get
+Get a tracked keyword
+aeo-keywords-list
+List tracked keywords
+aeo-keywords-modifiers-get
+Get the words AI engines add to their searches
+aeo-keywords-report-get
+Get the AI visibility keyword report
+aeo-keywords-suggest
+Suggest keywords to track in AI answers
+aeo-keywords-suggestion-get
+Get suggested keywords
 aeo-prompts-archive
 Archive a tracked AI prompt
+aeo-prompts-check-get
+Get one check of a tracked AI prompt
 aeo-prompts-checks-list
 List a tracked AI prompt's check history
+aeo-prompts-citations-list
+List the AI answers behind a cited page, site or search
+aeo-prompts-create-dashboard
+Create the AI visibility weekly dashboard
 aeo-prompts-get
 Get a tracked AI prompt
 aeo-prompts-import
@@ -166,17 +192,43 @@ aeo-prompts-list
 List tracked AI prompts
 aeo-prompts-overview-get
 Get the AI citation overview of the whole prompt set
+aeo-prompts-rankings-get
+Rank the project against its competitors in AI answers
+aeo-prompts-set-topic
+Set the topic of several tracked AI prompts
 aeo-prompts-stats-get
 Get a tracked AI prompt's citation stats
+aeo-prompts-suggest
+Suggest AI prompts to track
+aeo-prompts-suggestion-get
+Get suggested AI prompts
 aeo-prompts-topics-list
 List tracked AI prompt topics
+aeo-prompts-topics-merge
+Merge two tracked AI prompt topics
+aeo-prompts-topics-remove
+Remove a tracked AI prompt topic
+aeo-prompts-topics-rename
+Rename a tracked AI prompt topic
 aeo-prompts-update
 Update a tracked AI prompt
 aeo-prompts-versions-list
 List a tracked AI prompt's versions
+aeo-setup-cancel
+Cancel an AI visibility setup job
+aeo-setup-context-get
+Get what PostHog knows for AI visibility setup
+aeo-setup-get
+Get an AI visibility setup job
+aeo-setup-reset
+Reset AI visibility setup
+aeo-setup-start
+Set up AI visibility tracking
+aeo-setup-stop-checks
+Stop the AI visibility check run
 AI observability
 (
-95
+100
 MCP
 tools
 )
@@ -184,6 +236,8 @@ get-llm-total-costs-for-project
 Fetches the total LLM daily costs for each model for a project over a given number of days.
 llma-clustering-config-get
 Get clustering config
+llma-clustering-config-set-enabled
+Enable or disable clustering
 llma-clustering-config-set-event-filters
 Set clustering config filters
 llma-clustering-job-create
@@ -290,14 +344,24 @@ llma-offline-experiment-item-list
 List offline experiment items
 llma-offline-experiment-item-payload-get
 Read offline item payload
+llma-offline-experiment-item-payload-update
+Update offline experiment item payload
 llma-offline-experiment-item-result-list
 List offline item results
+llma-offline-experiment-item-update
+Update offline experiment item
 llma-offline-experiment-list
 List offline experiments
 llma-offline-experiment-result-cells
 Get offline result cells
 llma-offline-experiment-result-payload-get
 Read offline result payload
+llma-offline-experiment-result-payload-update
+Update offline experiment result payload
+llma-offline-experiment-result-update
+Update offline experiment result
+llma-offline-experiment-score-preview
+Preview experiment score
 llma-offline-experiment-scorer-summary-list
 Summarize offline experiment scores
 llma-offline-experiment-update
@@ -346,16 +410,14 @@ llma-score-definition-new-version
 Bump scorer to a new version
 llma-score-definition-update
 Update scorer metadata
+llma-score-definition-validate
+Validate composite formula
 llma-score-definition-version-get
 Get scorer version
 llma-score-definition-version-list
 List scorer versions
 llma-summarization-create
 Summarize trace or generation
-llma-tagger-list
-List taggers
-llma-tagger-test-hog
-Test Hog tagger code
 llma-trace-review-create
 Create trace review
 llma-trace-review-delete
@@ -392,6 +454,22 @@ alert-update
 Update alert
 alerts-list
 List alerts
+Alerts platform
+(
+5
+MCP
+tools
+)
+platform-alerts-create
+Create a sync failure alert
+platform-alerts-destroy
+Delete a sync failure alert
+platform-alerts-list
+List sync failure alerts
+platform-alerts-partial-update
+Update a sync failure alert
+platform-alerts-retrieve
+Get a sync failure alert
 Annotations
 (
 6
@@ -584,7 +662,7 @@ canvas-validate-create
 Validate canvas source project
 Cohorts
 (
-6
+7
 MCP
 tools
 )
@@ -600,6 +678,8 @@ cohorts-retrieve
 Get cohort
 cohorts-rm-person-from-static-cohort-partial-update
 Remove person from static cohort
+cohorts-set-realtime
+Turn realtime on or off for a cohort
 Context wiki
 (
 7
@@ -622,7 +702,7 @@ task-context-wiki-page-update
 Update this task's context wiki page
 Conversations
 (
-15
+16
 MCP
 tools
 )
@@ -646,6 +726,8 @@ conversations-tickets-reply-create
 Reply to support ticket
 conversations-tickets-retrieve
 Get support ticket
+conversations-tickets-tags-list
+List support ticket tags
 conversations-tickets-update
 Update support ticket
 conversations-views-create
@@ -658,12 +740,16 @@ conversations-views-update
 Update saved ticket view
 Core
 (
-20
+23
 MCP
 tools
 )
 domains-list
 List organization authentication domains
+file-system-list
+List project tree entries
+file-system-move
+Move a project tree entry
 identity-provider-configs-create-execute
 Create an identity provider configuration (execute)
 identity-provider-configs-create-prepare
@@ -690,6 +776,8 @@ media-image-upload-start
 Start an image upload
 media-images-list
 List media library images
+oauth-applications-list
+List the organization's OAuth applications
 products-enable
 Enable PostHog products
 project-create
@@ -716,7 +804,7 @@ cross-project-dashboards-list
 List cross-project dashboards
 Customer analytics
 (
-76
+77
 MCP
 tools
 )
@@ -736,6 +824,8 @@ accounts-create
 Create account
 accounts-custom-property-values-create
 Set account custom property value
+accounts-custom-property-values-history
+List account custom property value history
 accounts-custom-property-values-list
 List account custom property values
 accounts-destroy
@@ -988,7 +1078,7 @@ file-download-batch-exports-retrieve
 Get file download export status
 Data quality
 (
-8
+9
 MCP
 tools
 )
@@ -1006,6 +1096,8 @@ data-quality-check-types
 List data quality check types
 data-quality-check-update
 Update a data quality check
+data-quality-run
+Run data quality checks
 data-quality-subjects
 List what a data quality check can be authored on
 Data schema
@@ -1018,18 +1110,20 @@ read-data-schema
 Explore the user's events, actions, properties, and property values.
 Data warehouse
 (
-28
+31
 MCP
 tools
 )
+data-warehouse-data-health-issues-retrieve
+List failing data pipelines
 external-data-sources-db-schema
 Discover tables and sync methods for a source
 external-data-sources-jobs
-List sync job history for a source with optional date and schema filters.
+List sync job history for a source, paged, with date and table filters.
 external-data-sources-preview-resource
 Preview sample rows for a Custom REST source resource
 external-data-sync-logs
-Get sync job logs for a data warehouse table.
+Get de-duplicated sync logs for a data warehouse table or source.
 managed-warehouse-metric-history-get
 Get managed warehouse metric history
 managed-warehouse-monitoring-get
@@ -1060,6 +1154,10 @@ view-list
 List saved queries
 view-materialize
 Materialize saved query
+view-rename
+Rename saved query
+view-rename-plan
+Plan a saved query rename
 view-resume
 Resume suspended materialization
 view-run
@@ -1172,7 +1270,7 @@ workflow-health
 Per-workflow CI health
 Error tracking
 (
-28
+37
 MCP
 tools
 )
@@ -1188,6 +1286,8 @@ error-tracking-bypass-rules-update
 Update error tracking bypass rule
 error-tracking-external-references-create
 Create error tracking external reference
+error-tracking-external-references-link
+Link existing external issue or pull request
 error-tracking-grouping-rules-create
 Create error tracking grouping rule
 error-tracking-grouping-rules-list
@@ -1202,8 +1302,16 @@ error-tracking-issues-partial-update
 Update error tracking issue
 error-tracking-issues-split-create
 Split error tracking issue fingerprints
+error-tracking-issues-tag-definitions-retrieve
+List error tracking issue tags
+error-tracking-issues-tag-partial-update
+Apply or remove error tracking issue tag
 error-tracking-recommendations-list
 List error tracking recommendations
+error-tracking-releases-list
+List error tracking releases
+error-tracking-releases-retrieve
+Get error tracking release
 error-tracking-settings-get
 Get error tracking settings
 error-tracking-settings-update
@@ -1226,6 +1334,14 @@ error-tracking-symbol-sets-list
 List error tracking symbol sets
 error-tracking-symbol-sets-retrieve
 Get error tracking symbol set
+error-tracking-tag-rules-create
+Create error tracking tag rule
+error-tracking-tag-rules-delete
+Delete error tracking tag rule
+error-tracking-tag-rules-list
+List error tracking tag rules
+error-tracking-tag-rules-update
+Update error tracking tag rule
 query-error-tracking-issue
 Query error tracking issue
 query-error-tracking-issue-events
@@ -1262,7 +1378,7 @@ property-definition-update
 Update a property definition's metadata.
 Experiments
 (
-50
+51
 MCP
 tools
 )
@@ -1292,6 +1408,8 @@ experiment-get
 Get experiment details
 experiment-get-by-flag-key
 Get an experiment by its feature flag key.
+experiment-health-get
+Get the health check findings and the status of every check of an experiment.
 experiment-holdouts-create
 Create experiment holdout
 experiment-holdouts-destroy
@@ -1368,7 +1486,7 @@ llma-prompt-update
 Update prompt
 Feature flags
 (
-31
+33
 MCP
 tools
 )
@@ -1388,8 +1506,12 @@ feature-flag-get-definition
 Get feature flag definition
 feature-flag-get-definition-by-key
 Get a feature flag by its key.
+feature-flag-get-version
+Get a past version of a feature flag
 feature-flag-restore
 Restore feature flag
+feature-flag-restore-version
+Restore a past version of a feature flag
 feature-flag-roll-out-to-everyone
 Roll feature flag out to everyone
 feature-flag-rules-update
@@ -1498,6 +1620,24 @@ cdp-functions-restore-revision
 Restore function revision
 cdp-functions-retrieve
 Get function
+Groups
+(
+6
+MCP
+tools
+)
+groups-create
+Create a group
+groups-delete-property
+Delete a group property
+groups-find
+Find a group
+groups-list
+List groups
+groups-types-list
+List group types
+groups-update-property
+Set a group property
 Health
 (
 3
@@ -1524,7 +1664,7 @@ insight-query
 Run a saved insight's query and return results.
 Integrations
 (
-14
+17
 MCP
 tools
 )
@@ -1534,8 +1674,14 @@ integration-get
 Get integration
 integrations-channels-retrieve
 List integration channels
+integrations-domain-connect-apply-url-create
+Get a Domain Connect URL for DNS records
+integrations-domain-connect-check-retrieve
+Check one-click DNS setup for a domain
 integrations-email-create
-Add an email sender
+Create an email sender
+integrations-email-partial-update
+Update an email sender
 integrations-email-status-retrieve
 Get email sending domain status
 integrations-email-verify-create
@@ -1558,7 +1704,7 @@ posthog-connection-forward
 Send a raw API request to a connected PostHog project
 Logs
 (
-23
+24
 MCP
 tools
 )
@@ -1588,6 +1734,8 @@ logs-attribute-values-list
 List log attribute values
 logs-attributes-list
 List log attributes
+logs-context
+Logs around a log line, trace or run
 logs-count
 Count logs
 logs-count-ranges
@@ -1702,7 +1850,7 @@ mcp-connections-list
 List MCP connections
 Messaging
 (
-10
+17
 MCP
 tools
 )
@@ -1720,12 +1868,26 @@ opt-outs-list
 List opt-outs
 opt-outs-remove
 Remove a recipient from the opt-out list
+provider-imports-create
+Start an import from another email tool
+provider-imports-get
+Get an import's progress and results
+provider-imports-list
+List recent imports
+provider-imports-providers
+List email tools PostHog can import from
 supabase-auth-emails-settings-get
 Get the Supabase auth email settings
 supabase-auth-emails-settings-update
 Update the Supabase auth email settings
 supabase-auth-emails-starter-templates-create
 Create starter templates for the Supabase auth emails
+suppressions-add
+Add email addresses to the suppression list
+suppressions-list
+List suppressed email addresses
+suppressions-remove
+Remove email addresses from the suppression list
 Metrics
 (
 6
@@ -1746,20 +1908,20 @@ query-metrics
 Query metrics
 Notebooks
 (
-26
+25
 MCP
 tools
 )
-notebook-edit
-Edit part of a notebook's content.
 notebooks-add-cell
 Add a cell to a notebook; SQL/Python cells run immediately.
+notebooks-app-get
+Get notebook app
+notebooks-app-update
+Update notebook app
 notebooks-compute-options
 Get notebook compute options
 notebooks-configure-compute
 Configure notebook compute
-notebooks-create
-Create notebook
 notebooks-create-markdown
 Create a markdown notebook for deep-dive analysis with SQL and Python cells.
 notebooks-delete-cell
@@ -1774,8 +1936,6 @@ notebooks-list-frames
 List notebook dataframes
 notebooks-partial-update
 Update notebook
-notebooks-retrieve
-Get notebook
 notebooks-run
 Run every SQL and Python cell of a notebook in document order.
 notebooks-run-cell
@@ -1838,7 +1998,7 @@ persons-values-retrieve
 Get person property values
 Platform Features
 (
-28
+29
 MCP
 tools
 )
@@ -1880,6 +2040,8 @@ org-member-get-github-login
 Get an organization member's GitHub username.
 org-members-list
 List organization members.
+organization-create
+Create organization
 organization-enforce-2fa-execute
 Enforce two-factor authentication org-wide (execute)
 organization-enforce-2fa-prepare
@@ -1910,17 +2072,45 @@ conversations-retrieve
 Get PostHog AI chat thread
 PostHog Review
 (
-4
+18
 MCP
 tools
 )
-review-hog-reviews-get
+code-review-approvals-digests-list
+List auto-approval digest runs
+code-review-approvals-project-settings-get
+Get auto-approval project settings
+code-review-approvals-project-settings-update
+Update auto-approval project settings
+code-review-approvals-pull-requests-get
+Get an auto-approval pull request
+code-review-approvals-pull-requests-list
+List auto-approval pull requests
+code-review-approvals-repositories-delete
+Delete an auto-approval repository
+code-review-approvals-repositories-get
+Get an auto-approval repository
+code-review-approvals-repositories-list
+List auto-approval repositories
+code-review-approvals-repositories-update
+Update an auto-approval repository
+code-review-approvals-reviewer-routing-get
+Get a reviewer routing run
+code-review-approvals-reviewer-routing-list
+List reviewer routing runs
+code-review-approvals-runs-create
+Request an auto-approval review
+code-review-approvals-runs-get
+Get an auto-approval review run
+code-review-approvals-runs-list
+List auto-approval review runs
+code-review-reviews-get
 Get a code review
-review-hog-reviews-list
+code-review-reviews-list
 List code reviews
-review-hog-reviews-pr-status
+code-review-reviews-pr-status
 Get a pull request's review status
-review-hog-reviews-trigger
+code-review-reviews-trigger
 Trigger a code review
 Product analytics
 (
@@ -1994,6 +2184,26 @@ query-trends
 Run a trends query
 query-trends-actors
 List persons behind a trends data point
+Releases
+(
+7
+MCP
+tools
+)
+release-create
+Create release
+release-delete
+Delete release
+release-get
+Get release
+release-merge
+Merge releases
+release-update
+Update release
+releases-list
+List releases
+releases-suggest-for-flag
+Suggest releases for a flag
 Reminders
 (
 5
@@ -2172,7 +2382,7 @@ session-recording-playlists-list
 List session recording playlists
 Signals
 (
-106
+120
 MCP
 tools
 )
@@ -2186,6 +2396,12 @@ anomaly-insight-get
 Get the scored anomaly history of an insight
 anomaly-search
 Search anomalous insight series
+inbox-monitor-pr
+Monitor PR
+inbox-my-settings-get
+Get your inbox overrides
+inbox-my-settings-update
+Update your inbox overrides
 inbox-ranking-outcomes-list
 List inbox ranking outcomes
 inbox-report-actions-list
@@ -2202,8 +2418,6 @@ inbox-report-artefacts-retrieve
 Get a single artefact
 inbox-report-artefacts-update
 Replace an artefact's content
-inbox-report-checks-create
-Write a follow-up check (removed)
 inbox-report-checks-list
 List a report's checks
 inbox-report-checks-replace
@@ -2213,9 +2427,9 @@ Get a single check
 inbox-report-reviewers-update
 Update a report's suggested reviewers
 inbox-reports-bulk-set-state
-Resolve, dismiss, or snooze inbox reports in bulk
+Change the state of inbox reports in bulk
 inbox-reports-claim
-Update work on an inbox report
+Claim or release an inbox report
 inbox-reports-create
 File an inbox report
 inbox-reports-feedback-create
@@ -2225,15 +2439,21 @@ Get your personal ranked inbox
 inbox-reports-leave-reviewers
 Step off a report's suggested reviewers
 inbox-reports-list
-List inbox reports
+List Self-driving inbox reports
 inbox-reports-merge
 Merge duplicate reports into one
+inbox-reports-plan-step-dependencies-update
+Replace what an inbox plan step builds on
+inbox-reports-plan-steps-add
+Add a step to an inbox plan
+inbox-reports-plan-steps-remove
+Remove a step from an inbox plan
 inbox-reports-retrieve
-Get inbox report
+Get Self-driving inbox report
 inbox-reports-search
 Search inbox reports
 inbox-reports-set-state
-Resolve, dismiss, or snooze an inbox report
+Change an inbox report's state
 inbox-reports-update
 Edit an inbox report's title or summary
 inbox-reviewer-exclusions-create
@@ -2256,6 +2476,10 @@ inbox-source-configs-retrieve
 Get inbox source config
 inbox-source-configs-update
 Replace inbox source config
+inbox-source-filter-catalogs-list
+List inbox source filter catalogs
+inbox-source-filter-preview
+Preview an inbox source filter
 inbox-steering-instructions-get
 Get Self-driving steering instructions
 inbox-steering-instructions-update
@@ -2272,6 +2496,8 @@ scout-config-list
 List scout configs
 scout-config-precheck-test
 Test a scout pre-check
+scout-config-retrieve
+Get a scout config
 scout-config-sync
 Sync scout configs
 scout-config-update
@@ -2288,6 +2514,8 @@ scout-lighthouse-audit
 Run a Lighthouse audit for a run
 scout-members-list
 List project members for reviewer routing
+scout-messages-list
+List scout messages
 scout-metadata-get
 Get scout enrollment, banner, and run limits
 scout-monitoring-result-submit
@@ -2310,6 +2538,8 @@ scout-report-check-list
 List a report's follow-up checks
 scout-report-checks-list
 List a report's follow-up checks (deprecated)
+scout-report-discussions-list
+List discussions on your scout's reports
 scout-rubric-generate
 Generate scout rubric suggestions
 scout-rubric-get
@@ -2328,12 +2558,18 @@ scout-runs-recent-emissions
 List recent emitted findings across all scout runs
 scout-runs-retrieve
 Get a scout run by ID
+scout-scratchpad-discard
+Delete a scout memory
 scout-scratchpad-forget
 Forget a scratchpad entry by key
 scout-scratchpad-remember
 Remember a scratchpad entry
 scout-scratchpad-search
 Search the fleet scratchpad
+scout-send-message
+Send a message through a scout route
+scout-slack-channel-create
+Create a Slack channel scout
 scout-trial-archive
 Archive or restore a scout trial
 scout-trial-create
@@ -2350,6 +2586,8 @@ scout-trial-setup
 Inspect scout trial readiness and model choices
 scout-trial-start
 Run and judge scout variants
+self-driving-status-get
+Get Self-driving setup status
 signals-scout-config-create
 Create a scout config (deprecated)
 signals-scout-config-delete
@@ -2446,34 +2684,6 @@ tool
 )
 execute-sql
 Execute an SQL query.
-Stamphog
-(
-11
-MCP
-tools
-)
-stamphog-digest-runs-list
-List stamphog digest runs
-stamphog-pull-requests-get
-Get stamphog pull request
-stamphog-pull-requests-list
-List stamphog pull requests
-stamphog-repo-configs-delete
-Delete stamphog repo config
-stamphog-repo-configs-get
-Get stamphog repo config
-stamphog-repo-configs-list
-List stamphog repo configs
-stamphog-review-runs-create
-Request a stamphog review
-stamphog-review-runs-get
-Get stamphog review run
-stamphog-review-runs-list
-List stamphog review runs
-stamphog-routing-runs-get
-Get stamphog reviewer routing run
-stamphog-routing-runs-list
-List stamphog reviewer routing runs
 Streamlit apps
 (
 12
@@ -2558,7 +2768,7 @@ surveys-summarize-responses-create
 Summarize survey responses (per question, or survey-wide headline).
 Tasks
 (
-23
+27
 MCP
 tools
 )
@@ -2572,6 +2782,14 @@ channel-list
 List channels
 channel-retrieve
 Get a channel
+inbox-repo-routing-rules-create
+Add a repo routing rule
+inbox-repo-routing-rules-delete
+Delete a repo routing rule
+inbox-repo-routing-rules-list
+List repo routing rules
+inbox-repo-routing-rules-update
+Update a repo routing rule
 tasks-artifacts-list
 List artifacts for the current task.
 tasks-comments-list
@@ -2664,7 +2882,7 @@ generate-app-url
 Build a correct PostHog app URL for a page or entity.
 Visual review
 (
-23
+25
 MCP
 tools
 )
@@ -2689,7 +2907,9 @@ List runs in a visual review repo
 visual-review-repos-toleration-pileups-retrieve
 Visual review toleration pile-ups
 visual-review-runs-approve-create
-Mark visual review snapshots reviewed
+Accept visual review changes
+visual-review-runs-clear-create
+Undo visual review decisions
 visual-review-runs-counts-retrieve
 Visual review run counts
 visual-review-runs-finalize-create
@@ -2704,6 +2924,8 @@ visual-review-runs-quarantine-lifts-list
 List visual review lifts on merge
 visual-review-runs-recompute-create
 Re-check a visual review run's gate
+visual-review-runs-reject-create
+Reject visual review changes
 visual-review-runs-retrieve
 Get visual review run
 visual-review-runs-snapshot-history-list
@@ -2716,7 +2938,7 @@ visual-review-runs-tolerated-hashes-list
 List tolerated hashes
 Warehouse destinations
 (
-7
+11
 MCP
 tools
 )
@@ -2728,15 +2950,23 @@ external-data-destinations-connect-link-status
 Check a destination connect link
 external-data-destinations-create
 Create a warehouse destination
+external-data-destinations-delete
+Delete a warehouse destination
+external-data-destinations-delivery-failures
+List failed deliveries to a warehouse destination
 external-data-destinations-list
 List warehouse destinations
 external-data-destinations-retrieve
 Get a warehouse destination
 external-data-destinations-test-connection
 Test a warehouse destination's connection
+external-data-destinations-update
+Update a warehouse destination
+external-data-schemas-destinations-update
+Set or clear a table's destinations
 Warehouse sources
 (
-40
+49
 MCP
 tools
 )
@@ -2750,6 +2980,8 @@ external-data-schemas-cancel
 Cancel running sync
 external-data-schemas-delete-data
 Delete synced table data
+external-data-schemas-delete-history-table
+Delete a CDC table's history table
 external-data-schemas-destinations-retrieve
 Get a table's destinations
 external-data-schemas-incremental-fields-create
@@ -2764,8 +2996,12 @@ external-data-schemas-resync
 Resync table schema from scratch
 external-data-schemas-retrieve
 Get data warehouse table schema
+external-data-sources-add-table
+Add a table to an object storage source
 external-data-sources-bulk-update-schemas
 Update many table schemas in one request
+external-data-sources-cdc-status-retrieve
+Get CDC health for a source
 external-data-sources-check-cdc-prerequisites-create
 Check Postgres CDC prerequisites
 external-data-sources-connections-list
@@ -2782,6 +3018,12 @@ external-data-sources-destinations-update
 Set a source's destinations
 external-data-sources-destroy
 Delete data warehouse source
+external-data-sources-disable-cdc-create
+Disable CDC on a source
+external-data-sources-draft-custom-manifest
+Draft a Custom REST source manifest from API docs
+external-data-sources-enable-cdc-create
+Enable CDC on a source
 external-data-sources-list
 List data warehouse sources
 external-data-sources-partial-update
@@ -2792,8 +3034,14 @@ external-data-sources-reload
 Trigger sync for a source
 external-data-sources-repair-cdc-create
 Repair CDC on a source
+external-data-sources-resume-cdc-create
+Resume a paused CDC source
 external-data-sources-retrieve
 Get data warehouse source
+external-data-sources-revenue-config-update
+Update a source's revenue analytics settings
+external-data-sources-update-cdc-settings-create
+Update CDC settings on a source
 external-data-sources-update-webhook-inputs-create
 Update webhook inputs (signing secret, etc.)
 external-data-sources-webhook-info-retrieve
@@ -2842,6 +3090,18 @@ warehouse-suggestions-resume
 Resume a dismissed warehouse suggestion
 warehouse-suggestions-status
 Get warehouse suggestions status
+Warehouse sync alerts
+(
+3
+MCP
+tools
+)
+warehouse-alerts-destinations-create
+Choose where a sync failure alert notifies
+warehouse-alerts-destinations-delete
+Remove where a sync failure alert notifies
+warehouse-alerts-destinations-list
+List where a sync failure alert notifies
 Web analytics
 (
 17
@@ -2884,7 +3144,7 @@ web-analytics-weekly-digest
 Summarize web analytics
 Wizard
 (
-2
+4
 MCP
 tools
 )
@@ -2892,9 +3152,13 @@ wizard-install-start
 Start PostHog setup on a GitHub repository
 wizard-install-status
 Get PostHog setup run status
+wizard-run-get
+Get a Wizard run
+wizard-run-list
+List Wizard runs
 Workflows
 (
-55
+61
 MCP
 tools
 )
@@ -2916,10 +3180,18 @@ workflows-data-suggestions-get
 Check suggested workflows
 workflows-data-suggestions-list
 List suggested workflows
+workflows-disable
+Disable workflow
 workflows-discard-draft
 Discard workflow draft
+workflows-email-activity
+Get what a workflow email's recipient did around the send
 workflows-email-drafts-create
 Build email workflows for events
+workflows-email-get
+Get a workflow email send
+workflows-emails-list
+List a workflow's email sends
 workflows-enable
 Enable workflow
 workflows-get
@@ -2976,6 +3248,10 @@ workflows-send-email-execute
 Send transactional email (execute)
 workflows-send-email-prepare
 Send transactional email (prepare)
+workflows-send-email-template-execute
+Send transactional email from a template (execute)
+workflows-send-email-template-prepare
+Send transactional email from a template (prepare)
 workflows-sending-rules-get
 Get sending rules
 workflows-sending-rules-update
@@ -3015,6 +3291,11 @@ CLI mode
 exec
 tool instead of one tool per endpoint. Agents pass it CLI-style command strings to list, search, inspect, and call the tools above on demand, which keeps context usage small.
 help [command] — list commands or show usage for one command learn <topic...> - load one or more learning topics tools — list available tool names search <words or regex_pattern> — find tools by name, title, or description info [--json] <tool_name> — show tool name, description, and input schema (summarized if too large). Pass `--json` for raw JSON output. schema <tool_name> [field_path] — drill into a specific field schema (supports dot-notation, e.g. series, breakdownFilter.breakdowns) call [--json] [--confirm] <tool_name> [json_input] — call a tool with JSON input (--json returns JSON instead of optimized output in supported tools. Informational responses remain tagged and escaped in both MCP and the agent CLI. --confirm is required by the CLI for destructive tools.)
+Pass
+json_input
+as a bare JSON object, not wrapped in quotes:
+call execute-sql {"query": "SELECT 1"}
+.
 One command per request.
 exec
 has no batch syntax. A request that stacks several commands on separate lines is rejected before any of them run. To run several commands, send several
@@ -3045,6 +3326,29 @@ learn
 command is only registered on hosts that use the guided help catalog (currently Claude web and desktop). On hosts that support MCP apps, CLI mode also registers a separate
 render-ui
 tool for rendering interactive visualizations.
+Separate read and write tools
+By default
+exec
+runs every command, so your client can only allow all of them or ask about each one. Add
+split_writes=true
+to the server URL, or send the header, to list two tools in place of
+exec
+:
+exec-read
+runs discovery commands and calls to read-only tools. It's marked read-only and refuses calls that change data.
+exec-write
+runs any command, including calls that change data. It's marked destructive.
+https://mcp.posthog.com/mcp?split_writes=true
+x-posthog-split-writes: true
+Your client can then always allow
+exec-read
+and keep asking about
+exec-write
+. A split connection doesn't list
+exec
+, so allow rules written for
+exec
+don't carry over.
 How agents use these commands
 # 1. Find unknown tools posthog:exec({ "command": "search <regex>" }) posthog:exec({ "command": "tools" }) # fallback: list all # 2. Inspect once if the schema is missing posthog:exec({ "command": "info <tool_name>" }) # 3. Drill into complex fields — REQUIRED for any field with a `hint` posthog:exec({ "command": "schema <tool_name> <field_path>" }) # 4. Call; reuse the schema posthog:exec({ "command": "call <tool_name> <json_input>" }) posthog:exec({ "command": "call --json <tool_name> <json_input>" })
 Tips

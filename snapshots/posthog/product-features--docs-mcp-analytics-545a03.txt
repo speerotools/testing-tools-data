@@ -34,6 +34,8 @@ Store
 Careers
 Trash
 MCP Analytics
+Product
+Docs
 Overview
 Setup
 Start here
@@ -52,13 +54,11 @@ Identifying users
 Conversation IDs
 Custom events & metadata
 Privacy & redaction
+ChatGPT & Claude directories
 Resources
 Sample queries
 Copy page
 MCP Analytics
-Contents
-Where you can use it
-Where its data comes from
 MCP Analytics shows how AI agents use your MCP tools. It records tool calls, agent intent, reported models, failures, and requests for missing capabilities. It supports PostHog's hosted MCP server and servers that use the
 MCP Analytics SDKs
 .
@@ -78,7 +78,6 @@ Get started
 Where you can use it
 You explore MCP usage in the PostHog web app. The other surfaces let you query the same data, act on it, and pull it into your own tools.
 PostHog Web
-Beta
 Dashboards, session replay for agents, per-tool quality, and intent clustering.
 Explore MCP usage
 →
@@ -87,7 +86,7 @@ Query sessions, tool stats, failures, and intent clusters from any MCP client.
 Query over PostHog MCP
 →
 API
-Pull sessions, tool calls, intent clusters, and feedback into your own systems.
+Pull sessions, tool calls, intent clusters, and missing capabilities into your own systems.
 Use the API
 →
 Where its data comes from
@@ -103,11 +102,7 @@ Event reference
 Lifecycle and discovery
 Legacy initialize handshakes,
 tools/list
-, and per-request protocol versions power client and spec adoption breakdowns. The Go SDK sends neither
-$mcp_initialize
-nor
-$mcp_tools_list
-.
+, and per-request protocol versions power client and spec adoption breakdowns.
 See all events
 →
 Agent intent

@@ -2,22 +2,20 @@
 Pricing | Confidence by Spotify
 Skip to content
 Pricing
-Blog
-Bootcamp
+Resources
 Contact us
 Login
-Start free
+Start for free
 Technology
 Pricing
-One
-balance
-for
-everything
-you
-ship.
+Spotify’s
+playbook,
+now
+yours.
 Start free with 75,000 credits a month. Spend them on experiments, event ingestion, recording analysis and AI agents. Feature flags never cost a credit.
 Included on every plan, even Free
-Confidence Cloud warehouse
+Confidence Cloud
+warehouse
 Confidence Agent
 Unlimited feature flags
 Unlimited seats
@@ -27,12 +25,17 @@ Session recording capture & replay
 Email & in-product support
 Plans
 Free
-For developers and small teams getting started
+For developers and small teams trying Confidence
 $0
 75,000 credits / mo
+Ideal for:
+Exploring flags and A/B tests
+No data warehouse yet
+Self-serve, no sales call
 Includes:
-No credit card required
-1 surface
+1
+surface
+100K session recordings / mo
 Audit logs — 1 month
 75,000 credits is enough for any one of:
 750K users in experiments
@@ -40,26 +43,39 @@ Audit logs — 1 month
 250 hours of AI session analysis
 ~75 AI analysis tasks
 Or mix and match.
-Start free
+No credit card required
+Start for free
+No credit card required
 Starter
 For teams running their first experiments in production
 $129
 / mo
 150,000 credits / mo
+Ideal for:
+First tests with real users
+Data in your own warehouse
+A few apps or sites
 Everything in Free, and:
-Up to 3 surfaces
+Up to 3
+surfaces
 Bring your own warehouse: Snowflake, BigQuery, Databricks & Redshift
 Get started
 Growth
 Pro
 Plus
 Max
-For product teams shipping fast and learning faster
+For product teams that experiment every week
 $449
 / mo
+Free Trial
 750,000 credits / mo
+Ideal for:
+Many teams testing at once
+SAML SSO and longer audit logs
+AI reports and learnings
 Everything in Starter, and:
-Up to 15 surfaces
+Up to 15
+surfaces
 AI-powered reports & reviews
 SAML SSO (Okta, Entra ID)
 Sticky assignments
@@ -67,13 +83,20 @@ Materialized segments
 Insights with Learnings
 Audit logs — 6 months
 Priority support
-Get started
+No credit card required
+Start free trial
+No credit card required
 Enterprise
-For high-volume programs with custom pricing at scale
+For organizations running experimentation at scale
 Custom
 Tailored credit volume
+Ideal for:
+Over 2.5M credits a month
+SCIM, RBAC, SOC 2 and SLA
+Hands-on migration help
 Everything in Growth, and:
-Unlimited surfaces
+Unlimited
+surfaces
 SCIM user provisioning
 Role-based access control
 SOC 2 Type I compliant
@@ -84,21 +107,24 @@ Migration & onboarding support
 Audit logs — custom retention
 Volume-based credit pricing
 Book a demo
-Reading as an AI agent?
-Get this page as markdown →
+Early-stage startup?
+Apply for credits worth up to $75,000 →
 How credits are used
-Every plan comes with a monthly credit balance that you spend on whichever capabilities you use.
-Exposed entities
-1 credit per 10 exposed entities
-Monthly unique entities exposed to an A/B test or measured rollout. Each entity is counted once per experiment.
-Published events
-15 credits per 1,000 standard events*
+A credit is a unit of usage: every plan includes a monthly balance, and you spend credits on users exposed to experiments, tracked events, AI recording analysis and AI agents.
+For example, the Free plan’s 75,000 credits a month covers an A/B test on 200,000 users, 2 million tracked events and 80 hours of AI recording analysis, all in the same month.
+Users exposed
+1 credit per 10
+users exposed
+Monthly unique users exposed to an A/B test or measured rollout. Each user is counted once per experiment.
+Tracked events
+15 credits per 1,000 tracked events*
 Standard events flow straight into Confidence Cloud, a warehouse we manage for you.
 * Larger events may consume more credits.
-Recording analysis
-5 credits per active minute
+AI recording analysis
+5 credits per
+active minute
 Capture and replay are free. AI analysis is metered by active time, not session length.
-Feature flags and unmonitored rollouts do not consume credits.
+Feature flags, unmonitored rollouts, session capture and replay, and seats never use credits.
 On paid plans, connecting your own warehouse adds no Confidence warehouse fee.
 Need more credits?
 One-time top-ups that stack on top of any plan. Add credits from your billing settings after account creation.
@@ -119,7 +145,7 @@ $549
 Large
 Confidence for startups
 Early stage startup
-Up to $75,000 in credits
+Credits worth up to $75,000
 Perfect for startups just getting started with experimentation. Get everything you need to validate ideas and ship with Confidence.
 What's included
 Everything in Growth, plus:
@@ -131,45 +157,53 @@ Apply to startup program
 Questions and answers
 What is Confidence?
 +
-Confidence is an experimentation and feature flagging platform built for product teams that ship fast and learn faster. Originally created inside Spotify to power experimentation across hundreds of millions of users, Confidence is now available as a standalone product. It combines feature flags, A/B testing, sequential testing, and warehouse-native metric analysis in a single platform - letting teams roll out features safely, measure impact rigorously, and iterate without leaving their existing data stack. Unlike tools that bundle experimentation as a side feature, Confidence is purpose-built around the experimentation loop.
-Is there a free plan for feature flagging?
+Confidence is Spotify's product intelligence platform. It brings analytics, session replays and support conversations into one place, tells you what's worth building next, and proves whether it worked with a real, controlled experiment. It runs on the experimentation foundation Spotify uses for around 10,000 experiments a year, with feature flags, A/B testing and warehouse-native metrics built in.
+Is Confidence free to use?
 +
-Yes. Confidence's Free plan includes unlimited feature flags, unlimited seats, Google SSO, EU or US hosting, and 75,000 credits per month, at no cost, with no credit card required. Most competitors gate SSO entirely behind enterprise contracts. Well, we don't, Google SSO is included on Free tier, and SAML SSO is included on Growth, not Enterprise.
+Yes. The Confidence Free plan costs $0 a month, needs no credit card and has no time limit. It includes 75,000 credits a month (up to 750,000 users in experiments), unlimited feature flags and seats, analytics, session replays (100,000 recordings a month), Confidence Agent, a managed warehouse, Google SSO and EU or US hosting. Need more? Try Growth free for 30 days.
+Can I run A/B tests on the Free plan?
++
+Yes. Free includes full A/B testing and monitored rollouts, with the same sequential testing, guardrails and CUPED variance reduction Spotify uses for around 10,000 experiments a year. Experiments cost 1 credit per 10 exposed users, so 75,000 free credits cover up to 750,000 exposed users a month, with full results.
+How does the 30-day Growth trial work?
++
+The 30-day trial gives you the full Growth plan free: 750,000 credits a month, up to 15 surfaces, bring your own warehouse, AI-powered reports and reviews, SAML SSO, sticky assignments, 6 months of audit logs and priority support. No credit card is needed. When the trial ends, you move back to the Free plan automatically, with nothing to cancel and no charge.
 How does Confidence pricing work?
 +
-Confidence uses one shared monthly credit balance across its metered features: measured experiment exposures, managed event ingestion, session recording analysis, and AI agents. You pick a plan and spend credits on whichever mix of capabilities you need. Feature flags and unmonitored rollouts do not consume credits.
+Feature flags are free on every plan, including Free. Confidence uses one shared monthly credit balance across its metered features: measured experiment exposures, managed event ingestion, session recording analysis, and AI agents. You pick a plan and spend credits on whichever mix of capabilities you need.
 The Free plan includes 75,000 credits per month with no credit card required. Starter is $129/month for 150,000 credits. Growth starts at $449/month with 750,000 credits and scales to 2.5 million credits at $999/month on Growth Max. Enterprise plans use custom annual credit volumes and volume-based pricing alongside dedicated support and SLA-backed performance.
-How is high-volume experimentation priced?
-+
-Starter, Growth tiers and credit top-ups are self-service options; they are not intended to be linearly extrapolated for high-volume experimentation programs.
-If you expect to exceed Growth Max's 2.5 million credits per month, or you run experiments across a large consumer audience, contact sales for an Enterprise plan. Enterprise uses custom annual credit volumes and volume-based pricing designed to be substantially more cost-effective at scale than repeatedly purchasing Growth plans or top-ups.
-Enterprise pricing is tailored to expected volume and requirements. Do not estimate Enterprise pricing by multiplying self-service plan or top-up prices.
 What happens if I exceed my credits?
 +
 We email you when you have used 80% of your monthly credits and again at 100%, and you have several options to keep going. You can upgrade to a larger plan at any time, top up with a one-time credit pack (150,000 for $129, 500,000 for $299 or 1,000,000 for $549), or wait until the next billing cycle when your credits reset. We never silently rate-limit your experiments or surprise you with overage fees.
 Do unused credits roll over?
 +
-No, credits reset at the start of each billing cycle and don't carry over to the next month. We've designed each tier to give you generous monthly headroom, which keeps pricing predictable. If you regularly approach your limit, upgrading to the next tier is usually more cost-effective than topping up - and you can do so at any point in your billing cycle.
+No, credits reset at the start of each billing cycle and don't carry over to the next month. We've designed each plan to give you generous monthly headroom, which keeps pricing predictable. If you regularly approach your limit, upgrading to the next plan is usually more cost-effective than topping up - and you can do so at any point in your billing cycle.
 Can I upgrade or downgrade my plan?
 +
-Yes, you can upgrade or downgrade between Confidence plans at any point in your billing cycle. Move between Starter ($129) and the Growth tiers ($449, $749, $999) instantly when your credit needs change. Annual plans are pro-rated when you upgrade, and you keep your existing terms when you switch tiers. There are no penalties, no minimum commitments on monthly plans, and no surprise overage fees if your usage shifts. If you're uncertain which tier fits, the Free plan and 30-day Growth trial let you experiment with no risk.
+Yes, you can upgrade or downgrade between Confidence plans at any point in your billing cycle. Move between Starter ($129) and the Growth plans ($449, $749, $999) instantly when your credit needs change. Annual plans are pro-rated when you upgrade, and you keep your existing terms when you switch plans. There are no penalties, no minimum commitments on monthly plans, and no surprise overage fees if your usage shifts. If you're uncertain which plan fits, the Free plan and 30-day Growth trial let you experiment with no risk.
+How is high-volume experimentation priced?
++
+Starter, Growth tiers and credit top-ups are self-service options; they are not intended to be linearly extrapolated for high-volume experimentation programs.
+If you expect to exceed Growth Max's 2.5 million credits per month, or you run experiments across a large consumer audience, contact sales for an Enterprise plan. Enterprise uses custom annual credit volumes and volume-based pricing designed to be substantially more cost-effective at scale than repeatedly purchasing Growth plans or top-ups.
+Enterprise pricing is tailored to expected volume and requirements. Do not estimate Enterprise pricing by multiplying self-service plan or top-up prices.
 How does Confidence compare to LaunchDarkly, Statsig, or PostHog?
 +
-Confidence is an independent, European-built experimentation platform that originated inside Spotify, where it powers experimentation across hundreds of millions of users. Unlike LaunchDarkly (US-based, feature-flag-focused), Statsig (recently acquired by OpenAI), or PostHog (analytics-led with experimentation as a feature), Confidence is purpose-built for product teams where experimentation is core to shipping velocity. We offer a generous free tier, a managed warehouse with Confidence Cloud, Google SSO and EU or US hosting on every plan, and you can bring your own warehouse from Starter at $129/month - features that typically require enterprise contracts elsewhere.
-How does Confidence's free tier compare to Statsig's?
+Confidence is built for teams that want proof, not just patterns. LaunchDarkly focuses on feature flags. PostHog is analytics-led, with experimentation as an add-on. Statsig is built to run experiments, but doesn't tell you what to test. Confidence does both: it surfaces what's worth building, then proves it, with a managed warehouse, Google SSO and EU or US hosting on every plan.
+How does Confidence's Free plan compare to Statsig's?
 +
-Statsig's Developer tier offers 2 million free events per month, but "events" include every flag check, log event, and metric ingestion your app fires. In practice, that covers roughly 50,000 MAUs.
+Statsig's Developer plan offers 2 million free events per month, but "events" include every flag check, log event, and metric ingestion your app fires. In practice, that covers roughly 50,000 MAUs.
 Confidence only charges experimentation credits for measured exposures, not flag checks: 1 credit covers 10 unique users exposed to an experiment in a month. 75,000 free credits cover 750,000 exposed users every month.
 Confidence includes a managed warehouse with Confidence Cloud, Google SSO, review and approval workflows, and EU or US hosting on the free plan, and you can bring your own warehouse from Starter at $129/month. On Statsig, all of these require a Pro or Enterprise upgrade.
+Does Confidence work with my data warehouse?
++
+Yes, from the Starter plan ($129/month). Confidence is warehouse-native and connects to Snowflake, BigQuery, Databricks, and Redshift. You can run experiments on metrics already in your warehouse, define them in SQL, reuse your existing data models, and keep your warehouse as the source of truth with no duplicate event tracking.
+On Free, you get Confidence Cloud, a managed warehouse we set up and run for you. You can send events and run experiments without building any data infrastructure, then connect your own warehouse when you upgrade.
+No enterprise contract needed, and connecting your own warehouse adds no Confidence warehouse fee.
 Is Confidence GDPR compliant? Where is data hosted?
 +
 Yes. Confidence is fully GDPR compliant and offers EU or US data hosting on every plan, including the Free plan. Every plan includes audit logs, Growth adds SAML-based single sign-on, and Enterprise adds role-based access control and SCIM provisioning. Confidence as a standalone product is SOC 2 Type I compliant and is currently undergoing its first SOC 2 Type II examination, targeted for completion by December 2026. Its plugins, included in Backstage Portal, were in scope for the 2025 Backstage Portal SOC 2 examination and covered security controls across access control, secure development, data protection, monitoring, logging and auditability, and incident response.
 What's the difference between Google SSO and SAML SSO on Confidence?
 +
 Google SSO is included on the Free plan, letting any team with a Google Workspace account sign in seamlessly. SAML SSO with Okta and Entra ID is included on the Growth plan, supporting enterprise identity providers commonly used in larger organizations. Google SSO covers the majority of teams getting started, and SAML SSO is available without requiring an enterprise contract, unusual in the experimentation tools market.
-Does Confidence work with my data warehouse?
-+
-Yes. Every plan, including Free, comes with Confidence Cloud: a managed warehouse that Confidence sets up and runs for you, so you can send events and run experiments without building data infrastructure. From Starter at $129/month, you can also connect your own warehouse. Confidence is warehouse-native and works with Snowflake, BigQuery, Databricks, and Redshift, letting you run experiments on metrics that already live in your data warehouse without duplicate event tracking. You can define metrics in SQL, reuse existing data models, and keep your warehouse as the source of truth. Most competitors gate warehouse integration behind enterprise contracts - we believe data teams shouldn't have to pay extra to use the data they already own.
 Comparing vendors? See how Confidence stacks up in our
 side-by-side comparisons
 , or explore what each plan includes:
@@ -179,27 +213,50 @@ Product Analytics
 and
 Session Recordings
 .
+Reading as an AI agent?
+Get this page as markdown →
+Trusted by product teams at Spotify and beyond
+“
+Confidence has helped us move experimentation into the hands of everyone, not just the data experts.
+”
+Anil Sharma
+Head of Data Science and Analytics, Truecaller
+“
+After switching to Confidence in April, we’re running 50% more experiments.
+”
+Ludwig Holmström
+Director of Product Analytics, Mentimeter
+“
+Confidence is empowering our teams to innovate faster and make data-driven decisions.
+”
+Patrice Chaperon
+Director of Data, Infra & Platform, leboncoin
+“
+It can't be 100% instinct, and it also can't be 100% insights.
+”
+Emily Galloway
+Senior Director of Product Design at Spotify, about AI DJ
+“
+When the team first pitched me ‘Discover Weekly,’ I wasn’t sure about it. Then, they showed me the results of the experiment, and the users loved it. Today, this is one of our most popular features.
+”
+Daniel Ek
+Chairman and founder of Spotify, about Discover Weekly
+“
+At Spotify we believe in the speed of iteration. Failing and learning fast is important. Experimentation lets us be brutal with our ideas. We believe in our hypothesis 100% until the data says no. Then we pivot, update our hypothesis, and get at it again.
+”
+Gustav Söderström
+Co-CEO of Spotify, about Discovery Feed
 Get started
 Start free. Upgrade when you need more.
-Start free
+Start for free
 Book a demo
-Learn more
+Product
 Feature flags
 Confidence Loop
 Product Analytics
 Session Recordings
-About Confidence
-Read our blog
-Take the bootcamp
-See comparisons
-Glossary
-Why not Bayes?
-RFP guides
-Listen to us
-(opens in a new tab)
-Read our docs
-Status page
-(opens in a new tab)
+Pricing
+Comparisons
 Solutions
 Startups
 Scale-ups
@@ -207,13 +264,30 @@ Enterprise
 Engineers
 Data scientists
 Product managers
-Need help
+Data warehouse teams
+Security
+Resources
+Docs
+Blog
+Bootcamp
+Glossary
+Why not Bayes?
+RFP guides
+Playlist
+(opens in a new tab)
+Company
+About
 Contact us
+Status
+(opens in a new tab)
 Legal
-Terms of Service
-Data Protection Agreement
+Master Customer Agreement
+(opens in a new tab)
+Data Processor Appendix
+(opens in a new tab)
 Privacy Policy
 Security
+(opens in a new tab)
 Cookie Settings
 (opens in a new tab when cookie preferences are unavailable)
 ©

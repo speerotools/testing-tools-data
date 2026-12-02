@@ -71,14 +71,11 @@ Copy page
 Use Confidence Flags for feature flagging with multi-platform SDKs, sophisticated targeting, gradual rollouts, and remote configuration in Portal.
 Copy page
 Copy page
-​
 Overview
-​
 What is it?
 Confidence Flags is a Spotify-managed feature flagging solution, built directly into Portal.
 Feature flags lets you remotely control the behavior in your application, website or backend service. Implement it in your application using one of Confidence Flags SDK’s and get started in an hour.
 At Spotify, we use feature flags to release new features gradually, test new features on a subset of users and test different variants of a feature before making it available to anyone.
-​
 Features of Confidence Flags
 Remotely control the visibility or behavior of a feature, or the behavior of a service in your application — without deploying new code
 SDK’s for resolving feature flags in iOS (Swift), Android (Kotlin), Java, Go, JavaScript (Web & Node.js), Python, Flutter, Rust, PHP, Ruby.

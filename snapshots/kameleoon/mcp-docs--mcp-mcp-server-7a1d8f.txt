@@ -62,7 +62,6 @@ Connect AI coding assistants directly to your Kameleoon project to automate expe
 Copy page
 Copy page
 Changing an experiment or feature flag usually means switching from your editor to the Kameleoon app. With the MCP server, your AI assistant reads and changes your Kameleoon project from the place where you write code.
-​
 Set up the server where you build
 Select your AI coding assistant to get a ready-to-paste setup prompt.
 Kai
@@ -73,7 +72,6 @@ Connect Kameleoon to Claude and ChatGPT
 Step-by-step setup for each client is on
 Set up MCP clients
 .
-​
 What you can do
 After you connect the server, your AI agent can interact with Kameleoon to:
 Discover and inspect experiments, feature flags, goals, segments, triggers, and targeting rules.
@@ -83,7 +81,10 @@ Configure flag delivery: add targeted and experimentation rules, custom variatio
 Create and maintain goals, audience segments, and triggers, and set an experiment’s segment and trigger.
 Analyze experiment and feature-flag-experiment results, and pull raw variation code (JavaScript and CSS).
 Automate the full implementation lifecycle, from a winning variation to a gated production rollout.
-​
+Permissions
+Each person signs in to the MCP server with their own Kameleoon account, and every tool call runs with that account’s permissions. The server has no API keys or service credentials. The same permissions apply to every client that connects, including your IDE assistant, Claude, ChatGPT, and
+Kai
+. If your account can’t take an action in the Kameleoon app, the MCP server can’t take it for you either, whichever client sends the request.
 Tool reference
 Tools group by the area they act on. Each page lists its area’s tools with their parameters and sample prompts. Each tool maps to a single, well-scoped action, so you can compose them into larger workflows (for example: read results, pull code, create a flag, add a rule, enable it).
 Experiment tools
@@ -93,7 +94,7 @@ Feature flag tools
 Goal tools
 : Create and edit goals, and check how they perform.
 Idea and learning tools
-: Read ideas for the next test and learnings from past tests.
+: Read ideas for the next test, analyze a page with PBX Ideate, and read learnings from past tests.
 Site tools
 : List the sites that your account can access.
 Segment tools
@@ -102,12 +103,14 @@ Trigger tools
 : Define when a campaign fires.
 Targeting rule tools
 : Bind a segment and a trigger to an experiment.
-​
 All tools
-This table lists all 54 tools in one place, sorted by name. The Area column links to the page with each tool’s parameters and sample prompts.
+This table lists all 62 tools in one place, sorted by name. The Area column links to the page with each tool’s parameters and sample prompts.
 Tool
 Area
 What it does
+custom_data_list
+Segment tools
+List a site’s custom data, with its format and type, searchable by name.
 experiment_code_get
 Experiment tools
 Pull a variation’s JavaScript, CSS, and custom JSON.
@@ -123,6 +126,9 @@ Retrieve an experiment’s full configuration.
 experiment_health_check_get
 Experiment tools
 Run the Health tab checks for an experiment.
+experiment_integrations_update
+Experiment tools
+Add integrations to an experiment or remove them, keeping its other integrations.
 experiment_lifecycle_update
 Experiment tools
 Start, pause, resume, stop, or delete an experiment.
@@ -220,9 +226,27 @@ Edit a goal’s name, description, or tags.
 goal_update_type
 Goal tools
 Switch a goal’s type.
+idea_analysis_create
+Idea and learning tools
+Analyze a page with PBX Ideate.
+idea_analysis_get
+Idea and learning tools
+Check the status of a PBX Ideate analysis.
 idea_list
 Idea and learning tools
 Read experiment ideas for a page.
+integration_list
+Experiment tools
+List the integrations a site’s experiments can send data to, with the setting each one needs.
+key_page_list
+Segment tools
+List a site’s key pages with their URL patterns, searchable by name.
+personalization_list
+Segment tools
+List a site’s personalizations, searchable by name.
+referrer_list
+Segment tools
+List a site’s acquisition channels, searchable by name.
 segment_create
 Segment tools
 Create an audience segment from conditions.
@@ -274,8 +298,7 @@ Browse saved triggers on a site.
 trigger_update
 Trigger tools
 Change a trigger’s name, description, or conditions.
-To use the newest tool settings, such as the results breakdowns and filters or the extra segment condition types, reconnect the Kameleoon MCP server in your client. Until you reconnect, the client keeps the tool list it loaded earlier and doesn’t show the new settings.
-​
+To use the newest tools and tool settings, such as the results breakdowns and filters or the extra segment condition types, reconnect the Kameleoon MCP server in your client. Until you reconnect, the client keeps the tool list it loaded earlier and doesn’t show the new settings.
 Confirm changes that affect live traffic
 Tools that change live traffic show a preview of what will change, and apply the change only after you confirm:
 feature_flag_enable
@@ -291,6 +314,8 @@ feature_flag_rule_progressive_create
 feature_flag_rule_experimentation_create
 : when the flag is already enabled in the target environment.
 experiment_update
+,
+experiment_integrations_update
 ,
 experiment_variation_create
 ,
@@ -318,7 +343,6 @@ force
 . You can’t change the traffic split of a running experiment through the MCP server. Change it in the Kameleoon app. If a feature flag rule tool times out or returns a gateway error, the tool may still have created the rule. Check with
 feature_flag_get
 before you retry, or the retry adds a duplicate rule.
-​
 Data that takes time to prepare
 Health checks and goal impacts depend on data that Kameleoon prepares in the background. A tool can answer that Kameleoon is still preparing the data (a
 readiness
@@ -329,7 +353,6 @@ PARTIAL
 on goal impacts). Ask again after the
 readiness.retryAfterSeconds
 value.
-​
 Token usage and plan considerations
 Connecting the Kameleoon MCP server to an AI assistant adds a small, fixed overhead: the tool schemas that describe the available actions. This overhead stays flat regardless of which plan the assistant runs on.
 The token cost of a workflow comes from the work itself, not from the connection. The following factors drive usage:
@@ -338,7 +361,6 @@ The amount of code the assistant generates or converts, for example when transpo
 The number of sites or brands a single workflow touches. Duplicating and auditing experiments across three sites consumes proportionally more tokens than running the same operation on one site.
 How broadly you scope a single prompt. A narrow, single-site check consumes far less than an open-ended request to review every experiment across every site.
 Before you commit a team to a specific AI assistant plan, scope your expected workflows: how many sites or brands they span, how often you run them, and whether they include large data-retrieval or code-generation steps. Recurring, multi-site workflows need a plan with a larger usage allowance or context window than a plan sized for occasional, single-site prompts. Check your AI assistant provider’s plan documentation for its specific usage limits and context window size.
-​
 Rate limits
 The MCP server has its own rate limits, applied per user, per tool, per minute. Results and analytics tools allow 10 calls per minute, write tools allow 20 to 60 calls per minute, and the list and get tools for segments, triggers, and targeting rules allow 100 calls per minute. A call over the limit returns a rate-limit error with a
 retryAfterSeconds
@@ -355,6 +377,7 @@ On this page
 Back to top
 Set up the server where you build
 What you can do
+Permissions
 Tool reference
 All tools
 Confirm changes that affect live traffic

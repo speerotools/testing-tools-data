@@ -2,20 +2,20 @@
 Confidence by Spotify
 Skip to content
 Pricing
-Blog
-Bootcamp
+Resources
 Contact us
 Login
-Start free
+Start for free
 Technology
-New
-Confidence Loop turns user signals into tested next moves
 Proven at Spotify. Now yours to use.
 Ship every product decision with evidence behind it.
 Connect analytics, session recordings, experiments, and support conversations, to see what's worth building next. The whole picture, in one place.
 Get started
+Contact sales
 Confidence by Spotify — Ship every product decision with evidence behind it
-Confidence is Spotify's warehouse-native experimentation and feature management platform. Run A/B tests, manage feature flags, define warehouse-native metrics, and make data-informed product decisions — all on top of your own data warehouse. Built on 15 years of operating evidence at Spotify, Confidence provides sequential testing, automatic guardrails, and variance reduction on by default. Try it free at app.confidence.spotify.com — no credit card needed.
+Confidence is Spotify's warehouse-native experimentation and feature management platform. Run A/B tests, manage feature flags, define warehouse-native metrics, and make data-informed product decisions — all on top of your own data warehouse. Built on 15 years of operating evidence at Spotify, Confidence provides sequential testing, automatic guardrails, and variance reduction on by default. Try it free at
+app.confidence.spotify.com
+— no credit card needed.
 Everything you need to experiment and grow
 A/B Testing
 : Sequential testing, guardrails, CUPED. Built in.
@@ -41,16 +41,16 @@ Battle-tested for the last decade at Spotify
 300+ Teams shipping daily. 750M+ Users world-wide. 1000s Of device types
 .
 From the Confidence blog
+Introducing the Confidence Free plan and 30-day Growth trial
+— Unlimited feature flags, unlimited seats and up to 750,000 users in experiments a month, for $0. Or try Growth free for 30 days.
+Low adoption? Session Recordings showed us why
+— Our dashboard feature had low adoption, and the metrics couldn't tell me why. Watching a few session recordings showed me where people got stuck.
+CODE@MIT 2026: Reflections and Takeaways
+— AI currently looks more promising for making experiments more efficient than for replacing them. Our takeaways from CODE@MIT 2026 and an overview of what Spotify presented.
 What will you build next?
 — As AI makes building cheap, the competitive advantage shifts to the quality of product decisions. Confidence is expanding into a system for the full product loop.
 The Hidden Cost of Winsorizing
 — Most platforms handle outliers with a data-dependent threshold. That threshold is influenced by the treatment, introducing bias most teams never notice.
-Confidence Loop: Building products that continuously improve
-— Confidence Loop turns signals from real users into product understanding and improvements, with teams choosing how much of the loop runs autonomously.
-Introducing the Confidence Slack Bot
-— The Confidence Slack bot puts experiment results, flags, recordings, and analytics in the Slack threads where product questions already start.
-Introducing Confidence Cloud
-— Confidence Cloud gives you a data warehouse created and operated by Confidence, so you can define entities, send events, and run experiments without setting up warehouse infrastructure of your own.
 Explore further
 Documentation
 — Guides, API references, and SDK docs
@@ -196,6 +196,19 @@ res
 "Hello, World!"
 );
 }
+Built for developers
+Start from your terminal
+Most of Confidence works without opening a browser.
+Setup wizard
+One command logs you in, hooks up your AI assistant and creates your first flag.
+Confidence CLI
+Work with flags, events, session recordings and migrations from your terminal or CI.
+MCP server
+Ask your coding assistant to create or remove a flag. Works with Claude Code, Codex, Cursor and VS Code.
+API & SDKs
+OpenFeature SDKs for 14 languages and frameworks. A REST API for everything else.
+Confidence for developers
+Read the docs
 Cloud or warehouse-native?
 Confidence supports two ways to run the data layer behind your experiments.
 Setup
@@ -223,6 +236,11 @@ Confidence Cloud
 BigQuery
 Confidence Warehouse-Native
 BigQuery, Snowflake, Redshift or Databricks
+Availability
+Confidence Cloud
+Included on Free and above
+Confidence Warehouse-Native
+Available from Starter ($129/mo)
 Confidence Cloud
 Confidence Warehouse-Native
 Setup
@@ -240,6 +258,9 @@ Defined using your data and SQL
 Warehouse technology
 BigQuery
 BigQuery, Snowflake, Redshift or Databricks
+Availability
+Included on Free and above
+Available from Starter ($129/mo)
 By the numbers
 Battle-tested for the last decade at Spotify
 300
@@ -251,20 +272,45 @@ Users world-wide
 1000
 s
 Of device types
+Plans
+Free to get started.
+Built to scale.
+Compare plans
+Free
+$0
+75,000 credits / mo
+Unlimited flags and seats · Confidence Cloud
+Start for free
+Starter
+$129/mo
+150,000 credits / mo
+Bring your own warehouse · up to 3 surfaces
+Get started
+Growth
+Free Trial
+$449/mo
+750,000 credits / mo
+AI-powered reviews · SAML SSO · 30-day free trial
+Try Growth free
+Enterprise
+Custom
+Tailored credit volume
+SCIM, RBAC, SLAs and a dedicated engineer
+Book a demo
 See the latest from Confidence
+Introducing the Confidence Free plan and 30-day Growth trial
+Unlimited feature flags, unlimited seats and up to 750,000 users in experiments a month, for $0. Or try Growth free for 30 days.
+Low adoption? Session Recordings showed us why
+Our dashboard feature had low adoption, and the metrics couldn't tell me why. Watching a few session recordings showed me where people got stuck.
+CODE@MIT 2026: Reflections and Takeaways
+AI currently looks more promising for making experiments more efficient than for replacing them. Our takeaways from CODE@MIT 2026 and an overview of what Spotify presented.
 What will you build next?
 As AI makes building cheap, the competitive advantage shifts to the quality of product decisions. Confidence is expanding into a system for the full product loop.
 The Hidden Cost of Winsorizing
 Most platforms handle outliers with a data-dependent threshold. That threshold is influenced by the treatment, introducing bias most teams never notice.
-Confidence Loop: Building products that continuously improve
-Confidence Loop turns signals from real users into product understanding and improvements, with teams choosing how much of the loop runs autonomously.
-Introducing the Confidence Slack Bot
-The Confidence Slack bot puts experiment results, flags, recordings, and analytics in the Slack threads where product questions already start.
-Introducing Confidence Cloud
-Confidence Cloud gives you a data warehouse created and operated by Confidence, so you can define entities, send events, and run experiments without setting up warehouse infrastructure of your own.
 Get Started
 Start experimenting like Spotify
-Start free
+Start for free
 Contact sales
 Expand
 what’s
@@ -281,23 +327,13 @@ So your agents can too.
 Spotify Plugins
 Supercharge Backstage
 Premium plugins that supercharge your Backstage developer portal.
-Learn more
+Product
 Feature flags
 Confidence Loop
 Product Analytics
 Session Recordings
-About Confidence
-Read our blog
-Take the bootcamp
-See comparisons
-Glossary
-Why not Bayes?
-RFP guides
-Listen to us
-(opens in a new tab)
-Read our docs
-Status page
-(opens in a new tab)
+Pricing
+Comparisons
 Solutions
 Startups
 Scale-ups
@@ -305,13 +341,30 @@ Enterprise
 Engineers
 Data scientists
 Product managers
-Need help
+Data warehouse teams
+Security
+Resources
+Docs
+Blog
+Bootcamp
+Glossary
+Why not Bayes?
+RFP guides
+Playlist
+(opens in a new tab)
+Company
+About
 Contact us
+Status
+(opens in a new tab)
 Legal
-Terms of Service
-Data Protection Agreement
+Master Customer Agreement
+(opens in a new tab)
+Data Processor Appendix
+(opens in a new tab)
 Privacy Policy
 Security
+(opens in a new tab)
 Cookie Settings
 (opens in a new tab when cookie preferences are unavailable)
 ©

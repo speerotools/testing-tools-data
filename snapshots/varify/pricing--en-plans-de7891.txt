@@ -14,8 +14,14 @@ Research
 Build
 Quality assurance
 Analyze results
+Full platform overview
+Security
+Platform security
+Data protection
+AI & EU AI Act
+Code of conduct
 Varify AI
-Build experiments with one prompt in less than a minute
+Experiments from a single prompt
 Explore AI features
 Add reviews above the fold and make the ATC sticky
 Variation is built and ready to test.
@@ -23,13 +29,27 @@ All features
 Integrations
 Connectors & MCP
 Product roadmap
+Solutions
+For teams
+Agencies
+Growth teams
+Marketing teams
+Engineering teams
+Product teams
+For industries
+E-commerce & retail
+SaaS & software
+B2B & lead generation
+Finance & insurance
+Media & publishing
+Success stories
+See how teams across industries grow with Varify
+Explore success stories
 Pricing
-For agencies
 Resources
 Company
 About Varify
-Success stories
-Partner program
+Career
 Contact
 Learn
 Blog
@@ -52,11 +72,10 @@ Menu
 EN
 Login
 Product
+Solutions
 Pricing
-For agencies
 Resources
 Build experiments with one prompt
-Success stories
 Blog
 Contact
 Docs & help center
@@ -76,16 +95,36 @@ Research
 Build
 Quality assurance
 Analyze results
+Full platform overview
+Security
+Platform security
+Data protection
+AI & EU AI Act
+Code of conduct
 Build experiments with one prompt
 Integrations
 Connectors & MCP
 Product roadmap
 Back to menu:
+Solutions
+For teams
+Agencies
+Growth teams
+Marketing teams
+Engineering teams
+Product teams
+For industries
+E-commerce & retail
+SaaS & software
+B2B & lead generation
+Finance & insurance
+Media & publishing
+Explore success stories
+Back to menu:
 Resources
 Company
 About Varify
-Success stories
-Partner program
+Career
 Contact
 Learn
 Blog
@@ -127,6 +166,10 @@ Unlimited traffic (MTU)**
 5 active experiments
 :
 Up to five experiments can run at the same time. Archived and finished tests do not count.
+✓
+Unlimited team members
+:
+Invite your whole team and agency partners at no extra cost.
 ✓
 A/B & Split URL testing
 :
@@ -177,10 +220,6 @@ Bayesian statistics
 :
 Probability-based evaluation including an estimate of the remaining test runtime.
 ✓
-Unlimited team members
-:
-Invite your whole team and agency partners at no extra cost.
-✓
 API access — Experiment & Reporting API
 :
 Create experiments and pull results programmatically from your own systems.
@@ -188,9 +227,13 @@ Create experiments and pull results programmatically from your own systems.
 and more
 New features!
 ✓
-MCP connector — Varify MCP + GA4 MCP
+AI Connectors — Varify MCP, GA4 MCP + Figma MCP
 :
-Connect Varify and GA4 to AI assistants such as Claude via the Model Context Protocol.
+Connect Varify, GA4 and Figma to AI assistants such as Claude via the Model Context Protocol.
+✓
+Global JS
+:
+Add JavaScript once and run it on every page where the Varify snippet is loaded.
 ✓
 Media library
 :
@@ -258,9 +301,9 @@ Keep experiments apart: a visitor who enters one experiment is excluded from the
 and more
 New features!
 ✓
-AI credits included
+AI credits bookable
 :
-A credit volume is part of your Enterprise agreement — no separate credit purchase needed.
+Book an AI credit volume with your Enterprise agreement, or use your own AI key instead.
 ✓
 Bring your own AI key
 :
@@ -465,6 +508,12 @@ Included
 Experiment JS/CSS
 :
 Add JavaScript and CSS once per experiment. It runs in every variation, including the original.
+Not included
+Included
+Included
+Global JS
+:
+Add JavaScript once and run it on every page where the Varify snippet is loaded, independent of single experiments.
 Not included
 Included
 Included
@@ -1153,9 +1202,9 @@ Push experiment data into any tool via a custom tracking callback. You evaluate 
 Not included
 Not included
 Included
-Connectors
+AI Connectors
 +
-Connectors
+AI Connectors
 FEATURE
 GROWTH
 PRO
@@ -1169,6 +1218,12 @@ Included
 GA4 MCP
 :
 Connect your GA4 data to AI assistants through the Model Context Protocol.
+Not included
+Included
+Included
+Figma MCP
+:
+Connect your Figma designs to AI assistants through the Model Context Protocol.
 Not included
 Included
 Included

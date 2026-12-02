@@ -134,15 +134,15 @@ Migrate feature flags from Statsig to Confidence
 onboard-confidence
 Create Confidence accounts and onboard users
 Related plugins
-Adspirer Retail Ads
-Amazon & Walmart retail advertising. Analyze ad performance, track ACoS and ROAS, research keywords, and create and optimize campaigns with your approval.
-VAST DataEngine
-Create VAST DataEngine functions, triggers, and pipelines with the vastde CLI.
-Adaption
-Datasets and fine-tuning workflows powered by Adaption.
-GrowthBook
-Full-lifecycle agent skills for GrowthBook feature flags, experimentation, and product analytics.
-Omni Integrations
-Connect Omni Analytics with external data platforms.
-Fullstory
-Connect Cursor to Fullstory to query behavioral analytics, session replays, and customer experience insights.
+Databricks Genie
+Ask Databricks Genie questions about your workspace's data in plain language.
+Mixpanel
+Query events, funnels, flows, and retention in Mixpanel, and manage dashboards, cohorts, experiments, and feature flags.
+Google Analytics
+Run GA4 reports and manage property configuration.
+snowflake-cortex-code
+Automatically route Snowflake prompts from Claude Code to Cortex Code for execution.
+snowflake
+Connect Cursor to Snowflake for Cortex Search, Cortex Analyst, SQL execution, Cortex Agents, and custom tools
+Power BI
+Browse Microsoft Power BI workspaces and render report pages.

@@ -1,7 +1,7 @@
 # https://www.datadoghq.com/pricing/list/
 Datadog Pricing Comparison | Datadog
-Datadog named a Leader in the Gartner® Magic Quadrant™ for Observability Platforms
-Leader in the Gartner® Magic Quadrant™
+Named a Leader in 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools
+Named a Leader in 2026 Gartner® Magic Quadrant™ for Cloud and AI Financial Management Tools
 Product
 The integrated platform for monitoring & security
 Observability
@@ -18,6 +18,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
@@ -47,7 +48,6 @@ Data
 Logs
 Security
 Outpace AI-powered attacks with unified security and observability
-Learn more
 Code Security
 Code Security
 Software Composition Analysis
@@ -70,7 +70,7 @@ AI & Data Security
 AI Guard
 Sensitive Data Scanner
 Digital Experience
-Optimize front-end performance and enhance user experiences
+Unify product and engineering insights around the journeys that matter most
 Digital Experience
 Product Analytics
 Experiments
@@ -223,6 +223,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
@@ -266,6 +267,7 @@ Bits Security Analyst
 AI Guard
 Sensitive Data Scanner
 Digital Experience
+Overview
 Product Analytics
 Experiments
 Real User Monitoring
@@ -528,36 +530,36 @@ NetFlow Monitoring
 Per million aggregated NetFlow records (15-day retention), per month
 Per million aggregated NetFlow records (15-day retention), per month
 $
-0.14
+0.60
 $
-0.17
+0.72
 $
 0.86
 NetFlow Monitoring
 Per million aggregated NetFlow records (30-day retention), per month
 Per million aggregated NetFlow records (30-day retention), per month
 $
-0.15
+0.65
 $
-0.18
+0.78
 $
 0.94
 NetFlow Monitoring
 Per million aggregated NetFlow records 60-day retention), per month
 Per million aggregated NetFlow records 60-day retention), per month
 $
-0.17
+0.75
 $
-0.20
+0.90
 $
 1.08
 NetFlow Monitoring
 Per million aggregated NetFlow records (90-day retention), per month
 Per million aggregated NetFlow records (90-day retention), per month
 $
-0.20
+0.85
 $
-0.24
+1.02
 $
 1.22
 Serverless Workload Monitoring - Apps
@@ -722,15 +724,6 @@ $
 2,340
 $
 2,808
-Storage Management
-Per 1M objects monitored, per month
-Per 1M objects monitored, per month
-$
-0.35
-$
-0.42
-$
-0.50
 APM
 Per APM host, per month
 Per APM host, per month
@@ -1337,6 +1330,15 @@ $
 42
 $
 51
+Apps
+Per monthly active user, per month
+Per monthly active user, per month
+$
+20
+$
+24
+$
+29
 Feature Flags (1M-10M MFCRs)
 Per 1M Monthly Flag Configuration Requests (MFCRs), per month
 Per 1M Monthly Flag Configuration Requests (MFCRs), per month
@@ -1484,6 +1486,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring
@@ -1589,6 +1592,7 @@ Infrastructure
 Infrastructure Monitoring
 Custom Metrics
 Network Monitoring
+End User Device Monitoring
 Container Monitoring
 Kubernetes Autoscaling
 Serverless Monitoring

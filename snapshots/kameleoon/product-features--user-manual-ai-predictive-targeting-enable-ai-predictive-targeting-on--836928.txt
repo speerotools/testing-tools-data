@@ -96,7 +96,6 @@ Copy page
 AI Targeting requires the Contextual Bandit & AI Targeting Premium add-on, available in both Web Experimentation and Feature Experimentation. Contact your Customer Success Manager for details.
 Enable AI Targeting on your goals to train a machine learning model that predicts how likely your visitors are to convert. By linking these predictions to key customer journey milestones—such as product views or cart abandonments—you can target visitors with tailored campaigns based on their real-time propensity scores.
 This article guides you through enabling AI Targeting for new or existing goals, selecting the right triggers for your audience, and tracking the initial learning phase of your model.
-​
 Enable AI Targeting on an existing goal
 Click
 Settings
@@ -118,7 +117,6 @@ Select the trigger at which AI Targeting will make probability predictions.
 Click
 Save
 .
-​
 Enable AI Targeting when creating a new goal
 Click
 Settings
@@ -142,7 +140,6 @@ On
 Click
 Save
 .
-​
 How to choose the right trigger
 A trigger is the customer action, event, or journey moment that activates a prediction. Don’t select a trigger arbitrarily or only because the event is technically available. A good trigger represents a meaningful step in the customer journey where you have a decision to make: whether to engage, personalize, recommend, retain, incentivize, or let the user continue without intervention.
 Examples of meaningful triggers include:
@@ -171,7 +168,6 @@ or
 very low
 score may indicate that the visitor needs a stronger message, a different on-site experience, a better-timed interaction, or an incentive. In some cases, it may also mean the visitor should not be targeted at all because the expected impact is too low.
 You cannot define the right action for each score level universally: validate it through experimentation. Test which on-site experience works best for each journey stage and propensity bucket, then refine your triggers and decisioning strategy based on observed performance.
-​
 Example: on-site personalization after cart abandonment
 A retailer wants to use propensity scoring to optimize the on-site experience for visitors who abandoned their cart.
 The trigger should not simply be “show a personalization every time a score is available.” Instead, the trigger should be the meaningful journey moment: a visitor adds items to cart, does not complete checkout, and returns to the site within a defined period.
@@ -183,7 +179,6 @@ show contextual reassurance, such as social proof, product reviews, or shipping 
 Low / Very low propensity to purchase:
 test a stronger on-site experience, such as an incentive banner, an alternative product recommendation, or a different layout for the cart page.
 Over time, test these on-site experiences and learn which strategy performs best at each score bucket.
-​
 Learning phase
 After you enable AI Targeting, Kameleoon begins a learning phase before predictions are available. The model requires:
 7 days
@@ -203,7 +198,6 @@ dashboard and hover over the goal. Kameleoon displays the number of conversions 
 Aim for a reasonable audience size
 and
 a meaningful, sustained number of conversions to get the best predictions.
-​
 AI model status badges
 Goals with AI Targeting enabled display a status badge on the Goals dashboard.
 Badge
@@ -221,7 +215,6 @@ Training is taking longer than expected, typically due to low traffic.
 Hover over an
 AI Learning
 badge to see a tooltip showing the estimated time and visitors required for AI Targeting to activate.
-​
 Next step
 After the model reaches
 AI Active

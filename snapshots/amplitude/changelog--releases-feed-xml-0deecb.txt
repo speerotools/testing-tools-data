@@ -3,7 +3,42 @@ Amplitude Changelog
 https://amplitude.com/releases
 Every feature we've shipped to Amplitude, with release notes.
 en-us
-Wed, 11 Nov 2026 14:15:54 GMT
+Wed, 02 Dec 2026 01:36:22 GMT
+Taxonomy MCP — Rename or hide property values
+https://amplitude.com/releases/taxonomy-mcp-rename-or-hide-property-values
+Rename or hide event and user property values through an AI assistant, with a preview before applying changes across your project.
+Andrew Lan
+Data
+https://amplitude.com/releases/taxonomy-mcp-rename-or-hide-property-values
+Fri, 13 Nov 2026 18:48:55 GMT
+Pre-commit webhooks for resource creation
+https://amplitude.com/releases/pre-commit-webhooks-for-resource-creation
+Validate new Statsig gates, configs, segments, experiments, and layers against your own checks before they become active.
+Marina Sergeyeva
+Platform
+https://amplitude.com/releases/pre-commit-webhooks-for-resource-creation
+Tue, 10 Nov 2026 16:37:09 GMT
+Analytics Browser Lite build
+https://amplitude.com/releases/analytics-browser-lite-build
+Ship a smaller Analytics Browser SDK with the new Lite build, reducing bundle size from over 68 KB to under 22 KB by including only the autocapture plugins you need.
+Dan Graham
+Analytics
+https://amplitude.com/releases/analytics-browser-lite-build
+Mon, 09 Nov 2026 21:18:54 GMT
+Taxonomy MCP — Merge transformations for events and properties
+https://amplitude.com/releases/taxonomy-mcp-merge-transformations-for-events-and-properties
+Merge duplicate events and properties through Amplitude’s agents or an AI assistant connected to the Amplitude MCP server, with a preview before applying changes.
+Andrew Lan
+Data
+https://amplitude.com/releases/taxonomy-mcp-merge-transformations-for-events-and-properties
+Fri, 06 Nov 2026 19:37:55 GMT
+Custom event aliasing: rename custom and labeled events without breaking charts
+https://amplitude.com/releases/custom-event-aliasing-rename-custom-and-labeled-events-without-breaking-charts
+You can now rename a custom event or a labeled event without breaking anything that uses it. Renaming changes only the display name while all charts, cohorts, metrics, experiments, flags, guides and surveys, and saved segments keep working and show the new name. Create, rename and delete actions for custom events now show up in the activity feed.
+Shaili Gandhi
+Data
+https://amplitude.com/releases/custom-event-aliasing-rename-custom-and-labeled-events-without-breaking-charts
+Fri, 30 Oct 2026 23:00:09 GMT
 Metric Explorer is the Chart Default
 https://amplitude.com/releases/metric-explorer-default-for-all-users
 Metric Explorer is the default chart for all users.
@@ -46,6 +81,13 @@ Zemei Zeng
 Analytics
 https://amplitude.com/releases/advanced-segments
 Wed, 21 Oct 2026 00:20:26 GMT
+Device category targeting for Guides and Surveys
+https://amplitude.com/releases/device-category-targeting-for-guides-and-surveys
+Target web guides and surveys by desktop, mobile, or tablet, with targeting that applies immediately—even for first-time visitors.
+Thomas Kainrad
+Guides and Surveys
+https://amplitude.com/releases/device-category-targeting-for-guides-and-surveys
+Tue, 20 Oct 2026 07:34:39 GMT
 MCP Service Accounts for Automated Workflows
 https://amplitude.com/releases/mcp-service-accounts-for-automated-workflows
 Org admins can now create MCP service accounts right in Amplitude Settings. A service account gets its own client ID and secret and uses the OAuth 2.0 client credentials flow, so backend agents, bots, CI jobs and scripts can connect to Amplitude MCP without a person logging in through a browser.
@@ -53,6 +95,20 @@ William Chin
 Platform
 https://amplitude.com/releases/mcp-service-accounts-for-automated-workflows
 Fri, 16 Oct 2026 17:08:13 GMT
+Faster Session Replay list, now with pagination
+https://amplitude.com/releases/faster-session-replay-list-now-with-pagination
+The Session Replay list now loads faster and automatically loads more results as you browse, so you can explore beyond the first 100 replays.
+Sam Lojpur
+Session Replay
+https://amplitude.com/releases/faster-session-replay-list-now-with-pagination
+Tue, 13 Oct 2026 16:30:07 GMT
+Passkeys are now available in Amplitude
+https://amplitude.com/releases/passkeys-are-now-available-in-amplitude
+Sign in to Amplitude with a passkey using biometrics, a compatible passkey manager, or a hardware security key. For added protection, choose to require a passkey for your account.
+Sophie Menashi
+Platform
+https://amplitude.com/releases/passkeys-are-now-available-in-amplitude
+Tue, 06 Oct 2026 18:54:31 GMT
 Filter Segments by Event Time
 https://amplitude.com/releases/filter-by-event-time
 A timezone-aware Event Time event property with date and time pickers that works in segment conditions with AND/OR, allowing segments to cover several separate date periods.
@@ -60,6 +116,13 @@ Dan Carmel
 Analytics
 https://amplitude.com/releases/filter-by-event-time
 Fri, 02 Oct 2026 18:12:52 GMT
+Session Replay for Flutter — SDK 1.0.0
+https://amplitude.com/releases/session-replay-for-flutter-sdk-1-0-0
+Combine Amplitude Analytics with visual session replays to see what users do in your Flutter app and understand the “why” behind your metrics. Now generally available for mobile apps on iOS and Android.
+Aliaksandr Kazarez
+Session Replay
+https://amplitude.com/releases/session-replay-for-flutter-sdk-1-0-0
+Thu, 01 Oct 2026 00:00:00 GMT
 Zoning Insights access expansion
 https://amplitude.com/releases/zoning-insights-access
 Zoning Insights is now included as part of the Growth Analytics and Enterprise Analytics plans.
@@ -1323,66 +1386,3 @@ Thomas Kainrad
 Guides and Surveys
 https://amplitude.com/releases/group-cohorting-targeting-guides-and-surveys
 Wed, 03 Sep 2025 08:06:41 GMT
-Element Selection Strategy
-https://amplitude.com/releases/element-selection-strategy
-Added three new element selection strategies for targeting pin and tooltip target elements to prevent accidental appearances.
-Wes Feller
-Guides and Surveys
-https://amplitude.com/releases/element-selection-strategy
-Wed, 27 Aug 2025 17:56:59 GMT
-Desktop apps for Guides and Surveys
-https://amplitude.com/releases/desktop-apps-for-guides-and-surveys
-Adds the ability to create a Desktop app (e.g. an Electron app) within the Guides and Surveys project settings. This enables us to support desktop-specific workflows for Guides and Surveys
-Alex Baumhoer
-Guides and Surveys
-https://amplitude.com/releases/desktop-apps-for-guides-and-surveys
-Wed, 27 Aug 2025 10:48:01 GMT
-Session Replay Cursor + Click Indicator
-https://amplitude.com/releases/session-replay-cursor-and-click-indicator
-We've added a cursor that displays feedback when users interact with pages to our Session Replay player.
-Jesse Wang
-Session Replay
-https://amplitude.com/releases/session-replay-cursor-and-click-indicator
-Thu, 21 Aug 2025 10:50:46 GMT
-Time-between and tag-based throttles
-https://amplitude.com/releases/time-between-and-tag-based-throttles
-Previously, you could have a single global limit for how many guides or surveys could be shown to a user per day/week/month/session. Now, you can also configure how much time has to pass before a new guide is shown. Additionally, you can add tag-based throttles that limit the number of guides or surveys with a specific tag that can be displayed within a specified period.
-Thomas Kainrad
-Guides and Surveys
-https://amplitude.com/releases/time-between-and-tag-based-throttles
-Tue, 19 Aug 2025 10:53:00 GMT
-Web Experiment Enhancements in the Chrome Extension
-https://amplitude.com/releases/web-experiment-chrome-extension
-Enable debugging experiments in Chrome extension. Enable injecting Web Experiment SDK onto customer site without script installation to use visual editor.
-Peter Zhu
-Experiment
-https://amplitude.com/releases/web-experiment-chrome-extension
-Fri, 15 Aug 2025 22:26:52 GMT
-Self-serve Integration Portal
-https://amplitude.com/releases/65bbc325-0035-44e8-9fc6-dc2e3249f729
-The integration portal is a place where users can create their own integrations (like event streaming or cohort syncing) and have it accessed by other organizations. This feature makes it faster to connect Amplitude to other platforms in your data ecosystem, driving greater adoption and usage.
-DB Nguyen
-Data
-https://amplitude.com/releases/65bbc325-0035-44e8-9fc6-dc2e3249f729
-Fri, 15 Aug 2025 17:56:35 GMT
-Experiment debugger in Chrome Extension
-https://amplitude.com/releases/experiment-debugger-in-chrome-extension
-Enable debugging experiments in Chrome extension. Enable injecting Web Experiment SDK onto customer site without script installation to use visual editor.
-Peter Zhu
-Experiment
-https://amplitude.com/releases/experiment-debugger-in-chrome-extension
-Fri, 15 Aug 2025 10:55:04 GMT
-Unexpected/unplanned event properties inheriting shared property metadata
-https://amplitude.com/releases/unexpected-unplanned-event-properties-inheriting-shared-metadata
-Customers editing their shared event property metadata will now see that metadata (descriptions, visibility, etc.) reflected across all events that use that property (excluding event-level property overrides), even if they were unplanned on the event.
-Brady Shi
-Analytics
-https://amplitude.com/releases/unexpected-unplanned-event-properties-inheriting-shared-metadata
-Thu, 14 Aug 2025 10:57:56 GMT
-Session Replay Saved Filters
-https://amplitude.com/releases/session-replay-saved-filters
-You can now save and share filters in Session Replay! Configure your favorite set of filters once and then reuse or share them with your team!
-Joe Pollock
-Session Replay
-https://amplitude.com/releases/session-replay-saved-filters
-Thu, 14 Aug 2025 10:56:44 GMT

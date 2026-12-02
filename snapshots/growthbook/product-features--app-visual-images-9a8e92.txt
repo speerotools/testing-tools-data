@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ A/B Test Images: Upload, AI Generation, Library
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -103,7 +100,6 @@ All three paths land in the same
 ) replacement and are managed identically in the
 Changes panel
 .
-​
 Replacing an image
 Open the
 AI Visual Editor
@@ -119,7 +115,6 @@ AI
 , and
 Library
 .
-​
 Upload tab
 Click the upload area (or drag-and-drop a file onto it).
 The new image appears as a live preview on the page, replacing the original.
@@ -129,7 +124,6 @@ to accept, or
 Cancel
 to discard.
 Supported formats are PNG, JPEG, WebP, and GIF. There’s no hard size limit, but very large images slow page load — keep production assets under ~500 KB where possible.
-​
 <picture>
 and
 srcset
@@ -166,7 +160,6 @@ srcset
 siblings, original
 src
 — to the pre-variation state.
-​
 AI tab
 Type a description of the image you want and click
 Generate
@@ -189,7 +182,6 @@ Use this image
 to accept it into the variation. Generated images are stored in the
 image library
 so you can reuse them later.
-​
 Library tab
 The Library tab shows every image your organization has uploaded or accepted from AI generation, across all experiments and projects.
 Grid view
@@ -203,13 +195,11 @@ at the top to re-fetch the library — useful if a teammate just uploaded an ima
 Image count
 in the header.
 Library images thumbnail-load lazily, so the panel stays responsive even with hundreds of images.
-​
 Quarantine indicator
 AI-generated images that haven’t been accepted into a variation yet show a small
 orange dot
 badge. These are temporary — they live in a quarantine bucket and the storage lifecycle removes them after 7 days. A short legend at the bottom of the library explains the dot.
 Why quarantine? Image generation produces a lot of throwaway candidates. We don’t want every “let me try one more prompt” attempt to clutter your library forever. Once you accept a candidate into a variation, it gets promoted to permanent storage and the orange dot goes away.
-​
 Available image models
 The model used for AI generation is set by your org admin in
 AI Settings
@@ -252,7 +242,6 @@ Best general quality
 Need reference image
 : any Gemini model.
 If your org has multiple image models configured, the model picker appears in the AI tab.
-​
 Reverting an image change
 To restore the original image:
 Open the
@@ -269,7 +258,6 @@ srcset
 /
 <picture> > source[srcset]
 removals the editor added when applying it. The element returns to exactly its pre-variation state.
-​
 Storage and privacy
 Uploaded and AI-generated images are stored in GrowthBook’s image storage bucket, namespaced by your organization ID. They’re served from a CDN-fronted URL so SDKs can fetch them efficiently when delivering variations.
 A few specifics:
@@ -288,7 +276,6 @@ in the sense that anyone with the URL can fetch the image. Don’t AI-generate i
 For AI generation specifically, the prompt text and (if used) the reference image are sent to the configured AI provider — see
 AI Integrations
 for what each provider does with that data.
-​
 Image-based experiment ideas
 A few common patterns that move metrics:
 Hero photography style
@@ -302,7 +289,6 @@ Color palette match
 Faces vs. objects
 : images with human faces often drive higher engagement, but the effect is category-specific.
 Always pair an image change with the right success metric (CTR, conversion, time-on-page) — image impact varies enormously by industry and audience.
-​
 Next steps
 AI mode
 — generate images as part of a larger AI-driven variation.

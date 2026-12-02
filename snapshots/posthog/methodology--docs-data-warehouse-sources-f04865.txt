@@ -72,33 +72,6 @@ Skip the manual setup — run this in your project and the wizard auto-detects y
 npx @posthog/wizard warehouse
 Learn more
 Let AI connect your sources for you
-Contents
-Managed sources
-Files and object storage
-Where synced rows are written
-Linking a custom source
-Sync methods
-Webhook
-Incremental
-Primary key columns
-Lookback window
-Append only
-Full table
-xmin (Postgres only)
-Filtering rows
-Configuring row filters
-Supported operators
-Supported column types
-How row filters work
-Masking sensitive columns
-Configuring column masking
-Limitations
-Syncing
-Filtering and sorting schemas
-Managing schemas in bulk
-Sync frequency
-Anchor time
-Managing webhook tables
 Sources enables you to move data from anywhere to anywhere, including bringing data into PostHog so you can query it alongside your product data. This includes external data from tools like your CRM, payment processor, or database.
 To link a source, go to the
 Data pipeline page
@@ -150,6 +123,7 @@ Anvil
 Apify Dataset
 Apitally
 Apollo
+Appbot
 Appcues
 Appfigures
 AppFollow
@@ -186,6 +160,7 @@ AWS Config
 AWS Cost and Usage Report
 AWS Cost Anomaly Detection
 AWS Cost Explorer
+AWS End User Messaging
 AWS Glue Data Catalog
 AWS GuardDuty
 AWS IAM Access Analyzer
@@ -211,6 +186,7 @@ Beamer
 beehiiv
 Better Stack
 Bettermode
+Bexio
 BigCommerce
 Bigeye
 BigMailer
@@ -219,6 +195,7 @@ BILL (formerly Bill.com)
 Billomat
 Bing Ads
 Bing Webmaster Tools
+Bird
 Bitrise
 Bland AI
 Blogger
@@ -227,6 +204,7 @@ Blueshift
 Bluesky
 BlueTally
 bol.com Retailer
+BoldDesk
 BoldSign
 Braintree
 Braintrust
@@ -274,6 +252,8 @@ Checkout.com
 Chess.com
 Churnkey
 CIMIS
+Cin7
+Circle (circle.so)
 Circleback
 CircleCI
 CircleCI Insights
@@ -298,6 +278,7 @@ Cloudbeds
 Cloudflare
 Cloudflare D1
 Cloudflare R2
+Cloudflare R2 Data Catalog
 Cloudinary
 Cloudsmith
 CloudZero
@@ -315,6 +296,7 @@ CoinAPI
 CoinGecko
 CoinMarketCap
 commercetools
+Common Room
 Companies House (UK government)
 CompanyCam
 Concord
@@ -332,6 +314,7 @@ Coupa
 Courier
 Coveralls
 crates.io
+Creem
 Crisp
 Criteo
 Cronitor
@@ -342,6 +325,7 @@ Cursor
 Custom REST source
 Customer.io
 Customerly
+Cyberimpact
 Dagster+ (Dagster Cloud)
 Databricks
 Datadog
@@ -356,9 +340,11 @@ DeepSource
 Demodesk
 Deno Deploy
 Depot
+Deputy
 Descope
 Develocity
 Devin AI
+Dialpad
 DigitalOcean
 DingConnect
 Discourse
@@ -404,6 +390,7 @@ EZOfficeInventory
 Factorial
 Faire
 Fastly
+Fathom
 Featurebase
 FieldPulse
 File upload
@@ -463,6 +450,7 @@ GoCardless
 Goldcast
 GoLogin
 Gong
+Google AdMob
 Google Ads
 Google Analytics
 Google Cloud Platform (Cloud Billing)
@@ -488,19 +476,23 @@ Harness
 Harvest
 Harvey
 HashiCorp (HCP Terraform / Terraform Cloud)
+Hasura
 Hatchet
 Healthchecks.io
 Height
 Helicone
 Help Scout
+Helpin
 Heroku
 Hetzner Cloud
 Hex
 HeyGen
 HeyReach
 HiBob
+HighLevel
 Hightouch
 HitPay
+Holded
 Honeybadger
 Honeycomb
 Hookdeck
@@ -618,6 +610,7 @@ Maxio
 Medusa
 Megaphone
 Mem0
+Memberful
 Membrain
 Mention
 Mercado Pago (Mercado Libre)
@@ -640,6 +633,7 @@ Microsoft Dynamics 365 Business Central
 Microsoft SQL Server
 Mighty Networks
 Mintlify
+Missive
 Mistral AI
 Mixmax
 Mixpanel
@@ -647,6 +641,7 @@ Modal
 MoEngage
 Mollie
 monday.com
+Moneybird
 MongoDB
 Mono
 Monte Carlo
@@ -666,6 +661,7 @@ Netlify
 New Relic
 New York Times
 NewsAPI
+NewsBreak Ads
 NewsData.io
 NOAA Climate Data Online (NCEI)
 noCRM.io
@@ -719,9 +715,11 @@ Partnerize
 PartnerStack
 PayFit
 PayMongo
+PayPal
 Paystack
 Peec AI
 Pendo
+Pennylane
 Perigon
 PersistIq
 Persona
@@ -741,6 +739,7 @@ Plane
 PlanetScale MySQL
 PlanetScale Postgres
 Planhat
+Planning Center
 Platform.sh
 Plausible
 Plivo
@@ -793,6 +792,7 @@ Retell AI
 Retently
 RevenueCat
 Reverb
+Revolut Business
 Revolut Merchant
 Rewardful
 Rippling
@@ -813,6 +813,7 @@ Sage Intacct
 Salesflare
 Salesforce
 Salesloft
+SamCart
 Sanity
 SavvyCal
 Scale AI
@@ -855,6 +856,7 @@ SimFin
 Similarweb
 SimpleCast
 Simplesat
+Simpro
 SingleStore, Inc.
 Singular
 Skio
@@ -867,6 +869,7 @@ SmartEngage
 Smartlead
 Smartlook (Smartlook.com s.r.o. / Cisco)
 Smartreach
+SmartRecruiters
 Smartsheet
 Smartwaiver
 Snapchat Ads
@@ -940,6 +943,7 @@ tinyEmail
 TMDb
 Todoist
 Together AI
+Toggl Track
 Torii
 TrafficStars
 Transistor.fm
@@ -973,6 +977,7 @@ US Bureau of Economic Analysis (BEA)
 US Census
 US Energy Information Administration (EIA)
 US Treasury Fiscal Data
+Userback
 Usersnap
 UserVoice
 Vantage
@@ -983,9 +988,11 @@ Vendr (OpenPrice API)
 Veracode
 Vercel
 Vimeo
+Virtuous
 Vitally
 Vultr
 VWO (Wingify)
+Walmart Marketplace (Walmart Seller API)
 Wasabi
 Watchmode
 Waydev
@@ -994,6 +1001,8 @@ Weights & Biases
 Whop
 Wikipedia Pageviews
 Windmill
+Wise
+Wistia
 Wix
 WooCommerce
 WordPress
@@ -1024,6 +1033,7 @@ Zendesk Sunshine
 Zenduty
 Zenloop
 Zep
+Zernio
 Zero
 Zoho CRM
 Zonka Feedback

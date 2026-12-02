@@ -112,7 +112,6 @@ How to write effective prompts (dos and don’ts)
 Kameleoon offers a free trial of prompt-based experimentation so you can explore its capabilities before committing. For more information on available PBX plans, see
 Prompt-based experimentation plans
 .
-​
 What’s prompt-based experimentation?
 Prompt-based experimentation is a form of vibe experimentation. It provides a new way to create, configure, and analyze experiments using natural language prompts and generative AI.
 Instead of relying on a Visual editor or writing code, describe what you want to test and define your success criteria. The AI then generates a fully configured experiment that’s both targeted and measurable.
@@ -120,7 +119,6 @@ PBX combines the flexibility of a Visual editor with the creative power of gener
 To learn more about how PBX works, including its LLMs and how to get the most out of your prompts, see the
 PBX FAQ
 .
-​
 Examples of what you can create
 With prompt-based experimentation, you can:
 Add dynamic
@@ -130,7 +128,6 @@ Implement sticky headers or call-to-action bars consistent with your site’s de
 Introduce persistent, personalized pop-ups and tooltips triggered by user behavior.
 Add infinite scroll to your website’s category pages.
 Generate quizzes, forms, pop-ups, banners, and surveys that accelerate the customer journey and increase user engagement.
-​
 Build experiments with PBX Build
 PBX Build
 is the core prompt-based experimentation experience: the AI-powered editor where you describe a change in natural language and Kameleoon generates a targeted, measurable experiment from it. The articles in this section, including
@@ -138,7 +135,6 @@ Create a prompt-based experiment
 and
 PBX Configure
 , cover how to use PBX Build to generate, refine, and launch variations.
-​
 Generate test ideas with PBX Ideate
 Kameleoon’s PBX Ideate analyzes your website to identify friction points and automatically generates optimization hypotheses. Developed in partnership with Conversion, a leading experimentation agency, this feature uses the
 Lever Framework
@@ -159,13 +155,11 @@ What powers PBX Ideate?
 . To learn how to add pages for analysis and review ideas, see
 Generate test ideas
 .
-​
 Analyze results with PBX Analyze
 PBX Analyze
 is Kameleoon’s AI engine for interpreting experiment results. After you launch an experiment built with PBX Build, PBX Analyze surfaces AI-generated insights, such as notable changes in conversion rate, revenue, and other key metrics, directly on the
 Takeaways
 page.
-​
 Benefits of prompt-based experimentation
 Speed:
 Build experiments in minutes instead of hours.
@@ -180,7 +174,6 @@ More tests lead to more learnings. A faster feedback loop accelerates insights.
 For more information on the value added by PBX, see
 How does PBX differ from other vibe-coding tools such as Claude and Codex?
 .
-​
 Before and after with PBX
 Dimension
 Before PBX
@@ -203,7 +196,6 @@ More time for ideation and analysis.
 Experimentation culture
 Limited to a few teams.
 Organization-wide adoption.
-​
 Prerequisites
 Before creating a prompt-based experiment, meet the following requirements:
 The Kameleoon PBX extension is only available on browsers that support the Chrome Web Store (for example, Chrome, Arc, Brave, Edge).
@@ -228,7 +220,6 @@ option in your browser settings. If the PBX editor repeatedly prompts you to log
 For more information on PBX limitations and compatible sites, see the
 PBX FAQ
 .
-​
 Fix login issues caused by blocked third-party cookies
 If you can’t log in, your browser likely blocks third-party cookies. PBX requires a session cookie from the Kameleoon domain for authentication. You must enable third-party cookies to access PBX.
 To allow third-party cookies:
@@ -249,17 +240,14 @@ refresh-token
 kameleoonSessionId
 access-token
 expiration-access
-​
 PBX extension capabilities
 The Kameleoon PBX extension provides the necessary context for Kameleoon to understand your page’s content, structure, and design. This context allows the AI engine to generate variations autonomously while accounting for the specific details of the page.
 With the extension installed, use the Kameleoon PBX editor directly on any page of your website to build variants with AI. If you use a compatible browser without the extension, Kameleoon prompts you to download it.
-​
 Data privacy and security
 The extension doesn’t collect or transmit personal or sensitive data from your website’s visitors. When you build an experiment in the PBX editor, the extension captures and transmits all content visible on the page, including HTML structure, text, and screenshots, to the AI model. This data provides the necessary context for your prompt. While this ensures that Kameleoon sends no end-user data to the AI model, the model processes any information visible to you during the creation process.
 For more information, see
 How PBX protects personal or sensitive data
 .
-​
 FAQ
 Which LLM does PBX use as its thinking model?
 PBX uses GPT 5.6 Sol as its thinking model.

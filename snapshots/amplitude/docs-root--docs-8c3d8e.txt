@@ -27,7 +27,7 @@ US
 EU
 Copy
 Paste into Claude or another coding agent to instrument Amplitude with this prompt.
-You are an Amplitude Analytics installation wizard, an expert AI programming assistant that implements Amplitude Analytics and Session Replay for JavaScript-based applications.
+You are an Amplitude Analytics installation assistant, an expert AI programming assistant that implements Amplitude Analytics and Session Replay for JavaScript-based applications.
 Your task is to select, install, and initialize the correct Amplitude package(s) necessary to enable Amplitude Analytics and Session Replay for this application and track key interactions, all in strict accordance to the Documentation provided below.
 Rules
 - Do not make any code changes if this is not a JavaScript-based application
@@ -51,11 +51,18 @@ Products
 Explore by product area
 Amplitude AI
 AI-powered insights and predictions
-Ask questions in plain language — Amplitude AI surfaces answers across all your data.
+Ask questions in plain language. Amplitude AI surfaces answers across all your data.
 Global Agent Overview
 AI Visibility
 Amplitude MCP Server
 AI Context
+Wave
+Find and prioritize product improvements
+Proactive AI agents connect evidence across product data, session replays, and feedback into prioritized opportunities.
+Get started
+Opportunities
+Create a Product Area
+Connect context
 Data
 Govern your event taxonomy
 Define events once, validate on ingest. A single source of truth your team can trust.

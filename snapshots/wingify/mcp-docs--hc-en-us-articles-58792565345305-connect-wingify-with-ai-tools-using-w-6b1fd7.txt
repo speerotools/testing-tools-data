@@ -10,10 +10,11 @@ Connect Wingify with AI Tools using Wingify’s MCP Server
 Configure Wingify Connector in Claude
 Connect Wingify MCP Server with Gemini Enterprise
 Configure Wingify Plugin in ChatGPT
+Connect Wingify MCP Server with Microsoft Copilot Studio
 Connect Wingify with AI Tools using Wingify’s MCP Server
 Jash Unadkat
 Updated
-October 22, 2026 12:43
+November 30, 2026 11:07
 Share:
 Facebook
 Twitter
@@ -23,6 +24,7 @@ This article covers the following:
 Overview
 Wingify MCP Authentication
 Supported MCP Tools
+Third-Party Connectors Available in Wingify
 Supported MCP Integrations
 Overview
 The Wingify Model Context Protocol (MCP) server is a secure connection layer that enables external AI tools, such as ChatGPT, n8n, or other automation systems, to connect with your Wingify account. It allows these tools to directly access and analyze your live Wingify campaign data and insights using simple natural-language queries. Think of it as a secure digital bridge that turns Wingify data into an AI-native app, eliminating the need to manually export reports and copy/paste data for external analysis or workflow automation.
@@ -70,52 +72,257 @@ Select the Wingify account you want to connect.
 Choose the permission level to grant to the AI tool.
 You have completed authentication, and the connection is ready.
 Supported MCP Tools
-Once the MCP server is connected, the following tools are available to AI clients through the Wingify MCP server:
+Once the MCP server is connected, the following tools are available to AI clients through the Wingify MCP server.
+Each tool is available to users with the role (listed below) in the connected Wingify account. Owners and Admins can use every tool.
+The tools are grouped into the following categories
+:
+Campaign reporting and analysis
+Campaign creation and management
+Personalization
+Metrics, events, and audiences
+Feature Management
+Third-Party Connectors
+Campaign reporting and analysis
 Tool
-Type
+Required role
 Description
-Calculate Sample Size
-Read
-Calculate the required sample size for a Bayesian A/B test campaign.
-Get Wingify Campaign Daily Data
-Read
-Retrieve daily performance metrics for a specific campaign.
-Get Wingify Campaign Report
-Read
-Fetch a full report for any Wingify campaign, including variations and goals.
-Get Wingify Account Details and Configuration
-Read
-Access account-level settings and configuration details.
-Get Wingify Campaign Variation Code
-Read
-Retrieve the code associated with a specific campaign variation.
 Get Wingify Campaigns List Overview
-Read
-List all campaigns in the account with summary data.
-Get Wingify Data Platform entities
-Read
-Access Data Platform entity data, including visitor segments and attributes.
+Browse
+List campaigns that match filters such as status, type, or date, with summary data.
+Get Wingify Campaign Report
+Browse
+Fetch a campaign's report: conversion rates, lift, and goal results for each variation, with optional segments.
+Get Wingify Campaign Daily Data
+Browse
+Retrieve day-by-day conversion data for a campaign to show trends over time.
+Calculate Sample Size
+Browse
+Calculate the sample size needed for a running or planned A/B test.
 Analyze Wingify Heatmap Data
-Read
-Analyze heatmap data for a page, including click and scroll patterns.
+Browse
+Analyze click heatmap data for a page or campaign variation, with optional segments.
 Analyze Wingify Recording Data
-Read
-Summarize session recording data for a given page or time period.
-Clone Wingify Campaign
-Write
-Create a copy of an existing Wingify campaign.
+Browse
+Summarize session recordings for a campaign or audience, including session stories and page journeys.
+Get Wingify Account Details and Configuration
+Browse
+Access account-level settings, SmartCode properties, and product subscriptions.
+Get Wingify Campaign Editor Code
+Browse
+Retrieve the CSS and JavaScript added to each variation in the Visual Editor.
+Get Campaign Preview URLs
+Browse
+Get the preview URL of every variation in a campaign.
+Get Variation Preview URL
+Browse
+Generate a preview URL for one campaign variation.
+Get Wingify Mutually Exclusive Groups
+Browse
+List mutually exclusive groups and the campaigns in each.
+Campaign creation and management
+Tool
+Required role
+Description
 Create Wingify A/B Test/Campaign
-Write
-Create a new A/B test campaign from a natural language description.
+Design
+Create an A/B test with code-based variations.
 Create Wingify Split URL Test/Campaign
-Write
-Create a new Split URL test campaign.
+Design
+Create a Split URL test that compares two or more page URLs.
+Clone Wingify Campaign
+Design
+Create a copy of an existing campaign.
 Update Wingify Campaign Configuration
-Write
-Modify settings of an existing campaign.
+Design
+Change a campaign's URLs, variations, goals, schedule, targeting, or name.
+Make Wingify Campaigns Mutually Exclusive
+Design
+Make campaigns mutually exclusive so each visitor sees only one of them.
 Update Wingify Campaign Status
-Write
-Start, pause, or stop a campaign.
+Publish
+Start or pause a campaign.
+Rollout Wingify Campaign Variation
+Publish
+Roll out a variation to 100% of the audience.
+Personalization
+Tool
+Required role
+Description
+Get Wingify Personalization Campaign Report
+Browse
+Get a personalization campaign's setup and the report for each target and experience.
+List Wingify Page Groups
+Browse
+List the account's saved page groups.
+Create Wingify Personalization Campaign
+Design
+Create a personalization campaign with experiences and targets.
+Add Experience to Wingify Personalization Campaign
+Design
+Add an experience to a personalization campaign.
+Update Wingify Personalization Experience
+Design
+Rename an experience or replace its code.
+Add or Update Wingify Personalization Target
+Design
+Add a target (audience) to a personalization campaign, or update one.
+Set Wingify Personalization Target Traffic Split
+Design
+Change how a target's traffic is split between its experiences and holdback.
+Set Wingify Personalization Target Priority
+Design
+Set which target wins when a visitor matches more than one.
+Remove Target or Experience from Wingify Personalization Campaign
+Design
+Remove a target, or an experience from a target.
+Update Wingify Personalization Campaign Settings
+Design
+Change activation, cross-domain tracking, heatmaps, and the GA4 integration for a personalization campaign.
+Set Wingify Autopilot Audience Code
+Publish
+Give an Autopilot target a custom audience written in code.
+Metrics, events, and audiences
+Tool
+Required role
+Description
+Get Wingify Data Platform entities
+Browse
+List the account's Data Platform metrics, events, and attributes.
+List Wingify Saved Segments
+Browse
+List the account's saved segments with a short reading of each one's rules.
+Create Wingify Metric
+Design
+Create a Data Platform metric (conversion goal) and optionally add it to a campaign.
+Create Wingify Custom Event
+Design
+Create a custom event and get the JavaScript snippet that fires it.
+Set Wingify Campaign Primary Metric
+Design
+Make a metric the campaign's primary metric.
+Feature Management (FM)
+Tool
+Required role
+Description
+List FM Projects and Environments
+Browse
+List FM projects and their environments.
+List Feature Flags
+Browse
+List feature flags in the account.
+Get Feature Flag
+Browse
+Fetch one feature flag with its variables, variations, and goals.
+List Feature Flag Rules
+Browse
+List a feature flag's rules in an environment.
+Get Feature Flag Rule
+Browse
+Fetch one feature flag rule.
+Get Wingify FM Metrics
+Browse
+List the Data Platform metrics that can be used with feature flags.
+Create Feature Flag
+Publish
+Create a feature flag.
+Create Feature Flag With Defaults (Ready-to-use)
+Publish
+Create a feature flag with a variation and rules, and turn it on, in one step.
+Update Feature Flag
+Publish
+Change an existing feature flag.
+Toggle Feature Flag
+Publish
+Turn a feature flag on or off in one environment.
+Delete Feature Flag
+Publish
+Permanently delete a feature flag.
+Create Feature Flag Rules
+Publish
+Create one or more rules for a feature flag in an environment.
+Update Feature Flag Rule
+Publish
+Change the traffic or variation split of a rule.
+Toggle Feature Flag Rules
+Publish
+Turn one, several, or all rules of a feature flag on or off.
+Delete Feature Flag Rule (Wingify FM)
+Publish
+Delete one rule from a feature flag.
+Third-party connectors
+Tool
+Required role
+Description
+List Third-Party Connectors
+Browse
+List the connectors available to the account and whether each is connected.
+Search Third-Party Connector Tools
+Browse
+Find a connected connector's tools and what each one needs.
+Run a Third-Party Connector Tool
+Browse (Publish for tools that modify data)
+Run a tool on a connected connector.
+For more information, see
+Third-Party Connectors Available in Wingify
+.
+Third-Party Connectors Available in Wingify
+With third-party connectors, your AI tool can use data from the other tools your team has connected to Wingz, such as Google Analytics, Notion, or Figma, through the same Wingify MCP connection. For example, you can ask your AI tool to compare a campaign's results with Google Analytics data, or to build a variation from a Figma design.
+Note:
+Users with any role in Wingify can use connector tools that only read data.
+Connector tools that modify data, for example, editing a Notion page, need the Publish, Admin, or Owner role.
+Third-party connectors in the Wingify MCP are available only with Wingz Advanced.
+They are disabled by default. Only Owners and Admins can enable them.
+Connector tool calls through the Wingify MCP do not use Wingz Credits.
+For more information on how to switch on connectors, see
+Choose Which Connectors Are Available in the Wingify MCP
+. If a connector is switched off, your AI tool displays a message prompting you to contact an account admin, with a link to the setting.
+Note
+: A connector must be connected in Wingify before an AI tool can use it. To connect a connector, launch Wingz, click
++
+in the chat box, select
+Connectors
+, find the connector, and click
+Connect
+.
+Available Connectors in Wingify
+Connector
+What your AI tool can access
+Google Analytics
+Google Analytics 4 reports, funnels, and real-time data
+Adobe Analytics
+Adobe Analytics reports and segments
+Adobe Customer Journey Analytics
+Adobe Customer Journey Analytics data
+Adobe Target
+Adobe Target activities and offers
+Amperity
+Customer data platform profiles and segments
+Amplitude
+Product analytics: events, funnels, and retention
+Conductor
+SEO and content intelligence
+Contentful
+Headless CMS content and entries
+Contentsquare
+Experience analytics: page metrics, journeys, and frustration
+Figma
+Design files, frames, and assets
+Fullstory
+Session replay and digital experience analytics
+LogRocket
+Session replay, errors, and product analytics
+Mixpanel
+Product analytics: events, funnels, and cohorts
+Notion
+Docs, wikis, and databases
+Quantum Metric
+Digital analytics and session replay
+Semrush
+SEO: keywords, rankings, and competitors
+Sentry
+Application errors and issues
+Stitch by Google
+Google Stitch UI design generation
 Supported MCP Integrations
 Wingify supports MCP integration with the following third-party AI tools:
 Claude

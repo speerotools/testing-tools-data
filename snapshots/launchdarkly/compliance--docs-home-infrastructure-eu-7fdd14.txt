@@ -28,7 +28,6 @@ SDKs
 Integrations
 API docs
 Tutorials
-Flagship blog
 Get started
 Overview
 Onboarding
@@ -36,6 +35,8 @@ Get started
 Launch Insights
 LaunchDarkly architecture
 LaunchDarkly vocabulary
+Release Autopilot
+Release Autopilot
 AgentControl
 AgentControl
 Set up AgentControl configs
@@ -55,6 +56,8 @@ Segments
 Releases
 Releasing features with LaunchDarkly
 Release policies
+Environment release plans
+Creating and managing environment release plans
 Health checks for releases
 Percentage rollouts
 Progressive rollouts
@@ -131,13 +134,13 @@ Observability ingestion URLs
 Initialize an SDK for the EU instance
 Infrastructure
 LaunchDarkly in the European Union (EU)
+This topic explains how LaunchDarkly is different in a domain controlled by the European Union (EU).
 Developer
 This topic explains how the version of LaunchDarkly that is available on domains residing in the European Union (EU) is different from the version of LaunchDarkly available in the United States. The LaunchDarkly EU instance complies with EU data residency principles, including the protection and confidentiality of EU customer information.
 To comply with these data principles, the LaunchDarkly EU instance includes additional controls on its infrastructure and security configurations. These controls allow management of customer data flows that are not available in the US instance of LaunchDarkly. The EU instance resides in the AWS Frankfurt (
 eu-central-1
 ) region and operates nearly the same as the US instance of LaunchDarkly. Operational monitoring with Datadog and edge delivery/CDN (Fastly) still operate from regions within the United States.
 The EU instance only supports net new Enterprise plan accounts and LaunchDarkly trials.
-​
 The EU version of this docs site
 You can view an EU instance-specific version of this documentation site.
 The EU version of the docs site is different from the standard version in the following ways:
@@ -150,7 +153,6 @@ Features and integrations that the EU instance does not support are marked with 
 Supported features
 .
 To view the EU instance-specific version of this documentation site, change the site version menu to “EU docs”.
-​
 Supported features
 The EU instance supports the following features:
 AgentControl
@@ -158,6 +160,9 @@ The Billing page
 Core flagging features through the LaunchDarkly application and
 API
 Code references
+The
+Events
+tab
 Experimentation
 , including
 Snowflake native Experimentation
@@ -166,8 +171,7 @@ flag imports
 Guarded rollouts
 The
 LaunchDarkly Relay Proxy
-Live events
-The local MCP server
+The local Model Context Protocol (MCP) server
 Metrics
 Observability
 data ingestion, using the OpenTelemetry endpoints and the
@@ -191,12 +195,13 @@ Inbox notifications for approval requests
 Launch Insights
 The hosted MCP server
 Migration flags
+Release Autopilot
+package features
 The Roku SDK
 Session replay
 The
 support chatbot
 Vega
-​
 Integrations available in the EU instance
 Integrations connect LaunchDarkly to other systems and move data between them. Only the following connected systems are currently enabled.
 The EU instance initially will only support customer requested integrations. Requested integrations are provisioned shortly after each request. The following integrations are enabled:
@@ -219,13 +224,13 @@ New Relic
 MS Teams incoming webhooks
 PagerDuty
 Redis segments integration
+Sentry
 ServiceNow approvals
 Slack incoming webhooks
 Snowflake Data Export
 Splunk Observability Cloud
 Splunk
 Twilio Segment
-​
 EU instance URLs
 The EU instance, including the LaunchDarkly application, the instance API, and SDK use the base domain
 eu.launchdarkly.com
@@ -240,7 +245,6 @@ https://stream.eu.launchdarkly.com
 To learn how to configure your SDK correctly using these endpoints, read
 Service endpoint configuration
 .
-​
 Observability ingestion URLs
 Observability data ingestion uses the base domain
 observability.app.eu.launchdarkly.com
@@ -275,7 +279,6 @@ Syslog log drain
 To learn more about the applications you can configure to send observability data to LaunchDarkly, read
 Observability integrations
 .
-​
 Initialize an SDK for the EU instance
 You can initialize an SDK for the EU instance using the initialization options for the SDK.
 Depending on the SDK, you may need to configure multiple service endpoints in the initialization options. These could include the base and polling endpoint, streaming endpoint, and events endpoint. Server-side SDKs normally require streaming and events settings, not polling. For a list of available service endpoints, read

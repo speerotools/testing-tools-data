@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ Official GrowthBook MCP Server
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -82,7 +79,6 @@ GrowthBook REST API
 It’s official!
 Check us out on the
 official MCP Registry
-​
 How it works
 The server exposes four tools:
 Tool
@@ -149,7 +145,6 @@ https://mcp.growthbook.io/mcp
 , or upgrade local installs to
 @growthbook/mcp@latest
 .
-​
 GrowthBook Cloud
 If you use
 GrowthBook Cloud
@@ -168,7 +163,6 @@ https://mcp.growthbook.io/mcp
 Skills + API read/write (recommended)
 https://mcp.growthbook.io/mcp/api
 API read/write only
-​
 Cursor
 Open
 Cursor Settings
@@ -190,7 +184,6 @@ Add:
 }
 Save. When Cursor connects, complete the GrowthBook OAuth consent flow in the browser.
 You should see a green active status after the server connects.
-​
 VS Code
 Open
 User Settings (JSON)
@@ -212,7 +205,6 @@ Add:
 }
 Save. Start the server if prompted, then complete OAuth when your client opens the browser.
 In Copilot Chat, a tool icon indicates the server is connected.
-​
 Claude Code
 claude
 mcp
@@ -226,7 +218,6 @@ claude mcp get growthbook
 or
 /mcp
 inside Claude Code. Complete OAuth when prompted.
-​
 Claude Desktop
 Go to
 Settings
@@ -239,12 +230,10 @@ Add a custom connector / remote MCP server pointed at
 https://mcp.growthbook.io/mcp
 Complete the GrowthBook OAuth consent flow
 We also publish a GrowthBook entry in Anthropic’s Connectors Directory when available — search for “GrowthBook” if you prefer the directory install.
-​
 Other MCP clients
 Any client that supports remote HTTP MCP with OAuth can use:
 https://mcp.growthbook.io/mcp
 Use the URL field (or equivalent) in that client’s MCP settings. The server advertises OAuth protected-resource metadata so the client can discover GrowthBook as the authorization server.
-​
 Example prompts
 Once connected, ask for the outcome and let the agent load the matching skill:
 “Create a boolean feature flag called
@@ -259,10 +248,8 @@ flag.”
 Want slash commands and no MCP process?
 Install the Agent Skills plugin
 .
-​
 Self-hosted
 If you run GrowthBook yourself, you can still use the official MCP server in two ways: a local stdio process in your editor, or the official Docker image as your own HTTP MCP endpoint.
-​
 Option A: Local stdio
 Runs
 @growthbook/mcp
@@ -440,7 +427,6 @@ GB_API_KEY
 . Most Cloud users should prefer the
 hosted OAuth endpoint
 instead.
-​
 Option B: Official Docker image
 Run the same HTTP MCP server GrowthBook Cloud uses, against your own API. Clients connect with a URL and OAuth — no API key in the MCP client config.
 Prerequisites
@@ -516,7 +502,6 @@ https://mcp.example.com/mcp
 https://mcp.example.com/mcp/api
 — API tools only
 Put TLS termination (and any network controls you need) in front of the container. For multi-tenant or public deployment, front the service with your own gateway and auth policies as you would any OAuth resource server.
-​
 Custom headers
 If your GrowthBook API sits behind a reverse proxy or extra auth (for example Cloudflare Access), pass headers via
 GB_HTTP_HEADER_*
@@ -577,7 +562,6 @@ Example (stdio + Cloudflare Access):
 You can add as many
 GB_HTTP_HEADER_*
 variables as needed — each one becomes a separate header on every request.
-​
 Next steps
 Install the Agent Skills plugin
 — same playbooks, no MCP process

@@ -18,6 +18,7 @@ Session Replay
 Web Analytics
 Infra Analytics
 Marketing Experiments
+Agent Experimentation
 PLATFORM
 Warehouse Native
 Infrastructure
@@ -56,6 +57,7 @@ Session Replay
 Web Analytics
 Infra Analytics
 Marketing Experiments
+Agent Experimentation
 PLATFORM
 Warehouse Native
 Infrastructure
@@ -83,6 +85,8 @@ Product Updates
 We ship fast to help you ship faster
 Subscribe to updates
 Nov 2026
+🦾 Statbot
+🔬 Agent Experimentation
 📊 Expanded Dashboard Support
 Oct 2026
 🔑 Enterprise Auth for MCP
@@ -92,8 +96,8 @@ Oct 2026
 📝 AI-Powered Experiment Reports
 🧮 Power Analysis Calculator V2
 🎛️ Filter Dashboards by Status
-🩺 Warehouse Export Observability
 👀 Preview Changes
+🩺 Warehouse Export Observability
 🔐 Entity-Level Create Permissions
 🤖 Statsig MCP v3
 Sep 2026
@@ -116,8 +120,8 @@ Aug 2026
 Jul 2026
 ✅ Autotune Reviews on MCP
 🎯 Holdouts Public Gate IDs
-📊 Topline Impact in Warehouse Native
 ☁️ Athena New Key Support
+📊 Topline Impact in Warehouse Native
 🔐 Config Delete Permission
 🔬 Experiment Reviews
 🔎 Audit Overrides
@@ -140,8 +144,8 @@ Feb 2026
 🗂️ Dashboard Pages
 📬 Dashboard Subscriptions
 📋 Quick Copy/Paste Results
-🔋 Inline Power Analysis
 🎚️ Enhanced WHN Switchback
+🔋 Inline Power Analysis
 📈 Metrics Tools in Statsig MCP
 📊 Stratification in CUPED
 💬 Statsig ChatGPT App
@@ -158,20 +162,20 @@ Dec 2025
 🧹 AI Stale Gate Cleanup
 ✏️ Contextual AI Descriptions
 ⭐ Github AI Integration
-📊 Session Analytics on Warehouse Native
-🧭 Warehouse Explorer
 🧩 Segment Filters on Dashboards
 🔎 Global Filters in Funnels
+📊 Session Analytics on Warehouse Native
+🧭 Warehouse Explorer
 🔐 OAuth Support for Statsig MCP Server
 🕵 Traces Explorer
 Nov 2025
 🔌 Reverse Power
 🕳️ Results in Lower Environment
-🧏‍♀️ Recent Queries in Logs Explorer
 🚨 Topline Alerts on Metrics
+🧏‍♀️ Recent Queries in Logs Explorer
 🍋 Metric Source Freshness
-🏡 Metric Family
 🧾 Results Table View
+🏡 Metric Family
 📚 Bulk Topline Impact Calculation
 🧅 Layers UI Improvements
 Oct 2025
@@ -196,8 +200,8 @@ Sep 2025
 🧪 Sampling Across All Charts
 Aug 2025
 🧪 Analyze Exposures in Metrics Explorer (Warehouse Native)
-✅ Verified Cohorts and Dashboards
 🎶 Pre-Post Results
+✅ Verified Cohorts and Dashboards
 🥾Easier Bootstrapping in React Apps
 📈 Velocity Dashboard
 📌 Default Dashboard Filters
@@ -225,24 +229,24 @@ Jun 2025
 🪨 Geotest Experiments
 📸 Results Snapshot
 May 2025
+🧑🏼‍🏭 Braze Integration
 🧮 Unique Values Aggregation
 📈 Delta Comparison View for Time Series
-🧑🏼‍🏭 Braze Integration
 🚢 Experiment Decision Framework
 📝 Setup Page's New Layout
 🗂️ Multiple Group-Bys in Funnels
 📐 Format Y-Axis Units in Time Series Charts
 📋 Copy Experiment Metrics
-🕒 Compute Scheduling
 📊 Experiment Histograms
+🕒 Compute Scheduling
 🖥️ Warehouse & Compute Mappings
 Apr 2025
 🚨 Topline Alerts Enhancements
 🔮 Surrogate Metrics
 📊 Compare more Groups in Funnels
-⚙️ New Chart Options in Metrics Explorer
 📊 New Aggregation: Count per User
 ✋ Holdout Analysis in Product Analytics
+⚙️ New Chart Options in Metrics Explorer
 🎯 Cohort Filters on Dashboards
 🍩 Donut Chart & World Map 🌍
 🧭 User Journeys on Warehouse Native
@@ -266,12 +270,12 @@ Feb 2025
 🌡️ Extreme metrics - Min & Max
 🚢 Ship experiment w/ holdback
 Jan 2025
-📊 Distribution Charts++
 🐍 Python Server Core
-👤 User Profiles
 ⚙️ Custom Metrics in Funnels
-💾 Results in your Warehouse
+📊 Distribution Charts++
+👤 User Profiles
 🕵Differential Impact Detection
+💾 Results in your Warehouse
 ☕️ Java Server Core
 ⚔️ Interaction Detection
 ⚙️ Improved Console Settings
@@ -282,30 +286,64 @@ Dec 2024
 🛣️ User Journey Analysis Clarity
 🎯 Add Dashboard Widgets in Place
 🔍 Filter Analysis by Features and Experiments
-📊 Storytelling with Experiments
 💘 Improvement to CUPED for Ratio Metrics
+📊 Storytelling with Experiments
 📡 IPV6 Support
 Nov 2024
-📊 Warehouse Native on Athena
 ➡ Horizontal Bar Charts
-🏭 Autoscale on Snowflake WHN
+📊 Warehouse Native on Athena
 🅰️ Angular Support
 ⏱️Experiment Compute Overview
+🏭 Autoscale on Snowflake WHN
 👁️ Single value views
 🧐 SDK Observability Integrations
 ➕Cumulative Sum Rollups
 📐Retention Metrics on WHN
 Oct 2024
-📋 Dynamic Configs Now Have Templates!
 🎉 SCIM User Provisioning
+📋 Dynamic Configs Now Have Templates!
 ⏱️WHN Compute Transparency
-🔍 Focused Analysis with Top Group Limits
 🥇 First-Value metrics
 ⚡Inline Power Analysis
+🔍 Focused Analysis with Top Group Limits
 🪵🪄 Log transforms
 ⌚💰📊 Latest value metrics
-👯 Cohort analysis in all charts types
-🧲 Group-by in Retention Analysis
+Chad Swenson
+Principal Product Manager, Statsig + Amplitude
+11/17/2026
+Permalink ›
+🦾 Statbot
+Your experimentation assistant built right into Statsig. Open it from any page in the console and ask away!
+What you can do now
+Get plain explanations of your experiment results, personalized to you
+Find out why an experiment isn’t working and apply the fix Statbot suggests
+Create gates, configs, and experiments with natural language, set up for you with best practices
+Expand rollouts, modify experiments, and more
+Why this matters
+There are so many questions you can answer with Statsig, but figuring out how to get those answers takes a certain amount of technical know-how. Now, Statbot can do that for you. Ask it the questions you already have, even if it’s your first day in Statsig, and get agentic responses tailored to your needs.
+Try it out
+Statbot is now available to everyone in the Statsig console. Learn more
+in the docs
+.
+Chad Swenson
+Principal Product Manager, Statsig + Amplitude
+11/17/2026
+Permalink ›
+🔬 Agent Experimentation
+Move past a simple eval score to get a rigorous, holistic picture of how agentic features perform and improve.
+What you can do now
+Version prompts, models, and settings with AI configs.
+Compare agent versions with offline evals.
+Learn from real customer interactions with online evals.
+Run experiments to measure impact on task completion, conversion, retention, and more.
+Why this matters
+When eval scores go up, does that actually make your product better? The only way to know whether a change to an AI feature truly works is to validate it with real users and real outcomes. Agent Experimentation lets you connect what scores well with what works for your customers, and use what you learn to improve the next version of your agentic feature.
+Try it out
+Agent Experimentation is now available to everyone in Statsig. Learn more in the
+Agent Experimentation docs
+or the
+launch blog
+.
 11/5/2026
 Permalink ›
 📊 Expanded Dashboard API and MCP Support
@@ -417,38 +455,6 @@ Why this matters
 Experiment overview dashboards get cluttered as tests start and finish. Now you can keep the view focused on running experiments without removing widgets by hand.
 Try it out
 Open any dashboard, choose Add Filter, and select Experiment Status.
-10/8/2026
-Permalink ›
-👀 Preview Changes Before Requesting a Review
-You can now verify a proposed gate or dynamic config change inside the review modal before you submit it for approval.
-What you can do now
-Toggle a preview with Visual and Diff views, and filter between Changes and All Rules
-See compact comparisons that highlight the changed fields when requesting a review for rule changes
-Find reviewers faster with a searchable selector for Teams and Individuals, with checkboxes and removable pills
-Get a prompt in the review flow to turn on Slack notifications for reviews
-Why this matters
-Reviewers can only approve what they can clearly see. Now you can check exactly what you are proposing before you send it, which means fewer review rounds spent on mistakes you could have caught yourself.
-Try it out
-Request a review on a gate or dynamic config rule change and open the preview in the review modal.
-10/8/2026
-Permalink ›
-🩺 Warehouse Export Observability
-You can now see when a warehouse export fails and why, without guessing or contacting support.
-What you can do now
-Get a failure notification email when an export fails
-See the error message in the UI so you understand why an export failed
-Query export success and failure status programmatically with the new
-list-warehouse-export-status
-endpoint
-Ask the Statsig MCP to help you understand an export failure
-Why this matters
-A failed export used to be easy to miss and hard to diagnose. Now you hear about failures right away and can see the cause, in the UI, over the API, or through your AI tooling.
-Try it out
-Learn more in the
-Warehouse Exports docs
-and the
-export status API reference
-.
 Older updates
 Subscribe to product updates
 Get the latest Statsig updates in your inbox every month.

@@ -5,10 +5,6 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
-New:
-See what we've shipped lately on our
-Product Updates
-page.
 GrowthBook Documentation
 home page
 Docs
@@ -20,6 +16,7 @@ K
 Product Updates
 Github
 Open App
+Start For Free
 GrowthBook Documentation
 home page
 Search or ask...
@@ -29,7 +26,7 @@ Dashboards
 Overview
 How it works
 Quickstart
-Command Palette
+SDKs
 Feature Flags
 Data & Metrics
 Experimentation
@@ -61,7 +58,6 @@ Explorer
 Product Analytics Dashboards are separate from
 Experiment Dashboards
 , which are scoped to a single experiment. The block types and configuration overlap, but the two surfaces are managed independently.
-​
 Creating a Dashboard
 Navigate to
 Product Analytics → Dashboards
@@ -73,7 +69,6 @@ Configure the dashboard’s settings (see below) and click
 Create
 .
 Once created, you’ll be dropped into the dashboard editor where you can start adding blocks.
-​
 Dashboard Settings
 When creating or editing a dashboard, you can configure:
 Name
@@ -107,7 +102,6 @@ View access
 is set to private,
 Edit access
 is forced to private as well — you can’t have a dashboard nobody can see but other people can edit.
-​
 Update Schedules
 When
 Auto-update
@@ -125,7 +119,6 @@ Update
 button on the dashboard view (see
 Refreshing a Dashboard
 ).
-​
 The Dashboard Editor
 Dashboards are built from a stack of blocks. Click
 Edit
@@ -144,14 +137,12 @@ Save
 . Use
 Cancel
 to discard the draft and return to the published version. The editor also keeps the rest of your in-flight work in memory, so you can switch blocks without losing changes.
-​
 Adding Blocks
 Click
 Add Block
 at the bottom of the block list (or the
 +
 button between two existing blocks) and pick a type from the dropdown. The dropdown is grouped to make blocks easy to find.
-​
 Dashboard Blocks
 The following block types are available on Product Analytics Dashboards. Each block has its own configuration sidebar with controls tailored to that block type.
 Block
@@ -170,14 +161,12 @@ Custom SQL Query
 Render saved queries from
 Custom SQL Reports
 .
-​
 Markdown blocks
 Markdown blocks render standard Markdown — headings, lists, links, images, code blocks, and tables. Use them to:
 Title sections of the dashboard.
 Provide context, methodology, or caveats next to a chart.
 Embed images (such as wireframes or product screenshots).
 Link out to related Slack threads, Notion pages, or other documentation.
-​
 Explorer blocks
 The Metric, Fact Table, and Data Source Explorer blocks share the same configuration UI as the standalone
 Explorer
@@ -191,7 +180,6 @@ Date Granularity
 .
 The full sidebar — data source, values, row filters, group-by dimensions, and Show As.
 Each block runs its own query against the warehouse, so a single dashboard can mix data from multiple data sources or fact tables.
-​
 Custom SQL Query blocks
 A Custom SQL Query block is bound to a saved query from
 Custom SQL Reports
@@ -199,7 +187,6 @@ Custom SQL Reports
 One or more visualizations attached to the saved query (Bar, Line, Area, Scatter, Big Value, or Pivot Table).
 The raw results table — useful when the value of the report is the data itself rather than a chart.
 The order of items in the block matches the order configured on the saved query, and you can reuse the same saved query across multiple dashboards.
-​
 Saving an Exploration to a Dashboard
 You can build a chart in the Explorer and add it to a dashboard in one step:
 Configure the exploration in the Explorer.
@@ -216,7 +203,6 @@ Data Source Explorer
 block on the destination dashboard. See
 Save to Dashboard
 for the full details on the modal.
-​
 Refreshing a Dashboard
 Each dashboard has an
 Update
@@ -240,7 +226,6 @@ appears next to the status, and the tooltip shows when the next automatic refres
 Refreshing the dashboard requires the
 Create Analyses
 permission and read access to every data source the dashboard touches.
-​
 Sharing and Collaboration
 Pro
 and
@@ -257,19 +242,16 @@ More
 menu (⋯) on the dashboards list and choose
 Share…
 . Only the owner and organization admins can change view and edit access.
-​
 Reassigning Ownership
 Editing a dashboard you own (or that you administer) lets you change the
 Owner
 . Reassigning ownership is useful when a teammate leaves the company or hands a dashboard off to a different team.
-​
 Duplicating Dashboards
 Use the
 Duplicate
 option in the
 More
 menu to create a copy of an existing dashboard. This is useful when you want to use one dashboard as a template for another (for example, copying a “Marketing KPIs” dashboard to start a “Growth KPIs” version). Duplicates inherit all blocks but are owned by the user who duplicated the dashboard.
-​
 Permissions
 Dashboard actions are controlled by per-project permissions:
 Action
@@ -294,7 +276,6 @@ Owner only
 See
 User Permissions
 for the full set of dashboard-related permissions.
-​
 Best Practices
 Group by project
 — Scope dashboards to a project so the right people see them in the dashboards list and so they show up under the project filter.
