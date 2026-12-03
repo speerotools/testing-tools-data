@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-02T09:44:56Z",
-  "commit": "42817c46cb222ce7c062921f166be3083b4c00c8",
+  "version": "2026-12-03T14:07:02Z",
+  "commit": "f0c1754f716281bc31f58caf29daff03c7688680",
   "vendors": [
     {
       "slug": "ablyft",
@@ -59,7 +59,7 @@
       "seoTitle": "ABlyft review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s ABlyft review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "ABlyft review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/OT3J_zuU2fgZbrG5u8v_QA/OC_dup0kZD2HRTzZyUr683DF-JdJEsTCZd9nYkwKWHY4S8FR2LJ-at_RqaIBCaueK3qCm4dATyXyGNEndYxEcfuTvVn_Il0bndg5hZBFjcoplFnT09WYLakpdRSOfaJb-aqFIeXBaw4W2PHttFaxBA/Ls1TOHlv4atbZr7-7hFbL9BZy3x4mA6Zvmbh6kSaDpg",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/XRYY_rtYjN-KkM8ebb0r6Q/8D5gMUu_PKfNzAyK5UXSbS6F0sfLxpEOZZtcgd9pX0YZKeLPNhX0qwEtcO4vu_MxjbRnvxxY8vLlhIqsEAe0br_-V9vNmvSXfzt1fnLXV65rLn6RuF0arDc2NohnU9qc-CHtZfxg8-fTb1YBQcsNaQ/rbN8N4ZbywiQXTt4qF7jl_S-wYMVs_vI2Zr6hpye97I",
       "sources": [
         {
           "type": "API Reference",
@@ -147,7 +147,8 @@
         "Insight summarization (AI)",
         "mcp-native agent surface",
         "agentic experimentation",
-        "Warehouse-native AI"
+        "Warehouse-native AI",
+        "A/B testing of prompts, models & agents"
       ],
       "pricing": [
         "Enterprise (custom)"
@@ -194,11 +195,11 @@
       "ay": 63.0,
       "axc": 64.0,
       "ayc": 63.0,
-      "scraped": "2026-08-06",
+      "scraped": "2026-12-03",
       "seoTitle": "Datadog Experiments review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Datadog Experiments review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Datadog Experiments review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/bHxp6adBiZD7om7Dp3wwOw/7PlfM1uaEha8JHE6FrtPnj_lCHeLNpExKUJaqyDcxpd38sVzVVpK9HQSIoD7gKer3FTzT5LdYh1XcmkX6K_pr-pOTyt63rqnELM3KblYhJK-0vqY33sAy3DkIxnIc-nlUubm2wsZEorkupppKq0g3IRyuHmJTzksfBe-Z8f6Ihg/91Vd6KCwuu4cTDfu1gTiazdYW3YGtZY24fH7qlMwkQA",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/MYh5gEJxGk2a1vSwKUwFow/-Yzn_umCni-VkPV51KcG3PY_te96vv_XzjHjtt5u_YMe2JzaYdIdReksIOE2p8jcJvGSRf813luj1cLspy58EOqHVkDlVNt9Hh9RKL_nymcbHwEH5jImUIlcTAd6qQ-0G98bzI3KvAxVaf_cF6r0j3kWHBHv4Bp7-RJo5vFNngA/HX59v4ZJEYljryFUANfaIOAulsY4fnPwDIZ95qGcJew",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -207,6 +208,12 @@
           "ok": true,
           "status": 200,
           "updated": true
+        },
+        {
+          "type": "Blog/Announcements",
+          "url": "https://www.datadoghq.com/blog/online-experiments-agent-observability/",
+          "fetched": "",
+          "ok": true
         },
         {
           "type": "Blog/Announcements",
@@ -338,6 +345,18 @@
         },
         {
           "type": "Product/Features",
+          "url": "https://docs.datadoghq.com/llm_observability/configure/prompt_experimentation/",
+          "fetched": "",
+          "ok": true
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://docs.datadoghq.com/llm_observability/improve/online_experiments/",
+          "fetched": "",
+          "ok": true
+        },
+        {
+          "type": "Product/Features",
           "url": "https://www.geteppo.com/artificial-intelligence",
           "fetched": "2026-12-02",
           "ok": true,
@@ -453,7 +472,7 @@
       "seoTitle": "Omniconvert review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Omniconvert review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Omniconvert review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/qZ7U4UE5SHQh7TwirCR9rQ/CekXQVF6-7VSk31TkEUM0_uu3cNw7LwTCUq5vyExkPTIfDMz2n4bML5__3IxcIoPv7BMYI0UNgPYa8Yyd_D9AeWLQPwCHFTWxp_ryCOnh0wAOzZYayr6akEt6dOgoDDMSWr-sNLeUFgPY05nRmKRRRfnwDkh3zBQdFNr2GhWpXY/iwwRpfcr7eIRWk_gdkA0n43BmpJ-CHFHGgLd1dgjBSA",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/mLSkxT_emE48mx_NWrw94w/qGuL7ZdzIu2FX5Xyf4JknrwQmi_Iu1RuyuGjg7PjCLrvO423yNddVy7P9p9AwqnM6nMpQryc_aSUOVGmLQqxM_gsXyQIjOp_mKICXwVEvnvdWheiQk-bJ0OBMwvewKXfLVh7XQQrGNNRB-foDSEFgPCvpHH5OmcfQkggENz9sdQ/V31mc03yV2qC1-2n9pZlt7F85blqzMoKtJy7Sk6-8Ec",
       "sources": [
         {
           "type": "Homepage",
@@ -796,7 +815,7 @@
       "seoTitle": "Sitecore review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Sitecore review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Sitecore review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/LaECF0lk0C_DWA12uplfaA/Y_UkXuyE-2UhjPeWPJ9xoAL7_V9MoOuZ3-MaJZ7fk3tvTCCag60XTQ6YQoGwYQpg7HrL_ZNJ7FYUZixiR6WuJC1S0hNiuKkhIBI868OPsJ2-1zeqBgglX6E11AjbjENbU-Hm6Mdx22wMGbXgmhzIIw/AvLiMsMEOmp-MX0WvwOWQ_XiHuODrllyLjm-t5CZMSY",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/x7pIdDC11JbHpuWyqj45EA/gquGDOBolLY8iaMWBWUckOvIDwu1Jdyo3KesMNBKltaR56JtNGWqvyva5XrXrd1Up3kCkyWBtKjf-u18_OiYdAIPy8FmhJBMiZjbYl2vn5LJA_CO7KEoVAhCuG7J35Ya2nqFyOyPgqCuEWioLrHDbw/OqXKdKcBN1FY6coEYVq_Ts6fy_emubZWcrexQzupWss",
       "sources": [
         {
           "type": "",
@@ -1008,7 +1027,7 @@
       "seoTitle": "Shoplift review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Shoplift review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Shoplift review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/WQSXsZ0-E5niewYUGV0lZA/Uqj5j-jbPyVRc0zzXj1360fDVuLREsTyhuQ0XLd3bgPRxoWXGwlhv-SHioJFmOc_hdQcfYY8GI9DNasXa8YDziRFSUd2EE4BWS9RP_jW39-A8JbLo3FrPFiHa5-YwE7ZzfthsiAYfBvmtcLLDO25h4w3RkHYUHdq3nte5zi4l18/k9dJshXgDL6b8y3Zr589z8YkNWCzEWwJybLuVckd-oE",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/ns5A9c3snIlwrSbEDHeUaA/T8wedfnF8vSYB5Xm8-BaJveOTCYwjEmXTh4KHXsihztWSl5B1vwwDGFu720X9LnV1vw4CWcsBP_C2bawZo8seFxKFp0EPNdzELhUEYH0pEKfxeoXcEWRLVpFMLDgWAAmxG9fZip6wqbfgbi6-LwzBIYf-g0h6wAzkIkqo5kw6Tw/WKK7ykxQQi1pGrnxjQfImQgPoXZLHDv-WzI6BPsX4l8",
       "sources": [
         {
           "type": "API Reference",
@@ -1125,7 +1144,8 @@
         "LLM-as-judge evaluation",
         "code assistant",
         "Prompt-based editor",
-        "AI cost/latency monitoring"
+        "AI cost/latency monitoring",
+        "A/B testing of prompts, models & agents"
       ],
       "pricing": [
         "Free",
@@ -1185,11 +1205,11 @@
       "ayc": 77.5,
       "axo": 85.0,
       "ayo": 72.0,
-      "scraped": "2026-11-12",
+      "scraped": "2026-12-03",
       "seoTitle": "LaunchDarkly review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s LaunchDarkly review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "LaunchDarkly review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/PWiYyIrMTPL3IFpTNBbqcA/o74w2vNVQcnSMO4Ew49KT4xxK2fqulgMRgZHuGwZnWl91Yrr8cXpHHEWgsUE-qmgbgXZiKolSR75NMiqKCelb2YKaYZjLW0U6TFDCbJZA1vHMmSdAZaJ3oDykqci3u4oLj_p0hlSH164xU0UwA-IQNWqqwXjYURiSCiq4Edpybw/fGQF_R7EhYx4eYerhVpZatrZYtSYgPHJE40ZY9XchO8",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/3SFPnsEwo6LwKg9UPur-7g/6IQlFXIlUXdjPGVnhz1rzYraZz0KHw5xLRqB9V4E9v9NvApxqOoLhRPt_GusnGNYXsG6DNMUpd5WrCLBpkx-d4SQakdxAFVrxXkKRb-qfC_v4ApvSCh0RX5peb9aYoc8hJaneHOvdTZJaAkgVMT-EHRrOx7pycj3SCj7frJJd24/MAU12K50T_1WapAxZbVUfQnbcd-Csj-EDkzkBK5E2Fc",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -1337,6 +1357,12 @@
         },
         {
           "type": "Product/Features",
+          "url": "https://launchdarkly.com/docs/home/agentcontrol/experimentation",
+          "fetched": "",
+          "ok": true
+        },
+        {
+          "type": "Product/Features",
           "url": "https://launchdarkly.com/docs/home/ai-configs",
           "fetched": "2026-12-02",
           "ok": true,
@@ -1449,7 +1475,7 @@
       "seoTitle": "Symplify review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Symplify review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Symplify review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/-FqOs9sAvQrBsqK4re7rag/3YxDgSsrswzWSoSIIWvpVfDfibn5zsoF3vhCJxQ3hrBCpX-uoeyP77bGokdpxjSOAkVvID-r4bc_N9fBbhVcJSO88OPZxMU8Cuet4nz8NI1ZsCGH0w0oiIHLuG_CU91D9dQYH9N9bfqrTorXYWZ_fA/EugQfuEQq72mLHxGRkN9V10KezeuC7ZCZEWkgRs_-qY",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/UGyu9AADr0kOfCxltIUwHA/QneKaTJFkF0N5Jd5XtHAxzOXYq1viGf6Ch_tWqTZHJAZlyy1R8UUWNqSpHw7DD20MSBRHVZYQIOpOHAH_w1hH_0l0uJWeskw0uUe4TMx2cIdjImQdALRdi5lmpcDPPgaxc-wVd7RksW8SGi4Umzzfw/Bn_1cKpoU3jvAvQcwtFGZ4_4wBC7MEe3l2X_Nx6UXfc",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -1585,7 +1611,8 @@
         "Mixpanel",
         "Segment",
         "Tealium",
-        "Shopify"
+        "Shopify",
+        "Figma"
       ],
       "warehouse": [
         "Snowflake",
@@ -1597,7 +1624,8 @@
         "ISO 27001",
         "PCI DSS",
         "CCPA",
-        "HIPAA"
+        "HIPAA",
+        "EU data residency"
       ],
       "url": "https://wingify.com/",
       "summary": "Wingz is Wingify's embedded AI layer. It replaces VWO Copilot and AB Tasty's Evi. It ships nine built-in agents (Analytics, Hypothesis, Synthetic Testing, Experiment, Personalization, Rollout, Merchandising, Messaging, Guardrail) that work inside approval gates and kill switches. It turns funnels, replays, forms and surveys into ranked hypotheses, builds variations from a text prompt, Figma file or image, segments visitors for personalization, and runs configuration checks before launch.\n\nWingify runs two MCP surfaces. The vendor-hosted server at https://mcp.wingify.ai/mcp (with EU and Asia endpoints, OAuth 2.0 with Dynamic Client Registration) reads campaign reports, daily data, variation code, account config, Data Platform segments, heatmaps and session recordings, and can create A/B and Split URL tests from natural language, clone campaigns, update configuration, and start, pause or stop campaigns. The self-hosted FME server (npx wingify-fme-mcp@latest, account ID plus API key) handles feature flags, rollout and test rules, and environment toggles from the IDE.\n\nAB Tasty's older Flagship MCP (@abtasty/mcp-server) is still on GitHub but is not referenced in Wingify's docs.",
@@ -1612,11 +1640,11 @@
       "ayc": 80.4,
       "mxo": 50.0,
       "myo": 50.0,
-      "scraped": "2026-09-28",
+      "scraped": "2026-12-03",
       "seoTitle": "Wingify review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Wingify review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Wingify review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/mJP1U5gDfTKIYPIyYswz1w/erK-ivqyEiK6dRplIozBJ31wKeERMrDwFFxCc4R5K_HR95gTL7lOZUD1XKDPtmR5ZPFFU7MAURlu4evzVT8SSzqMnCl7eoYolYDWUkD1FBkGvSuq0SGfWe_hscTeoq9kXtWF4-fyLAzEGCTDAvYs4g4MMd080761X16wK1xv5jQ/ibDJfg21nCK5fhZ6kJOGqZh6gtw_cII9C2MvCTSIUsY",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/ItzI028Ol6fwsQWPXifd2g/5G-scBuHxY-Jg6wOpR8CJoBjNZJgYbuifekMxvdx0itx7yILS7mjgCaDzK_Q1gNenrkDkSawdhvWyX65tJcXmy7LqztAyBDihRn_twUNK0h0ow1SD9DboCSVZJ4r_HOQRhhchMzkG5iQQ0e0xgpLuCi0u3hqusicYmOmN6v-XxQ/526jwRvB1X5-YCn0-9ZYPNSGe3JUmqszILyGmX_lhYI",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -1795,12 +1823,12 @@
       "ayc": 71.7,
       "axo": 88.0,
       "ayo": 72.0,
-      "scraped": "2026-11-12",
+      "scraped": "2026-12-03",
       "factVerifiedAt": "2026-11-03",
       "seoTitle": "Optimizely review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Optimizely review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Optimizely review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/gD0Y8Zk7gBviYPu_GE_SEQ/_-2lizOHErbZgeHaR32_2nCD3ffL5gVVrS9sZTG1nl17qcVtWLOrD6taDKn5sdodV5tSssHjXzRkjQJryglWaiOTugaP1V0X_nBu13ncBqplD1bFOyqWq16BX0celImFF9qSOUG1Odn2ZVbz7-MuqMPld2DF2fDHcBJohPZgV-w/Pnvgp5Rwer4YzoLAtHCoQU8hzP-QkXyXW_KjMGBY5TE",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/ZvfjLZ7vuaCrjYFR5ETfKg/y4FSgy-f3vRddtbW7jR322LFInNoKFKZmo3FLx5LOOzp0uHs-V_OQNQN-JoX7QAq9JXlUTVWy9IH2YjzyzcOm6ZbVp58_EvwjR2ogsicydzzEDGEZSuYFctZj0gbCUDcLpmjYBceMpcmV4v8PvtNvzliCLDFdyF_eXledmiLF00/_XBdR-msUGlz4uM4yqdDogX2BMU5rFTA66eHG2Xj94U",
       "sources": [
         {
           "type": "",
@@ -2000,7 +2028,8 @@
         "Prompt-based editor",
         "Contextual bandits / AI traffic allocation",
         "Insight summarization (AI)",
-        "mcp-native agent surface"
+        "mcp-native agent surface",
+        "in-app ai chat/agent"
       ],
       "pricing": [
         "Enterprise (custom)"
@@ -2042,11 +2071,11 @@
       "ayc": 68.8,
       "axo": 88.0,
       "ayo": 58.0,
-      "scraped": "2026-08-05",
+      "scraped": "2026-12-03",
       "seoTitle": "Adobe Target review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Adobe Target review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Adobe Target review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/K_82eH6yCfERWDAE4Lhg0g/t4FA0cR1QWjYpThf6rqoM6Xs0yX3bXBimerCp_xUiiXL9KsuWZW1epQKSZ24MEpm7Sl2hPD-JxcWNx9YzMYaeQfPj8r-foDMuaDIEpXBlFl20RKCERHZZ--RTNJqiSuNHdwGOR_bMA3Fx-0mykMIz8J3x-MMGuxOLCXkIOgH8Jk/LOGgTpR78a2WucRBypqTB0JOLJd7a4EMMkcpqm3YMNs",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/Lzlf2y8El4dCJ2xzqK9SqQ/7bai5peW-V6-hl-rPn6pR0Y-p_BxsKCEm8SFXBRwzq4_ptEEbAzOar5O7iJLli9ICL8iJ62YmQXuYTK4tb1VdNxkrKCAIbvwAU418YIFsvJpJ5z-p1X9YABLpCdhj4nQolzSYSmKovmDcuOwaqnui4ImUX8rOSn4etCOKBK7mqo/VBFGOMApRNI4TCxWpiKYXLAFo4N6KcEPtgLdjLFjsU8",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -2211,7 +2240,7 @@
       "seoTitle": "Conductrics review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Conductrics review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Conductrics review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/hP3V0Pr0clFVfaUYs0AZHQ/rZ6IA9sTr7EdTreU8kcRJdLS1fzdyDKU8QR_Ki1JgfF7W-9uaXSN1DP7uccVK6IVb_hSDkp9nwsuWjLzVqPKOTYWRswF4KHSjUzphu0vGMDoB6Pnx5Og_TIVM4C_yNOrVyiWehMYS1Dp6TQl3ZRu4OPceX5f5A1Fq947TSS2L8k/xf8gz-TpN3w4iiNz-kFvZ-3wioDrknvkCpyY8X_uC9Q",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/mR_F2FpZrwbqGkVQq9NBeg/47JVgH5zJ5BOxnlUP9gHxvc1K7bNCRDI-eUPYnStE90VhmwuLJ9jVO0QUJoS-B65A2fzGHeQtaUJ2eIAylj2yzqPucJxq8msf9IqcRJhR1CRgrSfivyi6X3SgQ9JcBivJCDBtkBRhUUv87N4NOWeJB_HwpAGOFnIW3yzNv8kOdc/JFQRYzKy-UczoHDL86rhQ4LUh-l-vpNVMp-A6aAtNBk",
       "sources": [
         {
           "type": "Changelog",
@@ -2365,7 +2394,7 @@
       "seoTitle": "ABsmartly review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s ABsmartly review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "ABsmartly review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/mlIyHOvGvSQ7FjEAHjPmiw/LN4p8qQewE_-39yfqanhvdg0CMjCc8_mtwo9zrdn3EDCel6ctHad8yOfbN7mgRYvKUR5sw5vd4NrmIVVf-Gysw9bZ4dY07bFVPgP2SJdlryBa3wQY-nKbXII_TyID4KJ0KtpaahRpnSQ5LJKL9ej_-mWc6Qn8s0YiLVuvwQSXrw/KpUxKv4GAJzHEbbwZ6HcHXFMfg8sGACNvSemuNB1Ka0",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/A0snYUcSXkrlhp3-t8UQmA/KIXO0NTqlOeqf1cdGZjVGSeJCeDkO5TcST3gW98lM_A1kvJgAsF0XePkas3uZTyZFqoMXIWNbwAKQYqOTF1bsIM8oFDVOMSxOW9R6GC508tO6v-UzDtUuVBz-KeTTaS4UCeSJJzPFWjMb57Nj1oMhLh3ZvmTpp-qendmxc2XXrw/hUZODU24jIbvHBs9Pl__4XNaoKpFnSOIa9u_ktlJfnM",
       "sources": [
         {
           "type": "API Reference",
@@ -2510,7 +2539,7 @@
       "seoTitle": "Intelligems review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Intelligems review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Intelligems review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/iuSIesoB0L4-TDzMlK-mjA/z60hITFszoeg5g5QZ_xfwy4d0EKGqIKWsjDJu0mT4hEylv6MyROZ2XkdDssekX9o0W7hSO_iepXmJZr0RdYffePz15J4OTUmn49y9cZ0ADaxIAP7TG5VqWuVDSv08WQWHAYp68eF53IJdT7p9moptTk6JI3Yw40-2hui3lp-IrM/S3tw2OqX_Y8QhaGTEkbn9-i28uKGkLiCX6FnNu3Cn-s",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/EEgGzuFl7sHUqQVvWLaGuw/r0pYzdces5jswbgMYn46x2AMXFbSMGxEPA-8mWTTXI2xTCKPm9_VJYsn82oDmHGC1VBOVKRViV8CtpljTSX9jinRLio3GE37uBwghhLpC-P41JEjLQVUwd8SDTxgC2vr4-5gP_pe0X-F9XlLIOjIyi2KybFlrrv8CxSvLHj5SPE/YjgcY_jRJCfvJPbyNp8eTyXyRg0FTmXvaSbJpryL58M",
       "sources": [
         {
           "type": "API Reference",
@@ -2711,7 +2740,7 @@
       "seoTitle": "Webtrends Optimize review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Webtrends Optimize review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Webtrends Optimize review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/gKNK94zb7LI8Yz1zSK84CA/Uq7ANom02aut3alJio6Q9nIFwpE_vB3WOBP5oNoIyJ8X5tU0X74cobals5SRmNf99E7PxJVlJGywzIZip5lKx-tOoSNrPG1EkcpfJZq_OvMcj_B3capReFlHxbsGGo-yvutOHrv8lvPCG9OeozpYF7pQcrBiHVD-o9HUc9MRarc/oTW7NpR7EQdfyg9Nx6yMC_1vgcYRDYGfoF9Li7_t3II",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/dSivz3QsWdmTvlxC3CfNBg/yh7XK9PBP8Vor-E2gTkk2GnUtqro5U4pv1sxhcEAkCxdiDWH-FAwmCJ3TQ5OPfjQ4bwE3mPxEn1VeZHy2bbVw-TPB4NvDvDqTJ70wBvdu99J7rhY_txjOq8v8EuveuISpjtvFX73ShmOJaXf91a4uKcCOxAWVEZ_eaCg1QNdZug/1FyEAcZ9jjSSZRXCJmpWQvQLXf1PkD2FUdkSIKk6DVY",
       "sources": [
         {
           "type": "API Reference",
@@ -2848,7 +2877,8 @@
         "Swift (iOS)",
         "Flutter",
         "React Native",
-        "REST / HTTP API"
+        "REST / HTTP API",
+        "C++"
       ],
       "integrations": [
         "Google Analytics 4",
@@ -2890,11 +2920,11 @@
       "ayc": 86.2,
       "axo": 92.0,
       "ayo": 90.0,
-      "scraped": "2026-11-12",
+      "scraped": "2026-12-03",
       "seoTitle": "PostHog review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s PostHog review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "PostHog review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/KkiC5o2eTwPj9wNpLF0FGw/A-O0lB06DNXIA3z_hSNnU64MzhfQIbLIahza_akGP9lEn5_DOEgFRj0GbmDujUzUBSWRZPDynO0oPyaPAsUhDffYs_sQOAXRuH7xK7SOoadHbi_jFvAhlmFPKC78T2gtP2hd8ftqf_-MwYHWa8NZWg/SztZOnpS1Lm6GtemyKqNj_kN8npqcWJJBzlwWqF1G8s",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/OiQhK5EzGCmP8EzWjMcHWg/hZ_BrfSvw_3mQqCPo6ciMZEAYbJWgjS5iCvI6Z0ct3J-0o7BCw0C27CVtLKbKukqIWqU6en0BiztGUKNF6ucDw0stOsOtPKTN8r2VQmvB6LU4_HACqcDAPXzjig4BjxnyQlVNXS8kEiQN4EDTBh7oQ/g4ENckfj3BTPCYGhLaqRoz4883wWMmrWM5ZiDwsi7pk",
       "sources": [
         {
           "type": "API Reference",
@@ -3070,6 +3100,12 @@
           "ok": true,
           "status": 200,
           "updated": true
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://posthog.com/docs/prompt-management/prompt-experiments",
+          "fetched": "",
+          "ok": true
         },
         {
           "type": "Product/Features",
@@ -3489,7 +3525,7 @@
       "seoTitle": "Monetate review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Monetate review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Monetate review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/LtjXnBYVXWxBjnqVd4Csxw/HYLtrkBF-HDdwjF4ZoEWm7cWT1f_Zzf47fXsdYYWN0E3Z9ylW6cHmBL-Tv8R3xX3Ct4WBTH0HsM-5YGucOemYCAeuMWHGBRBLG2wbn72sS3LqFRj0EFo4JwVlYBtIU-Q3oPNP_PvLtRgtScS5MtIwA/K6TixoHHYt17yiw-tBL-6KhAo5FN6sUvLGcGXarG34s",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/4BHh-1hqGHmf1Fiw-6wXcA/7Q6HZdm2cknjQwZc4Qnn3BP_u7ElnyzqwCjYPWtM7upsoZblbrGD2D5hgw0qb3q6Mf-lPf56OAORAVdoIDUER_yyDNKZDHwhunom-MVWj96hyhMUEqTT37uugWoVA5omnhcuu9RmmbU9cuQ2LayR6Q/P5ySbhN10tirn_LSsElvulJ7Mk5MxXTwnDzVCS2Q5ZU",
       "sources": [
         {
           "type": "API Reference",
@@ -3589,138 +3625,6 @@
       "enrichment": "Fresh"
     },
     {
-      "slug": "ab-tasty",
-      "name": "AB Tasty",
-      "status": "acquired",
-      "h1": "One platform for all your progress",
-      "h2": "We're the experience optimization partners pushing brave ideas from the inside out. The only digital experience platform you need.",
-      "ucf": [
-        "Enterprise (governance, multi-team)",
-        "DTC ecommerce",
-        "B2B SaaS / Product-led",
-        "Client-side marketing/CRO"
-      ],
-      "mcp": "product",
-      "ai": [
-        "Variant generation (AI)",
-        "Hypothesis generation (AI)",
-        "Insight summarization (AI)",
-        "AI audience builder",
-        "Prompt-based editor",
-        "agentic experimentation",
-        "in-app ai chat/agent"
-      ],
-      "pricing": [
-        "Freemium",
-        "Subscription (per MAU or seat)",
-        "Enterprise (custom)"
-      ],
-      "sdk": [
-        "JavaScript / TypeScript",
-        "React / Next.js",
-        "Angular",
-        "React Native",
-        "Flutter",
-        "Java",
-        "PHP",
-        ".NET / C#",
-        "Python",
-        "Go",
-        "Swift (iOS)",
-        "Kotlin (Android)"
-      ],
-      "integrations": [
-        "Segment",
-        "Google Analytics 4"
-      ],
-      "warehouse": [
-        "BigQuery",
-        "Snowflake",
-        "Redshift"
-      ],
-      "compliance": [
-        "ISO 27001",
-        "GDPR",
-        "CCPA"
-      ],
-      "url": "https://www.abtasty.com/",
-      "summary": "AB Tasty runs a set of AI copilots across the experimentation workflow: Visual Editor Copilot generates variants from prompts, Report Copilot highlights winning variations, and there are Hypothesis and Feedback Analysis copilots too. EmotionsAI profiles visitors by emotional and content-interest segments for targeting, and EVI is the agent for agentic experimentation workflows. AI-driven content personalization predicts visitor intent in real time.\n\nAB Tasty merged with VWO in January 2026 under Wingify (Everstone Capital), creating one combined experimentation platform. An MCP server exists as an unofficial npm package (@abtasty/mcp-server) but isn't in the official AB Tasty docs yet.",
-      "acquiredBy": "Wingify (2026)",
-      "mcpDetail": {
-        "url": "",
-        "hosted": "Both",
-        "docs": "https://github.com/flagship-io/mcp-server"
-      },
-      "ax": 62.6,
-      "ay": 57.2,
-      "axc": 62.6,
-      "ayc": 57.2,
-      "scraped": "2026-08-06",
-      "seoTitle": "AB Tasty Review & Agent Access (2026)",
-      "seoDesc": "AB Tasty fits enterprise B2B SaaS teams. It has 7 AI features, but its MCP server exists only as an unofficial, undocumented npm package.",
-      "seoH1": "AB Tasty Review & Agent Access (2026)",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/uMuwY58AWRUSjUQKg5oI4A/CSFlcfr6mGfrSHL62LC1562MUD6DU8Fnvj27sy3aF2GkZ_QWh41je1C99QBM2kH0ClZXfG3XWTXmZEWnUixinUy8rtxONTSq-FQ_jfGS0_dtX-GDG57fuhL5pcpZYzL5qXDkirvCBzMSeLT5SNU8pg/7AofC_DiK5pMXhYPm-RNfR6Bf-aeK4HsaPBjocKrEtI",
-      "sources": [
-        {
-          "type": "API Reference",
-          "url": "https://docs.abtasty.com/client-side/data-apis/public-api",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200,
-          "updated": true
-        },
-        {
-          "type": "Changelog",
-          "url": "https://docs.abtasty.com/release-notes",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200,
-          "updated": true
-        },
-        {
-          "type": "Docs Root",
-          "url": "https://docs.abtasty.com/",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200,
-          "updated": true
-        },
-        {
-          "type": "Integrations",
-          "url": "https://docs.abtasty.com/integrations",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200,
-          "updated": true
-        },
-        {
-          "type": "Integrations",
-          "url": "https://docs.abtasty.com/integrations/other-integrations/data-warehouse/data-warehouse-integrations-general-information",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200,
-          "updated": true
-        },
-        {
-          "type": "MCP Docs",
-          "url": "https://github.com/flagship-io/mcp-server",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200
-        },
-        {
-          "type": "SDK Docs",
-          "url": "https://docs.abtasty.com/server-side/sdks",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200,
-          "updated": true
-        }
-      ],
-      "swept": "2026-12-02",
-      "enrichment": "Fresh"
-    },
-    {
       "slug": "convert",
       "name": "Convert",
       "status": "active",
@@ -3792,7 +3696,7 @@
       "seoTitle": "Convert review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Convert review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Convert review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/ej6RAuyjKdSxAsaExUDDTQ/-NxO4qfxaZwA_n8fHgiyt7uzILNQJ6eF_wvtMJoOfANcfJ5FxxN7RaNXLjaUHPeUJond8azHJMSqDuNH5gANA3usJ3sFTKTW2yP-7TiDz_Y0MUyMyMz8palAsk2dOlA5zigj3HO4tBHrRpWNUY-JKA/Ft3iUSC270IYhN4C2kSkOMuqhBwyUdzuPQd-aPzlGlM",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/v6C5NWrzlDhfKxdfH9JMqA/G6KxNJr2oXlBI3ZX80S-b_r4AKC14B_ltHUy3UOUTY3WZWiACqKtFOxY6T8RPuf38_GkPKWQJ0WvnRH_Ily2iSC-fB-YXTyeeSsBa1uu711y3aBHSsN3qXfR5qpKv0znw5lN3gy61meJZKPlRQaJ6g/uKPZgllCIoAPyWKC4s6qam2Pb6suwilM96_z7XFcez4",
       "sources": [
         {
           "type": "API Reference",
@@ -3979,7 +3883,7 @@
       "seoTitle": "Zoho PageSense review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Zoho PageSense review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Zoho PageSense review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/CfIFmetiYS3G0SrUI30JFg/2a_MB3agfrwgrtQ1piriWUBGxTgWTgGBZ3NbRmwQ19jOrKdYTnZIQbA_ciwQB0AJLDrMJq5LBGWGu5Kob45GIMv86fFwZjdQFr_RGSXu3HwozpApRSfxFXgrOKVgYmHrqMI5WFe8sj3YiG3m7OPuKJ7syWpU9NPFHPnwrJMdrBU/LZ__Gvdh5KdPMjxuLnkC90Eb_4IkhMhB8owd09_YFU8",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/bjt8vsE1TRw09kmTrvoCxw/M5ohIcwu3S9bPRF-Kp-n4l3fuTSOeKTobjCbhAd6n8XL4IcueIge8qp_GHI2oTEfKN5_4VAYeIop8uo6jUnJ1jYolf40XuYf37g8RknILj97fI2dTPi6HJu8jzWhtkb4z9MTi-j4HAC7FMJYIe36C5emzVeqBIyE2sqIs4yMthM/EqS_1T5CVEbrIv1cmvB94RXCr4KZGIiCQi_UjyccRH0",
       "sources": [
         {
           "type": "Changelog",
@@ -4417,7 +4321,7 @@
       "seoTitle": "Salesforce Personalization review: features & pricing",
       "seoDesc": "Explore Salesforce Personalization with Speero. Compare features, pricing models, AI capabilities, agent access, and experimentation alternatives.",
       "seoH1": "Salesforce Personalization review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/W7ADVh5LYXt28rftu7MIbg/djuDblNmpGyTbkSX9HrsAHGtBulQaDYzCGEG10Lh5egrBU77n6-si0wA9mJhHAr0AHnZbRfYeeItqeWEnCimz7_1mWKuozVFPl7_2VTAfkctF_I8dflRz3j6jGgUINEwcTaK_ortzgNMsM7xMv3tKL-6vsqv0vIhVzP4oD3a2CgoY8N-N9-Cee_0cjb76np4/qPnlcv49r_jKG1ztg6OaiQ6pGKv1rfPDDfacqrqSo5M",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/zH7SA9k9trtbbIy1cnTM4w/5uEoXpYzNo4cmAJZG4Y_sDqm6HCS5IQATvupSymFhREpCLVUX5P8yaOMX5db7SiYKq1Y_NEEexOn1d59TYb18co3L8KHJcknsFq7Uc5zOJToLkOcoWGSukwAkrGeR3ZmuWn51Fo9yCKFAqzlo1BWfHGSzS7wymHAv_YlceVqVrUfh8oM0kyKrLG7NgRQThkj/RgrNMPdEQT0cW-1bavXCL1geWZJe7iMz2P8RwPjl_cc",
       "sources": [
         {
           "type": "API Reference",
@@ -4603,7 +4507,7 @@
       "seoTitle": "Contentful Personalization review: features & pricing",
       "seoDesc": "Explore Contentful Personalization with Speero. Compare features, pricing models, AI capabilities, agent access, and experimentation alternatives.",
       "seoH1": "Contentful Personalization review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/yGUFMZI_H8c8iShtAUyMNA/Xk8KfITsSQm5WPPVJ9hJLaz0AZ_lUKBffs-0YWGQEGz8_BdkmffnUPFA5Atfk6zTv5ElXNVw_1OXxggfKTt4GrlW7hkXccA6HLtMqY4ekWdRgeUSxaU_tRiBAGRS_4eaJ48RpltOyQ2MMX5wHbC0T2QMDbHfpCoXiKiXsnswLvc/Yga_Pf1NaegsFcBu9L_M7KRJwbNUVWpQ-RX_ezsaiKs",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/VZD4T9VzRqfI52XevOVM5A/ZMh9EhxBLkNaWNxHACpIi65foQJeI7P2ZTBydCwc51SJhSZ-LdP11OQb5B0JeXqnDzU0hgV1Oq7Q8OEnq3DwhMf6fL7onFVd3KYW295QPPY9uUvQMEWj0i6H4IZskxsZNrHlcsv09clcROdL6JxwV60m3Pxu8BR1YbeEsGYP8aM/E_tmpxdZ8pYkK1LQCo6t__UORGWtZ6vqdLAbcu7ehAk",
       "sources": [
         {
           "type": "API Reference",
@@ -4730,7 +4634,11 @@
         "REST / HTTP API"
       ],
       "integrations": [
-        "Google Analytics 4"
+        "Google Analytics 4",
+        "Figma",
+        "Adobe Analytics",
+        "Google Tag Manager",
+        "Shopify"
       ],
       "warehouse": [
         "BigQuery"
@@ -4750,11 +4658,11 @@
       "ay": 54.3,
       "axc": 63.2,
       "ayc": 54.3,
-      "scraped": "2026-11-12",
+      "scraped": "2026-12-03",
       "seoTitle": "Varify.io review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Varify.io review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Varify.io review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/vcWWpZf-HbLkQQhU5LTh0A/Lmjqc05lsC3G9gFodUHLttwHcIkCno1rdJujX1AI_Orpy5MSJWhdcvuw6x5hHFPdogS0QX187KkMxT1jrQEpQiIxl39-1IO67IgBg8J1BcYKS_fqGWvPn-cWahm8iYk7uw02INGocbCu7bdkWTy7oViJk_dA9rwQzhIrhI_5kRA/g7ptKnKIb_t0fR0fCbU4shPhrB9bCRUaTIb07b7y4cU",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/G6dMke_JvRjbNR0-_Jpjiw/rbnvmouy6fsvPubYjAovdPibcQ7AouHCCx8FoxHnLgWd4txC3HB3opBdFAOgEpF4fC-kJpO8bMZ1DGGvg8wMtvHmTwpvNY-SbwXM9VZkFtoFpmrhecIlXYMB7-LTtNyJyvVwSFJjmfH_ttcIp_0lSXp1_nicC3-SGKvhrH37eNw/30riWBaIm82m1mAqAlFPMD68GUnDs_eRsgBGew6RUn8",
       "sources": [
         {
           "type": "Compliance",
@@ -4881,7 +4789,7 @@
       "seoTitle": "Croct review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Croct review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Croct review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/-FlQ5Rq1_HM4FBEraGgNsQ/DC4MBK45V661Vf0IMAHwli_UlnaFWNZNfjM3B66g8bfHav1k7pSIARLpyx24jzhUUVeOTNSxTTXUIswNoBMQSPj3zoHIXcTRVuuYBbLazMmsVmSCmraUK6qvX7vX5biyuyrfKMb_npidZS4iF2UlBNisasyOBSFyJ2jXLRvxFHQ/liwNeQAyx5nw_0Sx8vm31j5lSnFlc47XeY-sNBin-e0",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/X6eGiYIbt9FlDOTN_IOLVw/ZCNN5J9NwXWkaT-lLTJoSEIhVFkXgxYvK4AihsO3Df-rH3zJRyyl9G-Vc5uRbAeiJE2ajMIoy48XL-n_vn1t37e0jj91tW5TVIFGNEorJy67gvsmqudy42GqJL6FB9trtoNSHlc1b8CwJ0JT7MQOYWnUqAiUYIzcMk2I4lxc4tU/PjtsqeZobqkENvBTFPKz8brtdrJ_QIEeUenEyR1egcc",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -4967,72 +4875,6 @@
       "enrichment": "Fresh"
     },
     {
-      "slug": "mutiny",
-      "name": "Mutiny",
-      "status": "active",
-      "h1": "Your AI agent for creating anything customer-facing",
-      "h2": "Be the one buyers remember. Join the frontier of how the best GTM teams operate.",
-      "ucf": [
-        "B2B SaaS / Product-led",
-        "Enterprise (governance, multi-team)",
-        "Client-side marketing/CRO"
-      ],
-      "mcp": "product",
-      "ai": [
-        "Variant generation (AI)",
-        "Hypothesis generation (AI)",
-        "AI audience builder",
-        "Prompt-based editor",
-        "Insight summarization (AI)",
-        "mcp-native agent surface"
-      ],
-      "pricing": [
-        "Free",
-        "Subscription (per MAU or seat)",
-        "Enterprise (custom)",
-        "Freemium"
-      ],
-      "sdk": [
-        "JavaScript / TypeScript",
-        "Ruby",
-        "Rust"
-      ],
-      "integrations": [
-        "Salesforce",
-        "HubSpot",
-        "Segment",
-        "Google Analytics 4",
-        "Adobe Analytics"
-      ],
-      "warehouse": [],
-      "compliance": [
-        "SOC 2 Type II",
-        "GDPR",
-        "CCPA",
-        "SSO / SAML"
-      ],
-      "url": "https://www.mutinyhq.com/",
-      "summary": "Mutiny is an AI agent that writes customer-facing content from natural-language prompts: 1:1 landing pages, deal rooms, pitch decks, business cases, meeting recaps, case studies and pricing proposals. It pulls in CRM data, call transcripts and account research to personalize at scale.\n\nThe Mutiny MCP server (HTTP plus OAuth) connects Claude, ChatGPT, IDEs and other MCP clients so assets can be generated inside those tools. Visitor Intelligence integrations with Outreach and Salesloft surface buyer signals.\n\nMutiny started as a B2B website personalization tool and has pivoted to agent-first content generation. Pricing: Free, Business at $50/seat/month, Enterprise from $30,000/year.",
-      "mcpDetail": {
-        "url": "https://mcp.mutinyhq.com/mcp",
-        "hosted": "Vendor-hosted",
-        "docs": "https://help.mutinyhq.com/articles/2908744000-mutiny-model-context-protocol-mcp"
-      },
-      "ax": 78.0,
-      "ay": 62.0,
-      "axc": 56.4,
-      "ayc": 51.4,
-      "axo": 78.0,
-      "ayo": 62.0,
-      "scraped": "2026-08-06",
-      "seoTitle": "Mutiny Review & Agent Access (2026)",
-      "seoDesc": "Mutiny fits enterprise B2B SaaS teams personalizing marketing content. It ships an OAuth MCP server with 6 AI features, and search elsewhere for ISO 27001 certification.",
-      "seoH1": "Mutiny Review & Agent Access (2026)",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/MJrfwfbBqQAbB66QKqiiPQ/wW7mRqMQ-m-TkDpq0zVJ51dLI92-BXfK_XA-LfazvnZpEAggJmHXN7Arak29iV6Ni9gETssUD__YBCa8rX5vEXfcUaU9ZUXIC__P_hoJT3HNXRgQmZarsm6vEd_1jH_aS9B3JoJN-nnqTUPM04xqZw/KJPQQl6pXIgsSi1zTHOLllDwqhw8YOcjYr5d9isu0fM",
-      "sources": [],
-      "enrichment": "Fresh"
-    },
-    {
       "slug": "growthbook",
       "name": "GrowthBook",
       "status": "active",
@@ -5084,7 +4926,8 @@
         "Elixir",
         "Rust",
         "REST / HTTP API",
-        "Edge (Cloudflare / Vercel / Fastly)"
+        "Edge (Cloudflare / Vercel / Fastly)",
+        "Roku"
       ],
       "integrations": [
         "Mixpanel",
@@ -5127,11 +4970,11 @@
       "ayc": 51.4,
       "axo": 84.0,
       "ayo": 58.0,
-      "scraped": "2026-11-12",
+      "scraped": "2026-12-03",
       "seoTitle": "GrowthBook review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s GrowthBook review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "GrowthBook review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/3SVmrgDGgaeR2ZUVFtIEnQ/uIMF6J_cUqWAVOnWUwsb83sArbEeCROKxmV7EdqjbRnUGUZLOAJdBkicqapT4HtugmoRqX2VOuzAsH-RYdpOB9Ll74XQship7VlM47kXRMJykHkV6AJnpBsnjAFcKUpb-bbWAOq4b1xGQA_4vylK6Dk-Lv2QqF_-S8b_-u0QKiU/QDbe6TANES2qIWDNDia8O5aqo-60SmNaitAY3Jx6hw0",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/_lanp8yzKR9SgQL-_oL6Qw/D2938dY7QrswXtmsZ7dsasDdYH7SZ71-sWTmfgLu-mM_wnZy2rqNzRPDP9fVWWMfrrF1W3CBD-nPfwWoYYzR2I4imMSqhruNNsUIzBl3ghHUTUNq1t1cxofEca7LF6hfsFOygTgCqo83A7SFevn4413l-OGHR6nJ8VFvHw-iObw/sETMY1kaVLtGrsoufNkabMj8V0_O88a4N0AJIY6zvkM",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -5582,7 +5425,7 @@
       "seoTitle": "Kameleoon review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Kameleoon review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Kameleoon review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/e3VsyLQVWOfD21ojhqFeIQ/ms-3Qoz7OVgGejq59niVSIeuOPx_s1k28fz0BphjFQYjVkFh6hG2W3av9zJhH-_q2-lnsqO4kNzWvHPaETLpjvc9XGV_LeTD3NqSzTk-hv3DsJJ3kM12A92WzN040KOoPCscsm2Tolxi_Mz9tgjD9-cn3U4BEa84AsgLuKe8UUk/b-1fgb-NeGdrYL3_OtxUKUOek-_G-4evylpfSrW0a0I",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/wEBtHdZw9dMw_bPfqrsXfw/VBq3XMcXgVIK5f7v6k3ub-6A3AQze2QlfojFa8OEhNF_ci46dO2W-kxSBcPSg-7Cf29ZpgBRvz-ljjWryEZKAboSfnrpA-Ruk23ELGcYZhkpwHtubel-IyhXccoJrlS0pzSgfT97hD98yog9WpEpAALuGRKA5oEughcYQdbFdfE/RIFti65a1gCIDexth5x-rCTy1J-3of0Sma5KFayK3cQ",
       "sources": [
         {
           "type": "API Reference",
@@ -5935,7 +5778,8 @@
         "Insight summarization (AI)",
         "in-app ai chat/agent",
         "LLM-as-judge evaluation",
-        "AI cost/latency monitoring"
+        "AI cost/latency monitoring",
+        "A/B testing of prompts, models & agents"
       ],
       "pricing": [
         "Free",
@@ -5998,7 +5842,7 @@
         "HIPAA"
       ],
       "url": "https://www.statsig.com/experimentation",
-      "summary": "Statsig's optimization core is still Autotune, a Bayesian multi-armed bandit that shifts traffic toward the best-performing variant, plus contextual bandits that rank variants per user from attributes.\n\nSince December 2025, AI has spread across the experiment workflow: summaries that make an explicit ship recommendation, a hypothesis advisor that critiques hypotheses during setup, contextual AI descriptions, AI knowledge-bank search and AI stale-gate cleanup.\n\nAgent surfaces have grown fastest. There's an OAuth-authenticated MCP server usable from Codex, Cursor and Claude Code, a Statsig ChatGPT app, and an agent-skills repository. MCP coverage spans metrics tools, segments and layers, parameter store, autotune creation, version history and read-only access modes.\n\nStatsig also ships an AI Evals product for offline and online LLM evaluation alongside the experimentation platform.",
+      "summary": "Statsig's optimization core is still Autotune, a Bayesian multi-armed bandit that shifts traffic toward the best-performing variant, plus contextual bandits that rank variants per user from attributes.\n\nSince December 2025, AI has spread across the experiment workflow: summaries that make an explicit ship recommendation, a hypothesis advisor that critiques hypotheses during setup, contextual AI descriptions, AI knowledge-bank search and AI stale-gate cleanup.\n\nAgent surfaces have grown fastest. There's an OAuth-authenticated MCP server usable from Codex, Cursor and Claude Code, a Statsig ChatGPT app, and an agent-skills repository. MCP coverage spans metrics tools, segments and layers, parameter store, autotune creation, version history and read-only access modes.\n\nAgent Experimentation is Statsig's suite for testing AI agents. Statsig announced it as available to everyone in November 2026 (earlier docs called it AI Evals). AI Configs version the prompt, model and parameters for an LLM task. Offline evals run a config version against a dataset, and online evals grade a sample of live traffic. Evaluators can be an LLM judge or code. AI Traces log LLM spans with tokens and cost. From a config, a team can create an experiment to measure whether a new version moves product metrics.",
       "mcpDetail": {
         "url": "",
         "hosted": "Vendor-hosted",
@@ -6010,11 +5854,12 @@
       "ayc": 63.0,
       "axo": 80.0,
       "ayo": 52.0,
-      "scraped": "2026-11-12",
+      "scraped": "2026-12-03",
+      "factVerifiedAt": "2026-12-02",
       "seoTitle": "Statsig review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Statsig review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Statsig review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/C2POKCuhPI0wW7YrDyOslQ/YfmCWvYCeQ6tFAfxtkDmnMhouVP9BFBNH3_ZAJVZVU_eOTg7HETkZFUXWI7HiiwYi5xhRjGM0J5ojTTzeciLjzOuujHnSchCXDlsGNOxJnY5tka4joew1FGS55LBFizMxgotUyteluHdGvqUWN69ctmZbIzwU2oleCNB8mPqQtk/MzsjadwGykDZkXnIx35-sgGQzHCfqMFIx4lqAG9O3NM",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/uG8_ZG_EOd7Y7nPk3oQ0-g/oTSkc6YTWOoK33rZ71073KzC2NBwsglwQUP7smVWMEZ3fqtUXX72QIKimW4QXOumPx9v6uove5iJcblqYGVAJ2O5foCGuoFIalKOxbLxy1-YZcMDQhtGYeHiZUYEKZinTLcLjK49wSIugNGjU_U2-ImjDVJkzc-B8gjpbCygyBQ/oBZ-tns3GcX5FT9_3Jr5iKJCUmQplAxOMnhw2vUvaoo",
       "sources": [
         {
           "type": "API Reference",
@@ -6039,6 +5884,12 @@
           "ok": true,
           "status": 200,
           "updated": true
+        },
+        {
+          "type": "Blog/Announcements",
+          "url": "https://www.statsig.com/blog/introducing-agent-experimentation",
+          "fetched": "",
+          "ok": true
         },
         {
           "type": "Blog/Announcements",
@@ -6194,11 +6045,9 @@
         },
         {
           "type": "Product/Features",
-          "url": "https://docs.statsig.com/ai-evals/overview",
-          "fetched": "2026-12-02",
-          "ok": true,
-          "status": 200,
-          "updated": true
+          "url": "https://docs.statsig.com/agent-experimentation/overview",
+          "fetched": "",
+          "ok": true
         },
         {
           "type": "SDK Docs",
@@ -6301,7 +6150,7 @@
       "seoTitle": "Webflow Optimize review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Webflow Optimize review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Webflow Optimize review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/z3gUOdfL4HhnJg-h5Sz4Dg/WQoqBfrZy2ZGzT6m6S6pW0pZbz2vk99rdWKn8gq5NqL0ubQ4YYzQWvbVMpzbt-AYBYa9Go2VcLdx_0-Ofs3rA8LdGGQXalX_Jr_T_btdxt0WLjZOv7wOZR05NCJh1BCjqEPS_tP4DL17V7mKpwGmjLSp7-eL3iKa9NjLC-d28YWdhzO_nyS72o6NZ68aCxgQ/1RyWedTPJ2CKLsVbHYd4rDMIpzl4hHpICxfLjcUurto",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/O36GHmwxtGGPYCJB0f3PQQ/Rd7PP5ishd_tHgyk9QGjNWklMYsvJOu1WVxqHnfTWUr-OzR0gbGyvXQMSWFlqR6-TWcQaKN3Rhnu2KfnZamYzT-a_yUL9JD3_x6Uy1CyR4s1zuJtv3kPFFjQFn0p660ArOK4sBr45wTLtAiJajSV80mT1CfYkhwjtao4w9JL5Lygi9s1727CgF17ZWLcW9im/R14lTJlbHgz3mMb4WM5XzhIMRA7JHrOTTuu6wMU2yEc",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -6483,7 +6332,7 @@
       "seoTitle": "Compose review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Compose review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Compose review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/gYuh4gBdYUhw9v9kmRQ4Pg/O6Pzrqpi-FIGCPAMSmFqlgZ7C-xzFcenTWY95BQenqjUUnhVGFL4cugHoFmlF3EAIISUV8deBllpoDE-K6Z_0TvB5kS-8GRbAmkkuinJu_VY4BkzGIC_FGr3WBahZ9xE8Xv0vZfJdUv9i5m1gA66cvxKyTE9UrZW5rG-k1cQWeM/XYd82YlRiFswCtKLwVXSUJaunBWdJ_ODfah1meV5hx8",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/pRC9cBjpLjD5arXDhMkSJw/7C6-jTYxTGzk5IPjRcZzGzvDtEMGkayZulJM80S2RJRdKBOzqcSNc8BxDtfNjB2bjf6iR7iJQhHu3y8N3GW8cbfVFfzvLVePA59luty_mefbLQ4yJuZ4CmISspQ75m8P-QFeM4tYmWAmxidvi6J6o-vWf4iIXyeoeeuROyHN4_I/fSsjWWonqHzE9HY9QwyjiSJkQli1_KeUbuxae3H-ULU",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -6636,10 +6485,11 @@
         "EU-U.S. / UK / Swiss Data Privacy Framework",
         "HIPAA",
         "SSO / SAML",
-        "EU data residency"
+        "EU data residency",
+        "CCPA"
       ],
       "url": "https://amplitude.com/web-experimentation",
-      "summary": "The MCP server is the main way agents work with Amplitude. It's vendor-hosted and OAuth-authenticated, at https://mcp.amplitude.com/mcp (EU: https://mcp.eu.amplitude.com/mcp). Agents can read charts, dashboards, notebooks, experiments and cohorts, run segmentation, funnel and retention queries, and create or edit most of those same objects, plus feature flags and metrics. Access follows whatever permissions the user already has. Role-based access controls and a Slackbot surface arrived in June 2026.\n\nAmplitude calls the wider story \"Headless Amplitude\" (amplitude.com/headless): the MCP server plus an amp CLI (github.com/amplitude/developer-cli) for scripted, repeatable commands. Service accounts can authenticate with OAuth 2.0 client credentials for jobs with no human in the loop. A separate read-only Docs MCP server serves the public docs, no auth needed.\n\nOn the product side, Custom Agents and Agent Connectors shipped in June 2026, alongside Session Replay Agent v2 and AI Feedback Auto Analysis.",
+      "summary": "The MCP server is the main way agents work with Amplitude. It's vendor-hosted and OAuth-authenticated, at https://mcp.amplitude.com/mcp (EU: https://mcp.eu.amplitude.com/mcp). Agents can read charts, dashboards, notebooks, experiments and cohorts, run segmentation, funnel and retention queries, and create or edit most of those same objects, plus feature flags and metrics. Access follows whatever permissions the user already has. Role-based access controls and a Slackbot surface arrived in June 2026.\n\nAmplitude calls the wider story \"Headless Amplitude\" (amplitude.com/headless): the MCP server plus an amp CLI (github.com/amplitude/developer-cli) for scripted, repeatable commands. Service accounts can authenticate with OAuth 2.0 client credentials for jobs with no human in the loop. A separate read-only Docs MCP server serves the public docs, no auth needed.\n\nOn the product side, Custom Agents and Agent Connectors shipped in June 2026, alongside Session Replay Agent v2 and AI Feedback Auto Analysis.\n\nWave, introduced in June 2026, is Amplitude's proactive product agent. It reads product analytics, session replays, feedback, experiments and connected code, then surfaces Opportunities for the team to review. An Opportunity can be routed to Jira, Linear or GitHub, or handed to a coding agent that opens a pull request, and nothing merges automatically. Shipped changes are measured with feature flags and experiments, and those results inform later recommendations. Access is gated: the Wave page labels it a closed beta, and the docs describe a paid offering for Growth and Enterprise plans.\n\nAgent Analytics also documents agent experiments, which compare prompts, models or tool strategies on a production agent. Amplitude records the experiment arm and splits its charts by it, but the arm is assigned by whichever flag tool the team already uses.",
       "mcpDetail": {
         "url": "https://mcp.amplitude.com/mcp",
         "hosted": "Vendor-hosted",
@@ -6651,11 +6501,12 @@
       "ayc": 63.0,
       "axo": 88.0,
       "ayo": 68.0,
-      "scraped": "2026-11-12",
+      "scraped": "2026-12-03",
+      "factVerifiedAt": "2026-12-02",
       "seoTitle": "Amplitude review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Amplitude review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Amplitude review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/NU0YSVV4BA2udpBphNYu-g/nqW4ZyiaEsYLafQ37LSNfZS74gz1d8LozyECkaRu7wvtYUgqukObftaL9zqFW44dsRcx5OP2Li3rxlURUpp2y-jRpLAUxn5rIbxDPXdkXvX41zJzkuigu1Kc6q3tby0wsFqjo2Tb9JJVqGxMa93UrAhRBKuUNmKwvYk5wOfPVSY/mjJgDiSLhNJZiVVdS5qGsXU3him6rtz6oPc24RKerWg",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/VYC7FujJ9I7YWAyF9lexkg/AXCkHxTe8fJyC62SNFHnZxqiei6BUlf8MwFPFmQgTVyllr0WpSC9mmAE7xYlvPAMCI2UMFY98ZViwsSK45Zqi-vTXDfGXuINjssAda6NK630_G45VM5neGqoo1DgJIujHZNIfq2Pk1N3BBQrUg1jxKfVhgvNPjHvSJAjmaVs4Nw/KBMFpVP1azrIGZlrmLLeYiLWEu-QgcCJgDMnNK7ySxs",
       "sources": [
         {
           "type": "",
@@ -6695,6 +6546,12 @@
           "ok": true,
           "status": 200,
           "updated": true
+        },
+        {
+          "type": "Blog/Announcements",
+          "url": "https://www.amplitude.com/blog/wave",
+          "fetched": "",
+          "ok": true
         },
         {
           "type": "Changelog",
@@ -6847,11 +6704,35 @@
         },
         {
           "type": "Product/Features",
+          "url": "https://amplitude.com/docs/amplitude-ai/agent-analytics/run-an-agent-experiment",
+          "fetched": "",
+          "ok": true
+        },
+        {
+          "type": "Product/Features",
           "url": "https://amplitude.com/docs/feature-experiment/overview",
           "fetched": "2026-12-02",
           "ok": true,
           "status": 200,
           "updated": true
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://amplitude.com/docs/wave",
+          "fetched": "",
+          "ok": true
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://amplitude.com/docs/wave/amplitude-coding-agent",
+          "fetched": "",
+          "ok": true
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://amplitude.com/wave",
+          "fetched": "",
+          "ok": true
         },
         {
           "type": "SDK Docs",
@@ -6962,7 +6843,7 @@
       "seoTitle": "Dynamic Yield review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Dynamic Yield review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Dynamic Yield review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796212800000/MMgapr1feItWM8GnqSOtcA/gvWSdhVdHdNmWzirmM5K-w8HzfazZf1CDD3w0yROLeEfiH5ZcQL5u8vjklTKw3AMDb87VTzWvLZ6l6eymE_5MVHQZSuAR3x7YjP8h02MIKQrdNN3RCXJgejjelsCUinY38xHehQg297_OcLPXT1dHCwkuyPux4xA-eteSoCsdZA/w_C6oTFKPAG5JTL01AROZBA5SZw0t2hBxx0Lr-_5vPg",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796320800000/WxFlLnIFc5b0YLIT5YzSyw/yJ4cRHOVkYnpHq5LS3jhjr95nKsoVOLBKjmnXxO9Jwi9n6r30gQoNRRPCRLZlKAPwWchzmUhUynmv3CyzMAgHAOT4uNVbUkw782Z5KitEdmXA-CxTnvB6m9YjpyDAjPQMBuwLiZBcKibis4uNJ3Ttb_ErDA1LyY_CtfwS6l_VKA/CXgpda-mDKaScTHCV3ZhQg2BWjR0BuUVqn2PRZGfig8",
       "sources": [
         {
           "type": "API Reference",
