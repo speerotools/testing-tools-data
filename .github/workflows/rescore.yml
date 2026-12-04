@@ -1,0 +1,74 @@
+name: Agentic rescore
+
+# Recomputes every published vendor's position on the "How agent-ready it is"
+# map (Agentic Map X/Y Computed) from the current Airtable data, then starts the
+# sync so the live map shows it. Run it after approved proposals were applied
+# (apply.py marks those vendors RESCORE NEEDED).
+#
+# Start it from the Actions tab, or from a terminal / Claude:
+#   gh workflow run rescore.yml -R speerotools/testing-tools-data              # real run
+#   gh workflow run rescore.yml -R speerotools/testing-tools-data -f dry_run=true
+#
+# rescore.py is ported unchanged from Speero-AI/ab-testing-tools-hub. Writes are
+# all-or-nothing (it restores the previous values if any write fails) and the
+# run fails if any published vendor is not "Agentic Score Stale = OK" afterwards.
+# Re-deriving the reference bounds is deliberately not offered here.
+
+on:
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: 'Dry run: report how vendors would move, write nothing'
+        type: boolean
+        default: false
+
+concurrency:
+  group: airtable-writes      # never alongside the scan or the auto-apply
+  cancel-in-progress: false
+
+permissions:
+  contents: write             # commit the score fixtures
+  actions: write              # start sync.yml afterwards
+
+jobs:
+  rescore:
+    runs-on: ubuntu-latest
+    env:
+      AIRTABLE_PAT: ${{ secrets.AIRTABLE_TOKEN }}   # same key the scan and apply use
+      AIRTABLE_BASE_ID: appRX3rtuXifUnvD4
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      # Always runs and never writes; the report lands on the run's summary page.
+      - name: Movement report (dry run)
+        run: |
+          python .github/scripts/rescore.py --dry-run --summary movement.md
+          { echo "## Agentic rescore: movement"; echo; cat movement.md; } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Write new scores to Airtable
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          mkdir -p data
+          python .github/scripts/rescore.py
+
+      - name: Commit score fixtures
+        if: ${{ inputs.dry_run != true }}
+        run: |
+          git config user.name  "speero-sync-bot"
+          git config user.email "sync@speero.com"
+          git add data/agentic-scorer-fixtures.json
+          if git diff --cached --quiet; then echo "No score changes"; exit 0; fi
+          git commit -m "Agentic rescore [$(date -u +%Y-%m-%d)]"
+          git pull --rebase --autostash --quiet origin "${GITHUB_REF_NAME}"
+          git push
+
+      # Publish now: the sync reads Agentic Map X/Y Final from Airtable into
+      # testing-tools.json, which the hub map and vendor pages plot.
+      - name: Publish (start the sync)
+        if: ${{ inputs.dry_run != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run sync.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
