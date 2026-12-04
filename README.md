@@ -55,7 +55,7 @@ skipped; Failed and Stale rows do not block a fresh proposal.
 | `sync.yml` | every 6h + dispatch | Airtable to JSON, CDN purge, Webflow pages |
 | `enrich.yml` | monthly + dispatch | scan pages, Claude drafts proposals, Slack digest, commit reviewed snapshots |
 | `apply.yml` | daily + dispatch (dispatch defaults to dry run) | write Approved proposals to Airtable |
-| `rescore.yml` | dispatch only | recompute the agent-readiness map positions in Airtable, then start `sync.yml` |
+| `rescore.yml` | after each apply, when a vendor needs it + dispatch | recompute the agent-readiness map positions in Airtable, then start `sync.yml` |
 
 `enrich.yml` and `apply.yml` share one concurrency group, so they never write
 Airtable at the same time. Manual `enrich.yml` inputs:

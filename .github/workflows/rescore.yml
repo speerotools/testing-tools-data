@@ -15,6 +15,12 @@ name: Agentic rescore
 # Re-deriving the reference bounds is deliberately not offered here.
 
 on:
+  # Automatic: after every daily apply. The first step checks Airtable and the
+  # run stops there unless a published vendor reads "Agentic Score Stale" other
+  # than OK (apply.py marks the vendors it changed), so quiet days cost nothing.
+  workflow_run:
+    workflows: [apply-proposals]
+    types: [completed]
   workflow_dispatch:
     inputs:
       dry_run:
@@ -42,20 +48,47 @@ jobs:
         with:
           python-version: '3.12'
 
-      # Always runs and never writes; the report lands on the run's summary page.
+      # Manual runs always go ahead; automatic runs only when something is stale.
+      - name: Anything to rescore?
+        id: need
+        run: |
+          python - <<'EOF'
+          import json, os, urllib.parse, urllib.request
+          PUBLISH, STALE, NAME = "fldCZbJmCuVdplDQL", "fldmEOzfEJYOODxTv", "fldNRhgSZsb65ck0T"
+          base = f"https://api.airtable.com/v0/{os.environ['AIRTABLE_BASE_ID']}/tblOx4tapKq2a0sBR"
+          stale, offset = [], None
+          while True:
+              q = [("returnFieldsByFieldId", "true"), ("pageSize", "100")]
+              q += [("fields[]", f) for f in (PUBLISH, STALE, NAME)] + ([("offset", offset)] if offset else [])
+              req = urllib.request.Request(base + "?" + urllib.parse.urlencode(q),
+                                           headers={"Authorization": "Bearer " + os.environ["AIRTABLE_PAT"]})
+              page = json.load(urllib.request.urlopen(req, timeout=30))
+              stale += [r["fields"].get(NAME, r["id"]) for r in page["records"]
+                        if r["fields"].get(PUBLISH) and r["fields"].get(STALE) != "OK"]
+              offset = page.get("offset")
+              if not offset:
+                  break
+          print(f"{len(stale)} published vendor(s) need a rescore: {', '.join(stale) or 'none'}")
+          manual = os.environ["GITHUB_EVENT_NAME"] == "workflow_dispatch"
+          with open(os.environ["GITHUB_OUTPUT"], "a") as fh:
+              fh.write(f"go={'true' if (manual or stale) else 'false'}\n")
+          EOF
+
+      # Never writes; the report lands on the run's summary page.
       - name: Movement report (dry run)
+        if: ${{ steps.need.outputs.go == 'true' }}
         run: |
           python .github/scripts/rescore.py --dry-run --summary movement.md
           { echo "## Agentic rescore: movement"; echo; cat movement.md; } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Write new scores to Airtable
-        if: ${{ inputs.dry_run != true }}
+        if: ${{ steps.need.outputs.go == 'true' && inputs.dry_run != true }}
         run: |
           mkdir -p data
           python .github/scripts/rescore.py
 
       - name: Commit score fixtures
-        if: ${{ inputs.dry_run != true }}
+        if: ${{ steps.need.outputs.go == 'true' && inputs.dry_run != true }}
         run: |
           git config user.name  "speero-sync-bot"
           git config user.email "sync@speero.com"
@@ -68,7 +101,7 @@ jobs:
       # Publish now: the sync reads Agentic Map X/Y Final from Airtable into
       # testing-tools.json, which the hub map and vendor pages plot.
       - name: Publish (start the sync)
-        if: ${{ inputs.dry_run != true }}
+        if: ${{ steps.need.outputs.go == 'true' && inputs.dry_run != true }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: gh workflow run sync.yml --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME"
