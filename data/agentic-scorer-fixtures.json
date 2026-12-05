@@ -1,0 +1,1256 @@
+{
+  "generated": "2026-12-05",
+  "source": "sync/rescore.py",
+  "note": "Regression fixtures for the agentic map scorer. Expected values are COMPUTED positions before any Agentic Map X/Y Override is applied.",
+  "params": {
+    "cNone": -18.0,
+    "cPlat": 0.0,
+    "cProd": 20.0,
+    "mcpMult": 1.6,
+    "tw": {
+      "Foundational": 3.0,
+      "Enhanced": 2.0,
+      "Cosmetic": 1.0
+    },
+    "api": 4.0,
+    "ssdk": 4.0,
+    "edge": 3.0,
+    "dwh": 2.0,
+    "intg": 1.5,
+    "sdk": 0.4,
+    "aiMult": 1.8,
+    "refX": [
+      -23.104,
+      100.204
+    ],
+    "refY": [
+      -3.6,
+      48.6
+    ],
+    "scorer_version": "agentic-v2",
+    "bounds_version": "2026-08-06-35v"
+  },
+  "tiers": {
+    "rec12IXwRi30S2rTA": "Cosmetic",
+    "rec3lO8C534i2RqI7": "Enhanced",
+    "rec6PmBF2zFEXPrB9": "Foundational",
+    "recAjQTLdjLH9lFJB": "Cosmetic",
+    "recFxCHf7zDyhTVft": "Enhanced",
+    "recHC6ygPcPFKtf5v": "Cosmetic",
+    "recHIbQQcmP4ZFtDQ": "Foundational",
+    "recHWqV35TVWSxZkU": "Foundational",
+    "recIqHFQwoFcY4Ppr": "Foundational",
+    "recKWhvlbfUo8jmdF": "Enhanced",
+    "recNVDTw8cjbOkDEo": "Enhanced",
+    "recNpYSElV2OZ2fyY": "Foundational",
+    "recO1x5fc6OW6WaMW": "Enhanced",
+    "recRFKdZE7RmfAXmz": "Enhanced",
+    "recRnEG9Gj5AjDZCv": "Cosmetic",
+    "recWe7ynyqT7THCPo": "Enhanced",
+    "recXeBoDZk0eidFql": "Foundational",
+    "recXlgC79YHVldvU7": "Foundational",
+    "recZk8yklqUuOONoC": "Enhanced",
+    "recb8lEDvZZLMHmtB": "Foundational",
+    "recf6vSdUgu8oI9Bv": "Enhanced",
+    "recfHmEB4IBCTjuXi": "Enhanced",
+    "recfW2WZ0feVpnvfI": "Cosmetic",
+    "recgWWwXzN62DidIH": "Enhanced",
+    "recgvijwvk9fLZ5fO": "Enhanced",
+    "reckZpmMLqNMskwzK": "Enhanced",
+    "recljO5yIiIZU7F3g": "Enhanced",
+    "recmxFKMRJZT7hYhF": "Cosmetic",
+    "recoKlHkmEumsrRHu": "Enhanced",
+    "recorhJU884COoMHB": "Enhanced",
+    "recriZcQKpLC1Dk94": "Enhanced",
+    "rectGuBAzeadO1xtl": "Cosmetic",
+    "recxaDkGHKBM89sO2": "Cosmetic"
+  },
+  "expected": [
+    {
+      "vendor": "ABlyft",
+      "record_id": "rec0s2isht2m6Rv9J",
+      "mcp_type": "Product",
+      "computed_x": 69.2,
+      "computed_y": 51.4,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recHIbQQcmP4ZFtDQ",
+          "recfHmEB4IBCTjuXi",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU",
+          "recRFKdZE7RmfAXmz"
+        ],
+        "ai_caps": [
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recWe7ynyqT7THCPo",
+          "recFxCHf7zDyhTVft",
+          "rec6PmBF2zFEXPrB9",
+          "rec3lO8C534i2RqI7"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "Server-Side APIs"
+        ],
+        "n_dwh": 0,
+        "n_intg": 4,
+        "n_sdk": 2
+      }
+    },
+    {
+      "vendor": "ABsmartly",
+      "record_id": "recOpYw0GSsaVqkIS",
+      "mcp_type": "Product",
+      "computed_x": 83.0,
+      "computed_y": 31.2,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recljO5yIiIZU7F3g",
+          "recHIbQQcmP4ZFtDQ",
+          "recfHmEB4IBCTjuXi",
+          "recIqHFQwoFcY4Ppr",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU",
+          "recgvijwvk9fLZ5fO",
+          "recXeBoDZk0eidFql",
+          "recfW2WZ0feVpnvfI"
+        ],
+        "ai_caps": [
+          "rec6PmBF2zFEXPrB9",
+          "recXlgC79YHVldvU7"
+        ],
+        "impl": [
+          "Server-Side SDKs",
+          "Server-Side APIs",
+          "On the Edge SDKs",
+          "Client-Side SDKs"
+        ],
+        "n_dwh": 5,
+        "n_intg": 4,
+        "n_sdk": 16
+      }
+    },
+    {
+      "vendor": "Adobe Target",
+      "record_id": "recJPynm8f7fdPu5G",
+      "mcp_type": "Product",
+      "computed_x": 72.6,
+      "computed_y": 74.6,
+      "override_x": 88,
+      "override_y": 58,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recfHmEB4IBCTjuXi",
+          "recHIbQQcmP4ZFtDQ",
+          "recoKlHkmEumsrRHu",
+          "recXeBoDZk0eidFql",
+          "recgvijwvk9fLZ5fO"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "recO1x5fc6OW6WaMW",
+          "recXlgC79YHVldvU7",
+          "rec3lO8C534i2RqI7",
+          "recb8lEDvZZLMHmtB",
+          "reckZpmMLqNMskwzK",
+          "rec6PmBF2zFEXPrB9",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [
+          "Server-Side",
+          "Client-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 3,
+        "n_sdk": 8
+      }
+    },
+    {
+      "vendor": "Amplitude",
+      "record_id": "recvAQQJ4JGRUXKEO",
+      "mcp_type": "Product",
+      "computed_x": 85.2,
+      "computed_y": 68.8,
+      "override_x": 88,
+      "override_y": 68,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recxaDkGHKBM89sO2",
+          "recHIbQQcmP4ZFtDQ",
+          "recIqHFQwoFcY4Ppr",
+          "recljO5yIiIZU7F3g",
+          "recNpYSElV2OZ2fyY",
+          "recXeBoDZk0eidFql",
+          "recfHmEB4IBCTjuXi",
+          "recgvijwvk9fLZ5fO",
+          "rectGuBAzeadO1xtl",
+          "recAjQTLdjLH9lFJB",
+          "recRFKdZE7RmfAXmz",
+          "recfW2WZ0feVpnvfI"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recgWWwXzN62DidIH",
+          "rec6PmBF2zFEXPrB9",
+          "recNVDTw8cjbOkDEo",
+          "recO1x5fc6OW6WaMW",
+          "rec3lO8C534i2RqI7",
+          "reckZpmMLqNMskwzK",
+          "recFxCHf7zDyhTVft",
+          "recriZcQKpLC1Dk94"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "Server-Side SDKs",
+          "Client-Side SDKs",
+          "Server-Side APIs"
+        ],
+        "n_dwh": 4,
+        "n_intg": 6,
+        "n_sdk": 14
+      }
+    },
+    {
+      "vendor": "Compose",
+      "record_id": "recuHUSJNVScARavv",
+      "mcp_type": "None",
+      "computed_x": 15.2,
+      "computed_y": 13.8,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": true,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [],
+        "impl": [
+          "Client-Side"
+        ],
+        "n_dwh": 1,
+        "n_intg": 2,
+        "n_sdk": 1
+      }
+    },
+    {
+      "vendor": "Conductrics",
+      "record_id": "recLZMVBdOLpXmHXO",
+      "mcp_type": "None",
+      "computed_x": 17.9,
+      "computed_y": 34.1,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recb8lEDvZZLMHmtB",
+          "reckZpmMLqNMskwzK",
+          "recO1x5fc6OW6WaMW"
+        ],
+        "impl": [
+          "Server-Side",
+          "Client-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 2,
+        "n_sdk": 6
+      }
+    },
+    {
+      "vendor": "Confidence (Spotify)",
+      "record_id": "recBEYTnTs1g6mFbs",
+      "mcp_type": "Product",
+      "computed_x": 58.3,
+      "computed_y": 37.0,
+      "override_x": 72,
+      "override_y": 48,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recfW2WZ0feVpnvfI",
+          "recXeBoDZk0eidFql",
+          "recf6vSdUgu8oI9Bv",
+          "recHIbQQcmP4ZFtDQ",
+          "recoKlHkmEumsrRHu"
+        ],
+        "ai_caps": [
+          "reckZpmMLqNMskwzK",
+          "rec6PmBF2zFEXPrB9",
+          "recmxFKMRJZT7hYhF",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [],
+        "n_dwh": 4,
+        "n_intg": 1,
+        "n_sdk": 16
+      }
+    },
+    {
+      "vendor": "Contentful Personalization",
+      "record_id": "recfOqpVFhwsgTnNE",
+      "mcp_type": "Platform",
+      "computed_x": 40.6,
+      "computed_y": 42.8,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Platform",
+        "mcp_caps": [
+          "recfW2WZ0feVpnvfI"
+        ],
+        "ai_caps": [
+          "recO1x5fc6OW6WaMW",
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "recb8lEDvZZLMHmtB",
+          "recmxFKMRJZT7hYhF"
+        ],
+        "impl": [
+          "Client-Side",
+          "Client-Side SDKs",
+          "Server-Side SDKs",
+          "On the Edge SDKs",
+          "Server-Side APIs"
+        ],
+        "n_dwh": 0,
+        "n_intg": 6,
+        "n_sdk": 8
+      }
+    },
+    {
+      "vendor": "Convert",
+      "record_id": "recZUjnB4BSh6YhTS",
+      "mcp_type": "Product",
+      "computed_x": 69.9,
+      "computed_y": 54.3,
+      "override_x": 74,
+      "override_y": 45,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recNpYSElV2OZ2fyY",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recHIbQQcmP4ZFtDQ",
+          "recoKlHkmEumsrRHu",
+          "recgvijwvk9fLZ5fO"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recb8lEDvZZLMHmtB",
+          "rec3lO8C534i2RqI7",
+          "rec6PmBF2zFEXPrB9",
+          "recFxCHf7zDyhTVft",
+          "recNVDTw8cjbOkDEo"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side SDKs",
+          "Server-Side APIs"
+        ],
+        "n_dwh": 1,
+        "n_intg": 7,
+        "n_sdk": 4
+      }
+    },
+    {
+      "vendor": "Croct",
+      "record_id": "recfjihiGazC4rdXc",
+      "mcp_type": "None",
+      "computed_x": 16.7,
+      "computed_y": 13.8,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": true,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [],
+        "impl": [
+          "Client-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 4,
+        "n_sdk": 4
+      }
+    },
+    {
+      "vendor": "Datadog",
+      "record_id": "rec4H74qH1uBrHBWZ",
+      "mcp_type": "Platform",
+      "computed_x": 64.0,
+      "computed_y": 65.9,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Platform",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recHIbQQcmP4ZFtDQ",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recHWqV35TVWSxZkU",
+          "recXeBoDZk0eidFql",
+          "recf6vSdUgu8oI9Bv",
+          "recAjQTLdjLH9lFJB",
+          "recxaDkGHKBM89sO2"
+        ],
+        "ai_caps": [
+          "recb8lEDvZZLMHmtB",
+          "recO1x5fc6OW6WaMW",
+          "recgWWwXzN62DidIH",
+          "reckZpmMLqNMskwzK",
+          "rec6PmBF2zFEXPrB9",
+          "recXlgC79YHVldvU7",
+          "recZk8yklqUuOONoC",
+          "recHC6ygPcPFKtf5v"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "Server-Side SDKs",
+          "Server-Side APIs",
+          "On the Edge SDKs"
+        ],
+        "n_dwh": 4,
+        "n_intg": 3,
+        "n_sdk": 14
+      }
+    },
+    {
+      "vendor": "GrowthBook",
+      "record_id": "reciF9wWVUbrWDP2I",
+      "mcp_type": "Product",
+      "computed_x": 89.4,
+      "computed_y": 92.0,
+      "override_x": 84,
+      "override_y": 58,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recHWqV35TVWSxZkU",
+          "recHIbQQcmP4ZFtDQ",
+          "recIqHFQwoFcY4Ppr",
+          "recljO5yIiIZU7F3g",
+          "recNpYSElV2OZ2fyY",
+          "recXeBoDZk0eidFql",
+          "recfHmEB4IBCTjuXi",
+          "recfW2WZ0feVpnvfI",
+          "recRFKdZE7RmfAXmz",
+          "recf6vSdUgu8oI9Bv",
+          "recAjQTLdjLH9lFJB",
+          "recxaDkGHKBM89sO2"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "rec3lO8C534i2RqI7",
+          "recb8lEDvZZLMHmtB",
+          "reckZpmMLqNMskwzK",
+          "recFxCHf7zDyhTVft",
+          "rec6PmBF2zFEXPrB9",
+          "recXlgC79YHVldvU7",
+          "recZk8yklqUuOONoC",
+          "recRnEG9Gj5AjDZCv",
+          "recmxFKMRJZT7hYhF",
+          "recorhJU884COoMHB",
+          "recKWhvlbfUo8jmdF"
+        ],
+        "impl": [
+          "Server-Side",
+          "Client-Side",
+          "Server-Side SDKs",
+          "Server-Side APIs",
+          "On the Edge SDKs"
+        ],
+        "n_dwh": 9,
+        "n_intg": 6,
+        "n_sdk": 17
+      }
+    },
+    {
+      "vendor": "Harness FME",
+      "record_id": "recc3wLvPZdR3Os0u",
+      "mcp_type": "Product",
+      "computed_x": 75.6,
+      "computed_y": 80.4,
+      "override_x": 78,
+      "override_y": 58,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recf6vSdUgu8oI9Bv",
+          "recfHmEB4IBCTjuXi",
+          "recHIbQQcmP4ZFtDQ",
+          "recoKlHkmEumsrRHu",
+          "recXeBoDZk0eidFql"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recgWWwXzN62DidIH",
+          "rec6PmBF2zFEXPrB9",
+          "recb8lEDvZZLMHmtB",
+          "recKWhvlbfUo8jmdF",
+          "recNVDTw8cjbOkDEo",
+          "rec3lO8C534i2RqI7",
+          "recXlgC79YHVldvU7",
+          "reckZpmMLqNMskwzK",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [],
+        "n_dwh": 4,
+        "n_intg": 3,
+        "n_sdk": 15
+      }
+    },
+    {
+      "vendor": "Intelligems",
+      "record_id": "recPGvCrflycJNdpw",
+      "mcp_type": "Product",
+      "computed_x": 67.6,
+      "computed_y": 48.6,
+      "override_x": 76,
+      "override_y": 48,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recfHmEB4IBCTjuXi",
+          "recHIbQQcmP4ZFtDQ",
+          "recoKlHkmEumsrRHu"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "recO1x5fc6OW6WaMW",
+          "rec3lO8C534i2RqI7",
+          "reckZpmMLqNMskwzK",
+          "recKWhvlbfUo8jmdF"
+        ],
+        "impl": [
+          "Client-Side",
+          "Client-Side SDKs"
+        ],
+        "n_dwh": 5,
+        "n_intg": 4,
+        "n_sdk": 1
+      }
+    },
+    {
+      "vendor": "Kameleoon",
+      "record_id": "reciU4XvsEW0dUEYR",
+      "mcp_type": "Product",
+      "computed_x": 85.6,
+      "computed_y": 71.7,
+      "override_x": 82,
+      "override_y": 65,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recNpYSElV2OZ2fyY",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recf6vSdUgu8oI9Bv",
+          "recHIbQQcmP4ZFtDQ",
+          "recoKlHkmEumsrRHu",
+          "recXeBoDZk0eidFql",
+          "recHWqV35TVWSxZkU",
+          "recfHmEB4IBCTjuXi",
+          "recgvijwvk9fLZ5fO"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recgWWwXzN62DidIH",
+          "rec6PmBF2zFEXPrB9",
+          "recb8lEDvZZLMHmtB",
+          "recNVDTw8cjbOkDEo",
+          "recO1x5fc6OW6WaMW",
+          "rec3lO8C534i2RqI7",
+          "reckZpmMLqNMskwzK",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [
+          "Server-Side",
+          "Client-Side",
+          "On the Edge SDKs",
+          "Server-Side SDKs"
+        ],
+        "n_dwh": 4,
+        "n_intg": 6,
+        "n_sdk": 15
+      }
+    },
+    {
+      "vendor": "LaunchDarkly",
+      "record_id": "recHaqX1Agw7GwfrW",
+      "mcp_type": "Product",
+      "computed_x": 80.5,
+      "computed_y": 80.4,
+      "override_x": 85,
+      "override_y": 72,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recHWqV35TVWSxZkU",
+          "recxaDkGHKBM89sO2",
+          "recHIbQQcmP4ZFtDQ",
+          "recIqHFQwoFcY4Ppr",
+          "recljO5yIiIZU7F3g",
+          "recNpYSElV2OZ2fyY",
+          "recXeBoDZk0eidFql",
+          "recfHmEB4IBCTjuXi",
+          "recgvijwvk9fLZ5fO",
+          "recfW2WZ0feVpnvfI",
+          "recf6vSdUgu8oI9Bv"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recgWWwXzN62DidIH",
+          "reckZpmMLqNMskwzK",
+          "recXlgC79YHVldvU7",
+          "rec6PmBF2zFEXPrB9",
+          "recb8lEDvZZLMHmtB",
+          "recriZcQKpLC1Dk94",
+          "recorhJU884COoMHB",
+          "rec3lO8C534i2RqI7",
+          "rec12IXwRi30S2rTA",
+          "recHC6ygPcPFKtf5v"
+        ],
+        "impl": [
+          "Server-Side"
+        ],
+        "n_dwh": 5,
+        "n_intg": 3,
+        "n_sdk": 17
+      }
+    },
+    {
+      "vendor": "Mastercard Dynamic Yield",
+      "record_id": "recwtLc6mTN3ryL95",
+      "mcp_type": "None",
+      "computed_x": 28.4,
+      "computed_y": 68.8,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recO1x5fc6OW6WaMW",
+          "recb8lEDvZZLMHmtB",
+          "rec3lO8C534i2RqI7",
+          "recmxFKMRJZT7hYhF",
+          "recRnEG9Gj5AjDZCv",
+          "recFxCHf7zDyhTVft",
+          "recorhJU884COoMHB"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "Server-Side SDKs",
+          "Server-Side APIs",
+          "On the Edge SDKs",
+          "Client-Side SDKs"
+        ],
+        "n_dwh": 1,
+        "n_intg": 6,
+        "n_sdk": 7
+      }
+    },
+    {
+      "vendor": "Monetate",
+      "record_id": "recUBB64atn6JqH8h",
+      "mcp_type": "None",
+      "computed_x": 18.3,
+      "computed_y": 57.2,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recO1x5fc6OW6WaMW",
+          "recb8lEDvZZLMHmtB",
+          "rec3lO8C534i2RqI7",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [
+          "Client-Side"
+        ],
+        "n_dwh": 1,
+        "n_intg": 4,
+        "n_sdk": 5
+      }
+    },
+    {
+      "vendor": "Omniconvert",
+      "record_id": "rec7IRwsEbChhzg1i",
+      "mcp_type": "Product",
+      "computed_x": 45.3,
+      "computed_y": 37.0,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu"
+        ],
+        "ai_caps": [
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recO1x5fc6OW6WaMW",
+          "recgWWwXzN62DidIH"
+        ],
+        "impl": [
+          "Client-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 4,
+        "n_sdk": 6
+      }
+    },
+    {
+      "vendor": "Optimizely",
+      "record_id": "recJMB31gC1JcvinD",
+      "mcp_type": "Product",
+      "computed_x": 88.0,
+      "computed_y": 71.7,
+      "override_x": 88,
+      "override_y": 72,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recxaDkGHKBM89sO2",
+          "recHIbQQcmP4ZFtDQ",
+          "recIqHFQwoFcY4Ppr",
+          "recljO5yIiIZU7F3g",
+          "recNpYSElV2OZ2fyY",
+          "recXeBoDZk0eidFql",
+          "recgvijwvk9fLZ5fO",
+          "recAjQTLdjLH9lFJB",
+          "recRFKdZE7RmfAXmz",
+          "recfW2WZ0feVpnvfI",
+          "recfHmEB4IBCTjuXi",
+          "recf6vSdUgu8oI9Bv"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "reckZpmMLqNMskwzK",
+          "recXlgC79YHVldvU7",
+          "rec6PmBF2zFEXPrB9",
+          "recb8lEDvZZLMHmtB",
+          "recRnEG9Gj5AjDZCv",
+          "recNVDTw8cjbOkDEo",
+          "rec3lO8C534i2RqI7",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "Server-Side SDKs",
+          "Server-Side APIs",
+          "On the Edge SDKs",
+          "Client-Side SDKs"
+        ],
+        "n_dwh": 3,
+        "n_intg": 9,
+        "n_sdk": 13
+      }
+    },
+    {
+      "vendor": "PostHog",
+      "record_id": "recR6gQVryzSDMiTG",
+      "mcp_type": "Product",
+      "computed_x": 86.8,
+      "computed_y": 92.0,
+      "override_x": 92,
+      "override_y": 90,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recHWqV35TVWSxZkU",
+          "recHIbQQcmP4ZFtDQ",
+          "recIqHFQwoFcY4Ppr",
+          "recljO5yIiIZU7F3g",
+          "recNpYSElV2OZ2fyY",
+          "recXeBoDZk0eidFql",
+          "recfHmEB4IBCTjuXi",
+          "rectGuBAzeadO1xtl",
+          "recAjQTLdjLH9lFJB",
+          "recRFKdZE7RmfAXmz",
+          "recxaDkGHKBM89sO2",
+          "recf6vSdUgu8oI9Bv",
+          "recgvijwvk9fLZ5fO"
+        ],
+        "ai_caps": [
+          "recZk8yklqUuOONoC",
+          "recWe7ynyqT7THCPo",
+          "recgWWwXzN62DidIH",
+          "reckZpmMLqNMskwzK",
+          "recXlgC79YHVldvU7",
+          "recO1x5fc6OW6WaMW",
+          "recmxFKMRJZT7hYhF",
+          "rec6PmBF2zFEXPrB9",
+          "recNVDTw8cjbOkDEo",
+          "recorhJU884COoMHB",
+          "rec3lO8C534i2RqI7",
+          "recFxCHf7zDyhTVft",
+          "recriZcQKpLC1Dk94",
+          "rec12IXwRi30S2rTA"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side"
+        ],
+        "n_dwh": 5,
+        "n_intg": 11,
+        "n_sdk": 17
+      }
+    },
+    {
+      "vendor": "Salesforce Personalization",
+      "record_id": "recdk9YMNHTl9AzSi",
+      "mcp_type": "Platform",
+      "computed_x": 27.1,
+      "computed_y": 57.2,
+      "override_x": 30,
+      "override_y": 52,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Platform",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recgWWwXzN62DidIH",
+          "recO1x5fc6OW6WaMW",
+          "recb8lEDvZZLMHmtB",
+          "rec3lO8C534i2RqI7"
+        ],
+        "impl": [
+          "Client-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 2,
+        "n_sdk": 5
+      }
+    },
+    {
+      "vendor": "Shoplift",
+      "record_id": "recGGmL3AHdLRJuFe",
+      "mcp_type": "None",
+      "computed_x": 16.5,
+      "computed_y": 37.0,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recWe7ynyqT7THCPo",
+          "recO1x5fc6OW6WaMW"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 2,
+        "n_sdk": 1
+      }
+    },
+    {
+      "vendor": "Sitecore",
+      "record_id": "recFyep9vpQcRjbZO",
+      "mcp_type": "Product",
+      "computed_x": 57.9,
+      "computed_y": 65.9,
+      "override_x": 62,
+      "override_y": 62,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recfHmEB4IBCTjuXi",
+          "recljO5yIiIZU7F3g",
+          "recoKlHkmEumsrRHu",
+          "recIqHFQwoFcY4Ppr",
+          "recNpYSElV2OZ2fyY"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "rec6PmBF2zFEXPrB9",
+          "recb8lEDvZZLMHmtB",
+          "recNVDTw8cjbOkDEo",
+          "recO1x5fc6OW6WaMW",
+          "rec3lO8C534i2RqI7",
+          "reckZpmMLqNMskwzK",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 2,
+        "n_sdk": 2
+      }
+    },
+    {
+      "vendor": "Statsig",
+      "record_id": "recjlItYUYEENuju4",
+      "mcp_type": "Product",
+      "computed_x": 89.4,
+      "computed_y": 74.6,
+      "override_x": 80,
+      "override_y": 52,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recfHmEB4IBCTjuXi",
+          "recHIbQQcmP4ZFtDQ",
+          "recoKlHkmEumsrRHu",
+          "recXeBoDZk0eidFql",
+          "recgvijwvk9fLZ5fO",
+          "recf6vSdUgu8oI9Bv",
+          "recAjQTLdjLH9lFJB"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "rec6PmBF2zFEXPrB9",
+          "recb8lEDvZZLMHmtB",
+          "recKWhvlbfUo8jmdF",
+          "recNVDTw8cjbOkDEo",
+          "recmxFKMRJZT7hYhF",
+          "reckZpmMLqNMskwzK",
+          "recFxCHf7zDyhTVft",
+          "recriZcQKpLC1Dk94",
+          "rec12IXwRi30S2rTA",
+          "recHC6ygPcPFKtf5v"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "On the Edge SDKs",
+          "Client-Side SDKs",
+          "Server-Side SDKs",
+          "Server-Side APIs"
+        ],
+        "n_dwh": 8,
+        "n_intg": 13,
+        "n_sdk": 19
+      }
+    },
+    {
+      "vendor": "Symplify",
+      "record_id": "recIW0KA7JK6NX8Ym",
+      "mcp_type": "None",
+      "computed_x": 16.0,
+      "computed_y": 22.5,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recRnEG9Gj5AjDZCv",
+          "rec3lO8C534i2RqI7"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "Server-Side SDKs"
+        ],
+        "n_dwh": 0,
+        "n_intg": 1,
+        "n_sdk": 3
+      }
+    },
+    {
+      "vendor": "Uniform",
+      "record_id": "recSBYNV6msvF0qjp",
+      "mcp_type": "Product",
+      "computed_x": 58.3,
+      "computed_y": 63.0,
+      "override_x": 82,
+      "override_y": 58,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz",
+          "recgvijwvk9fLZ5fO",
+          "recfHmEB4IBCTjuXi",
+          "recoKlHkmEumsrRHu"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "rec6PmBF2zFEXPrB9",
+          "recorhJU884COoMHB",
+          "rec3lO8C534i2RqI7",
+          "recmxFKMRJZT7hYhF",
+          "recXlgC79YHVldvU7",
+          "recO1x5fc6OW6WaMW",
+          "recFxCHf7zDyhTVft"
+        ],
+        "impl": [
+          "Client-Side SDKs",
+          "Server-Side SDKs",
+          "On the Edge SDKs"
+        ],
+        "n_dwh": 0,
+        "n_intg": 8,
+        "n_sdk": 5
+      }
+    },
+    {
+      "vendor": "Varify.io",
+      "record_id": "recffA6qxD36jJ3na",
+      "mcp_type": "Product",
+      "computed_x": 67.3,
+      "computed_y": 54.3,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recHIbQQcmP4ZFtDQ",
+          "recljO5yIiIZU7F3g",
+          "recIqHFQwoFcY4Ppr",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU"
+        ],
+        "ai_caps": [
+          "recNVDTw8cjbOkDEo",
+          "recWe7ynyqT7THCPo",
+          "reckZpmMLqNMskwzK",
+          "rec3lO8C534i2RqI7",
+          "rec6PmBF2zFEXPrB9",
+          "recXlgC79YHVldvU7"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side APIs"
+        ],
+        "n_dwh": 1,
+        "n_intg": 5,
+        "n_sdk": 2
+      }
+    },
+    {
+      "vendor": "Webflow Optimize",
+      "record_id": "recmlbqvyt8D3o1i3",
+      "mcp_type": "Product",
+      "computed_x": 47.2,
+      "computed_y": 54.3,
+      "override_x": 45,
+      "override_y": 52,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recRFKdZE7RmfAXmz"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "rec3lO8C534i2RqI7",
+          "recb8lEDvZZLMHmtB",
+          "reckZpmMLqNMskwzK",
+          "rec6PmBF2zFEXPrB9"
+        ],
+        "impl": [
+          "Client-Side"
+        ],
+        "n_dwh": 2,
+        "n_intg": 4,
+        "n_sdk": 3
+      }
+    },
+    {
+      "vendor": "Webtrends Optimize",
+      "record_id": "recQorbXp0yB98R3f",
+      "mcp_type": "None",
+      "computed_x": 22.7,
+      "computed_y": 57.2,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "None",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recKWhvlbfUo8jmdF",
+          "reckZpmMLqNMskwzK",
+          "rec3lO8C534i2RqI7",
+          "recO1x5fc6OW6WaMW",
+          "recorhJU884COoMHB",
+          "recNVDTw8cjbOkDEo",
+          "recWe7ynyqT7THCPo",
+          "recmxFKMRJZT7hYhF"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side",
+          "Server-Side APIs"
+        ],
+        "n_dwh": 1,
+        "n_intg": 3,
+        "n_sdk": 5
+      }
+    },
+    {
+      "vendor": "Wingify",
+      "record_id": "recJFoBEYWTr4PYop",
+      "mcp_type": "Product",
+      "computed_x": 81.4,
+      "computed_y": 80.4,
+      "override_x": null,
+      "override_y": null,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Product",
+        "mcp_caps": [
+          "recoKlHkmEumsrRHu",
+          "recHIbQQcmP4ZFtDQ",
+          "recljO5yIiIZU7F3g",
+          "recfHmEB4IBCTjuXi",
+          "recIqHFQwoFcY4Ppr",
+          "recNpYSElV2OZ2fyY",
+          "recHWqV35TVWSxZkU",
+          "recXeBoDZk0eidFql",
+          "recf6vSdUgu8oI9Bv",
+          "rectGuBAzeadO1xtl"
+        ],
+        "ai_caps": [
+          "recWe7ynyqT7THCPo",
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recO1x5fc6OW6WaMW",
+          "rec3lO8C534i2RqI7",
+          "recb8lEDvZZLMHmtB",
+          "recXlgC79YHVldvU7",
+          "recFxCHf7zDyhTVft",
+          "rec6PmBF2zFEXPrB9",
+          "recKWhvlbfUo8jmdF"
+        ],
+        "impl": [
+          "Client-Side",
+          "Server-Side SDKs",
+          "Server-Side APIs",
+          "Server-Side"
+        ],
+        "n_dwh": 2,
+        "n_intg": 8,
+        "n_sdk": 13
+      }
+    },
+    {
+      "vendor": "Zoho PageSense",
+      "record_id": "recbz87PLIKYiWhPv",
+      "mcp_type": "Platform",
+      "computed_x": 29.9,
+      "computed_y": 31.2,
+      "override_x": 25,
+      "override_y": 32,
+      "data_incomplete": false,
+      "inputs": {
+        "mcp_type": "Platform",
+        "mcp_caps": [],
+        "ai_caps": [
+          "recNVDTw8cjbOkDEo",
+          "reckZpmMLqNMskwzK",
+          "recO1x5fc6OW6WaMW"
+        ],
+        "impl": [
+          "Client-Side"
+        ],
+        "n_dwh": 0,
+        "n_intg": 5,
+        "n_sdk": 4
+      }
+    }
+  ],
+  "known_data_gaps": {
+    "note": "Published vendors whose Airtable record carries neither an MCP capability nor an AI capability, so their v2 computed position leans entirely on infrastructure signals.",
+    "vendors": [
+      "Compose",
+      "Croct"
+    ]
+  }
+}
