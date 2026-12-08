@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-08T05:53:57Z",
-  "commit": "65b3c91e11da8e7e4e4c3b1f676594050847a989",
+  "version": "2026-12-08T17:26:09Z",
+  "commit": "a094e88cab5b01343dc334ea0a253bbf4cde5bbb",
   "vendors": [
     {
       "slug": "ablyft",
@@ -59,7 +59,7 @@
       "seoTitle": "ABlyft review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s ABlyft review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "ABlyft review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/IaN5MgPUBlDqn54oMvqHxw/8GRsHaDZgc7vizxH7JgC2SD86zhc71FA27bfDOAakXnPfLhDIL_uity3YxVKywqb3iwP-jp_-Op93yT_aeio0ePM8tJW6MAc4gO3mjqYSLKmrlXp1h_f73trTgr8xiDUCs4De67Z8ACV5NyWPZUdJw/XgQ5Rve04n-pi3QKMeMR98NBqHJaPXemrGJcBURu-L0",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/x-IX4JQeTKjaLmSCub2Cyw/Uiwsu0-NoABG54TV0732VX5XCtELJrNFrTE7AFdSuqB-BGxfCts2p7LVZwc6KYlSUijQAcZgTA5A28WEQOX1LiSE-MzYBii2AO5-s4OmUFoTrkP0MxTJ_1-cogp52hrPh3QxVEiSFANOUdKzJ2GrVA/acqu2jeOIpKNb_HGWBXr8sG6iPSS0Gjx4P4h8qnvz4E",
       "sources": [
         {
           "type": "API Reference",
@@ -199,15 +199,14 @@
       "seoTitle": "Datadog Experiments review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Datadog Experiments review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Datadog Experiments review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/lYkuaCvRzS94oqavBuQT2w/DHEX3SETdjJQdjf-zZZxXJWa3X8B3HXVCBOdGPzISQKaFXOtedbDHqhHbLMeKrvr-Nq4PoR8M8q0_XRrqErFaguAYDzPH0xPB4anf2jCTMQcsog8cLMOhmVmAB6AJEiA6-SBtJykvUSzOOp9Uwn_i-t_etsZHdrFzSKU06CNzCc/cVYsC7GkwxJ-RRxkqcVD9jxd2mtb2Chsu1cfnLzKx-4",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/uLDrf9kBtQfB0xodHQPruA/2RBBa_eJGU45SzDbXl9CK1nOIBULgsFA5puIoODEA2M_7vNKlTBcrPS92MlX3gM5iiQJxcT7Y1j2PLacxUXEiqFf5aLJ2DGBNgRZgFhO0T17_0YDkeZz76w_ba2ozZQVuqByt0YvcWDgOY10lhNMg4f7ze3n0i2Q6LhM_EIhAQU/7H3wovfDMNyuHGcajTy0HN4Zu1vWJEO-h8UTbeX_yb4",
       "sources": [
         {
           "type": "Blog/Announcements",
           "url": "https://www.datadoghq.com/blog/experiments/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
@@ -234,16 +233,14 @@
           "url": "https://docs.datadoghq.com/data_security/hipaa_compliance/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://www.datadoghq.com/legal/hipaa-eligible-services/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
@@ -257,8 +254,7 @@
           "url": "https://docs.datadoghq.com/experiments/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
@@ -272,8 +268,7 @@
           "url": "https://www.datadoghq.com/product/experiments/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
@@ -301,32 +296,28 @@
           "url": "https://docs.datadoghq.com/experiments/mcp_tools/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.datadoghq.com/mcp_server/setup/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.datadoghq.com/mcp_server/tools/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.datadoghq.com/experiments/plan_and_launch_experiments/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
@@ -340,8 +331,7 @@
           "url": "https://www.datadoghq.com/pricing/list/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -388,8 +378,7 @@
           "url": "https://www.geteppo.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
@@ -472,79 +461,70 @@
       "seoTitle": "Omniconvert review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Omniconvert review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Omniconvert review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/japapVwawXzJqfN67N4Gtg/6XCgE7ER2lX5oEvJ7ExEtH0IjlhFzEmi_6xqTPre7K6Q6XZx7qsQng-IkhQvjmYbte4Ht0A5ucVHr_OfTs2XLIW_gE2zRMlRfwsUzZYdPthdrWHXlLKFv5VfpsMW1kJIPJHrkqTXgoGSszXJlIZ0-uvpIqzGIfkqA3834ZSoaJk/o6kCfqon2FxwaDw6FUp2QSd-3UjgeEr4dJtWSRU9sPk",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/L6VSpl4ehdGQjZvcNQnPkw/wN0MXlbrbSb69cRhBw7D0l4dL75uOZgWIhnbwHJ-y38CeBehZIEoroJrMYMv28QrJPOmtmxNiiNQOthA6qWTHZ7iRfZIXuEUdaLa92VQLsACIYDISB1mTPHIdSHwc-GVRRVMsuoq_yiMQvxxiwu3CLiHQnVk72GqOvSR-8tqSYg/q8VZgpYhm3_35r7vZPkYaemhltKOlkESGiRVgYVWvxA",
       "sources": [
         {
           "type": "Homepage",
           "url": "https://www.omniconvert.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://www.omniconvert.com/pricing/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.omniconvert.com/explore/ab-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.omniconvert.com/nexus",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.omniconvert.com/pulse",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
           "url": "https://help.omniconvert.com/kba/server-side-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://www.omniconvert.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://www.omniconvert.com/case-studies",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://www.omniconvert.com/privacy-security",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02",
@@ -631,96 +611,84 @@
           "url": "https://confidence.spotify.com/docs/sdks/mcp-servers",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "API Reference",
           "url": "https://github.com/spotify/confidence-resolver",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://confidence.spotify.com/blog",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://confidence.spotify.com/blog/when-ai-writes-the-code",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://confidence.spotify.com/dpa",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://confidence.spotify.com/docs",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://confidence.spotify.com/docs/flags/introduction",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://confidence.spotify.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://backstage.spotify.com/docs/portal/core-features-and-plugins/confidence-flags",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://confidence.spotify.com/docs/sdks/mcp-servers",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://confidence.spotify.com/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://cursor.com/marketplace/mcp/confidence-flags",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -734,24 +702,21 @@
           "url": "https://confidence.spotify.com/docs/sdks/introduction",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://confidence.spotify.com/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://confidence.spotify.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -815,39 +780,35 @@
       "seoTitle": "Sitecore review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Sitecore review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Sitecore review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/CifSsDBnA3FmSpdPW_-A4A/ehFOoQGbeCukb8Osb0RG6om5kfFPYkV6ZODs4EfHg1cVVDsB2whJ45ZFP9kHjk2ONZBFTKS3cVOm3I6v4lauRYkf_CY9__tvJMJaLXewz2Rdu5Xl-HtT8zHwl8k8kw6oLPVcthYYuBhMH5DGhfSfHw/A3DB3UAA_iEzw0REjd7J5KFZ9pqLWRzoei4aia2r528",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/0YRn6lJL0RjhZ_pjHi-IaA/JookKCk6ybU58q9E3BcHLi3PX3LLjWx1fvYWwB-1CgIeqyo7-GOivLUaYVCp9wkRqRhpuXwawcVb7XjGGirhEiK5XPwQvVQFIH2x5i6NwVUPj1GsUn-3Gc-2To4CNdZL3lg-gRmcXlBdvvpDiEe8bQ/5-3lfF0HvNsYtIwZbGMDBJQHgf8dxaTN3UFELBJA49E",
       "sources": [
         {
           "type": "",
           "url": "https://doc.sitecore.com/cdp/en/developers/api/index.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "API Reference",
           "url": "https://doc.sitecore.com/cdp/en/developers/api/index.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://www.sitecore.com/resources/insights/security-privacy/hipaa-readiness",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://doc.sitecore.com/personalize",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
@@ -861,48 +822,42 @@
           "url": "https://doc.sitecore.com/sai/en/users/sitecoreai/personalize.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.sitecore.com/products/personalize",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://doc.sitecore.com/sai/en/users/sitecoreai/integrating-sitecore-with-agentic-platforms.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://doc.sitecore.com/sai/en/users/sitecoreai/marketer-mcp-and-agent-api-overview.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://www.sitecore.com/resources/glossary/m/marketer-mcp-model-context-protocol",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://doc.sitecore.com/sai/en/users/sitecoreai/ai-capabilities-in-sitecoreai.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -916,32 +871,28 @@
           "url": "https://www.sitecore.com/platform/ai-innovation-lab",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.sitecore.com/platform/ai-search",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.sitecore.com/platform/conversion-optimization",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.sitecore.com/platform/use-cases/connect-ai-assistants-with-mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
@@ -955,8 +906,7 @@
           "url": "https://doc.sitecore.com/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -970,16 +920,14 @@
           "url": "https://www.sitecore.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://www.sitecore.com/legal/compliance-certs",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02",
@@ -1027,95 +975,84 @@
       "seoTitle": "Shoplift review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Shoplift review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Shoplift review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/mqzoOByZObY8_BxlA3x5pQ/Bh0JlFHQ2zhCf8qoNwf4Nq69F6EI7uRH2ZQN2X_tKPV7wy-kO3qRF7Ch_d5tibGF6URA6WexhZ3YYQn7fn2Aha7C7xtDojWF3y1QoynJY3s5PWjEDdczrOo82IBzyHBTB-P7xI5M4aI0mBymHApsC05JFe6LONrvVWrbXe0KKOc/6hWXfk8eR66LEwqUIe6-IVAuiEcxXJ-Yg769xhoStYc",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/OxGPqf9ePb3FUAHKmTlj4A/XpvExyKF0Y7f0sUetVZLciB5bC79C1Wu13stNDeqKvljyXtM7K2etrB6bC1lJvWrLZZMrAaeW1__alnbBCTLyaZKdZTft1C6bpI1rtqdiUk576SIizW6hJoO4klW_2eRMXL2v1dmFcz7-Cf9A9RM5FxqK8BAF6gOiAmBy0droS0/iMcUt8SEFzmAEwCaHKmzLsc7t8rzS4A4VmBtJTeu8vo",
       "sources": [
         {
           "type": "API Reference",
           "url": "https://docs.shoplift.ai/test/javascript-api",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://docs.shoplift.ai/account/plans-and-billing/updates-to-our-pricing-9-25",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://docs.shoplift.ai/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.shoplift.ai/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://www.shoplift.ai/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.shoplift.ai/features/campaigns",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.shoplift.ai/features/price-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.shoplift.ai/features/subscription-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
           "url": "https://docs.shoplift.ai/test/javascript-api",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://www.shoplift.ai/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://www.shoplift.ai/case-studies",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02",
@@ -1209,151 +1146,133 @@
       "seoTitle": "LaunchDarkly review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s LaunchDarkly review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "LaunchDarkly review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/dMUj0yIW7ImjHIDRSe-iMQ/UUD7y2rsu06PZIRzYXH_6ylx6O0FUQHn7cwyMABf9gKzMvetp3JYY_nClIbkPo7-zIo4f20fFOFDdTc7axDHril3kY1-DHz_Thf52boXZ_GLEjkwcancrajP522V3PzjqbqJlTdmmJJtpXwDkex5zhHlWGMwt5YnSflyc21xxdI/Df7SbIDc31zkskATiMWL8OHErtkhcsi5_HKbRL85m04",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/14GTr32WMDKJNYx0DNjkYw/1-YD7OyOBTFye2KoalyHIq6JsYYobOqQLopane3dd4g8xG6I9gTr5bk7pXiCkwMgPjeCaZ9Y-wvqmi0wC_wK1QrSDeWNlUdaL6L62DquMMbXoSTtYXl1clERWoXmwkTJOUg8GAszbqDFUKJkKRu-mkxim1gH4G4icGapO9EE7KE/_ZV4_XAh8HocRkXugDx2hL8aOVfnQ5Ia-VRmH3jzF94",
       "sources": [
         {
           "type": "Blog/Announcements",
           "url": "https://launchdarkly.com/changelog/alerts-anomaly-detection",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://launchdarkly.com/changelog/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://launchdarkly.com/docs/home/infrastructure/eu",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://launchdarkly.com/docs/home/infrastructure/federal",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://docs.launchdarkly.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://launchdarkly.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://launchdarkly.com/docs/home/warehouse-native/snowflake",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://launchdarkly.com/integrations",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://launchdarkly.com/docs/home/getting-started/mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://launchdarkly.com/docs/home/getting-started/mcp-hosted",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://launchdarkly.com/docs/home/getting-started/mcp-local",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://launchdarkly.com/docs/guides/statistical-methodology/methodology-bayesian",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://launchdarkly.com/docs/guides/statistical-methodology/methodology-frequentist",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://launchdarkly.com/docs/home/experimentation/health-checks",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://launchdarkly.com/docs/home/multi-armed-bandits",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://launchdarkly.com/docs/home/account/plans",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://launchdarkly.com/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://launchdarkly.com/docs/home/agentcontrol",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -1366,40 +1285,35 @@
           "url": "https://launchdarkly.com/docs/home/ai-configs",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://launchdarkly.com/solutions/release-ai-built-code",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://launchdarkly.com/solutions/run-experiments",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
           "url": "https://launchdarkly.com/docs/sdk",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://launchdarkly.com/docs/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -1420,16 +1334,14 @@
           "url": "https://launchdarkly.com/customer-stories",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://launchdarkly.com/security",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -1475,7 +1387,7 @@
       "seoTitle": "Symplify review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Symplify review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Symplify review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/fletspSryCgtDLWP-z6LJw/KIPjBx3-6r4-V6KQUnIJUAC0854px1QfTaXEcOG4CYCSJmYlSfku0pTph0I-OsaclHXgazvfEaskZaS3Zc2ffwXl-Vy-st3HoY3SgHDbC5c9od-Z2heohse9jdKi6VpYBkqETe-XH3_AxFUPLJq69Q/5U1dG1t5V_CH6RRS-yW0Xma3-_QPihlINbDb9DIHXxI",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/wcjbjciBMY-H6snHKveEAA/eOIml5Tu8rlDtT-IGL0x0-IX_5UTEYrge7MB1EyzIwEgMbH7yChaeNLMM8WvGciqCMIqGKDvg5iOn8N_luLttngXzQdxR4Nj7BAMRvXrS6gQcCrAszOlL22LSNoqwY-NFioMgA_m9AZGYIUNOWsMAQ/XddODSeVD56dkPk8pwwMS92Tr6IUO1SWW3EmV5DPIC8",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -1531,8 +1443,7 @@
           "url": "https://packagist.org/packages/symplify-conversion/sst-sdk-php",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -1644,31 +1555,28 @@
       "seoTitle": "Wingify review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Wingify review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Wingify review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/M3ztw9pnKlFKuKMhiXZWhQ/qhBIwMlXu8_mwbzBn0LRdaOJxeYhnTPUNfuP1HdfdtwR2R-z7vmtpcCrYYgtxCC8KO9nG4WRE84jhw-L-yg2FxMAISWRyHB-JHnkgVeJA6j34_asqlvkZoHVjyHA-joqhIBYWL6JJPVc9j0ULOIvF9gEDx7OSOaUDqK0Uv6zyIs/l22gNuK-dbpRaPgbBZwx7i1NPqbamPjLtpHGsRa3zjE",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/aI2sRDL4gqQc9w2nZqKa0g/eQrFOizcr5euPcW_xYSwNJ4dFtkPGhKp5eDzVzVSrn7sZs9dL_j09_FfrixGyjZyK4ZL0_y3dhN7S5iQyUHbGZ_m1PXdly_hvhrBICjFeqkbMTiQc5BFdoElRN1gwLoYkYf9msSH-hDdXSudIt55N8E-0AOw2Fi-bBJkMzxWM64/7kv_lfaW1mTQUxChgItO_RZqCz6Dwq5oaeU-THcfwK4",
       "sources": [
         {
           "type": "Blog/Announcements",
           "url": "https://wingify.com/blog/inside-wingify-digital-experience-optimization/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://wingify.com/blog/wingz-ai-layer/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://wingify.com/news/vwo-and-ab-tasty-combine/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
@@ -1682,16 +1590,14 @@
           "url": "https://wingify.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://developers.wingify.com/v2/docs/fme-mcp-server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
@@ -1705,8 +1611,7 @@
           "url": "https://help.wingify.com/hc/en-us/articles/58792565345305-Connect-Wingify-with-AI-Tools-using-Wingify-s-MCP-Server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
@@ -1720,24 +1625,21 @@
           "url": "https://wingify.com/pricing/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://wingify.com/experimentation/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://wingify.com/wingz-ai/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02",
@@ -1828,15 +1730,14 @@
       "seoTitle": "Optimizely review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Optimizely review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Optimizely review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/fnpoEOpCtz0XkUFvbWcqfg/86cWbdP3gBYTxZES0aevHNGn9XAtT7jhqXkumK2PrFJVve4XjcUMql7Np4yyaQHPPgQK73PRQ69TikJhFbCTxv8TiGbBglgpRd7OZL2rUFx_fr6rDOwD6MR3YlCPSpn0g4Aee68qgvrRsBd2aMgo1NR4AOCzLaqBFwPoR4cyeQA/7n0cc5JXL8Z5Gp0SfVup5XDUTr9TPyvLcocessLuNOE",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/t8r2XuFcFrgp9Qnv1CPN4g/TlowunK5rFijrJ8hUwppfPkpfBpO5oLjsBmnWUusAMRMr6JNTWrqD1PlTg1uG_LrrcLGXqLUTyyUT6KXtK15-rdIERTtSoWUtt_9KxzNWzUifLAILl1GEkqULE5Rn1L3I-cptb_tn83-9Cw63PIi0pmoy-BWAe6L4gehAv3j4Y4/wAkx9ba71UsMUTvJWhUSvRgPWQ63PeUSifvS73DT5nI",
       "sources": [
         {
           "type": "",
           "url": "https://docs.developers.optimizely.com/feature-experimentation/docs/sdk-reference-guides",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
@@ -1864,8 +1765,7 @@
           "url": "https://docs.developers.optimizely.com/feature-experimentation/changelog",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
@@ -1879,24 +1779,21 @@
           "url": "https://docs.developers.optimizely.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://docs.developers.optimizely.com/feature-experimentation/docs/introduction",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.optimizely.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
@@ -1910,32 +1807,28 @@
           "url": "https://support.optimizely.com/hc/en-us/articles/45320607594893-Optimizely-Experimentation-MCP-server-overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://support.optimizely.com/hc/en-us/articles/45321466744205-Install-Optimizely-Experimentation-MCP-server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://support.optimizely.com/hc/en-us/articles/45740092135693-Optimizely-Analytics-MCP-server-overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://support.optimizely.com/hc/en-us/articles/19633740334477-AI-variation-generator-for-text-based-elements",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
@@ -1949,8 +1842,7 @@
           "url": "https://support.optimizely.com/hc/en-us/articles/36354416686477-Optimizely-Opal-overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -1971,24 +1863,21 @@
           "url": "https://docs.developers.optimizely.com/feature-experimentation/docs/sdk-reference-guides",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://www.optimizely.com/en/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://www.optimizely.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
@@ -2075,7 +1964,7 @@
       "seoTitle": "Adobe Target review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Adobe Target review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Adobe Target review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/jwUmHaYLiv0FtkeV5KJq9g/ijtYyBAUPRDQB0pYkfojSSbLCcmYaHjU4_3wG5u73JCZJ4O-kAPYze_k9BLYvrKtYHg19Xu0bJv_sTy8DqQm5AQoF0dOwSHv7gEl5CGA2i_KOKhdkERg76yqny8MY6nB2ZlSemdf1oNV9HAqAMlrR2HqoOuWIecrLFws140egkg/oxTsSNWGtMtnPA9mG1aBBiHhsa77AlKTZIzmRk-azkE",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/TAhhj_yolXMK8BG4XUd_ww/yzuGHQMF_KG18DtKpPdNB_suKJkKB2_BlBcgvWO6NmvK767etItMGnH97vE3AzO-59lVwVpD-9j1fmLECId9GXe4pG_plD5e36pC27jLjuJAxZvwlso3mKCkM17LZLGZh8cCt5JnTVY2JlQSFNlUqbeOXmFJADANZuIM_2R5xaY/WlYb1Epi3FJwmNv9zyKtpEmhYlZFfRwlIn7USDEUFGA",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -2096,24 +1985,21 @@
           "url": "https://experienceleague.adobe.com/en/docs/target/using/release-notes/release-notes",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://experienceleague.adobe.com/en/docs/target/using/introduction/how-target-works",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://experienceleague.adobe.com/en/docs/target/using/introduction/intro",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
@@ -2134,24 +2020,21 @@
           "url": "https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp-get-started",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp-tools-reference",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
@@ -2240,15 +2123,14 @@
       "seoTitle": "Conductrics review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Conductrics review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Conductrics review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/Hei97UtUUpPnRONmmdmADQ/G67sWq6vp1MuyJIh2Rar2oHak9JB-twg9RQQELx-e8L9vZKMKcASAjEb43Xf5AAeNfizI2wbj7TeRR_L6G4b98lbK9EcoM-aLb1oV7kuP1pp__t7wBujl_WjUPB0e_c1lXfYT6fYF2_IxFdI4FYJfsA6A_XtU69_cIF8leCF6m8/Cuugj79P2VAEfvy_dow506s2cC4dSfkxRVfXDZrP9Io",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/fX2t0W0gwzHmmmhtLOn9wQ/4QrkXYSJeVdQCBjf2aIR-5Yl5S7fy15XETryr9TMcapsLSV863Tphw04fkwVqqt4BthNF-_EXhyz9-uw-rjzuMET8w2rOd1qLEmhYhGrGnx-j8qMyOdhttgKXcfLGRgMkjH997I7VlEQiea4_pWp3ZlsmVK5nktjmxr1tDSc3gg/UC6xFZQC7pzdu21LUjcsiYlYFELd00EjNy7AUDy_7DA",
       "sources": [
         {
           "type": "Changelog",
           "url": "https://support.conductrics.com/changelog",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
@@ -2262,8 +2144,7 @@
           "url": "https://support.conductrics.com/docs/docs-overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
@@ -2298,8 +2179,7 @@
           "url": "https://support.conductrics.com/docs/android-native-support",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -2394,7 +2274,7 @@
       "seoTitle": "ABsmartly review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s ABsmartly review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "ABsmartly review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/h_FrYJN_mBzwTP5XZlZqfA/aVtwnLRgTwMNXbcf5NrOl4kQT0FdfhSoQ8vXnhgCcOVOTRoIHVfm1Y24r9mDilFM_h17HnKSekpAXJqMjB5g6teoANtF3u8-2JsWD3vB5Ax2__UEOeY1DH22h7motTAMT9-6UGpjkN9fMh8QPH4Xeoi7-AFAVPzjMX7LA1PhAro/OD-CcOnxdsq-ubABJCu3g-lmTetIfqx3lXD-5P73pV8",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/QgaFtf0gOt5A2PpcSQWAmg/adWkqFZRfM8tQLUlb0-ZA7F6ntgJaMl32STznIXU4X5KBPsLwi5Fs2ZHKBWldwYLe8aZXk1twrvjUskMvODnYHIZVVDQDCd0zJvYu-KD0aQsGU_xXk3ptulHzVZRWVH4v56O2FXSpG4OtbVkQ7Kc97kGV5YSuAaoZQfQiDhNtBM/xtOvKP0RV5hJgjYBLPYKMlm2xLhW1kYr_6ZoHHdn-eM",
       "sources": [
         {
           "type": "API Reference",
@@ -2415,8 +2295,7 @@
           "url": "https://docs.absmartly.com/docs/platform-release-notes/2026/03",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
@@ -2458,8 +2337,7 @@
           "url": "https://github.com/absmartly",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -2539,47 +2417,42 @@
       "seoTitle": "Intelligems review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Intelligems review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Intelligems review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/jB8Wz-f89UnjQxOESW4_Xw/n0b7yB3vEnRsbYuayXt3oTanTlThtQrwEQRTGCPT8k9fmIBTG0oGhgmAehVCBacpHT_eAXRwTldLgR-u2xiIAq-oNT3mxcSFAmwaoLMmM1fwFlmzYMlkyf4ir5L-rgWjcFzWZVbLOTT4XE5AeqT716ia_TUmGlksEhYOGq3jDCw/EM3JwXYnQN_kPOpS_CZtm2MUhNlwnKfzvXkD0RMWVgw",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/jwciMEd_3TPOQe2X29wiRA/allvUh7Hb1k98NKlfFdnKK8A0HpzgOmMO_OjYCd7NErIyfJlI5MXHDTdqDMQfm59Cvovqrl02mP5tVK4q5odfL_YDm4AbATBgs0Y5U73Dd0GLbwq1T8BZTk-AvEVmxIO2pUSkA_Zy09zDXuRzAE2vvBDwfcQt13qYgnKLPlo6Yk/kp9WDYGOvFeWCYCztdsenoiGx-ILmf9uwXkggPaRjBk",
       "sources": [
         {
           "type": "API Reference",
           "url": "https://docs.intelligems.io/developer-resources/javascript-api",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.intelligems.io/resources/blog/using-ai-with-intelligems-use-cases-that-are-possible-right-now",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://www.intelligems.io/resources/product-updates",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://docs.intelligems.io/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.intelligems.io/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
@@ -2593,48 +2466,42 @@
           "url": "https://docs.intelligems.io/developer-resources/mcp-server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.intelligems.io/developer-resources/mcp-server/available-tools.md",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.intelligems.io/developer-resources/mcp-server/claude.md",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.intelligems.io/developer-resources/mcp-server/examples-and-best-practices",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://www.intelligems.io/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.intelligems.io/general-features/visual-builder/ai-visual-builder.md",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -2648,40 +2515,35 @@
           "url": "https://docs.intelligems.io/developer-resources/javascript-api",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://docs.intelligems.io/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://www.intelligems.io/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://apps.shopify.com/intelligems",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://www.intelligems.io/resources/customer-stories",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -2740,71 +2602,63 @@
       "seoTitle": "Webtrends Optimize review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Webtrends Optimize review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Webtrends Optimize review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/mXPeuxb-wMwddkLqkbseOg/JRto6p1MKBJV7gznrZANJ0m70jDmNp8UIxtHP-qjMU8HR4gfkHinc71siOBXmVcHtsgwWihbi4t6nRQMNIb9GGbbxsrgUYbsYcug0lpYPrUFNdSGodXir1MlgBWfo-7yHdR42INnY6MD3Qc5mKrvCm4LlTGkqukWxDGynrkB5J4/CuVZ2ga7uCeeRv-6IOao_iBslIcQNk3DFoBK7QC77Qk",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/_wFAomU9c4Jl3_8yimPNwQ/2WS6S3xl5OXrZKiAHIJtqOfr5ur5ngV9k54kjTUUbf2L2yGeS8pkGiKJ6qZ1T_yM1qT-Qf63Rod2Ub0RsUIWJkfBly2heuBUbqy3-FYLn0J3hVQe9mPXhm6baRR9DTGVJtFkXotCLE_BgoSEoYVXaKggdF9846gbrc8WgOEwpbw/kTS1gReOvWEU-7gPym9fchKb9X-RG7KaI1fimjijb8U",
       "sources": [
         {
           "type": "API Reference",
           "url": "https://docs.webtrends-optimize.com/en/articles/9271819-ots-api-guide-for-server-side-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://www.webtrends-optimize.com/privacy",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://docs.webtrends-optimize.com/en",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.webtrends-optimize.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://docs.webtrends-optimize.com/en/articles/10697353-integrations-snowflake-pull",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://www.webtrends-optimize.com/resources/pricing/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.webtrends-optimize.com/ai",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.webtrends-optimize.com/solutions/feature-list",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
@@ -2924,159 +2778,140 @@
       "seoTitle": "PostHog review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s PostHog review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "PostHog review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/-4b-1Z51eiaZ2bTe7I-SAA/PCsjRZxiDZnv3u2E1pcFV_ZVNNP15pflTiA3U9GK0Va1iZjhlsQe5my0RwXdKZsaBrsJqZB1RligzHNCLyoLXKdOWxGdiBKokEuhydzjOb5LYE1bSOjCPvEJZ5dmozOidjJuVLkiNDHaKj6uYtkOrw/OVdYoynl34enVQmwh6SD0t1HTG0QjcMMyFOBvQaCsdE",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/LH7rUf__hM5UwTfUpj0G4Q/lBzYLJHHr8UIRl5dfwaIFz4mcOge98ulQwusue2OG6BaeWwWF-BedH7LaZLpMWvkP6pH_D6jK1gcxA7VjUjwQUGOpbWvIjtYdyUI5OGkzlcg9kXQlhO9EnSwPBNo5t1zqAeXtfr-S1beVXM6HYxOWA/_zHqVeoD958iYMMJzbODaLEpbLMf_5QiZWaZPzLobnA",
       "sources": [
         {
           "type": "API Reference",
           "url": "https://posthog.com/docs/api",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://posthog.com/blog/posthog-cloud-eu",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://posthog.com/changelog",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://posthog.com/docs/privacy/gdpr-compliance",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://posthog.com/docs/privacy/hipaa-compliance",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://posthog.com/docs/settings/sso",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://posthog.com/docs",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://posthog.com/docs/cli",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://posthog.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://posthog.com/docs/cdp/sources/bigquery",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://posthog.com/docs/cdp/sources/redshift",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://posthog.com/docs/cdp/sources/snowflake",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://posthog.com/docs/experiments/surfaces/mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://posthog.com/docs/feature-flags/surfaces/mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://posthog.com/docs/model-context-protocol",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://posthog.com/docs/model-context-protocol/faq",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://posthog.com/docs/model-context-protocol/tools",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://posthog.com/docs/data-warehouse/sources",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://posthog.com/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -3090,16 +2925,14 @@
           "url": "https://posthog.com/docs/mcp-analytics",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://posthog.com/docs/posthog-ai",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -3119,40 +2952,35 @@
           "url": "https://posthog.com/docs/libraries",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://posthog.com/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://posthog.com/sitemap/sitemap-0.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://posthog.com/customers",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://posthog.com/handbook/who-we-build-for",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
@@ -3244,8 +3072,7 @@
           "url": "https://www.uniform.dev/blogs",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
@@ -3273,24 +3100,21 @@
           "url": "https://www.uniform.dev/dpa",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://www.uniform.dev/msa",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://www.uniform.dev/privacy-policy",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
@@ -3311,8 +3135,7 @@
           "url": "https://www.uniform.dev/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
@@ -3326,8 +3149,7 @@
           "url": "https://www.uniform.dev/integrations",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
@@ -3376,8 +3198,7 @@
           "url": "https://www.uniform.dev/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -3405,56 +3226,49 @@
           "url": "https://www.uniform.dev/features/ab-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.uniform.dev/features/ai-agents",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.uniform.dev/features/personalization",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.uniform.dev/visual-workspace",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
           "url": "https://sdk.uniform.app/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://docs.uniform.app/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://www.uniform.dev/customers",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
@@ -3525,7 +3339,7 @@
       "seoTitle": "Monetate review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Monetate review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Monetate review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/CeQ1wPo3RpQ9o4B9yBuppA/JhgvAj5l2G3NrMoCzXzp60ozd93iux6KZP4OSEvGm1h5WbCDUvmmfJUyfT8u19m7U5YQoTQ-IE9Y6ba4eRsOx-vEKKTYwfjSbbmF6kN_smH-uMUIDB_4FJUNB3YdQL8vjNPawgT0MbYvXRAfNQ4rZA/Jj1gzEicyGi4Y6Owt1Ak0ySaGM5ICXFTp2RU4-LrRcE",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/6BiuQsO7WsHbkiHQ4cJcIg/SEA4DPVeOMcrxwfbGRsYPCM9yQYATfTwN3R9XcR7Rbfv6H-XQCesxfLZqoQaPFSKQsQi1Nmm6oJSIpATGi-UCWTgoYy1oCvA3Fw6TosUMLb3Tq3K0_U1XF6LWp6Rx_SCzdntMYf0n9Ax80WuoIABJQ/KgZp6YTn7gS_D8xd-hHGvJGrvZakZRBPh0iPapBO6Y0",
       "sources": [
         {
           "type": "API Reference",
@@ -3560,8 +3374,7 @@
           "url": "https://monetate.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
@@ -3603,8 +3416,7 @@
           "url": "https://developer.monetate.com/sdks",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -3696,7 +3508,7 @@
       "seoTitle": "Convert review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Convert review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Convert review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/zzy4QQBqJR0fvU-54jNeOw/O8il7yb_eite9_eoUZwE2uK8EgRxe30kDqJ5Hl6hIvWg7XSxZuT_8vnGmnc_aJ5DqaNC9RZFpTLkZO7iyFZ4QK4oSzLEDFJCvIEhhBLEnFDkzBungFY86f6THSs_iOvdzIaKDv0bV_Ccdoe2xMto4g/T5O1KQBmDmYSJkMnHAqbBqFjfD956xvd30oy386V6MU",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/XI4oVIZ-TDBG4FO8RLQWGA/pPfE17301B4pN_9w1pAPZreZpN7JzonZCJRMJteDzn_H3H21E_36yh46DD8WQCYVV-Zv8cfbSmLtf6eacaQ_iQRsZv_zPdSV2ncAnbdnxGJswTy3agonefiYo9oPwOVHsr7DSi21D80bFQEoSYxAvA/oMEVG8psD6BAoHLcZF-GmTbeOyagkboPXpzicCwTe74",
       "sources": [
         {
           "type": "API Reference",
@@ -3745,8 +3557,7 @@
           "url": "https://www.convert.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
@@ -3767,8 +3578,7 @@
           "url": "https://www.convert.com/pricing/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -3883,7 +3693,7 @@
       "seoTitle": "Zoho PageSense review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Zoho PageSense review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Zoho PageSense review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/30rKauQ3co8X8bJ95zvoPA/3vttDlr-fcZjTFulDoDWMVszCH6JrrAndNCtWDOXH7EYH7dTy6cL8cYdM3nGo9hgzTgKqcXvoUQKS-v6a4t6tfzud5Adz3iUFXr7sP701wzGjXWNS6fGQI9Dpi3CPIcLub_7E2n5thFaDkSi6sLh8vmnAvYe9A3KIugqdOD6aLA/p-I3RQ95e-Xn8KD3rDKiKR5Mtj1sn26W887go9OGLE8",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/434jh4Cu8Gf_NPVtF7KmUw/OJrxd3disGIEzpV1ejiQPaqGIkB1ucn0mO9cz76SqXMuqt82TJtoLpaCN8F7nRMRE_YJwhXK1a4o2HXfRIOyPvavdvlY8yolV2ngAkPoG59oKjN44i_jZo_z2ngcTzJEJlQYCBVe6qhncxsMVsPXpsPwze_Z82sRftiJdiLwW3k/lC-Ug9obC9IIte_WEqEB_v9eq5QhFg1EpTRNQ4a9c7Q",
       "sources": [
         {
           "type": "Changelog",
@@ -3946,8 +3756,7 @@
           "url": "https://www.zoho.com/pagesense/pricing.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -3989,8 +3798,7 @@
           "url": "https://www.zoho.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
@@ -4004,8 +3812,7 @@
           "url": "https://www.zoho.com/compliance.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -4105,64 +3912,56 @@
           "url": "https://www.harness.io/blog/harness-to-acquire-split",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.harness.io/blog/introducing-autonomous-worker-agents",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.harness.io/blog/introducing-harness-ai-devops-agent-for-ai-infused-software-delivery",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.harness.io/blog/mcp-announcement",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://developer.harness.io/docs/feature-management-experimentation",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.harness.io/products/feature-management-experimentation",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://developer.harness.io/docs/platform/authentication/single-sign-on-for-harness-mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://developer.harness.io/docs/platform/harness-ai/harness-mcp-server/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
@@ -4183,8 +3982,7 @@
           "url": "https://developer.harness.io/docs/feature-flags/subscribe-ff/available-plans-for-feature-flags",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -4198,40 +3996,35 @@
           "url": "https://developer.harness.io/docs/platform/harness-ai/harness-agents/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.harness.io/products/feature-management-experimentation/feature-management",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.harness.io/products/feature-management-experimentation/release-monitoring",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
           "url": "https://developer.harness.io/docs/feature-management-experimentation/sdks-and-infrastructure",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://developer.harness.io/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -4245,16 +4038,14 @@
           "url": "https://www.harness.io/customers/customers-index?module-name=Feature+Management+%26+Experimentation",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://www.harness.io/security",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -4321,7 +4112,7 @@
       "seoTitle": "Salesforce Personalization review: features & pricing",
       "seoDesc": "Explore Salesforce Personalization with Speero. Compare features, pricing models, AI capabilities, agent access, and experimentation alternatives.",
       "seoH1": "Salesforce Personalization review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/QXG48TBLQoUx1KjjEJuzQQ/SlkgMvYyQIl4oFupL6iGtytsYty_8_5wEVLvZTbnlsNRj0WDLxpyiyo6lpJ4X7qQ_4dDfo9ufEA5sSmk_qCySIuf-pSbCMU5G8-qpK9FQjuJ1iTeBgn1YoKlzoTvvX9Ul6f5XxG7MAimrzLshofJYRwlIrtjCSan3xjg9h9oMSbet49ESUd_gym0EI5qyPPf/MBWo4UW9oeJsECHvtj88RDL06k-8ixT5ckHNRNknI6s",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/opUaLqxdoLyIF8hvGs2PwA/1UN1Rql75Ro--qMrE5RZC8fX3glXdpIRma7EbadlXHRNeKmhkZuAR1QMuCPKr_FjiAUk35lio0hGhbPTkYW23Rst1lMnhY_FePt6_rOFWgWsE_xU_cK66j-MJkAIA-ZL8Xipsrr3p29E1z6brrj7BUoPGCoV0w1KOW9CWxQ64VgksT6SK1Kb5Z2Zn7YUStrE/-XM2f27_jUrvHuriLUmaqszqX8dqBpJlHOpbnHcfTgA",
       "sources": [
         {
           "type": "API Reference",
@@ -4433,8 +4224,7 @@
           "url": "https://compliance.salesforce.com/services/marketing-cloud-personalization",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -4507,7 +4297,7 @@
       "seoTitle": "Contentful Personalization review: features & pricing",
       "seoDesc": "Explore Contentful Personalization with Speero. Compare features, pricing models, AI capabilities, agent access, and experimentation alternatives.",
       "seoH1": "Contentful Personalization review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/61u0UrUx5WVxgU-X27IBQA/yONzm70R2rUT5WW_ZNP1eCwzMv-BM5P98Vg3QY3AX5T4IQfWCJE2DzXjFk9l8_2x9eVXBqAScuxMxq1_zyhG1o2SO4Cvb43D2kMMs0WHTpB59g1bNuYdZrZGFF8t7SRCO4pvRviiDgqxhWBW7kZmSBGDnI03ug5YIqEzPm4eD4A/tljvojIa7yDYFyWfhHIMJczBhYutGameamwZcdruNf0",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/ui43XoRdDVSJuYRgejD0_A/qalHtQ74CX0e1lmnc6tTMSPsB72ZWV23gRgOm5_XSutTjJcL08F6n4RcH_S4i9rjgp7FFrkGan6W_vxd1PasUPW8rATI56vRqYwFTg4Esudola95hQOOFypnLwJ0B0q8IFfPW7pdUWmTDhmfmgkp0smpOndBG1YLpUbdeXoiwbE/1jk_xAcljwrShaiWWq10l27uQI-2XEAM8a8PuI_oSMg",
       "sources": [
         {
           "type": "API Reference",
@@ -4662,79 +4452,70 @@
       "seoTitle": "Varify.io review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Varify.io review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Varify.io review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/Puc-GmTlQZ8AkxS665sbQA/l4p4oteF0Z3OgWUamOYkwVg9iqJ9BoLtoDlxesJGi0Do7_UhDYKskk-RBuyT3oIUy4b4zmJWLRIl63UJr9YvVaHzZtUcUacGtyT54TzPrlSWtHPqk7zYw67N0SMBwWOlYFqhMK2gEIiOMbOCKwklTE1NEoyHJsIWFFzKuqruFNM/TXRA3e3HKJLUDjbKY-ClHGgp05hktUcNYeAyKVoIZfs",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/WGB64WaWikOhSYHxfzG3fQ/40bEnN1PM2gqMpjQyYcCck6bTAcR30H-3jPBH4o6z3wPz82fB8Ms-6wJDpdRrHPGoHxKy_eW5Mt3LpYizBiH5k8xLfysYCpxVoNoOesfQfQpbdYejBoeSYdQWxKECzCdUihQJ43mBZDyzt0SAeTGVU_8uZUJ31Ot5ifNE_WowNY/qXPlT_93alM7xbeAwqf467MIQzGHWJWwcLV3J3WrHyc",
       "sources": [
         {
           "type": "Compliance",
           "url": "https://varify.io/en/userdocumentation/iso-27001",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://varify.io/en/userdocumentation/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://varify.io/en/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://varify.io/en/integrations/google-analytics-4",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://varify.io/en/plans/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://varify.io/en/ab-testing-flat-rate-pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://varify.io/en/ai-powered-ab-testing-platforms",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://varify.io/en/functions",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
           "url": "https://varify.io/en/userdocumentation/server-side-a-b-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -4789,15 +4570,14 @@
       "seoTitle": "Croct review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Croct review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Croct review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/wLOnA2Fy1haoDhR5S0Jk-Q/-lM6wrOfaHv0arYkkoiBqmUhuX1DimuiTH__HCuwi9k7anv3Pnx8WuTolCSE0BM4HttNU7d9katvYRkQgL2JyOovxVseQbLnuf6yi2JSYQH0Z_Ke6-PXg7Lx9fK4ewmy05QvGiICNrsrVBsdElmUFPE1ZRgJPLJ1NaePyzzEyIU/uwco_dHcH63wDHnQiSUG70ecuKkI-mcWKUJERHyujx4",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/sBQFeZWbgp5FzaU7rP8LBw/cPvYGfmc-zvUKfW7kx7fHguiQkz_n9fiqMh6zM9ZzUgCjHgBVCyWEuOGoBug8pNsk8W4ZHqanwKef8u89zaistibdAw8PYfn2rAlCLJF-L_PIiqhCgF9AWzvaIqcgE8E0wRBGv_14f9WDyX9DIQtMv4EUof0CrS0c0zoNVjEEnM/61rnB_97qbJ3uPAByA19zZH5-KPrZXrBw1KsEq82Vcc",
       "sources": [
         {
           "type": "Blog/Announcements",
           "url": "https://blog.croct.com",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
@@ -4853,8 +4633,7 @@
           "url": "https://github.com/croct-tech/plug-next",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -4885,7 +4664,8 @@
         "Warehouse-native",
         "Server-side / feature-flag-first",
         "Enterprise (governance, multi-team)",
-        "Client-side marketing/CRO"
+        "Client-side marketing/CRO",
+        "Mobile app native"
       ],
       "mcp": "product",
       "ai": [
@@ -4927,7 +4707,8 @@
         "Rust",
         "REST / HTTP API",
         "Edge (Cloudflare / Vercel / Fastly)",
-        "Roku"
+        "Roku",
+        "React Native"
       ],
       "integrations": [
         "Mixpanel",
@@ -4935,7 +4716,9 @@
         "Segment",
         "Slack",
         "Google Analytics 4",
-        "Figma"
+        "Figma",
+        "Shopify",
+        "Datadog"
       ],
       "warehouse": [
         "Snowflake",
@@ -4955,10 +4738,11 @@
         "CCPA",
         "SSO / SAML",
         "EU data residency",
-        "On-premise deployment"
+        "On-premise deployment",
+        "HIPAA"
       ],
       "url": "https://www.growthbook.io/",
-      "summary": "GrowthBook is built to be run by agents as well as people. Version 5.1 (September 2026) added a hosted MCP server at mcp.growthbook.io with OAuth sign-in, next to the existing self-hosted option (npm package or Docker image). The server is a thin layer: it loads GrowthBook's open-source agent skills and passes calls through to the REST API, so agents can work across flags, experiments, metrics and dashboards. The same skills install as a plugin for Claude Code, Cursor and Codex. They cover the full flag lifecycle (create, target, ramp, safe rollout with auto-rollback, cleanup) and the experiment lifecycle (brainstorm, design, launch, analyze, stop). Every agent change goes through the same drafts, approvals, permissions and audit logs as a human change. A setup wizard lets a coding agent install the SDK and add the first flag.\n\nIn the app, an AI Assistant answers questions about your data, AI Chat in the Product Analytics Explorer builds charts from warehouse data, and a Slack app (beta) lets teams ask @GrowthBook questions and get notifications, such as when a test reaches significance. AI also writes result summaries, SQL and metric descriptions, checks hypotheses against an org-defined prompt, and finds similar past experiments using vector embeddings. Saved Learnings keep conclusions drawn across tests, and an agent can scan past experiments to draft them.\n\nThe AI Visual Editor (Chrome side panel, Pro and Enterprise) turns plain-language prompts into test variations, generates images, and can rebuild a Figma frame or mockup as a variation (beta). Contextual bandits (Enterprise, closed beta) learn separate traffic weights for each user segment. Teams can also A/B test their own prompts and models using Langfuse or Arize Phoenix trace data (beta). Admins pick the AI provider and can bring their own key.",
+      "summary": "GrowthBook is built to be run by agents as well as people. Version 5.1 (September 2026) added a hosted MCP server at mcp.growthbook.io with OAuth sign-in, next to the existing self-hosted option (npm package or Docker image). The server is a thin layer: it loads GrowthBook's open-source agent skills and passes calls through to the REST API, so agents can work across flags, experiments, metrics and dashboards. The same skills install as a plugin for Claude Code, Cursor and Codex. They cover the full flag lifecycle (create, target, ramp, safe rollout with auto-rollback, cleanup) and the experiment lifecycle (brainstorm, design, launch, analyze, stop). Every agent change goes through the same drafts, approvals, permissions and audit logs as a human change. A setup wizard lets a coding agent install the SDK and add the first flag.\n\nVersion 5.2 (November 2026) tightened agent governance. With Human in the Loop (Enterprise), risky writes from an agent using the hosted MCP server or a personal access token are held until a person confirms them, and each decision is logged. Admins can also set token expiry rules, give tokens fewer permissions than their owners, and see which teammate an agent acted for.\n\nIn the app, an AI Assistant answers questions about your data, AI Chat in the Product Analytics Explorer builds charts from warehouse data, and a Slack app (beta) lets teams ask @GrowthBook questions and get notifications, such as when a test reaches significance. AI also writes result summaries, SQL and metric descriptions, checks hypotheses against an org-defined prompt, and finds similar past experiments using vector embeddings. Saved Learnings keep conclusions drawn across tests, and an agent can scan past experiments to draft them.\n\nThe AI Visual Editor (Chrome side panel, Pro and Enterprise) turns plain-language prompts into test variations, generates images, and can rebuild a Figma frame or mockup as a variation (beta). Contextual bandits (Enterprise, closed beta) learn separate traffic weights for each user segment. Teams can also A/B test their own prompts and models using Langfuse or Arize Phoenix trace data (beta). Admins pick the AI provider and can bring their own key.",
       "mcpDetail": {
         "url": "https://mcp.growthbook.io/mcp",
         "hosted": "Both",
@@ -4974,47 +4758,48 @@
       "seoTitle": "GrowthBook review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s GrowthBook review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "GrowthBook review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/Rjdp288zyIwFZ798izBsQA/JNgU8frSS_GBougezTpLbLq__3W5qb22bwbqwq_sFU-FhV-t9i89emoZKHJP_AGedR28_3CKdcYjP3GPRoUG0ghJG4V2zzYiy-gTJCiCggrcSwY94OQtxSvTVWna24L-DVHEENJ1AnN8rLC8tVwSLXWizCAQEB43gD8D6NWglOM/UMYZZI-CNhJqBZhx2x4ZNsYRTSO9_XfBgnT_tCkjJ4o",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/gyp8tc77ZI3zORCtT5vMDg/yt3AB90osBzhlIxPM6BVZx3rRkhYycQ54mP0BoLwSSnF9vo6SNEoJOpwej9NW0L_E6G5N1LQFjQlXxiAOZV8q2wTGRZRTIqjqp4_2m-ypYpwvMzr15q2u6mMoAwYxKPYtHQ5gFfCbGx-Ki4CFffJdPl86GSJdgxz3y0rrQZ7jt8/EmaLdSpuGgpIZTU6u0GKaN8UfHjV-f0pdJkw6yD2mU0",
       "sources": [
+        {
+          "type": "API Reference",
+          "url": "https://docs.growthbook.io/api",
+          "fetched": "2026-12-08",
+          "ok": true
+        },
         {
           "type": "Blog/Announcements",
           "url": "https://www.growthbook.io/blog",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.growthbook.io/blog/agent-experience",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.growthbook.io/blog/ai-visual-editor-from-idea-to-live-experiment-in-minutes",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.growthbook.io/blog/how-we-built-weblens-creating-an-ai-powered-hypothesis-generator",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.growthbook.io/events/growthbook-5-1-office-hours",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
@@ -5028,315 +4813,354 @@
           "url": "https://github.com/growthbook/growthbook-mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://github.com/growthbook/growthbook/releases",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://github.com/growthbook/growthbook/releases/tag/v5.1.0",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://www.growthbook.io/blog/growthbook-version-5-0",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://www.growthbook.io/blog/growthbook-version-5-1",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
+        },
+        {
+          "type": "Changelog",
+          "url": "https://www.growthbook.io/blog/growthbook-version-5-2",
+          "fetched": "2026-12-08",
+          "ok": true
+        },
+        {
+          "type": "Changelog",
+          "url": "https://www.growthbook.io/product-updates",
+          "fetched": "2026-12-08",
+          "ok": true
         },
         {
           "type": "Docs Root",
           "url": "https://docs.growthbook.io/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.growthbook.io/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://docs.growthbook.io/guide/bigquery",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
+        },
+        {
+          "type": "Integrations",
+          "url": "https://docs.growthbook.io/integrations/datadog",
+          "fetched": "2026-12-08",
+          "ok": true
+        },
+        {
+          "type": "Integrations",
+          "url": "https://docs.growthbook.io/integrations/dbt",
+          "fetched": "2026-12-08",
+          "ok": true
         },
         {
           "type": "Integrations",
           "url": "https://docs.growthbook.io/integrations/llm-tracing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
+        },
+        {
+          "type": "Integrations",
+          "url": "https://docs.growthbook.io/integrations/shopify",
+          "fetched": "2026-12-08",
+          "ok": true
         },
         {
           "type": "Integrations",
           "url": "https://docs.growthbook.io/warehouses/clickhouse",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://docs.growthbook.io/warehouses/databricks",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://docs.growthbook.io/warehouses/postgres",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://docs.growthbook.io/warehouses/redshift",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://docs.growthbook.io/warehouses/snowflake",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.growthbook.io/integrations/ai-agents",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.growthbook.io/integrations/ai-agents/agent-skills",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.growthbook.io/integrations/ai-agents/agent-skills/experiments",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.growthbook.io/integrations/ai-agents/agent-skills/feature-flags",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.growthbook.io/integrations/ai-agents/wizard",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.growthbook.io/integrations/mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.growthbook.io/app/holdouts",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.growthbook.io/bandits/contextual",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.growthbook.io/bandits/overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.growthbook.io/integrations/ai",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://www.growthbook.io/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.growthbook.io/app/product-analytics/dashboards",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.growthbook.io/app/product-analytics/explorer",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.growthbook.io/app/visual",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.growthbook.io/app/visual/ai-mode",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.growthbook.io/app/visual/design-import",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.growthbook.io/app/visual/images",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://docs.growthbook.io/features/remote-saved-groups",
+          "fetched": "2026-12-08",
+          "ok": true
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://docs.growthbook.io/using/growthbook-best-practices",
+          "fetched": "2026-12-08",
+          "ok": true
         },
         {
           "type": "Product/Features",
           "url": "https://www.growthbook.io/platform/ai-native-development",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.growthbook.io/platform/mcp-server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.growthbook.io/platform/warehouse-native",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
+        },
+        {
+          "type": "Product/Features",
+          "url": "https://www.growthbook.io/product-updates/human-in-the-loop-for-agents",
+          "fetched": "2026-12-08",
+          "ok": true
+        },
+        {
+          "type": "SDK Docs",
+          "url": "https://docs.growthbook.io/guides-for-agents/local-feature-flags-typescript",
+          "fetched": "2026-12-08",
+          "ok": true
         },
         {
           "type": "SDK Docs",
           "url": "https://docs.growthbook.io/lib/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
+        },
+        {
+          "type": "SDK Docs",
+          "url": "https://docs.growthbook.io/lib/openfeature",
+          "fetched": "2026-12-08",
+          "ok": true
+        },
+        {
+          "type": "SDK Docs",
+          "url": "https://docs.growthbook.io/lib/react-native",
+          "fetched": "2026-12-08",
+          "ok": true
+        },
+        {
+          "type": "SDK Docs",
+          "url": "https://docs.growthbook.io/lib/vue",
+          "fetched": "2026-12-08",
+          "ok": true
         },
         {
           "type": "SDK Docs",
           "url": "https://github.com/growthbook/skills",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://docs.growthbook.io/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://www.growthbook.io/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://www.growthbook.io/platform/security",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
+        },
+        {
+          "type": "Trust/Security",
+          "url": "https://www.growthbook.io/security",
+          "fetched": "2026-12-08",
+          "ok": true
         }
       ],
-      "swept": "2026-12-02"
+      "swept": "2026-12-08"
     },
     {
       "slug": "kameleoon",
@@ -5425,7 +5249,7 @@
       "seoTitle": "Kameleoon review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Kameleoon review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Kameleoon review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/sKP7JC9vg1DQ1qNHWskuHQ/Rqzf9qLKrIABEJN2qN1l5ckENNTOxStLGjwfmSf7xVKssjBaacKHMegq-wV-Pc4v_Ry9M8VOBpIPpNmYAVujh4p99aW7CG792mKnVQOWNdrsV-8ua2m6em0xoNTwcv4WB_hfZoNZ3I50-GrH99vJa4IAVkHrPXqMq7aXZcBBomY/75x5XPsPu8T7qsdGCUQdS3xMsiTzGcDCEDEm1VtrNPM",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/bFdcYUBBZNspYCPB_cSZ_A/IibcbCth1572Lq5a-35zHzgmgRPZG9i4x1S8i1GmJgqpB_qWD8Z2B5vfMtRQbfLQ_nts9Z0tJQzD-8SP5hZfEvkZgjNvx-nfWaeXD7FNqGLf53B8YVRj0Vx73IZ-R4PU5TiBXHspN0kPi8ad1jTTfIUk4_CeVTKEbeKasSK4GIM/gc6CZuU8PTn9U77x40epMbEriwtdXlXJ15B10Pal1aA",
       "sources": [
         {
           "type": "API Reference",
@@ -5439,56 +5263,49 @@
           "url": "https://kameleoon.com/blog/announcing-kameleoons-soc-2-compliance",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://kameleoon.com/blog/how-ai-really-influencing-experimentation",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://kameleoon.com/blog/kameleoon-ai-copilot-changes-how-teams-experiment",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://kameleoon.com/blog/kameleoon-predicttm-your-visitors-enjoy-experiences-customized-their-purchase-intention",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://kameleoon.com/blog/pbx-2-0-is-changing-testing-again",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.kameleoon.com/blog/what-is-an-mcp-server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://www.kameleoon.com/product-roadmap",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
@@ -5516,8 +5333,7 @@
           "url": "https://docs.kameleoon.com/developer-docs/home/developer-docs-overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
@@ -5531,24 +5347,21 @@
           "url": "https://docs.kameleoon.com/user-manual/integrations/data-warehouses/databricks/setting-up-databricks",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://help.kameleoon.com/integrations/data-warehouses/bigquery/use-bigquery-as-a-destination",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://help.kameleoon.com/integrations/data-warehouses/snowflake/use-snowflake-as-a-destination",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
@@ -5562,32 +5375,28 @@
           "url": "https://docs.kameleoon.com/mcp/claude-connector.md",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.kameleoon.com/mcp/mcp-airtable-guide",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.kameleoon.com/mcp/mcp-notion-guide",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.kameleoon.com/mcp/mcp-server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
@@ -5601,16 +5410,14 @@
           "url": "https://docs.kameleoon.com/user-manual/experiment-analytics/statistical-methods/winsorization",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-ideate/pbx-ideate-freemium",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
@@ -5624,72 +5431,63 @@
           "url": "https://docs.kameleoon.com/user-manual/ai-assist.md",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/ai-predictive-targeting/enable-ai-predictive-targeting-on-a-goal",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/create-a-prompt-based-experiment",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/import-designs-from-figma",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/master-prompts",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/pbx-configure",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-ideate/what-powers-pbx-ideate",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/prompt-based-experimentation-faq",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://docs.kameleoon.com/user-manual/recommendations-and-merchandising/recommendations/manage-recommendation-strategies",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -5717,8 +5515,7 @@
           "url": "https://docs.kameleoon.com/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -5732,16 +5529,14 @@
           "url": "https://www.kameleoon.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
           "url": "https://www.kameleoon.com/customers",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
@@ -5859,31 +5654,28 @@
       "seoTitle": "Statsig review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Statsig review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Statsig review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/39oR8Id6MNKQBpYiGgtGjQ/7HiOyEGxkdeLiJcuzYrTLXszwiget6UmjgKDfhc5WuPGQPaEGWKzndVJTzwd-ENLAnPFJ1NJy7WA6LsAlljHpszGlnxIdkZv6_ASofbu5WeguWCf5eYRMpACICU2TlWf-FF_LKCPBHVn4-JSoYBSv_on8xDSAJIsrcbZw-Y6J40/fuIs90BxhwBkyNK7MRv735Gj0kf-FeIKq9OVob8YhK4",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/11f58T_kQyZ_i427nm5tsQ/T3lq7CAFddjkeuXvrf7iSRh2KucXvjNszqpnIjwVlFjwD7AzPP-Cvwdvjr6Z1T2zPZCnKQeVsT-rTd9tfhFT94Lc2n1ZByamQM0Nnx7q0tCYaclL_ef08r7nNMbACSMVIBz1SgKRrWnxMNB9917vCMnj1l8ksP2RCNY5vGma3F8/XQI-MIS2EqLmIo4cGInNacDd5DmnItQZJ4EDDyZk5mM",
       "sources": [
         {
           "type": "API Reference",
           "url": "https://docs.statsig.com/api-reference/autotune/get-ranked-list-for-contextual-bandit",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "API Reference",
           "url": "https://docs.statsig.com/console-api/introduction",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.statsig.com/blog",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
@@ -5896,152 +5688,133 @@
           "url": "https://www.statsig.com/blog/statsig-ai-features",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.statsig.com/blog/statsig-mcp-server-guide",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://www.statsig.com/updates",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://docs.statsig.com/compliance/ai_governance_security_privacy",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
           "url": "https://docs.statsig.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://www.statsig.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://docs.statsig.com/integrations/introduction",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://www.statsig.com/integrations",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://www.statsig.com/warehousepartner",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.statsig.com/integrations/mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.statsig.com/integrations/mcp/cursor",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://docs.statsig.com/integrations/mcp/manual-setup",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
           "url": "https://www.statsig.com/mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.statsig.com/experiments/advanced-setup/bayesian",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.statsig.com/experiments/advanced-setup/sequential-testing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.statsig.com/experiments/exploring-results/interaction-detection",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.statsig.com/experiments/statistical-methods/methodologies/cuped",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Methodology",
           "url": "https://docs.statsig.com/stats-engine/methodologies/srm-checks",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://www.statsig.com/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -6054,32 +5827,28 @@
           "url": "https://docs.statsig.com/sdks/getting-started",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://docs.statsig.com/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://www.statsig.com/sitemap.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://www.statsig.com/trust/security",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -6150,31 +5919,28 @@
       "seoTitle": "Webflow Optimize review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Webflow Optimize review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Webflow Optimize review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/AJf8BIHt-ZSvdKBmpZtmZg/qQPj2XsfAMt_vxosyPSUhcPq7AaAajVVPx7i33-Sv9Wkd_fTdBmWTWn4I-qeI_9DLKdYvBRD6ukXDK2fwPdGqR9Q7T0q3qiFwiBjzOLQVG1g46Hqkdv8iFqSpA-n8CICHAqUblEN79dxXX2zA2SMP15SMzTHT1RseGPY-85W-W63_cF6mQJ_77bpeWTGLtyt/djChkxDLScTtCP0bC2PmOxOmnaqIocUdusk3ntZwivM",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/NV1ryhg4obu3NbkF-i-IGw/fK3DdFjEWtz6DZ7aXv1vuMmINKCxwKhHIUj86c6uK6CR_n1UNLyw6uQWV3_TQnl20evvop5I_1mRlLql8uFsM489eQVLCnsDmmYqTxsk1Fm0Dx1P9aVifWVKeqMq8PhlQhZRLeWnhit8jaySjg_fppupd9j69yccIIh9KfVqrTZPGv7kKMzMZp9SLrZv0WH7/aaiEcHnEl8Hhp-jrnyUwS6lSEZqiGf1t49tn7sxymj0",
       "sources": [
         {
           "type": "Blog/Announcements",
           "url": "https://webflow.com/blog/the-agentic-web-is-here",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://webflow.com/updates/optimize-integrations",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
           "url": "https://webflow.com/apps/compliance",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Docs Root",
@@ -6188,8 +5954,7 @@
           "url": "https://webflow.com/feature/optimize",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
@@ -6217,8 +5982,7 @@
           "url": "https://developers.webflow.com/mcp/tools/data-tools.md",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
@@ -6232,48 +5996,42 @@
           "url": "https://github.com/webflow/mcp-server",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://webflow.com/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://webflow.com/ai",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://webflow.com/ai-site-builder",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
           "url": "https://github.com/webflow/js-webflow-api",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://developers.webflow.com/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -6332,7 +6090,7 @@
       "seoTitle": "Compose review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Compose review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Compose review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/6T3Pbgpy5669Q1CuyAalKQ/bhYKSbGDgDPNzLGIFhO2lCB1q0-cSAJ1NjESSk-H-sL5b8HnMZzZDrMbIuj6Cq_XiK5O8w5MQnInpm57lH0X2wp5aXvoD8TwFgsWia3IEZLoMNFq32Cqpf6_7P6iTcz8CH2hk-etMomVHpBEOteEKr8668wcaoWx43K8Z3f_7ow/PiLh4kuD6PpKa0IV27T6PvK2fP6cIo1uaVQJ23CmenQ",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/4-yD6mHjrX5jT_PLGKSbPA/DDW16YIXi4Gz73t8Rj8Kyu2qztpYLNO7saQlwB2aQJbvZA8rCPyBitT7mgsFaL6yuG4uAMiFstZ7q7LNTY2_BPh5UAJV3YyRw53t3Qasn_O5yKbvupYKx7subT-QdW1DY5WgM6-LV9Rgdgxct-8OaDZsQ6cHw_QCqS3RM3YYnGU/XYz0GF01n7fCDddZR6wXybKNNb8YlXoicAsRU_r40Zc",
       "sources": [
         {
           "type": "Blog/Announcements",
@@ -6402,8 +6160,7 @@
           "url": "https://apps.shopify.com/compose-app",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Solutions/Customers",
@@ -6506,7 +6263,7 @@
       "seoTitle": "Amplitude review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Amplitude review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Amplitude review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/Ka2ZP5GqJwzNAQZ9YcHSSw/JVHtNpE_gVydieSBakjnsELcA_rs2CyyYEWRPr9JP_ZUZvUHX3P7iW7OikuJeiV7wn5DQlYOYlu95xnDZzPquGJZC_E8sYXLoKUCw0LVe-3JwC4eqjs12wrwbFVuCvzPhhCL7oAt9tfh3irJ2_ctJ66O3oVA49TGT9_31NIZ_B8/YFzVy3Jn7OeaOiYBGaYZq5Wx99FFClAccghbu403Tg8",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/wloGy7Io2y_QvpfsISdHdw/3aUaKoaRWOknrmIkBYh7c7TkQs84Tlmt8dSWnrvQ_FJMQX622avgHBR6mF93WyqAVaR6sxTUIQ6eHNHZp4nn1z6raJ5fg3gaF8CL5tNhiO6t0M9v2lBvyC1_9yPFw1aQ70QdN6_KADY8Vck-v0HK64n34oV4Ri74uCZbo7E-Fkc/-l0TUHEnd7sbQiGGqK7jOZ3v4V4zDkh1dbxPGc1xSks",
       "sources": [
         {
           "type": "",
@@ -6520,32 +6277,28 @@
           "url": "https://amplitude.com/docs/apis",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://amplitude.com/blog/ai-agents",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://amplitude.com/blog/amplitude-mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://amplitude.com/roadmap",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
@@ -6558,16 +6311,14 @@
           "url": "https://amplitude.com/releases",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
           "url": "https://amplitude.com/releases/feed.xml",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Compliance",
@@ -6581,16 +6332,14 @@
           "url": "https://amplitude.com/docs",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
           "url": "https://amplitude.com/",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Homepage",
@@ -6604,16 +6353,14 @@
           "url": "https://amplitude.com/docs/data/destination-catalog/google-bigquery",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
           "url": "https://amplitude.com/docs/data/source-catalog/databricks",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Integrations",
@@ -6627,8 +6374,7 @@
           "url": "https://amplitude.com/docs/amplitude-ai/amplitude-mcp",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "MCP Docs",
@@ -6656,16 +6402,14 @@
           "url": "https://amplitude.com/docs/data/warehouse-native/overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Pricing",
           "url": "https://amplitude.com/pricing",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -6713,8 +6457,7 @@
           "url": "https://amplitude.com/docs/feature-experiment/overview",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -6739,24 +6482,21 @@
           "url": "https://amplitude.com/docs/sdks",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://amplitude.com/docs/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
           "url": "https://amplitude.com/llms.txt",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Sitemap",
@@ -6770,8 +6510,7 @@
           "url": "https://amplitude.com/security-and-privacy",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02"
@@ -6848,7 +6587,7 @@
       "seoTitle": "Dynamic Yield review: features, pricing & AI | Speero",
       "seoDesc": "Read Speero’s Dynamic Yield review. Compare features, pricing models, AI capabilities, agent access, and alternatives for your experimentation team.",
       "seoH1": "Mastercard Dynamic Yield review: features, pricing, and AI capabilities",
-      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796716800000/Fk-6nE0ymAjPjzKdiiYg9w/fcOix-no6_SHBP-meUnRw4yOo9VuM6mJ8c3esyQfz6I-h4VDmWERjlTm5M4CdOvAvlQrvMGto2mXOhpSpQGRjXc1vWqNPpJZRWzVnhDHsYtIZMr49MLRa1P0RysMBUYVnVe9QSqjjFHWgZBq8ca60AE6-evyITV9H80R6o_0_kY/dcj-1inJGAz29aVYjiJwz_E5uLPFq1E9D8qR6R9WuxI",
+      "ogImage": "https://v5.airtableusercontent.com/v3/u/60/60/1796760000000/KBLzLV6oBaoiY734bYW1lw/7z-ykV1AuBSYaW-5wUKE5ZTyrEXN1lmAgcg9nOP1j-8jbooDQaFqHxJfC2-bZaB7bREZkeF8rBcPQTGoIzhLZ4KGu5StcwkZc5-xpqz0r__LRY7n2XfJdD-YpHnkNLLLg4IgKTiyaW_UgNRv0sGNErkcB3knKY5nvNiViZvTKfs/r7daLamDLEdxFazU3-z9gw__ErWlM36lejoEMfIySeQ",
       "sources": [
         {
           "type": "API Reference",
@@ -6862,16 +6601,14 @@
           "url": "https://www.mastercard.com/us/en/news-and-trends/Insights/2023/dynamic-yield-by-mastercard-unveils-shopping-muse-the-next-generation-personal-retail-assistant.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Blog/Announcements",
           "url": "https://www.mastercard.com/us/en/news-and-trends/Insights/2025/transform-search-with-experience-search-ai.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Changelog",
@@ -6899,24 +6636,21 @@
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/adaptml.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/experience-apis.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -6929,16 +6663,14 @@
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/experience-os.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/shopping-muse.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Product/Features",
@@ -6951,8 +6683,7 @@
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/use-cases/recommendations.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "SDK Docs",
@@ -6966,24 +6697,21 @@
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/clients.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/compliance.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         },
         {
           "type": "Trust/Security",
           "url": "https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/enterprise-grade-security.html",
           "fetched": "2026-12-02",
           "ok": true,
-          "status": 200,
-          "updated": true
+          "status": 200
         }
       ],
       "swept": "2026-12-02",
