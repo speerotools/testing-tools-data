@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-05",
+  "generated": "2026-12-10",
   "source": "sync/rescore.py",
   "note": "Regression fixtures for the agentic map scorer. Expected values are COMPUTED positions before any Agentic Map X/Y Override is applied.",
   "params": {
@@ -454,8 +454,8 @@
       "mcp_type": "Product",
       "computed_x": 89.4,
       "computed_y": 92.0,
-      "override_x": 84,
-      "override_y": 58,
+      "override_x": null,
+      "override_y": null,
       "data_incomplete": false,
       "inputs": {
         "mcp_type": "Product",
@@ -497,8 +497,8 @@
           "On the Edge SDKs"
         ],
         "n_dwh": 9,
-        "n_intg": 6,
-        "n_sdk": 17
+        "n_intg": 8,
+        "n_sdk": 18
       }
     },
     {
@@ -585,7 +585,7 @@
       "record_id": "reciU4XvsEW0dUEYR",
       "mcp_type": "Product",
       "computed_x": 85.6,
-      "computed_y": 71.7,
+      "computed_y": 80.4,
       "override_x": 82,
       "override_y": 65,
       "data_incomplete": false,
@@ -613,7 +613,8 @@
           "recO1x5fc6OW6WaMW",
           "rec3lO8C534i2RqI7",
           "reckZpmMLqNMskwzK",
-          "recFxCHf7zDyhTVft"
+          "recFxCHf7zDyhTVft",
+          "recXlgC79YHVldvU7"
         ],
         "impl": [
           "Server-Side",
@@ -622,8 +623,8 @@
           "Server-Side SDKs"
         ],
         "n_dwh": 4,
-        "n_intg": 6,
-        "n_sdk": 15
+        "n_intg": 7,
+        "n_sdk": 17
       }
     },
     {
@@ -968,8 +969,8 @@
       "mcp_type": "Product",
       "computed_x": 89.4,
       "computed_y": 74.6,
-      "override_x": 80,
-      "override_y": 52,
+      "override_x": null,
+      "override_y": 64,
       "data_incomplete": false,
       "inputs": {
         "mcp_type": "Product",
@@ -1046,7 +1047,7 @@
       "computed_x": 58.3,
       "computed_y": 63.0,
       "override_x": 82,
-      "override_y": 58,
+      "override_y": null,
       "data_incomplete": false,
       "inputs": {
         "mcp_type": "Product",
