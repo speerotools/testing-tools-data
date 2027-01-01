@@ -1,0 +1,663 @@
+# https://amplitude.com/wave
+Amplitude Wave | Self Improving Products
+Platform
+AI
+Wave
+Agents
+Headless Amplitude
+Agent Analytics
+Amplitude MCP
+AI Feedback
+Early Access Program
+Insights
+Product Analytics
+Marketing Analytics
+Session Replay
+Heatmaps
+Action
+Guides and Surveys
+Feature Experimentation
+Web Experimentation
+Feature Management
+Activation
+Data
+Data Governance
+Integrations
+Security & Privacy
+Solutions
+Solutions that drive business results
+Deliver customer value and drive business outcomes
+Amplitude Solutions
+→
+Industry
+Financial Services
+B2B
+Media
+Healthcare
+Ecommerce
+Use Case
+Acquisition
+Retention
+Monetization
+Team
+Product
+Data
+Engineering
+Marketing
+Size
+Startups
+Enterprise
+Resources
+Learn
+Blog
+Resource Library
+Compare
+Glossary
+Explore Hub
+Connect
+Community
+Events
+Customers
+Partners
+Support & Services
+Customer Help Center
+Developer Hub
+Product Updates
+Academy & Training
+Customer Success
+Tools
+Benchmarks
+Prompt Library
+Templates
+Tracking Guides
+Maturity Model
+Event Taxonomy Generator
+Pricing
+Login
+Contact sales
+Get started
+Platform
+AI
+Wave
+Agents
+Headless Amplitude
+Agent Analytics
+Amplitude MCP
+AI Feedback
+Early Access Program
+Insights
+Product Analytics
+Marketing Analytics
+Session Replay
+Heatmaps
+Action
+Guides and Surveys
+Feature Experimentation
+Web Experimentation
+Feature Management
+Activation
+Data
+Data Governance
+Integrations
+Security & Privacy
+Solutions
+Amplitude Solutions
+→
+Industry
+Financial Services
+B2B
+Media
+Healthcare
+Ecommerce
+Use Case
+Acquisition
+Retention
+Monetization
+Team
+Product
+Data
+Engineering
+Marketing
+Size
+Startups
+Enterprise
+Resources
+Learn
+Blog
+Resource Library
+Compare
+Glossary
+Explore Hub
+Connect
+Community
+Events
+Customers
+Partners
+Support & Services
+Customer Help Center
+Developer Hub
+Product Updates
+Academy & Training
+Customer Success
+Tools
+Benchmarks
+Prompt Library
+Templates
+Tracking Guides
+Maturity Model
+Event Taxonomy Generator
+Pricing
+Login
+Sign Up
+Amplitude Wave
+What’s worth
+building
+next?
+AI makes code cheap, but deciding what to build is manual. Wave analyzes your data to surface opportunities with the highest business impact.
+Talk to an expert →
+Watch Demo
+Wave
+Chat
+Product Areas
+Opportunities
+Settings
+Pinned goals
+All
+514
+Triage
+214
+In progress
+168
+Shipped
+132
+Search
+Filter
+Display
+Triage
+214
+Gift cards cannot be combined with store credit
+#
+4160
+Open
+Checkout
+Bug Fix
+Now
+Let the support assistant start a return
+Support assistant
+New Feature
+4m ago
+Design a reorder flow for repeat customers
+Orders
+New Feature
+9m ago
+Show delivery dates on product pages
+Catalog
+New Feature
+15m ago
+Search ignores color names in queries
+Search
+Quality Improvement
+22m ago
+Order tracking page times out on mobile
+Orders
+Bug Fix
+30m ago
+Support assistant recommends items that are out of stock
+Support assistant
+Quality Improvement
+38m ago
+Put Wave to work on your goals
+Focus Wave on the outcomes that matter to your team. Use the evidence and recommendations in each opportunity to decide which change to pursue.
+Activation
+Investigate where new users get stuck or leave. Turn product context into onboarding changes and measure activation.
+Conversion
+Connect funnel performance with session replays and feedback. Prioritize changes to signup, pricing, or checkout, then test their impact.
+Agent quality
+Map agent traces to customer behavior. Investigate recurring failures, prepare a proposed fix, and validate that users succeed.
+Product friction
+Investigate errors, slow flows, and confusing interactions. Give your team a concrete problem, a proposed plan, and a way to judge changes.
+What should you build next?
+Activation
+Analyze, build, or type / for commands
+Auto
+Ship fixes and improve opportunities by connecting a coding agent →
+Create a new product area
+Tell me what to work on
+Generate a product health report
+Wave Harness
+How Wave works for you
+Wave starts with your business goals. It then analyzes product data, session replays, customer surveys and even your code base to begin generating highly tailored opportunities for improving your metrics. It designs new builds, orchestrates coding agents to generate pull requests, then runs experiments to validate impact. It learns and gets better over time.
+Pass
+1
+3.24
+%
+Pass
+2
+3.41
+%
+Pass
+3
+3.62
+%
+Analyze
+Decide
+Build
+Experiment
+Learn
+Reading
+212
+survey notes
+Reviewing
+14
+GitHub issues
+Reading
+38
+app reviews
+Reading
+9
+Linear issues
+Watching
+0
+session replays
+Goal: Checkout conversion
+3.65
+%
+The anatomy of a
+Wave
+opportunity
+Understand what is worth building next, what it will take to ship, and how to validate that it worked. Every part of the loop stays connected.
+Evidence
+Understand what deserves attention
+Wave connects product behavior, session replays, and customer feedback to corroborate a problem. Inspect the evidence behind each finding so you can decide what to pursue.
+Checkout
+Shipping costs appear only at the final checkout step
+Problem
+Shoppers see the shipping cost for the first time on the payment step.
+1 in 3 sessions that reach payment go back to the cart right after the shipping line appears
+Session replay
+Payment step
+Open replays →
+Shoppers reach payment, see the shipping line, and go back to the cart to check the total.
+Behavior
+Sessions
+Share
+Back to cart after shipping appears
+307
+33%
+Left at payment
+143
+16%
+Paid
+470
+51%
+, and many leave from there.
+38% of carts that reach payment are abandoned
+Amplitude data
+Checkout funnel
+Open chart →
+38% of carts that reach the payment step are abandoned, the largest drop-off in checkout.
+Step
+Carts
+Drop-off
+Cart
+12.4K
+—
+Delivery
+9.8K
+21%
+Payment
+6.1K
+38%
+, the biggest drop-off in checkout.
+64 feedback notes mention unexpected fees
+Feedback
+Checkout
+Open themes →
+Shoppers say the shipping cost was a surprise at the last step.
+Theme
+Notes
+Trend
+Unexpected fees
+64
+↑ 18%
+Shipping too high
+22
+—
+at the last step.
+Problem and solution
+Connect the problem to a change.
+Problem and solution wireframes make an opportunity easier to understand. See why an experience breaks down and how recommended changes could improve it.
+Checkout
+Shipping costs appear only at the final checkout step
+Today
+Proposed solution
+Pine & Co.
+Cart
+Delivery
+Payment
+Your cart
+Canvas tote
+$32.00
+Linen cap
+$32.00
+Order summary
+Subtotal
+$64.00
+Shipping
+At payment
+Shipping is added at the payment step
+Total
+$64.00
+Checkout
+Solution
+Show an estimated shipping cost in the cart, from the saved or entered postcode, so shoppers know the total before they pay.
+Technical plan
+Make a plan grounded in your codebase
+Connect your repository to Wave so the opportunity can point to specific code to update. Wave adds the relevant context, implementation approach, and acceptance criteria to your plan.
+Checkout
+Shipping costs appear only at the final checkout step
+Technical plan
+Grounded in:
+cart/Summary.tsx
+,
+shipping/rates.ts
+1
+Estimate shipping from the saved or entered postcode
+2
+Show the estimate as a line in the cart
+3
+Watch checkout completion and order value after release
+Acceptance criteria
+verify that the cart shows an estimated shipping line before the payment step.
+verify that the estimate uses the saved or entered postcode, and updates when it changes.
+verify that the estimate matches the final charge for 95% of orders.
+verify that free-shipping thresholds still apply and are shown in the cart.
+verify that the change ships behind the flag
+cart-shipping-estimate
+and checkout completion is tracked from first exposure.
+Execution
+Carry the context into the work
+Route a reviewed opportunity to Linear, Jira, GitHub, or a coding agent. The evidence and plan travel with the work, so your team can review any proposed implementation in its existing workflow.
+Checkout
+Shipping costs appear only at the final checkout step
+Ready to start
+Create a Linear issue to track it, or send it straight to a coding agent.
+Create Linear issue
+Send to coding agent
+Measurement
+Validate the impact of the change
+Attach the target metric from the original hypothesis through the shipped change. Evaluate results with experiments and guardrail metrics, then use the learnings as context for the next opportunity.
+Checkout
+Shipping costs appear only at the final checkout step
+Opportunity shipped • measured
+View report
+Done
+WV-1497
+#
+4127
+Merged
+Shipping estimate in cart A/B
+Amplitude Experiment
+· Shipping estimate in cart A/B
+Open Experiment
++2.0%
+Significant
+Checkouts completed
+Relative lift · Rolled out to 100% · 14 days elapsed
+Control
+4,180
+Treatment
+Winner
+4,262
+Lift vs. control · 95% CI
+Checkout
+Shipping costs appear only at the final checkout step
+Ready to start
+Create a Linear issue to track it, or send it straight to a coding agent.
+Create Linear issue
+Send to coding agent
+Problem
+Shoppers see the shipping cost for the first time on the payment step.
+1 in 3 sessions that reach payment go back to the cart right after the shipping line appears
+Session replay
+Payment step
+Open replays →
+Shoppers reach payment, see the shipping line, and go back to the cart to check the total.
+Behavior
+Sessions
+Share
+Back to cart after shipping appears
+307
+33%
+Left at payment
+143
+16%
+Paid
+470
+51%
+, and many leave from there.
+38% of carts that reach payment are abandoned
+Amplitude data
+Checkout funnel
+Open chart →
+38% of carts that reach the payment step are abandoned, the largest drop-off in checkout.
+Step
+Carts
+Drop-off
+Cart
+12.4K
+—
+Delivery
+9.8K
+21%
+Payment
+6.1K
+38%
+, the biggest drop-off in checkout.
+64 feedback notes mention unexpected fees
+Feedback
+Checkout
+Open themes →
+Shoppers say the shipping cost was a surprise at the last step.
+Theme
+Notes
+Trend
+Unexpected fees
+64
+↑ 18%
+Shipping too high
+22
+—
+at the last step.
+Today
+Proposed solution
+Pine & Co.
+Cart
+Delivery
+Payment
+Your cart
+Canvas tote
+$32.00
+Linen cap
+$32.00
+Order summary
+Subtotal
+$64.00
+Shipping
+At payment
+Shipping is added at the payment step
+Total
+$64.00
+Checkout
+Solution
+Show an estimated shipping cost in the cart, from the saved or entered postcode, so shoppers know the total before they pay.
+Technical plan
+Grounded in:
+cart/Summary.tsx
+,
+shipping/rates.ts
+Estimate shipping from the saved or entered postcode
+Show the estimate as a line in the cart
+Watch checkout completion and order value after release
+Acceptance criteria
+verify that the cart shows an estimated shipping line before the payment step.
+verify that the estimate uses the saved or entered postcode, and updates when it changes.
+verify that the estimate matches the final charge for 95% of orders.
+verify that free-shipping thresholds still apply and are shown in the cart.
+verify that the change ships behind the flag
+cart-shipping-estimate
+and checkout completion is tracked from first exposure.
+Your AI Teammate
+An extension of your team
+Think of Wave as an agent that bridges work from PM, design, and engineering. Your team sets the outcome, shares context, and defines guardrails. Wave carries the thread from customer evidence to proposed design to code change.
+Product management
+Decide what is worth doing. Spend more time with customers and on product strategy.
+Design
+Shape the experience. Focus on user research, craft, and design systems.
+Engineering
+Own what ships. Stay committed to product architecture and technical decisions.
+“
+I was genuinely shocked by how good the opportunities Wave identified were, even on its first ever run. Some of the opportunities and issues it identified were things we would almost certainly never have spotted without it.
+”
+Daragh Kelly, Chief Data Officer
+The Economist
+“
+Wave connects session replay, web performance, and user behavior into a single view, uncovering opportunities we didn’t know existed and giving us the evidence to act on the ones we suspected were there.
+”
+Brian McGinnis, Director Platform Engineering
+Siemens
+“
+Bringing Wave together with Experiment and Amplitude Analytics has us well on our way to turning the mortgage app into a closed-loop software factory. It has the effect of adding an experienced growth PM, analyst, and engineering team—all wrapped into a single application.
+”
+Cody Chin, Director Mobile Product Management
+Rocket Central
+“
+I have been impressed with Wave’s early capabilities. The way it structures evidence-based opportunities is easily my favorite feature. It continues to improve with feedback, and I’m excited for our teams to engage with it further in 2027.
+”
+AJ Long, Director Product Analytics
+PrizePicks
+“
+What excites me most is how connected the Amplitude experience is becoming. We can identify opportunities through Wave, act on them with confidence, then use Guides and Surveys to create awareness. They’ve helped us uncover hidden bugs, friction in critical workflows, and spot improvements.
+”
+Susana Fuentes, Business Analyst
+One Click Code
+“
+Wave is good at surfacing problems and showing their surface area. Each one comes with a potential solution that's easy to share with design and product teams. Once it's set up and defined well, it finds things worth looking at.
+”
+Ryan Mach, Staff Analyst
+PetScreening
+Success stories
+See Wave in action
+See how teams use Wave to improve their products, then explore the docs to get started.
+Customer story
+How DigitalOcean Improves Developer Onboarding With Wave
+DigitalOcean uses Wave to find product friction, prepare experiments, and learn what helps developers get started.
+Read story
+Customer story
+How PixAI lifted publishing nearly 10% with Amplitude Wave
+An Amplitude Wave insight led PixAI to add an out-of-credits tooltip reminder. Publishing rose nearly 10%, and Day 1 retention 3% over control.
+Read story
+Amplitude on Amplitude
+How I use Wave to find Amplitude's next product improvement
+We put Wave’s product improvement loop to work on our own agents. Here’s what it helped us find, ship, and measure.
+Read story
+Amplitude on Amplitude
+How Wave makes me a better growth PM
+Wave turns customer pain into product fixes, keeping customers happy and giving me more time and sanity for the decisions that need my judgment.
+Read story
+What will Wave help you discover?
+Talk to an expert
+Read Docs
+Frequently asked questions
+We’re early in our AI journey. Is Wave a good place to start?
+Yes. Wave gives you a practical way to apply AI to a product goal you already care about, such as activation or conversion. Start by reviewing opportunities and their supporting evidence, then move an approved change through your existing development process. Your team sets the direction and decides what ships, so you can build confidence as you go.
+Does Wave learn from the ideas we reject?
+Yes. Dismissals, comments, and edits help Wave understand what matters within each Product Area. Explaining why you rejected an idea, such as a business constraint or an intentional design choice, gives future investigations useful context. Wave uses that feedback alongside your goals to make subsequent recommendations more relevant to your team.
+Is our code and customer data safe? Does Wave train on it?
+Wave respects your Amplitude access controls and keeps your organization’s context separate. Connected code is not used to train shared models, and Amplitude contractually prohibits its AI providers from training on your customer data. Amplitude’s coding agent works in isolated environments and opens pull requests for your team to review. External coding providers operate under your agreements with them.
+What do we need in place before we can use Wave?
+Start with an eligible Amplitude Growth or Enterprise plan, meaningful Product Analytics and Amplitude Session Replay data, and a business goal you want to improve. You’ll also need product and engineering owners who can review recommendations and act on them. Connecting relevant repositories gives Wave the context to ground implementation plans in your code. Our team can help assess your readiness.
+Can we start with one product area before rolling it out?
+Yes. Focus Wave on one journey or product surface, such as onboarding or checkout. Define its goals, target metrics, and boundaries, then review the opportunities it discovers. You can test a change and establish a working process before expanding. Each Product Area has its own scope and feedback, so teams can steer recommendations around their priorities.
+How fast will we see results we can show leadership?
+After setup, the first discovery run can take up to an hour. You can then share prioritized opportunities, their supporting evidence, and the metrics they target. Demonstrating business impact depends on how quickly your team ships a change and collects enough data to measure its effect. Wave connects that outcome back to the original opportunity.
+Does Wave work with our experiments?
+Yes. Wave uses experiment results to understand what you’ve already tried and inform future recommendations. With Amplitude Experiment, your team can test proposed changes against target metrics and guardrails, then feed measured outcomes into the next investigation. If you use another experimentation platform, our team can assess how its results fit into your Wave workflow.
+Why not ask our engineering team to build this?
+Your engineers can build a custom workflow. They would also need to maintain the data connections, product context, recommendation quality, execution handoffs, and measurement that make it useful over time. Wave brings those capabilities together on top of Amplitude and works with your engineers and coding agents. That lets your team put more of its effort into the product improvements themselves.
+How is Wave different from other analytics tools’ AI agents?
+Wave’s focus is turning customer evidence into shipped improvements with measurable outcomes. You give it a Product Area, business goals, and guardrails. It investigates opportunities, prepares plans grounded in your code, and helps your team or coding agents move them into implementation. The evidence, plan, and measured result stay connected, giving the next investigation context about what your team has already learned.
+Platform
+Wave
+AI Agents
+Agent Analytics
+AI Feedback
+Amplitude MCP
+Product Analytics
+Web Analytics
+Feature Experimentation
+Feature Management
+Web Experimentation
+Session Replay
+Guides and Surveys
+Activation
+Heatmaps
+Compare us
+Adobe
+Google Analytics
+Contentsquare
+Fullstory
+Heap
+LaunchDarkly
+Mixpanel
+Optimizely
+Pendo
+PostHog
+Resources
+Resource Library
+Blog
+Agent Prompt Library
+Product Updates
+AI Early Access Program
+Integrations
+Events
+Amplitude Academy
+Glossary
+Amp Champs
+Free Chart Maker
+Partners & Support
+Status
+Contact Us
+Customer Help Center
+Community
+Developer Docs
+Partner Program
+Partner Directory
+Company
+About Us
+Careers
+Press & News
+Investor Relations
+Diversity, Equity & Inclusion
+LinkedIn
+Twitter
+G2
+GitHub
+Reddit
+View markdown
+Copy markdown
+Terms of Service
+Privacy Notice
+Acceptable Use Policy
+Legal
+Cookie Settings
+English
+Japanese (日本語)
+Korean (한국어)
+Español (LATAM)
+Español (Spain)
+Português (Brasil)
+Português (Portugal)
+Français
+Deutsch
+© 2027 Amplitude, Inc. All rights reserved. Amplitude is a registered trademark of Amplitude, Inc.

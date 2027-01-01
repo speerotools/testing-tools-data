@@ -9,29 +9,31 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Your product's
 context layer
@@ -58,7 +60,7 @@ What can I help you with?
 Add context
 Describe the task in detail...
 Auto
-Default · Claude Sonnet 5 High
+Default · Claude Sonnet 5.5 High
 Coding
 Product analytics
 SQL
@@ -86,8 +88,8 @@ Test a shorter mobile checkout.
 Ask PostHog anything
 PostHog is the single place to ingest, store, and query your product and company data. Analytics, replays, errors, and logs, stitched together on-the-fly to answer any question you have.
 Pipe in third party data from
-1000
-+ sources
+1,400+
+sources
 for a more complete picture.
 Get started - free
 Product Analytics
@@ -122,7 +124,7 @@ Your agents
 Give agents product context
 Query product data from your editor instead of context-switching to a browser. Do everything from one-off analytics to launching new features - no new UI needed.
 Install the PostHog MCP
-npx @posthog/wizard mcp add
+npx hog mcp add
 Or use
 PostHog Desktop
 Illustrative self-driving inbox. Four sample reports arrive one at a time, newest first: an invoice request from GitHub, a conversion tracking scout with a draft pull request, a checkout issue from session replay, and a high-priority sign-in error with a pull request ready to review.
@@ -207,18 +209,17 @@ Tracing
 Heatmaps
 Replay Vision
 No-code A/B Testing
-Social proof
-Yes they actually use us, no it's not just some random engineer who tried us out 2+ years ago.
-Colorful logos
-"Sleek" logos
+Hall of Fame
+Trendy devtool
+Trendy, but not a devtool
 How PostHog helps you
 build better products
 1
 .
 Get the data in
 PostHog ingests product signals from users and AI agents, and combines them with revenue, CRM, and support data from Stripe, HubSpot, Zendesk, and
-1000+
-other tools
+1,400+
+sources
 .
 Fetch
 Uber for dogs. The dogs drive.
@@ -239,10 +240,10 @@ Live events
 Event
 Person
 When
-1000+
+1,400+
 more sources
 AI analytics
-$ai_generation · gpt-5.6-luna
+$ai_generation · gpt-6.3-astra
 Latency
 median
 Input tokens
@@ -260,13 +261,13 @@ PostHog builds a profile of every user and team. Ask PostHog AI, or your own age
 ___ _ _ _ __ __ ___ ___ | _ \___ __| |_| || |___ __ _ | \/ |/ __| _ \ | _/ _ (_-< _| __ / _ \/ _` | | |\/| | (__| _/ |_| \___/__/\__|_||_\___/\__, | |_| |_|\___|_| |___/
 $ Or bring your own tool and use our MCP
 $
-npx @posthog/wizard mcp add
+npx hog wizard mcp add
 click to copy
 Read the MCP docs →
 Claude
 ChatGPT
 PostHog AI
-Cursor
+Grok Build
 Claude Code
 >_
 Codex
@@ -309,10 +310,10 @@ users
 4 days ago
 4
 .
-Let PostHog self-drive
-If you enable
-self-driving
-, when a report is ready, PostHog writes the pull request for you. You review and merge. After the change ships, PostHog checks whether it worked. Any new problem starts the loop again.
+Let PostHog drive
+Enable
+Self-Driving
+and PostHog writes the pull request for you. You review and merge. After the change ships, PostHog checks whether it worked. Any new problem starts the loop again.
 Guard
 plan
 in checkout
@@ -332,13 +333,293 @@ Files changed
 4
 −
 1
-Self-driving in PostHog, right now
-We run PostHog on PostHog. These pull requests came from Inbox reports on our own product. PostHog wrote each one, and an engineer reviewed and merged it.
-1
-2
+Yesterday
+at PostHog:
+Yesterday
+, we
+read
+115 trillion
+rows
+Yesterday
+, we
+ingested
+6.87 billion
+events
+Yesterday
+, we
+stored
+7.81 billion
+log records
+Yesterday
+, we
+served
+1.4 billion
+flag requests
+Yesterday
+, we
+answered
+85.4 million
+MCP tool calls
+Yesterday
+, we
+wrote
+2,785
+self-driving reports
+Yesterday
+, we
+needed
+0
+quick calls
+Here are the receipts.
+PostHog
+US + EU · open 24 hours
+Thursday, December 31, 2026
+Rows read
+115 trillion
+5.87 million rows per query
+Events ingested
+6.87 billion
+about 0.8 per human on Earth
+Log records
+7.81 billion
+4.68 million copies of War and Peace
+Feature flag requests
+1.4 billion
+collapsing wave functions since 2020
+MCP tool calls
+85.4 million
+31.5% of them from Claude Code
+Self-driving reports
+2,785
+one every 31 seconds
+Quick calls required
+0
+you can buy one if you
+really
+want
+TOTAL
+…
+so far today, estimated
+30
+days of rows read, as a barcode
+Thank you for your data
+We
+read
+115 trillion
+rows
+5.87 million rows per query
+Half of 30.9 million queries finished in 202 ms
+Every successful database query we ran
+yesterday
+, sorted by how long it took.
+90.6
+% in under 1 s
+median
+202
+ms
+<10 ms
+100 ms
+1 s
+10 s
+100 s
+Warehouse query logs, US and EU,
+Thursday, December 31, 2026
+.
+We
+ingested
+6.87 billion
+events
+about 0.8 per human on Earth
+Time from ingestion to query visibility: about 134 seconds
+The median time from event capture to queryable, US Cloud.
+Source:
+PostHog status page
+,
+UTC
+We
+stored
+7.81 billion
+log records
+4.68 million copies of War and Peace
+Logs from teams of every size
+7,665
+organizations sent us
+7.81 billion
+logs
+yesterday
+.
+27.4
+%
+Under 100
+19
+%
+100–1K
+21.3
+%
+1K–10K
+19.4
+%
+10K–100K
+9.9
+%
+100K–1M
 3
-4
-5
+%
+1M+
+Lines per organization in one day, from real usage.
+We
+served
+1.4 billion
+flag requests
+collapsing wave functions since 2020
+Median flag response: about 5 ms
+The median flag evaluation time, US Cloud.
+Source:
+PostHog status page
+,
+UTC
+We
+answered
+85.4 million
+MCP tool calls
+31.5% of them from Claude Code
+Which agents call our MCP server
+Share of tool calls on the PostHog MCP server
+yesterday
+, by the app the agent runs in.
+Claude Code
+31.5%
+OpenAI (app not named)
+17.0%
+Cursor
+11.3%
+Claude artifacts
+6.5%
+Cowork
+6.1%
+OpenAI Codex
+5.0%
+Claude Desktop
+2.5%
+Claude Agent SDK
+1.6%
+Antigravity
+1.3%
+Executor
+1.1%
+See the full MCP leaderboard →
+We
+wrote
+2,785
+self-driving reports
+one every 31 seconds
+What self-driving shipped for us lately
+Pull requests written by PostHog, for PostHog.
+░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░
+We
+needed
+0
+quick calls
+you can buy one if you
+really
+want
+.._
+/<':_)L
+|^ /^' , '._
+;^:^ /:>:- .. ._,.-.
+;^: '>' ' ^ .v ,>^''. - '\
+.-<<(>'^-. /: '. '' ' _.-^' /- . ' |:
+|^' '<. ^-.^-_><^^ ,-'L \ .- ' ' ,' ' |
+J '-. v L ' '.'^ : :>^ .:' ' .' ,<' ' ./ ,/^v
+'L . '. ^=( ''^ '/<^^^'''; > )' /'' |L
+'v <. '^= '.; . '. ;^ \ '. / .^ ' |L
+'\_ < '>--<:_ ' |''^/('-. -: > / ;^'.' |L
+'Y_ '. . : ' ' - -./^<. .^ .^.'-| / ,=^- ' ;^|T
+'. ' '\ '.'./- '-''---.'. ^v './ .;^^.-'.' |\ /|>
+) '. Y ' \'.- . '-. '\. '>' | .,:> '\ -' -^' -|>
+|L . ' ^. ' ' - ' '. ^. <. ._.--;/^ ^ . | |
+'L> ';' '. | ^v '. '> ^_ ,:><^^<<<--><<^^^ : ; ^ / ./^''7.__. .
+'/. '<. ' - \ '<, ' '. \. 'L ,>^' - ' ' ',,-''. / ./ | ..,,___ ./'.;^'' .._''.L
+'/. '\ '> '^-, 'L '. - ^. ;^^ ' - '- _;' ' | . = -^ = |/-_ ;^ ;^ ::::^/ -=
+'/. : ^. ' > ) \ '^-., \ <_ '> .,<^' | - .Y >' | ' J | J L J = |..|/ .>::^- .' L
+'/. ' '\ ' . > - \ '.' '=_ ,>^^ : ' . ' | ' / J .......,, L |./\_..;v'/''.'''' ' ' 7
+'/- '. ' -'. ''-..... | '-'Y-',::>^^ | / '' . '/^:_ > - \,__,,/ '>:...<---<<:>Y.-- ^>'''''''''''':7T
+'v\ ' ^. - < -^:<-.. '''^ ) ..,.:----------'^^'<^^^'''^ '. '^'''. > ' : ,-''./>
+'\< ' <. \ .. '7' ./ .''. :^' ''' ' .-'' '' 'L=
+\'.' ' '\ >' -<-(.,' / ' : |;.---:----------::::................,______::)))))'''''''''''^^^^''''''''''''''''''. ' ,> /' >(
+T/. - '.-''' .. ''^ ' ,>^' J | ______ ''''''''''''''^'''' .,>^' L L(
+'/- . ''., ' , .''^- ' ./' J 'L =''(|'''''''''''''''''^^^^^^^^^^^^^^^^^^^^^<<<<<<<<<<<>>------\ | L >7
+'_\ <'' '. ' .- .'^ . .;^ J L L )| | :J L >7
+7'. <. > . .;^' J = L :| | :| L >7
+L| ' . -^ J = L :| | >| L >7
+'.L / ..____________, '^ '^v J = L :| | >| L >7
+\' ,:-''''''' |> | = L :| | :| L >)
+'L\ /' > - / | = L :| | :| L >)
+^\ 'v ._ : _,>^ | = L '| | >| L >7
+\ ''''' .. . '''.;;;;>><^^^' | = L :| | >| L >7
+'^^^'^^^^^''' .=.. 'L | = L :| | >| L >)
+,;'' ''T'^) J | = L :| | >| L :7
+=^^ L''L ^'' | = L '| | >| L >)
+|^ T: | = = :| | >| L >)
+| |: | 7 = | | >| L >)
+| |. | 7 = | | >| L >7
+.,><^^^^''^'' '^^'''^^^^<>;_ | 7 = | | >| L >)
+_.-<^ ' ._ | | ;_. '' ^-._ | 7 = | | >| L (J
+,-^).;;: .-^^'''' ^. J^ ''''^v . .;,'^-_ | 7 = | | :| L (J
+Y,^'' L .;' L-=' 7;_./ 'Y,^ | 7 ' '''' ''' | (| ._. L (J
+/^''. '' ''' L > '' ' ' |^ '7. | J | (| ''''
+'v .>._... - .^''v ''''' ' - -....7_ ./ | J |: (|
+''' |_..| ' | J |: (|
+' ^^^^'' '''^^^^^ ._.| (|
+''''
+▒
+▒ ░
+▓▓ ░ ░░░░ ░ ░
+░ ░░ ░ ░ ░ ░ ░▒ ░░ ░
+░░░░░ ░ ░ ░ ░░░ ░ ░▒▒ ▒ ░ ░░░
+░░░░░░ ░░░ ▒░░░ ▒ ░░ ░░ ░░░ ░
+▒░░░░░ ░░░ ▒▒ ▒ ░ ░ ░░░░ ▒▒ ▒
+▒░░░░░ ░░░░░ ░░ ░ ░ ░░░ ▒▒
+▒▒░░░ ░░ ░ ░░ ░░ ░ ░ ▒ ░ ░░ ░░░ ▒
+▒▒ ░░ ░ ░ ▒ ░░░░ ▒▒▓ ▒
+▒▒ ░░ ░ ░ ░░ ░░ ░ ▒ ▒ ▒ ▓▓▓▓ ░
+▒▒ ▒ ░░ ░ ░ ░░░░░ ░░░ ▒▒ ▒▒▒▒▒▓▓ ▓▓▓▓ ▓▓▒▒ ▒
+▒▒ ▒▒ ░░░░ ░ ░ ░░░ ▒▒ ░░░ ▒▒▒▒▒▒▒▒▒▒▒▒ ▓▓▓▓▓▓ ▒▒▒▒▓ ▒
+▒▒▒ ▒▒▒ ░ ░ ░░ ░░ ░░░░░ ▒▒▒ ░░ ▒▒▒▒▒▒ ▒▒ ▒▒▒▒▒▒▒▒▒▒▒▒▒ ▒▒▒▒▒ ░░ ░ ▒ ░
+▒▒▒▓ ▒▒▒░░░ ░░░░ ░░░░░ ▒▒▒ ░ ░ ▒▒▒▒▒ ▒▒ ▒▒ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓ ▒▒ ▒▒ ░ ░░ ▒ ░░ ░ ▒▒ ▒
+▒▒▒ ▓ ▒ ░ ░ ░ ░░░░░░░ ░ ▒▒▒▒ ░ ▒▒▒▒▒▒▒▒ ▒▒▓ ▒▒▒▓▒▒▒▒▒▒▒▓▓▓▓▓ ▓ ▓▒▒▒▒ ▓▓ ▒ ░ ▒▒ ░░ ▒ ░ ▒
+▒▒░ ▒ ▒▒ ░ ░░ ░ ░░░░░░░░░░░ ▒▒▒▒ ░ ▒▒▒▒▒▒▒▒▒▒▒▓▓▓ ▓▓▓ ▓▒▒▓▓▓▓▓▓▓▓▓ ▓ ▓▓▒▒▓▒▒▒▒▒ ▓▓▓ ▓▒ ▒▒ ░░ ░ ▒ ░ ▒▒▒
+▒▒░░▒▓ ▒▒ ░ ░░ ░░░ ▒▒▒▒ ▒▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▓ ▓ ▓▓▓▓▓▓▓▓▓▓▓ ▓▓ ▓▓▓▒▒▓▓▓▓▓▓ ▓▓▓▓▒ ░ ░ ▒
+▒▒░ ▒▒▓ ▒ ░ ░░░░░░░░░░░░ ▒ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▒▓▓▓ ▓▓▓ ▒ ▒ ░░ ░ ░░░░░ ░░ ░░░░░▒▒▒▒▒▒▒░░░░▒▒░
+▒▒▒░ ▒▓▓ ▒▒ ░░░ ░░░░ ░ ▒▒ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▓▒▓▓▓▓▓▓▓ ▒▒▒▒▒ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒░░░░░ ░░░░░░░ ░░░░░░░░░░░░░░░░░ ░ ░ ▒
+▒░ ▒▒▓ ▒▒ ░░░░ ▒▒▒ ▒ ▒ ▒▒▒▒▒▒▒▒▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▒ ▒ ░ ▒
+▒ ░ ▒▒▒▒▒ ▒▒▒▒▒░░ ▓▒ ▒▒▒▒▒▒▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▒▒▒ ▒ ▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ ▒ ▒▒
+▒▒▒ ▒▒ ▓▒ ▒▒ ▓ ░▒▒ ▒▒▒▒▒▒▓▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▒▒▒ ▒▒▒▒ ▒▒
+▒▒ ▒▓▓▓ ▒ ▓ ▓▓▓▓ ▓ ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒▒▒▒▓▓▓▓▓ ▓ ▓▓▓▓▓ ▒▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒▒▒▒▓▓▓▓▓▓▓ ▓▓▓▓▓ ▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒▒▒▒▓▓▓▓▓▓▓▓▓▓▓▓ ▒▒▓ ▓▓▓▓▓ ▒ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒▒▒▓▓▓ ▒▒▒▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▓▒▒▒▒▒ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒▓▓ ▒▒▒▒▒▒▒▒▒▒▒▒▓ ▒▒▒▒▒▒▒░ ░▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▓ ▓▒▒▒▒▒▒▒▒ ▒▒▓ ▓▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒▒ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒▓▒▒ ▒▒▒ ▓▓▓ ▓▓▓▓▓ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▓▓▓▓▓▓▓▓ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▓▓▓ ▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒▒▒ ▒▒ ▒▒▒ ▒▒
+▒▒ ▒▒▒░ ▒▒ ▒▒▒ ▒▒
+▒▒▒ ▒▒▒░ ▒▒▒ ▒▒▒ ▒▒
+▒▒▒ ▒▒▒░ ▒▒▒ ▒▒▒ ▒▒
+▓▓ ▒▒▒▒ ▒▒▒ ▒▒▒ ▒▒
+▒ ▒▒▒▒▒ ▒ ▒▒▒ ▓ ▒▒▒▒▒ ▒ ▒▒▒▒ ▒▒▒ ▒▒▒ ▒▒
+▒▒ ▒▒ ▓ ▒▒ ▒▒▒▒ ▒▒▒ ▒▒▒ ▒▒
+▓ ▒▒▒▒ ▒▒▒ ▒▒
+░ ▒ ░░ ▒ ▒▒▒▒ ▒▒▒
+▒▒ ▒ ▒▒▒▒ ▒▒
+▒▒▒▒ ▒▒
+▒▒▒
+You, using PostHog | | <-------------'
+Running PostHog at serious scale?
+Talk to us about enterprise
 Shameless CTA
 If nothing else has sold you on PostHog, hopefully these classic marketing tactics will.
 Eco-friendly

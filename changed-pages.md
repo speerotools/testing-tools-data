@@ -1,166 +1,232 @@
-# Vendor scan: 2026-12-02
+# Vendor scan: 2027-01-01
 
-Scanned 644 URLs. 29 vendor(s) with real changes, 62 error(s), 230 noisy.
+Scanned 678 URLs. 33 vendor(s) with real changes, 59 error(s), 236 noisy.
 
-## HIGH: pricing changed (10)
+## HIGH: pricing changed (12)
 - Convert: https://www.convert.com/pricing/ [Pricing]
+- Croct: https://croct.com/pricing [Pricing]
+- FigPii: https://www.figpii.com/packages [Pricing]
 - GrowthBook: https://www.growthbook.io/pricing [Pricing]
 - Harness FME: https://developer.harness.io/docs/feature-flags/subscribe-ff/available-plans-for-feature-flags [Pricing]
+- Kameleoon: https://kameleoon.com/plans [Pricing]
 - LaunchDarkly: https://launchdarkly.com/docs/home/account/plans [Pricing]
 - Shoplift: https://www.shoplift.ai/pricing [Pricing]
-- Statsig: https://www.statsig.com/pricing [Pricing]
+- Symplify: https://symplify.com/conversion-experimentation/plans/ [Pricing]
+- Uniform: https://docs.uniform.app/docs/guides/ai/ai-credits [Pricing]
 - Uniform: https://www.uniform.dev/pricing [Pricing]
 - Webflow Optimize: https://webflow.com/pricing [Pricing]
-- Webtrends Optimize: https://www.webtrends-optimize.com/resources/pricing/ [Pricing]
-- Zoho PageSense: https://www.zoho.com/pagesense/pricing.html [Pricing]
 
-## CHANGED: needs review (128)
+## CHANGED: needs review (186)
 - AB Tasty: https://docs.abtasty.com/integrations [Integrations]
-- AB Tasty: https://docs.abtasty.com/integrations/other-integrations/data-warehouse/data-warehouse-integrations-general-information [Integrations]
-- AB Tasty: https://docs.abtasty.com/release-notes [Changelog]
-- AB Tasty: https://docs.abtasty.com/server-side/sdks [SDK Docs]
-- AB Tasty: https://docs.abtasty.com/client-side/data-apis/public-api [API Reference]
+- AB Tasty: https://github.com/flagship-io/mcp-server [MCP Docs]
+- ABlyft: https://ablyft.com/en/privacy-notice [Compliance]
+- ABlyft: https://ablyft.com/sitemap.xml [Sitemap]
+- ABlyft: https://ablyft.com/en/features/ai [Product/Features]
+- ABlyft: https://ablyft.com/en/features/productivity [Product/Features]
+- ABsmartly: https://docs.absmartly.com/docs/get-started/ [Docs Root]
 - ABsmartly: https://docs.absmartly.com/docs/platform-release-notes/2026/03 [Changelog]
+- ABsmartly: https://docs.absmartly.com/docs/web-console-docs/warehouse-native/overview [Methodology]
+- ABsmartly: https://docs.absmartly.com/docs/apis-and-sdks/overview/ [API Reference]
+- ABsmartly: https://github.com/absmartly/mcp [MCP Docs]
 - Adobe Target: https://experienceleague.adobe.com/en/docs/target/using/release-notes/release-notes [Changelog]
 - Adobe Target: https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp [MCP Docs]
 - Adobe Target: https://experienceleague.adobe.com/en/docs/target/using/introduction/intro [Docs Root]
-- Adobe Target: https://experienceleague.adobe.com/en/docs/target/using/introduction/how-target-works [Docs Root]
+- Adobe Target: https://experienceleague.adobe.com/en/docs/events/adobe-customer-success-webinar-recordings/2025/target2025/ai-adobe-target [Blog/Announcements]
 - Adobe Target: https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp-get-started [MCP Docs]
 - Adobe Target: https://experienceleague.adobe.com/en/docs/target/using/mcp/target-mcp-tools-reference [MCP Docs]
+- Amplitude: https://amplitude.com/ai
+- Amplitude: https://amplitude.com/mcp-server [MCP Docs]
 - Amplitude: https://amplitude.com/security-and-privacy [Trust/Security]
-- Amplitude: https://amplitude.com/llms.txt [Sitemap]
+- Amplitude: https://amplitude.com/ai [Product/Features]
+- Amplitude: https://amplitude.com/agent-analytics [Product/Features]
+- Amplitude: https://amplitude.com/docs/admin/single-sign-on/sso [Compliance]
+- Amplitude: https://amplitude.com/ai-feedback [Product/Features]
+- Amplitude: https://amplitude.com/docs/data/source-catalog/snowflake [Integrations]
+- Amplitude: https://amplitude.com/mcp [MCP Docs]
+- Amplitude: https://amplitude.com/ai-agents [Product/Features]
+- Amplitude: https://amplitude.com/releases/amplitude-mcp [MCP Docs]
+- Conductrics: https://www.conductrics.com/sitemap.xml [Sitemap]
 - Conductrics: https://support.conductrics.com/docs/android-native-support [SDK Docs]
 - Conductrics: https://support.conductrics.com/docs/docs-overview [Docs Root]
+- Confidence (Spotify): https://github.com/spotify/confidence-ai-plugins [Product/Features]
 - Confidence (Spotify): https://confidence.spotify.com/docs/sdks/introduction [SDK Docs]
 - Confidence (Spotify): https://confidence.spotify.com/docs [Docs Root]
 - Confidence (Spotify): https://confidence.spotify.com/dpa [Compliance]
 - Confidence (Spotify): https://confidence.spotify.com/docs/sdks/mcp-servers
 - Confidence (Spotify): https://confidence.spotify.com/docs/sdks/mcp-servers [MCP Docs]
-- Confidence (Spotify): https://backstage.spotify.com/docs/portal/core-features-and-plugins/confidence-flags [Integrations]
 - Confidence (Spotify): https://confidence.spotify.com/docs/flags/introduction [Docs Root]
-- Confidence (Spotify): https://confidence.spotify.com/blog [Blog/Announcements]
 - Confidence (Spotify): https://cursor.com/marketplace/mcp/confidence-flags [Product/Features]
 - Confidence (Spotify): https://confidence.spotify.com/llms.txt [Sitemap]
 - Confidence (Spotify): https://confidence.spotify.com/sitemap.xml [Sitemap]
-- Datadog: https://www.geteppo.com/sitemap.xml [Sitemap]
+- Convert: https://support.convert.com/hc/en-us/articles/whats-new-april-2026 [Changelog]
+- Convert: https://github.com/convertcom/javascript-sdk [SDK Docs]
+- Croct: https://croct.com/sitemap.xml [Sitemap]
+- Croct: https://croct.com/personalization [Product/Features]
+- Croct: https://docs.croct.com/reference/sdk/javascript/integration [SDK Docs]
+- Croct: https://croct.com/features [Product/Features]
+- Croct: https://croct.com/segmentation [Product/Features]
+- Croct: https://docs.croct.com/ [Docs Root]
+- Croct: https://croct.com/case-studies [Solutions/Customers]
+- Evolv AI: https://github.com/evolv-ai/react-sdks [SDK Docs]
+- Evolv AI: https://github.com/evolv-ai/javascript-sdk [SDK Docs]
+- Evolv AI: https://github.com/evolv-ai/ios-sdk [SDK Docs]
+- Evolv AI: https://github.com/evolv-ai/android-sdk [SDK Docs]
+- FigPii: https://kb.figpii.com/article/301-offline-tracking-api [SDK Docs]
+- FigPii: https://kb.figpii.com/article/280-security-at-figpii [Trust/Security]
 - FigPii: https://kb.figpii.com/ [Docs Root]
-- GrowthBook: https://docs.growthbook.io/warehouses/databricks [Integrations]
+- FigPii: https://kb.figpii.com/category/298-sso-single-sign-on [Compliance]
+- FigPii: https://www.figpii.com/sitemap.xml [Sitemap]
 - GrowthBook: https://www.growthbook.io/blog/how-we-built-weblens-creating-an-ai-powered-hypothesis-generator [Blog/Announcements]
-- GrowthBook: https://github.com/growthbook/growthbook-mcp [Changelog]
-- GrowthBook: https://docs.growthbook.io/app/product-analytics/dashboards [Product/Features]
-- GrowthBook: https://docs.growthbook.io/app/visual [Product/Features]
-- GrowthBook: https://docs.growthbook.io/warehouses/postgres [Integrations]
-- GrowthBook: https://docs.growthbook.io/app/visual/design-import [Product/Features]
-- GrowthBook: https://docs.growthbook.io/app/visual/images [Product/Features]
-- GrowthBook: https://docs.growthbook.io/warehouses/redshift [Integrations]
-- GrowthBook: https://docs.growthbook.io/guide/bigquery [Integrations]
-- GrowthBook: https://docs.growthbook.io/ [Docs Root]
-- GrowthBook: https://docs.growthbook.io/integrations/ai-agents [MCP Docs]
-- GrowthBook: https://docs.growthbook.io/app/visual/ai-mode [Product/Features]
-- GrowthBook: https://docs.growthbook.io/integrations/mcp [MCP Docs]
-- GrowthBook: https://docs.growthbook.io/warehouses/snowflake [Integrations]
-- GrowthBook: https://docs.growthbook.io/lib/ [SDK Docs]
-- GrowthBook: https://www.growthbook.io/blog/growthbook-version-5-1 [Changelog]
-- GrowthBook: https://www.growthbook.io/events/growthbook-5-1-office-hours [Blog/Announcements]
-- GrowthBook: https://docs.growthbook.io/integrations/llm-tracing [Integrations]
 - GrowthBook: https://docs.growthbook.io/app/product-analytics/explorer [Product/Features]
-- GrowthBook: https://docs.growthbook.io/integrations/ai-agents/agent-skills/experiments [MCP Docs]
-- GrowthBook: https://docs.growthbook.io/integrations/ai-agents/agent-skills [MCP Docs]
-- GrowthBook: https://github.com/growthbook/growthbook/releases/tag/v5.1.0 [Changelog]
-- GrowthBook: https://docs.growthbook.io/integrations/ai-agents/wizard [MCP Docs]
-- GrowthBook: https://docs.growthbook.io/integrations/ai-agents/agent-skills/feature-flags [MCP Docs]
-- GrowthBook: https://docs.growthbook.io/bandits/contextual [Methodology]
-- GrowthBook: https://docs.growthbook.io/app/holdouts [Methodology]
-- GrowthBook: https://www.growthbook.io/platform/mcp-server [Product/Features]
+- GrowthBook: https://www.youtube.com/watch?v=Mj8siPGMifo [Blog/Announcements]
 - Harness FME: https://www.harness.io/products/feature-management-experimentation/feature-management [Product/Features]
 - Harness FME: https://www.harness.io/security [Trust/Security]
 - Harness FME: https://www.harness.io/blog/harness-to-acquire-split [Blog/Announcements]
 - Harness FME: https://www.harness.io/products/feature-management-experimentation/release-monitoring [Product/Features]
-- Intelligems: https://docs.intelligems.io/general-features/visual-builder/ai-visual-builder.md [Product/Features]
 - Intelligems: https://docs.intelligems.io/developer-resources/mcp-server/examples-and-best-practices [MCP Docs]
-- Intelligems: https://docs.intelligems.io/developer-resources/mcp-server/claude.md [MCP Docs]
-- Intelligems: https://docs.intelligems.io/developer-resources/mcp-server/available-tools.md [MCP Docs]
+- Intelligems: https://www.intelligems.io/features/integrations [Integrations]
+- Intelligems: https://www.intelligems.io/ai [Product/Features]
+- Kameleoon: https://developers.kameleoon.com/ [Docs Root]
 - Kameleoon: https://docs.kameleoon.com/user-manual/ai-assist.md [Product/Features]
+- Kameleoon: https://docs.kameleoon.com/mcp/use-docs-with-ai.md [MCP Docs]
+- Kameleoon: https://www.kameleoon.com/eol-policy [Compliance]
+- Kameleoon: https://kameleoon.com/prompt-based-experimentation [Product/Features]
+- Kameleoon: https://developers.kameleoon.com/apis/automation-api-rest/ [API Reference]
+- Kameleoon: https://developers.kameleoon.com/feature-management-and-experimentation/versions/ [SDK Docs]
+- Kameleoon: https://developers.kameleoon.com/developer-tools/mcp-server [MCP Docs]
+- Kameleoon: https://www.kameleoon.com/pbx-ideate [Product/Features]
+- Kameleoon: https://developers.kameleoon.com/feature-management-and-experimentation/overview [Docs Root]
+- Kameleoon: https://kameleoon.com/platform/privacy-security [Trust/Security]
 - LaunchDarkly: https://launchdarkly.com/docs/guides/statistical-methodology/methodology-bayesian [Methodology]
 - LaunchDarkly: https://launchdarkly.com/docs/home/multi-armed-bandits [Methodology]
+- LaunchDarkly: https://launchdarkly.com/llms.txt [Sitemap]
 - LaunchDarkly: https://launchdarkly.com/docs/sdk [SDK Docs]
 - LaunchDarkly: https://launchdarkly.com/docs/home/ai-configs [Product/Features]
 - LaunchDarkly: https://launchdarkly.com/docs/guides/statistical-methodology/methodology-frequentist [Methodology]
 - LaunchDarkly: https://launchdarkly.com/docs/home/agentcontrol [Product/Features]
 - LaunchDarkly: https://docs.launchdarkly.com/ [Docs Root]
 - LaunchDarkly: https://launchdarkly.com/docs/home/warehouse-native/snowflake [Integrations]
+- Monetate: https://monetate.com/resource/simon-ai-acquired-by-monetate/ [Blog/Announcements]
+- Monetate: https://monetate.com/monet-ai/ [Product/Features]
+- Monetate: https://monetate.com/success-stories/ [Solutions/Customers]
+- Monetate: https://docs.monetate.com/ [Docs Root]
 - Monetate: https://developer.monetate.com/sdks [SDK Docs]
+- Monetate: https://monetate.com/sitemap.xml [Sitemap]
+- Monetate: https://monetate.com/feature-experimentation/ [Product/Features]
+- Monetate: https://docs.monetate.com/docs/integrations [Integrations]
+- Monetate: https://developer.monetate.com/ [API Reference]
+- Monetate: https://monetate.com/resource/monetate-unveils-experience-optimization-platform-merging-ai-powered-personalization-and-experimentation-for-enterprises/ [Blog/Announcements]
+- Monetate: https://monetate.com/product-recommendations [Product/Features]
+- Monetate: https://monetate.com/personalization-platform/ [Product/Features]
 - Omniconvert: https://www.omniconvert.com/explore/ab-testing [Product/Features]
 - Omniconvert: https://www.omniconvert.com/pulse [Product/Features]
 - Omniconvert: https://www.omniconvert.com/case-studies [Solutions/Customers]
-- Optimizely: https://www.optimizely.com/sitemap.xml [Sitemap]
-- PostHog: https://posthog.com/blog/posthog-cloud-eu [Blog/Announcements]
-- PostHog: https://posthog.com/docs/privacy/gdpr-compliance [Compliance]
-- PostHog: https://posthog.com/docs/settings/sso [Compliance]
+- Optimizely: https://www.optimizely.com/products/web-experimentation/ [Product/Features]
+- Optimizely: https://www.optimizely.com/trust-center/compliance [Compliance]
+- Optimizely: https://www.optimizely.com/products/ai [Product/Features]
+- Optimizely: https://www.optimizely.com/field-notes/articles/experimentation-mcp-server [Blog/Announcements]
+- Optimizely: https://www.optimizely.com/product-updates/ai [Blog/Announcements]
+- Optimizely: https://www.optimizely.com/field-notes/articles/ai-experimentation [Blog/Announcements]
+- Optimizely: https://www.optimizely.com/connectors/ [Integrations]
+- Optimizely: https://www.optimizely.com/trust-center/ai-ethics-policy [Trust/Security]
+- Optimizely: https://www.optimizely.com/trust-center/ [Trust/Security]
+- PostHog: https://posthog.com/self-driving [Product/Features]
+- PostHog: https://posthog.com/context-warehouse [Product/Features]
+- PostHog: https://posthog.com/docs/privacy/soc2 [Trust/Security]
 - Salesforce Personalization: https://compliance.salesforce.com/services/marketing-cloud-personalization [Trust/Security]
 - Shoplift: https://www.shoplift.ai/features/price-testing [Product/Features]
 - Shoplift: https://www.shoplift.ai/case-studies [Solutions/Customers]
 - Shoplift: https://www.shoplift.ai/features/subscription-testing [Product/Features]
+- SiteSpect (now part of Monetate): https://doc.sitespect.com/knowledge/cloud-release-notes-2025 [Changelog]
+- SiteSpect (now part of Monetate): https://doc.sitespect.com/ [Docs Root]
+- SiteSpect (now part of Monetate): https://doc.sitespect.com/knowledge/sitespect-security [Trust/Security]
+- SiteSpect (now part of Monetate): https://doc.sitespect.com/knowledge/third-party-integration [Integrations]
+- SiteSpect (now part of Monetate): https://doc.sitespect.com/knowledge/sitespect-api [API Reference]
+- SiteSpect (now part of Monetate): https://www.sitespect.com/gdpr-ccpa-support [Compliance]
+- SiteSpect (now part of Monetate): https://monetate.com/resource/simon-ai-acquired-by-monetate [Blog/Announcements]
 - Sitecore: https://doc.sitecore.com/sai/en/users/sitecoreai/marketer-mcp-and-agent-api-overview.html [MCP Docs]
-- Sitecore: https://doc.sitecore.com/personalize [Docs Root]
-- Sitecore: https://doc.sitecore.com/llms.txt [Sitemap]
 - Sitecore: https://www.sitecore.com/resources/glossary/m/marketer-mcp-model-context-protocol [Methodology]
+- Split: https://docs.split.io/reference/introduction [API Reference]
+- Split: https://docs.split.io/ [Docs Root]
+- Split: https://docs.split.io/llms.txt [Sitemap]
 - Split: https://www.harness.io/products/feature-management-experimentation/feature-management [Product/Features]
 - Statsig: https://www.statsig.com/blog/statsig-ai-features [Blog/Announcements]
-- Statsig: https://www.statsig.com/mcp [MCP Docs]
-- Statsig: https://docs.statsig.com/integrations/introduction [Integrations]
 - Statsig: https://www.statsig.com/blog/statsig-mcp-server-guide [Blog/Announcements]
 - Statsig: https://www.statsig.com/blog [Blog/Announcements]
-- Statsig: https://docs.statsig.com/compliance/ai_governance_security_privacy [Compliance]
-- Statsig: https://www.statsig.com/trust/security [Trust/Security]
-- Statsig: https://www.statsig.com/sitemap.xml [Sitemap]
-- Statsig: https://www.statsig.com/warehousepartner [Integrations]
-- Statsig: https://www.statsig.com/integrations [Integrations]
+- Symplify: https://symplify.com/integrations/ [Integrations]
+- Symplify: https://symplify.com/ai-predictive-marketing [Product/Features]
+- Symplify: https://symplify.com/press-room/open-ai-integration [Blog/Announcements]
+- Symplify: https://symplify.com/privacy-policy [Compliance]
+- Symplify: https://symplify.com/customer-stories [Solutions/Customers]
+- Symplify: https://symplify.com/communication/security-policy [Trust/Security]
 - Uniform: https://www.uniform.dev/features/personalization [Product/Features]
+- Uniform: https://docs.uniform.app/docs/guides/ai/scout/skills [Product/Features]
+- Uniform: https://docs.uniform.app/docs/guides/ai/scout [Product/Features]
+- Uniform: https://docs.uniform.app/docs/api [API Reference]
+- Uniform: https://docs.uniform.app/docs/changelog/shipped/uniform-mcp-server-in-developer-preview [MCP Docs]
 - Uniform: https://www.uniform.dev/privacy-policy [Compliance]
+- Uniform: https://docs.uniform.app [Docs Root]
+- Uniform: https://docs.uniform.app/docs/guides/ab-testing [Methodology]
+- Uniform: https://docs.uniform.app/docs/guides/ai/mcp-server [MCP Docs]
+- Uniform: https://docs.uniform.app/docs/changelog/shipped [Changelog]
+- Uniform: https://docs.uniform.app/docs/guides/ai/ai-rules [Docs Root]
 - Uniform: https://www.uniform.dev/visual-workspace [Product/Features]
+- Uniform: https://docs.uniform.app/docs/guides/regions [Compliance]
+- Uniform: https://docs.uniform.app/docs/integrations/data/google-analytics [Integrations]
 - Uniform: https://www.uniform.dev/dpa [Compliance]
-- Uniform: https://sdk.uniform.app/ [SDK Docs]
 - Uniform: https://www.uniform.dev/customers [Solutions/Customers]
+- Uniform: https://docs.uniform.app/docs/guides/ai/scout/use-cases-and-capabilities [Product/Features]
 - Uniform: https://www.uniform.dev/features/ai-agents [Product/Features]
+- Uniform: https://docs.uniform.app/docs/integrations/sso [Trust/Security]
+- Uniform: https://docs.uniform.app/docs/changelog/shipped/uniform-mcp-enhancements [Changelog]
+- Uniform: https://docs.uniform.app/docs/guides/personalization/edge-side-personalization [Methodology]
+- Uniform: https://docs.uniform.app/docs/guides/ai/scout/connect-mcp-servers [MCP Docs]
 - Uniform: https://www.uniform.dev/features/ab-testing [Product/Features]
 - Uniform: https://www.uniform.dev/msa [Compliance]
 - Uniform: https://www.uniform.dev/integrations [Integrations]
 - Varify.io: https://varify.io/en/userdocumentation/server-side-a-b-testing [SDK Docs]
 - Varify.io: https://varify.io/en/userdocumentation/ [Docs Root]
-- Varify.io: https://varify.io/en/integrations/google-analytics-4 [Integrations]
+- Varify.io: https://varify.io/sitemap_index.xml [Sitemap]
 - Varify.io: https://varify.io/en/userdocumentation/iso-27001 [Compliance]
 - Webflow Optimize: https://developers.webflow.com/llms.txt [Sitemap]
 - Webflow Optimize: https://developers.webflow.com/mcp/tools/data-tools.md [MCP Docs]
 - Webflow Optimize: https://webflow.com/updates/optimize-integrations [Blog/Announcements]
 - Webflow Optimize: https://webflow.com/blog/the-agentic-web-is-here [Blog/Announcements]
+- Webflow Optimize: https://developers.webflow.com/mcp/tools/designer-tools.md [MCP Docs]
 - Webflow Optimize: https://webflow.com/ai [Product/Features]
 - Webflow Optimize: https://webflow.com/ai-site-builder [Product/Features]
 - Webtrends Optimize: https://docs.webtrends-optimize.com/en/articles/10697353-integrations-snowflake-pull [Integrations]
-- Webtrends Optimize: https://www.webtrends-optimize.com/solutions/feature-list [Product/Features]
 - Webtrends Optimize: https://docs.webtrends-optimize.com/en/articles/9271819-ots-api-guide-for-server-side-testing [API Reference]
-- Webtrends Optimize: https://www.webtrends-optimize.com/privacy [Compliance]
 - Webtrends Optimize: https://www.webtrends-optimize.com/ai [Product/Features]
 - Wingify: https://help.wingify.com/hc/en-us/articles/58792565345305-Connect-Wingify-with-AI-Tools-using-Wingify-s-MCP-Server [MCP Docs]
+- Wingify: https://github.com/wingify/wingify-fme-mcp [MCP Docs]
+- Wingify: https://help.wingify.com/hc/en-us/articles/58756267733401-Overview-of-Wingify-Products [Docs Root]
+- Zoho PageSense: https://www.zoho.com/pagesense/sitemap.xml [Sitemap]
 - Zoho PageSense: https://www.zoho.com/compliance.html [Trust/Security]
 
-## LOW: marketing copy churn (7)
+## LOW: marketing copy churn (11)
+- ABlyft: https://ablyft.com/ [Homepage]
+- Amplitude: https://amplitude.com/web-experimentation [Homepage]
+- Croct: https://croct.com/ [Homepage]
 - Intelligems: https://www.intelligems.io/ [Homepage]
+- Kameleoon: https://www.kameleoon.com/ [Homepage]
 - Monetate: https://monetate.com/ [Homepage]
 - Shoplift: https://www.shoplift.ai/ [Homepage]
-- Statsig: https://www.statsig.com/ [Homepage]
-- Uniform: https://www.uniform.dev/ [Homepage]
+- SiteSpect (now part of Monetate): https://www.sitespect.com/ [Homepage]
+- Split: https://www.split.io/ [Homepage]
+- Symplify: https://symplify.com/conversion-experimentation/ [Homepage]
 - Webflow Optimize: https://webflow.com/feature/optimize [Homepage]
-- Webtrends Optimize: https://www.webtrends-optimize.com/ [Homepage]
 
-## ERRORS (62)
+## ERRORS (59)
 - Adobe Target: https://business.adobe.com/products/target/adobe-target [Homepage]
 - Adobe Target: https://business.adobe.com/products/target/experimentation-optimization.html [Product/Features]
+- Adobe Target: https://experienceleague.adobe.com/en/docs/target/using/introduction/how-target-works [Docs Root] status 404
 - Adobe Target: https://business.adobe.com/blog/adobe-target-announces-redesigned-user-interface-with-generative-ai-features [Blog/Announcements]
 - Adobe Target: https://www.adobe.com/trust/compliance/compliance-list.html [Trust/Security] status 403
 - Adobe Target: https://business.adobe.com/sitemap.xml [Sitemap]
 - Adobe Target: https://business.adobe.com/products/target/personalized-interactions.html [Product/Features]
 - Adobe Target: https://helpx.adobe.com/legal/product-descriptions/adobe-target.html [Pricing] status 403
+- Amplitude: https://amplitude.com/ai-visibility [Product/Features] status 404
 - Contentful Personalization: https://www.contentful.com/developers/docs/personalization/optimization-sdk/overview [SDK Docs] status 429
 - Contentful Personalization: https://www.contentful.com/developers/docs/personalization/insights/ [API Reference] status 429
 - Contentful Personalization: https://www.contentful.com/marketplace/app/ninetailed-personalization [Integrations] status 429
@@ -168,13 +234,14 @@ Scanned 644 URLs. 29 vendor(s) with real changes, 62 error(s), 230 noisy.
 - Contentful Personalization: https://www.contentful.com/sitemap.xml [Sitemap] status 429
 - Contentful Personalization: https://www.contentful.com/blog/introducing-contentful-personalization [Blog/Announcements] status 429
 - Contentful Personalization: https://www.contentful.com/pricing/ [Pricing] status 429
-- Contentful Personalization: https://www.contentful.com/solutions/personalization [Solutions/Customers] status 429
-- Contentful Personalization: https://www.contentful.com/developers/docs/personalization/ [Docs Root] status 429
+- Contentful Personalization: https://www.contentful.com/solutions/personalization [Solutions/Customers]
+- Contentful Personalization: https://www.contentful.com/developers/docs/personalization/ [Docs Root]
 - Contentful Personalization: https://www.contentful.com/products/personalization [Product/Features] status 429
 - Contentful Personalization: https://www.contentful.com/blog/welcoming-ninetailed-contentful [Blog/Announcements] status 429
 - Contentful Personalization: https://www.contentful.com/personalization [Homepage] status 429
 - Convert: https://convert.com/features/full-stack [Product/Features] status 403 streak 3
 - Convert: https://www.convert.com/integrations/ [Integrations] status 403
+- Convert: https://www.convert.com/sitemap.xml [Sitemap] status 403
 - Convert: https://www.convert.com/developer [API Reference] status 403
 - Convert: https://www.convert.com/blog/ [Blog/Announcements] status 403 streak 3
 - Convert: https://www.convert.com/blog/ai/ [Blog/Announcements] status 403 streak 3
@@ -185,10 +252,6 @@ Scanned 644 URLs. 29 vendor(s) with real changes, 62 error(s), 230 noisy.
 - Convert: https://convert.com/llm-info [Product/Features] status 403
 - Convert: https://convert.com/gdpr/dpa [Compliance] status 403
 - Datadog: https://trust.datadoghq.com/ [Trust/Security] status 403
-- Dynamic Yield: https://dy.dev/changelog [Changelog] status 404
-- Dynamic Yield: https://support.dynamicyield.com/hc/en-us/articles/360014076018-Single-Sign-On-SSO-Integration [Compliance] status 403
-- Dynamic Yield: https://support.dynamicyield.com/ [Docs Root] status 403
-- Dynamic Yield: https://support.dynamicyield.com/hc/en-us/articles/29314031599389-Dynamic-Yield-Mobile-SDKs [SDK Docs] status 403
 - Evolv AI: https://support.evolv.ai/hc/en-us/articles/4403709383955-Integrating-with-Google-Analytics [Integrations]
 - Evolv AI: https://support.evolv.ai/hc/en-us [Docs Root]
 - Evolv AI: https://support.evolv.ai/hc/en-us/articles/4403940019347-Adobe-Analytics-Integration-and-Data-Accuracy [Integrations]
@@ -197,12 +260,10 @@ Scanned 644 URLs. 29 vendor(s) with real changes, 62 error(s), 230 noisy.
 - Harness FME: https://developer.harness.io/docs/feature-management-experimentation/release-agent [Product/Features] status 404
 - Harness FME: https://developer.harness.io/docs/feature-management-experimentation/experimentation/experiment-results/analyzing-experiment-results/dimensional-analysis [Methodology] status 404
 - Harness FME: https://www.harness.io/blog/ai-powered-feature-management-with-harness-mcp-server-and-claude-code [MCP Docs] status 404
-- Kameleoon: https://developers.kameleoon.com/ [Docs Root]
-- Kameleoon: https://developers.kameleoon.com/apis/automation-api-rest/ [API Reference]
-- Kameleoon: https://developers.kameleoon.com/feature-management-and-experimentation/versions/ [SDK Docs]
-- Kameleoon: https://developers.kameleoon.com/developer-tools/mcp-server [MCP Docs]
-- Kameleoon: https://developers.kameleoon.com/feature-management-and-experimentation/overview [Docs Root]
-- LaunchDarkly: https://launchdarkly.com/llms.txt [Sitemap] status 404
+- Mastercard Dynamic Yield: https://dy.dev/changelog [Changelog] status 404
+- Mastercard Dynamic Yield: https://support.dynamicyield.com/hc/en-us/articles/360014076018-Single-Sign-On-SSO-Integration [Compliance] status 403
+- Mastercard Dynamic Yield: https://support.dynamicyield.com/ [Docs Root] status 403
+- Mastercard Dynamic Yield: https://support.dynamicyield.com/hc/en-us/articles/29314031599389-Dynamic-Yield-Mobile-SDKs [SDK Docs] status 403
 - Optimizely: https://support.optimizely.com/hc/en-us/articles/29328842964109-Contextual-bandits [Methodology] status 404
 - Salesforce Personalization: https://developer.salesforce.com/docs/platform/hosted-mcp-servers/guide/products-supporting-mcp.html [MCP Docs] status 403
 - Salesforce Personalization: https://developer.salesforce.com/docs/marketing/personalization/guide/ [Docs Root] status 403
@@ -217,234 +278,240 @@ Scanned 644 URLs. 29 vendor(s) with real changes, 62 error(s), 230 noisy.
 - Symplify: https://help.symplify.com/ [Docs Root] status 403
 - Webflow Optimize: https://help.webflow.com/hc/en-us/articles/33609390628243-Intro-to-Webflow-Optimize [Docs Root] status 403
 
-## NOISY (likely hash noise) (230)
-- AB Tasty: https://docs.abtasty.com/ [Docs Root] streak 4
-- ABsmartly: https://github.com/absmartly [SDK Docs] streak 5
-- Amplitude: https://amplitude.com/docs/data/destination-catalog/google-bigquery [Integrations] streak 5
-- Amplitude: https://amplitude.com/roadmap [Blog/Announcements] streak 4
-- Amplitude: https://amplitude.com/docs/data/source-catalog/databricks [Integrations] streak 5
-- Amplitude: https://amplitude.com/docs [Docs Root] streak 4
-- Amplitude: https://amplitude.com/docs/llms.txt [Sitemap] streak 4
-- Amplitude: https://amplitude.com/pricing [Pricing] streak 5
-- Amplitude: https://amplitude.com/blog/amplitude-mcp [Blog/Announcements] streak 5
-- Amplitude: https://amplitude.com/blog/ai-agents [Blog/Announcements] streak 5
-- Amplitude: https://amplitude.com/ [Homepage] streak 5
-- Amplitude: https://amplitude.com/docs/sdks [SDK Docs] streak 5
-- Amplitude: https://amplitude.com/docs/apis [API Reference] streak 5
-- Amplitude: https://amplitude.com/docs/amplitude-ai/amplitude-mcp [MCP Docs] streak 5
-- Amplitude: https://amplitude.com/docs/data/warehouse-native/overview [Methodology] streak 5
-- Amplitude: https://amplitude.com/docs/feature-experiment/overview [Product/Features] streak 5
-- Amplitude: https://amplitude.com/releases [Changelog] streak 5
-- Amplitude: https://amplitude.com/releases/feed.xml [Changelog] streak 9
-- Compose: https://apps.shopify.com/compose-app [Solutions/Customers] streak 5
-- Conductrics: https://support.conductrics.com/changelog [Changelog] streak 5
-- Confidence (Spotify): https://confidence.spotify.com/blog/when-ai-writes-the-code [Blog/Announcements] streak 4
-- Confidence (Spotify): https://confidence.spotify.com/pricing [Pricing] streak 5
-- Confidence (Spotify): https://github.com/spotify/confidence-resolver [API Reference] streak 5
-- Confidence (Spotify): https://confidence.spotify.com/ [Homepage] streak 4
-- Convert: https://www.convert.com/ [Homepage] streak 4
-- Croct: https://blog.croct.com [Blog/Announcements] streak 5
-- Croct: https://github.com/croct-tech/plug-next [SDK Docs] streak 5
-- Datadog: https://docs.datadoghq.com/experiments/mcp_tools/ [MCP Docs] streak 3
-- Datadog: https://docs.datadoghq.com/mcp_server/tools/ [MCP Docs] streak 3
-- Datadog: https://docs.datadoghq.com/mcp_server/setup/ [MCP Docs] streak 3
-- Datadog: https://www.datadoghq.com/legal/hipaa-eligible-services/ [Compliance] streak 3
-- Datadog: https://docs.datadoghq.com/experiments/plan_and_launch_experiments/ [Methodology] streak 3
-- Datadog: https://www.datadoghq.com/pricing/list/ [Pricing] streak 3
-- Datadog: https://docs.datadoghq.com/data_security/hipaa_compliance/ [Compliance] streak 3
-- Datadog: https://www.datadoghq.com/blog/experiments/ [Blog/Announcements] streak 3
-- Datadog: https://www.datadoghq.com/product/experiments/ [Homepage] streak 3
-- Datadog: https://docs.datadoghq.com/experiments/ [Docs Root] streak 3
-- Dynamic Yield: https://www.dynamicyield.com/clients [Solutions/Customers] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/security [Trust/Security] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/experience-apis [Product/Features] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/adaptml [Product/Features] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/experience-os [Product/Features] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/shopping-muse [Product/Features] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/blog/shopping-muse-announcement [Blog/Announcements] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/partners [Integrations] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/ [Homepage] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/blog/transform-search-with-experience-search-ai [Blog/Announcements] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/recommendations [Product/Features] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/element [Product/Features] streak 4
-- Dynamic Yield: https://www.dynamicyield.com/compliance [Trust/Security] streak 4
-- FigPii: https://apps.shopify.com/figpii [Solutions/Customers] streak 5
-- FigPii: https://kb.figpii.com/category/198-integrations [Integrations] streak 4
-- GrowthBook: https://www.growthbook.io/platform/security [Trust/Security] streak 5
-- GrowthBook: https://www.growthbook.io/sitemap.xml [Sitemap] streak 5
-- GrowthBook: https://www.growthbook.io/platform/ai-native-development [Product/Features] streak 5
-- GrowthBook: https://github.com/growthbook/growthbook/releases [Changelog] streak 5
-- GrowthBook: https://www.growthbook.io/blog/agent-experience [Blog/Announcements] streak 5
-- GrowthBook: https://www.growthbook.io/blog/growthbook-version-5-0 [Changelog] streak 5
-- GrowthBook: https://www.growthbook.io/ [Homepage] streak 5
-- GrowthBook: https://www.growthbook.io/platform/warehouse-native [Product/Features] streak 5
-- GrowthBook: https://docs.growthbook.io/warehouses/clickhouse [Integrations] streak 5
-- GrowthBook: https://docs.growthbook.io/llms.txt [Sitemap] streak 5
-- GrowthBook: https://docs.growthbook.io/integrations/ai [Methodology] streak 5
-- GrowthBook: https://www.growthbook.io/blog/ai-visual-editor-from-idea-to-live-experiment-in-minutes [Blog/Announcements] streak 5
-- GrowthBook: https://docs.growthbook.io/bandits/overview [Methodology] streak 5
-- GrowthBook: https://github.com/growthbook/skills [SDK Docs] streak 7
-- GrowthBook: https://www.growthbook.io/blog [Blog/Announcements] streak 5
-- Harness FME: https://www.harness.io/blog/introducing-harness-ai-devops-agent-for-ai-infused-software-delivery [Blog/Announcements] streak 5
-- Harness FME: https://www.harness.io/products/feature-management-experimentation [Homepage] streak 5
-- Harness FME: https://www.harness.io/blog/introducing-autonomous-worker-agents [Blog/Announcements] streak 5
-- Harness FME: https://developer.harness.io/docs/platform/authentication/single-sign-on-for-harness-mcp [MCP Docs] streak 4
-- Harness FME: https://developer.harness.io/docs/feature-management-experimentation [Docs Root] streak 4
-- Harness FME: https://www.harness.io/customers/customers-index?module-name=Feature+Management+%26+Experimentation [Solutions/Customers] streak 3
-- Harness FME: https://developer.harness.io/llms.txt [Sitemap] streak 4
-- Harness FME: https://developer.harness.io/docs/platform/harness-ai/harness-mcp-server/ [MCP Docs] streak 4
-- Harness FME: https://www.harness.io/blog/mcp-announcement [Blog/Announcements] streak 5
-- Harness FME: https://developer.harness.io/docs/platform/harness-ai/harness-agents/ [Product/Features] streak 4
-- Harness FME: https://developer.harness.io/docs/feature-management-experimentation/sdks-and-infrastructure [SDK Docs] streak 4
-- Intelligems: https://docs.intelligems.io/developer-resources/javascript-api [SDK Docs] streak 4
-- Intelligems: https://www.intelligems.io/resources/product-updates [Changelog] streak 5
-- Intelligems: https://www.intelligems.io/resources/blog/using-ai-with-intelligems-use-cases-that-are-possible-right-now [Blog/Announcements] streak 4
-- Intelligems: https://www.intelligems.io/resources/customer-stories [Solutions/Customers] streak 4
-- Intelligems: https://docs.intelligems.io/developer-resources/javascript-api [API Reference] streak 4
-- Intelligems: https://docs.intelligems.io/developer-resources/mcp-server [MCP Docs] streak 5
-- Intelligems: https://docs.intelligems.io/llms.txt [Sitemap] streak 4
-- Intelligems: https://www.intelligems.io/sitemap.xml [Sitemap] streak 5
-- Intelligems: https://docs.intelligems.io/ [Docs Root] streak 5
-- Intelligems: https://www.intelligems.io/pricing [Pricing] streak 4
-- Intelligems: https://apps.shopify.com/intelligems [Solutions/Customers] streak 5
-- Kameleoon: https://docs.kameleoon.com/user-manual/recommendations-and-merchandising/recommendations/manage-recommendation-strategies [Product/Features] streak 3
-- Kameleoon: https://docs.kameleoon.com/llms.txt [Sitemap] streak 5
-- Kameleoon: https://docs.kameleoon.com/mcp/claude-connector.md [MCP Docs] streak 4
-- Kameleoon: https://www.kameleoon.com/customers [Solutions/Customers] streak 3
-- Kameleoon: https://docs.kameleoon.com/mcp/mcp-server [MCP Docs] streak 3
-- Kameleoon: https://docs.kameleoon.com/mcp/mcp-airtable-guide [MCP Docs] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/prompt-based-experimentation-faq [Product/Features] streak 3
-- Kameleoon: https://kameleoon.com/blog/kameleoon-ai-copilot-changes-how-teams-experiment [Blog/Announcements] streak 4
-- Kameleoon: https://help.kameleoon.com/integrations/data-warehouses/snowflake/use-snowflake-as-a-destination [Integrations] streak 3
-- Kameleoon: https://www.kameleoon.com/blog/what-is-an-mcp-server [Blog/Announcements] streak 4
-- Kameleoon: https://docs.kameleoon.com/user-manual/ai-predictive-targeting/enable-ai-predictive-targeting-on-a-goal [Product/Features] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/master-prompts [Product/Features] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/import-designs-from-figma [Product/Features] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-ideate/what-powers-pbx-ideate [Product/Features] streak 3
-- Kameleoon: https://www.kameleoon.com/sitemap.xml [Sitemap] streak 4
-- Kameleoon: https://kameleoon.com/blog/pbx-2-0-is-changing-testing-again [Blog/Announcements] streak 4
-- Kameleoon: https://docs.kameleoon.com/mcp/mcp-notion-guide [MCP Docs] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-ideate/pbx-ideate-freemium [Pricing] streak 3
-- Kameleoon: https://docs.kameleoon.com/developer-docs/home/developer-docs-overview [Docs Root] streak 3
-- Kameleoon: https://www.kameleoon.com/product-roadmap [Changelog] streak 3
-- Kameleoon: https://kameleoon.com/blog/kameleoon-predicttm-your-visitors-enjoy-experiences-customized-their-purchase-intention [Blog/Announcements] streak 4
-- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/pbx-configure [Product/Features] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/integrations/data-warehouses/databricks/setting-up-databricks [Integrations] streak 3
-- Kameleoon: https://kameleoon.com/blog/how-ai-really-influencing-experimentation [Blog/Announcements] streak 4
-- Kameleoon: https://help.kameleoon.com/integrations/data-warehouses/bigquery/use-bigquery-as-a-destination [Integrations] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/experiment-analytics/statistical-methods/winsorization [Methodology] streak 3
-- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/create-a-prompt-based-experiment [Product/Features] streak 3
-- Kameleoon: https://kameleoon.com/blog/announcing-kameleoons-soc-2-compliance [Blog/Announcements] streak 4
-- LaunchDarkly: https://launchdarkly.com/solutions/release-ai-built-code [Product/Features] streak 5
-- LaunchDarkly: https://launchdarkly.com/pricing [Pricing] streak 5
-- LaunchDarkly: https://launchdarkly.com/docs/llms.txt [Sitemap] streak 5
-- LaunchDarkly: https://launchdarkly.com/solutions/run-experiments [Product/Features] streak 5
-- LaunchDarkly: https://launchdarkly.com/docs/home/getting-started/mcp-local [MCP Docs] streak 4
-- LaunchDarkly: https://launchdarkly.com/docs/home/getting-started/mcp-hosted [MCP Docs] streak 5
-- LaunchDarkly: https://launchdarkly.com/docs/home/infrastructure/eu [Compliance] streak 4
-- LaunchDarkly: https://launchdarkly.com/docs/home/experimentation/health-checks [Methodology] streak 4
-- LaunchDarkly: https://launchdarkly.com/docs/home/infrastructure/federal [Compliance] streak 4
-- LaunchDarkly: https://launchdarkly.com/customer-stories [Solutions/Customers] streak 5
-- LaunchDarkly: https://launchdarkly.com/docs/home/getting-started/mcp [MCP Docs] streak 5
-- LaunchDarkly: https://launchdarkly.com/changelog/ [Changelog] streak 5
-- LaunchDarkly: https://launchdarkly.com/ [Homepage] streak 5
-- LaunchDarkly: https://launchdarkly.com/integrations [Integrations] streak 5
-- LaunchDarkly: https://launchdarkly.com/changelog/alerts-anomaly-detection [Blog/Announcements] streak 5
-- LaunchDarkly: https://launchdarkly.com/security [Trust/Security] streak 5
-- Omniconvert: https://www.omniconvert.com/pricing/ [Pricing] streak 4
-- Omniconvert: https://www.omniconvert.com/privacy-security [Trust/Security] streak 4
-- Omniconvert: https://www.omniconvert.com/sitemap.xml [Sitemap] streak 5
-- Omniconvert: https://www.omniconvert.com/ [Homepage] streak 4
-- Omniconvert: https://www.omniconvert.com/nexus [Product/Features] streak 4
-- Omniconvert: https://help.omniconvert.com/kba/server-side-testing [SDK Docs] streak 3
-- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/docs/introduction [Docs Root] streak 4
-- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/changelog [Changelog] streak 3
-- Optimizely: https://support.optimizely.com/hc/en-us/articles/36354416686477-Optimizely-Opal-overview [Product/Features] streak 4
-- Optimizely: https://support.optimizely.com/hc/en-us/articles/45740092135693-Optimizely-Analytics-MCP-server-overview [MCP Docs] streak 3
-- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/docs/sdk-reference-guides [SDK Docs] streak 4
-- Optimizely: https://support.optimizely.com/hc/en-us/articles/45321466744205-Install-Optimizely-Experimentation-MCP-server [MCP Docs] streak 3
-- Optimizely: https://support.optimizely.com/hc/en-us/articles/45320607594893-Optimizely-Experimentation-MCP-server-overview [MCP Docs] streak 3
-- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/docs/sdk-reference-guides streak 4
-- Optimizely: https://support.optimizely.com/hc/en-us/articles/19633740334477-AI-variation-generator-for-text-based-elements [Methodology] streak 3
-- Optimizely: https://www.optimizely.com/ [Homepage] streak 4
-- Optimizely: https://www.optimizely.com/en/sitemap.xml [Sitemap] streak 3
-- Optimizely: https://docs.developers.optimizely.com/ [Docs Root] streak 4
-- PostHog: https://posthog.com/docs/model-context-protocol/faq [MCP Docs] streak 4
-- PostHog: https://posthog.com/docs [Docs Root] streak 5
-- PostHog: https://posthog.com/docs/api [API Reference] streak 5
-- PostHog: https://posthog.com/ [Homepage] streak 4
-- PostHog: https://posthog.com/changelog [Changelog] streak 5
-- PostHog: https://posthog.com/docs/privacy/hipaa-compliance [Compliance] streak 3
-- PostHog: https://posthog.com/docs/posthog-ai [Product/Features] streak 4
-- PostHog: https://posthog.com/docs/model-context-protocol [MCP Docs] streak 5
-- PostHog: https://posthog.com/docs/experiments/surfaces/mcp [MCP Docs] streak 4
-- PostHog: https://posthog.com/docs/cdp/sources/snowflake [Integrations] streak 5
-- PostHog: https://posthog.com/docs/cdp/sources/redshift [Integrations] streak 5
-- PostHog: https://posthog.com/customers [Solutions/Customers] streak 5
-- PostHog: https://posthog.com/docs/data-warehouse/sources [Methodology] streak 5
-- PostHog: https://posthog.com/docs/feature-flags/surfaces/mcp [MCP Docs] streak 4
-- PostHog: https://posthog.com/docs/mcp-analytics [Product/Features] streak 4
-- PostHog: https://posthog.com/handbook/who-we-build-for [Solutions/Customers] streak 3
-- PostHog: https://posthog.com/docs/cli [Docs Root] streak 4
-- PostHog: https://posthog.com/llms.txt [Sitemap] streak 5
-- PostHog: https://posthog.com/docs/cdp/sources/bigquery [Integrations] streak 5
-- PostHog: https://posthog.com/sitemap/sitemap-0.xml [Sitemap] streak 5
-- PostHog: https://posthog.com/docs/libraries [SDK Docs] streak 5
-- PostHog: https://posthog.com/docs/model-context-protocol/tools [MCP Docs] streak 5
-- PostHog: https://posthog.com/pricing [Pricing] streak 5
-- Shoplift: https://docs.shoplift.ai/test/javascript-api [SDK Docs] streak 5
-- Shoplift: https://docs.shoplift.ai/account/plans-and-billing/updates-to-our-pricing-9-25 [Changelog] streak 5
-- Shoplift: https://www.shoplift.ai/features/campaigns [Product/Features] streak 5
-- Shoplift: https://www.shoplift.ai/sitemap.xml [Sitemap] streak 5
-- Shoplift: https://docs.shoplift.ai/test/javascript-api [API Reference] streak 5
-- Shoplift: https://docs.shoplift.ai/ [Docs Root] streak 4
-- Sitecore: https://www.sitecore.com/sitemap.xml [Sitemap] streak 5
-- Sitecore: https://www.sitecore.com/resources/insights/security-privacy/hipaa-readiness [Compliance] streak 4
-- Sitecore: https://www.sitecore.com/platform/ai-search [Product/Features] streak 4
-- Sitecore: https://www.sitecore.com/platform/ai-innovation-lab [Product/Features] streak 4
-- Sitecore: https://www.sitecore.com/platform/conversion-optimization [Product/Features] streak 4
-- Sitecore: https://doc.sitecore.com/sai/en/users/sitecoreai/integrating-sitecore-with-agentic-platforms.html [Integrations] streak 5
-- Sitecore: https://doc.sitecore.com/sai/en/users/sitecoreai/ai-capabilities-in-sitecoreai.html [Product/Features] streak 5
-- Sitecore: https://doc.sitecore.com/cdp/en/developers/api/index.html streak 4
-- Sitecore: https://www.sitecore.com/legal/compliance-certs [Trust/Security] streak 4
-- Sitecore: https://www.sitecore.com/platform/use-cases/connect-ai-assistants-with-mcp [Product/Features] streak 4
-- Sitecore: https://doc.sitecore.com/cdp/en/developers/api/index.html [API Reference] streak 4
-- Sitecore: https://doc.sitecore.com/sai/en/users/sitecoreai/personalize.html [Docs Root] streak 5
-- Sitecore: https://www.sitecore.com/products/personalize [Homepage] streak 4
-- Split: https://www.harness.io/customers/customers-index?module-name=Feature+Management+%26+Experimentation [Solutions/Customers] streak 3
-- Statsig: https://docs.statsig.com/console-api/introduction [API Reference] streak 5
-- Statsig: https://docs.statsig.com/ [Docs Root] streak 4
-- Statsig: https://docs.statsig.com/integrations/mcp/cursor [MCP Docs] streak 4
-- Statsig: https://www.statsig.com/updates [Changelog] streak 5
-- Statsig: https://docs.statsig.com/stats-engine/methodologies/srm-checks [Methodology] streak 4
-- Statsig: https://docs.statsig.com/experiments/advanced-setup/bayesian [Methodology] streak 4
-- Statsig: https://docs.statsig.com/integrations/mcp [MCP Docs] streak 4
-- Statsig: https://docs.statsig.com/api-reference/autotune/get-ranked-list-for-contextual-bandit [API Reference] streak 3
-- Statsig: https://docs.statsig.com/experiments/exploring-results/interaction-detection [Methodology] streak 4
-- Statsig: https://docs.statsig.com/experiments/advanced-setup/sequential-testing [Methodology] streak 4
-- Statsig: https://docs.statsig.com/sdks/getting-started [SDK Docs] streak 5
-- Statsig: https://docs.statsig.com/integrations/mcp/manual-setup [MCP Docs] streak 4
-- Statsig: https://docs.statsig.com/experiments/statistical-methods/methodologies/cuped [Methodology] streak 5
-- Statsig: https://docs.statsig.com/llms.txt [Sitemap] streak 4
-- Statsig: https://docs.statsig.com/ai-evals/overview [Product/Features] streak 4
-- Symplify: https://packagist.org/packages/symplify-conversion/sst-sdk-php [SDK Docs] streak 5
-- Uniform: https://docs.uniform.app/sitemap.xml [Sitemap] streak 4
-- Uniform: https://www.uniform.dev/blogs [Blog/Announcements] streak 4
-- Varify.io: https://varify.io/en/functions [Product/Features] streak 5
-- Varify.io: https://varify.io/en/ai-powered-ab-testing-platforms [Product/Features] streak 4
-- Varify.io: https://varify.io/en/ab-testing-flat-rate-pricing [Product/Features] streak 4
-- Varify.io: https://varify.io/en/ [Homepage] streak 5
-- Varify.io: https://varify.io/en/plans/ [Pricing] streak 5
-- Webflow Optimize: https://github.com/webflow/mcp-server [MCP Docs] streak 5
-- Webflow Optimize: https://webflow.com/apps/compliance [Compliance] streak 4
-- Webflow Optimize: https://github.com/webflow/js-webflow-api [SDK Docs] streak 5
-- Webtrends Optimize: https://docs.webtrends-optimize.com/en [Docs Root] streak 4
-- Wingify: https://wingify.com/pricing/ [Pricing] streak 3
-- Wingify: https://wingify.com/wingz-ai/ [Product/Features] streak 3
-- Wingify: https://developers.wingify.com/v2/docs/fme-mcp-server [MCP Docs] streak 3
-- Wingify: https://wingify.com/blog/wingz-ai-layer/ [Blog/Announcements] streak 3
-- Wingify: https://wingify.com/experimentation/ [Product/Features] streak 3
-- Wingify: https://wingify.com/ [Homepage] streak 3
-- Wingify: https://wingify.com/news/vwo-and-ab-tasty-combine/ [Blog/Announcements] streak 3
-- Wingify: https://wingify.com/blog/inside-wingify-digital-experience-optimization/ [Blog/Announcements] streak 3
-- Zoho PageSense: https://www.zoho.com/sitemap.xml [Sitemap] streak 5
+## NOISY (likely hash noise) (236)
+- AB Tasty: https://docs.abtasty.com/ [Docs Root] streak 5
+- ABsmartly: https://github.com/absmartly [SDK Docs] streak 6
+- Amplitude: https://amplitude.com/docs/data/destination-catalog/google-bigquery [Integrations] streak 6
+- Amplitude: https://amplitude.com/roadmap [Blog/Announcements] streak 5
+- Amplitude: https://amplitude.com/docs/data/source-catalog/databricks [Integrations] streak 6
+- Amplitude: https://amplitude.com/docs [Docs Root] streak 5
+- Amplitude: https://amplitude.com/docs/llms.txt [Sitemap] streak 5
+- Amplitude: https://amplitude.com/pricing [Pricing] streak 6
+- Amplitude: https://amplitude.com/blog/amplitude-mcp [Blog/Announcements] streak 6
+- Amplitude: https://amplitude.com/blog/ai-agents [Blog/Announcements] streak 6
+- Amplitude: https://amplitude.com/ [Homepage] streak 6
+- Amplitude: https://amplitude.com/docs/sdks [SDK Docs] streak 6
+- Amplitude: https://amplitude.com/docs/apis [API Reference] streak 6
+- Amplitude: https://amplitude.com/docs/amplitude-ai/amplitude-mcp [MCP Docs] streak 6
+- Amplitude: https://amplitude.com/docs/data/warehouse-native/overview [Methodology] streak 6
+- Amplitude: https://amplitude.com/docs/feature-experiment/overview [Product/Features] streak 6
+- Amplitude: https://amplitude.com/releases [Changelog] streak 6
+- Amplitude: https://amplitude.com/releases/feed.xml [Changelog] streak 10
+- Compose: https://apps.shopify.com/compose-app [Solutions/Customers] streak 6
+- Conductrics: https://support.conductrics.com/changelog [Changelog] streak 6
+- Confidence (Spotify): https://confidence.spotify.com/pricing [Pricing] streak 6
+- Confidence (Spotify): https://github.com/spotify/confidence-resolver [API Reference] streak 6
+- Confidence (Spotify): https://confidence.spotify.com/ [Homepage] streak 5
+- Convert: https://www.convert.com/ [Homepage] streak 5
+- Croct: https://blog.croct.com [Blog/Announcements] streak 6
+- Croct: https://github.com/croct-tech/plug-next [SDK Docs] streak 6
+- Datadog: https://docs.datadoghq.com/experiments/mcp_tools/ [MCP Docs] streak 4
+- Datadog: https://docs.datadoghq.com/mcp_server/tools/ [MCP Docs] streak 4
+- Datadog: https://docs.datadoghq.com/mcp_server/setup/ [MCP Docs] streak 4
+- Datadog: https://www.datadoghq.com/legal/hipaa-eligible-services/ [Compliance] streak 4
+- Datadog: https://docs.datadoghq.com/experiments/plan_and_launch_experiments/ [Methodology] streak 4
+- Datadog: https://www.datadoghq.com/pricing/list/ [Pricing] streak 4
+- Datadog: https://docs.datadoghq.com/data_security/hipaa_compliance/ [Compliance] streak 4
+- Datadog: https://www.datadoghq.com/blog/experiments/ [Blog/Announcements] streak 4
+- Datadog: https://www.datadoghq.com/product/experiments/ [Homepage] streak 4
+- Datadog: https://docs.datadoghq.com/experiments/ [Docs Root] streak 4
+- FigPii: https://apps.shopify.com/figpii [Solutions/Customers] streak 6
+- FigPii: https://kb.figpii.com/category/198-integrations [Integrations] streak 5
+- GrowthBook: https://github.com/growthbook/growthbook-mcp [Changelog] streak 3
+- GrowthBook: https://www.growthbook.io/platform/security [Trust/Security] streak 6
+- GrowthBook: https://www.growthbook.io/sitemap.xml [Sitemap] streak 6
+- GrowthBook: https://www.growthbook.io/platform/ai-native-development [Product/Features] streak 6
+- GrowthBook: https://github.com/growthbook/growthbook/releases [Changelog] streak 6
+- GrowthBook: https://www.growthbook.io/blog/agent-experience [Blog/Announcements] streak 6
+- GrowthBook: https://www.growthbook.io/blog/growthbook-version-5-1 [Changelog] streak 3
+- GrowthBook: https://www.growthbook.io/blog/growthbook-version-5-0 [Changelog] streak 6
+- GrowthBook: https://www.growthbook.io/ [Homepage] streak 6
+- GrowthBook: https://www.growthbook.io/events/growthbook-5-1-office-hours [Blog/Announcements] streak 3
+- GrowthBook: https://docs.growthbook.io/integrations/llm-tracing [Integrations] streak 3
+- GrowthBook: https://www.growthbook.io/platform/warehouse-native [Product/Features] streak 6
+- GrowthBook: https://docs.growthbook.io/llms.txt [Sitemap] streak 6
+- GrowthBook: https://www.growthbook.io/blog/ai-visual-editor-from-idea-to-live-experiment-in-minutes [Blog/Announcements] streak 6
+- GrowthBook: https://github.com/growthbook/growthbook/releases/tag/v5.1.0 [Changelog] streak 3
+- GrowthBook: https://github.com/growthbook/skills [SDK Docs] streak 8
+- GrowthBook: https://docs.growthbook.io/app/holdouts [Methodology] streak 3
+- GrowthBook: https://www.growthbook.io/blog [Blog/Announcements] streak 6
+- GrowthBook: https://www.growthbook.io/platform/mcp-server [Product/Features] streak 3
+- Harness FME: https://www.harness.io/blog/introducing-harness-ai-devops-agent-for-ai-infused-software-delivery [Blog/Announcements] streak 6
+- Harness FME: https://www.harness.io/products/feature-management-experimentation [Homepage] streak 6
+- Harness FME: https://www.harness.io/blog/introducing-autonomous-worker-agents [Blog/Announcements] streak 6
+- Harness FME: https://developer.harness.io/docs/platform/authentication/single-sign-on-for-harness-mcp [MCP Docs] streak 5
+- Harness FME: https://developer.harness.io/docs/feature-management-experimentation [Docs Root] streak 5
+- Harness FME: https://www.harness.io/customers/customers-index?module-name=Feature+Management+%26+Experimentation [Solutions/Customers] streak 4
+- Harness FME: https://developer.harness.io/llms.txt [Sitemap] streak 5
+- Harness FME: https://developer.harness.io/docs/platform/harness-ai/harness-mcp-server/ [MCP Docs] streak 5
+- Harness FME: https://www.harness.io/blog/mcp-announcement [Blog/Announcements] streak 6
+- Harness FME: https://developer.harness.io/docs/platform/harness-ai/harness-agents/ [Product/Features] streak 5
+- Harness FME: https://developer.harness.io/docs/feature-management-experimentation/sdks-and-infrastructure [SDK Docs] streak 5
+- Intelligems: https://docs.intelligems.io/developer-resources/javascript-api [SDK Docs] streak 5
+- Intelligems: https://www.intelligems.io/resources/product-updates [Changelog] streak 6
+- Intelligems: https://www.intelligems.io/resources/blog/using-ai-with-intelligems-use-cases-that-are-possible-right-now [Blog/Announcements] streak 5
+- Intelligems: https://www.intelligems.io/resources/customer-stories [Solutions/Customers] streak 5
+- Intelligems: https://docs.intelligems.io/developer-resources/javascript-api [API Reference] streak 5
+- Intelligems: https://docs.intelligems.io/developer-resources/mcp-server [MCP Docs] streak 6
+- Intelligems: https://docs.intelligems.io/llms.txt [Sitemap] streak 5
+- Intelligems: https://www.intelligems.io/sitemap.xml [Sitemap] streak 6
+- Intelligems: https://docs.intelligems.io/ [Docs Root] streak 6
+- Intelligems: https://www.intelligems.io/pricing [Pricing] streak 5
+- Intelligems: https://apps.shopify.com/intelligems [Solutions/Customers] streak 6
+- Kameleoon: https://docs.kameleoon.com/user-manual/recommendations-and-merchandising/recommendations/manage-recommendation-strategies [Product/Features] streak 4
+- Kameleoon: https://docs.kameleoon.com/llms.txt [Sitemap] streak 6
+- Kameleoon: https://docs.kameleoon.com/mcp/claude-connector.md [MCP Docs] streak 5
+- Kameleoon: https://www.kameleoon.com/customers [Solutions/Customers] streak 4
+- Kameleoon: https://docs.kameleoon.com/mcp/mcp-server [MCP Docs] streak 4
+- Kameleoon: https://docs.kameleoon.com/mcp/mcp-airtable-guide [MCP Docs] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/prompt-based-experimentation-faq [Product/Features] streak 4
+- Kameleoon: https://kameleoon.com/blog/kameleoon-ai-copilot-changes-how-teams-experiment [Blog/Announcements] streak 5
+- Kameleoon: https://help.kameleoon.com/integrations/data-warehouses/snowflake/use-snowflake-as-a-destination [Integrations] streak 4
+- Kameleoon: https://www.kameleoon.com/blog/what-is-an-mcp-server [Blog/Announcements] streak 5
+- Kameleoon: https://docs.kameleoon.com/user-manual/ai-predictive-targeting/enable-ai-predictive-targeting-on-a-goal [Product/Features] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/master-prompts [Product/Features] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/import-designs-from-figma [Product/Features] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-ideate/what-powers-pbx-ideate [Product/Features] streak 4
+- Kameleoon: https://www.kameleoon.com/sitemap.xml [Sitemap] streak 5
+- Kameleoon: https://kameleoon.com/blog/pbx-2-0-is-changing-testing-again [Blog/Announcements] streak 5
+- Kameleoon: https://docs.kameleoon.com/mcp/mcp-notion-guide [MCP Docs] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-ideate/pbx-ideate-freemium [Pricing] streak 4
+- Kameleoon: https://docs.kameleoon.com/developer-docs/home/developer-docs-overview [Docs Root] streak 4
+- Kameleoon: https://www.kameleoon.com/product-roadmap [Changelog] streak 4
+- Kameleoon: https://kameleoon.com/blog/kameleoon-predicttm-your-visitors-enjoy-experiences-customized-their-purchase-intention [Blog/Announcements] streak 5
+- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/pbx-configure [Product/Features] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/integrations/data-warehouses/databricks/setting-up-databricks [Integrations] streak 4
+- Kameleoon: https://kameleoon.com/blog/how-ai-really-influencing-experimentation [Blog/Announcements] streak 5
+- Kameleoon: https://help.kameleoon.com/integrations/data-warehouses/bigquery/use-bigquery-as-a-destination [Integrations] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/experiment-analytics/statistical-methods/winsorization [Methodology] streak 4
+- Kameleoon: https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-build/create-a-prompt-based-experiment [Product/Features] streak 4
+- Kameleoon: https://kameleoon.com/blog/announcing-kameleoons-soc-2-compliance [Blog/Announcements] streak 5
+- LaunchDarkly: https://launchdarkly.com/solutions/release-ai-built-code [Product/Features] streak 6
+- LaunchDarkly: https://launchdarkly.com/pricing [Pricing] streak 6
+- LaunchDarkly: https://launchdarkly.com/solutions/run-experiments [Product/Features] streak 6
+- LaunchDarkly: https://launchdarkly.com/docs/home/getting-started/mcp-local [MCP Docs] streak 5
+- LaunchDarkly: https://launchdarkly.com/docs/home/getting-started/mcp-hosted [MCP Docs] streak 6
+- LaunchDarkly: https://launchdarkly.com/docs/home/infrastructure/eu [Compliance] streak 5
+- LaunchDarkly: https://launchdarkly.com/docs/home/experimentation/health-checks [Methodology] streak 5
+- LaunchDarkly: https://launchdarkly.com/docs/home/infrastructure/federal [Compliance] streak 5
+- LaunchDarkly: https://launchdarkly.com/customer-stories [Solutions/Customers] streak 6
+- LaunchDarkly: https://launchdarkly.com/docs/home/getting-started/mcp [MCP Docs] streak 6
+- LaunchDarkly: https://launchdarkly.com/changelog/ [Changelog] streak 6
+- LaunchDarkly: https://launchdarkly.com/ [Homepage] streak 6
+- LaunchDarkly: https://launchdarkly.com/integrations [Integrations] streak 6
+- LaunchDarkly: https://launchdarkly.com/changelog/alerts-anomaly-detection [Blog/Announcements] streak 6
+- LaunchDarkly: https://launchdarkly.com/security [Trust/Security] streak 6
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/clients.html [Solutions/Customers] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/enterprise-grade-security.html [Trust/Security] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/experience-apis.html [Product/Features] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/adaptml.html [Product/Features] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/experience-os.html [Product/Features] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/solutions/shopping-muse.html [Product/Features] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/news-and-trends/Insights/2023/dynamic-yield-by-mastercard-unveils-shopping-muse-the-next-generation-personal-retail-assistant.html [Blog/Announcements] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield.html [Homepage] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/news-and-trends/Insights/2025/transform-search-with-experience-search-ai.html [Blog/Announcements] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/use-cases/recommendations.html [Product/Features] streak 5
+- Mastercard Dynamic Yield: https://www.mastercard.com/us/en/business/consumer-acquisition-and-engagement/personalization/dynamic-yield/compliance.html [Trust/Security] streak 5
+- Omniconvert: https://www.omniconvert.com/pricing/ [Pricing] streak 5
+- Omniconvert: https://www.omniconvert.com/privacy-security [Trust/Security] streak 5
+- Omniconvert: https://www.omniconvert.com/sitemap.xml [Sitemap] streak 6
+- Omniconvert: https://www.omniconvert.com/ [Homepage] streak 5
+- Omniconvert: https://www.omniconvert.com/nexus [Product/Features] streak 5
+- Omniconvert: https://help.omniconvert.com/kba/server-side-testing [SDK Docs] streak 4
+- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/docs/introduction [Docs Root] streak 5
+- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/changelog [Changelog] streak 4
+- Optimizely: https://support.optimizely.com/hc/en-us/articles/36354416686477-Optimizely-Opal-overview [Product/Features] streak 5
+- Optimizely: https://support.optimizely.com/hc/en-us/articles/45740092135693-Optimizely-Analytics-MCP-server-overview [MCP Docs] streak 4
+- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/docs/sdk-reference-guides [SDK Docs] streak 5
+- Optimizely: https://support.optimizely.com/hc/en-us/articles/45321466744205-Install-Optimizely-Experimentation-MCP-server [MCP Docs] streak 4
+- Optimizely: https://support.optimizely.com/hc/en-us/articles/45320607594893-Optimizely-Experimentation-MCP-server-overview [MCP Docs] streak 4
+- Optimizely: https://docs.developers.optimizely.com/feature-experimentation/docs/sdk-reference-guides streak 5
+- Optimizely: https://support.optimizely.com/hc/en-us/articles/19633740334477-AI-variation-generator-for-text-based-elements [Methodology] streak 4
+- Optimizely: https://www.optimizely.com/ [Homepage] streak 5
+- Optimizely: https://www.optimizely.com/en/sitemap.xml [Sitemap] streak 4
+- Optimizely: https://docs.developers.optimizely.com/ [Docs Root] streak 5
+- PostHog: https://posthog.com/blog/posthog-cloud-eu [Blog/Announcements] streak 3
+- PostHog: https://posthog.com/docs/model-context-protocol/faq [MCP Docs] streak 5
+- PostHog: https://posthog.com/docs [Docs Root] streak 6
+- PostHog: https://posthog.com/docs/api [API Reference] streak 6
+- PostHog: https://posthog.com/ [Homepage] streak 5
+- PostHog: https://posthog.com/changelog [Changelog] streak 6
+- PostHog: https://posthog.com/docs/privacy/hipaa-compliance [Compliance] streak 4
+- PostHog: https://posthog.com/docs/posthog-ai [Product/Features] streak 5
+- PostHog: https://posthog.com/docs/model-context-protocol [MCP Docs] streak 6
+- PostHog: https://posthog.com/docs/experiments/surfaces/mcp [MCP Docs] streak 5
+- PostHog: https://posthog.com/docs/cdp/sources/snowflake [Integrations] streak 6
+- PostHog: https://posthog.com/docs/cdp/sources/redshift [Integrations] streak 6
+- PostHog: https://posthog.com/customers [Solutions/Customers] streak 6
+- PostHog: https://posthog.com/docs/data-warehouse/sources [Methodology] streak 6
+- PostHog: https://posthog.com/docs/privacy/gdpr-compliance [Compliance] streak 3
+- PostHog: https://posthog.com/docs/feature-flags/surfaces/mcp [MCP Docs] streak 5
+- PostHog: https://posthog.com/docs/mcp-analytics [Product/Features] streak 5
+- PostHog: https://posthog.com/handbook/who-we-build-for [Solutions/Customers] streak 4
+- PostHog: https://posthog.com/docs/cli [Docs Root] streak 5
+- PostHog: https://posthog.com/llms.txt [Sitemap] streak 6
+- PostHog: https://posthog.com/docs/cdp/sources/bigquery [Integrations] streak 6
+- PostHog: https://posthog.com/sitemap/sitemap-0.xml [Sitemap] streak 6
+- PostHog: https://posthog.com/docs/settings/sso [Compliance] streak 3
+- PostHog: https://posthog.com/docs/libraries [SDK Docs] streak 6
+- PostHog: https://posthog.com/docs/model-context-protocol/tools [MCP Docs] streak 6
+- PostHog: https://posthog.com/pricing [Pricing] streak 6
+- Shoplift: https://docs.shoplift.ai/test/javascript-api [SDK Docs] streak 6
+- Shoplift: https://docs.shoplift.ai/account/plans-and-billing/updates-to-our-pricing-9-25 [Changelog] streak 6
+- Shoplift: https://www.shoplift.ai/features/campaigns [Product/Features] streak 6
+- Shoplift: https://www.shoplift.ai/sitemap.xml [Sitemap] streak 6
+- Shoplift: https://docs.shoplift.ai/test/javascript-api [API Reference] streak 6
+- Shoplift: https://docs.shoplift.ai/ [Docs Root] streak 5
+- Sitecore: https://www.sitecore.com/sitemap.xml [Sitemap] streak 6
+- Sitecore: https://www.sitecore.com/resources/insights/security-privacy/hipaa-readiness [Compliance] streak 5
+- Sitecore: https://www.sitecore.com/platform/ai-search [Product/Features] streak 5
+- Sitecore: https://www.sitecore.com/platform/ai-innovation-lab [Product/Features] streak 5
+- Sitecore: https://www.sitecore.com/platform/conversion-optimization [Product/Features] streak 5
+- Sitecore: https://doc.sitecore.com/sai/en/users/sitecoreai/integrating-sitecore-with-agentic-platforms.html [Integrations] streak 6
+- Sitecore: https://doc.sitecore.com/sai/en/users/sitecoreai/ai-capabilities-in-sitecoreai.html [Product/Features] streak 6
+- Sitecore: https://doc.sitecore.com/cdp/en/developers/api/index.html streak 5
+- Sitecore: https://www.sitecore.com/legal/compliance-certs [Trust/Security] streak 5
+- Sitecore: https://www.sitecore.com/platform/use-cases/connect-ai-assistants-with-mcp [Product/Features] streak 5
+- Sitecore: https://doc.sitecore.com/cdp/en/developers/api/index.html [API Reference] streak 5
+- Sitecore: https://doc.sitecore.com/sai/en/users/sitecoreai/personalize.html [Docs Root] streak 6
+- Sitecore: https://www.sitecore.com/products/personalize [Homepage] streak 5
+- Split: https://www.harness.io/customers/customers-index?module-name=Feature+Management+%26+Experimentation [Solutions/Customers] streak 4
+- Statsig: https://docs.statsig.com/console-api/introduction [API Reference] streak 6
+- Statsig: https://docs.statsig.com/ [Docs Root] streak 5
+- Statsig: https://docs.statsig.com/integrations/mcp/cursor [MCP Docs] streak 5
+- Statsig: https://www.statsig.com/updates [Changelog] streak 6
+- Statsig: https://docs.statsig.com/integrations/introduction [Integrations] streak 3
+- Statsig: https://docs.statsig.com/stats-engine/methodologies/srm-checks [Methodology] streak 5
+- Statsig: https://docs.statsig.com/compliance/ai_governance_security_privacy [Compliance] streak 3
+- Statsig: https://docs.statsig.com/experiments/advanced-setup/bayesian [Methodology] streak 5
+- Statsig: https://docs.statsig.com/integrations/mcp [MCP Docs] streak 5
+- Statsig: https://docs.statsig.com/api-reference/autotune/get-ranked-list-for-contextual-bandit [API Reference] streak 4
+- Statsig: https://docs.statsig.com/experiments/exploring-results/interaction-detection [Methodology] streak 5
+- Statsig: https://docs.statsig.com/experiments/advanced-setup/sequential-testing [Methodology] streak 5
+- Statsig: https://docs.statsig.com/sdks/getting-started [SDK Docs] streak 6
+- Statsig: https://docs.statsig.com/integrations/mcp/manual-setup [MCP Docs] streak 5
+- Statsig: https://docs.statsig.com/experiments/statistical-methods/methodologies/cuped [Methodology] streak 6
+- Statsig: https://docs.statsig.com/llms.txt [Sitemap] streak 5
+- Symplify: https://packagist.org/packages/symplify-conversion/sst-sdk-php [SDK Docs] streak 6
+- Uniform: https://www.uniform.dev/ [Homepage] streak 3
+- Uniform: https://docs.uniform.app/sitemap.xml [Sitemap] streak 5
+- Uniform: https://www.uniform.dev/blogs [Blog/Announcements] streak 5
+- Varify.io: https://varify.io/en/functions [Product/Features] streak 6
+- Varify.io: https://varify.io/en/integrations/google-analytics-4 [Integrations] streak 3
+- Varify.io: https://varify.io/en/ai-powered-ab-testing-platforms [Product/Features] streak 5
+- Varify.io: https://varify.io/en/ab-testing-flat-rate-pricing [Product/Features] streak 5
+- Varify.io: https://varify.io/en/ [Homepage] streak 6
+- Varify.io: https://varify.io/en/plans/ [Pricing] streak 6
+- Webflow Optimize: https://github.com/webflow/mcp-server [MCP Docs] streak 6
+- Webflow Optimize: https://webflow.com/apps/compliance [Compliance] streak 5
+- Webflow Optimize: https://github.com/webflow/js-webflow-api [SDK Docs] streak 6
+- Webtrends Optimize: https://docs.webtrends-optimize.com/en [Docs Root] streak 5
+- Wingify: https://wingify.com/pricing/ [Pricing] streak 4
+- Wingify: https://wingify.com/wingz-ai/ [Product/Features] streak 4
+- Wingify: https://developers.wingify.com/v2/docs/fme-mcp-server [MCP Docs] streak 4
+- Wingify: https://wingify.com/blog/wingz-ai-layer/ [Blog/Announcements] streak 4
+- Wingify: https://wingify.com/experimentation/ [Product/Features] streak 4
+- Wingify: https://wingify.com/ [Homepage] streak 4
+- Wingify: https://wingify.com/news/vwo-and-ab-tasty-combine/ [Blog/Announcements] streak 4
+- Wingify: https://wingify.com/blog/inside-wingify-digital-experience-optimization/ [Blog/Announcements] streak 4
+- Zoho PageSense: https://www.zoho.com/sitemap.xml [Sitemap] streak 6

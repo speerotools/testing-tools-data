@@ -58,10 +58,6 @@ SDKs
 JavaScript
 Integration
 Learn how to integrate Croct into your JavaScript project.
-Using an AI coding agent?
-Install our
-agent skills
-so your agent can render slots, write audiences, and set up experiments for you.
 The fastest way to get started is through our
 CLI
 . If you prefer to set it up manually, check out the
@@ -75,6 +71,10 @@ npx
 croct@latest
 init
 Run
+Using an AI coding agent?
+Install our
+agent skills
+so your agent can render slots, write audiences, and set up experiments for you.
 Initialize the provider
 To initialize the SDK, use the following code snippet:
 app.js
@@ -137,25 +137,22 @@ Personalization
 Segmentation
 User profiles
 All features
-Solutions
-Customer acquisition
-Lead generation
-Geo-targeting
-Revenue growth
-Paid search traffic
-Social ads traffic
 Resources
+Playbooks
+Case studies
+AI agent skills
+Blog
+Templates
+Developers
+Integrations
+Getting started
 Documentation
 Changelog
-Playbooks
-Templates
-Blog
-Partners
-Company
 Service status
+Company
 Contact support
 Contact sales
-Case studies
+Partners
 Privacy policy
 Terms of service
 Language

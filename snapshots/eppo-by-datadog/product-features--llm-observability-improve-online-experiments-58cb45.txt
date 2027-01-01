@@ -1,0 +1,3481 @@
+# https://docs.datadoghq.com/llm_observability/improve/online_experiments/
+Online Experiments
+Product
+The integrated platform for monitoring & security
+Observability
+Security
+Digital Experience
+Software Delivery
+Service Management
+AI
+Platform Capabilities
+View Product Pricing
+Observability
+End-to-end, simplified visibility into your stack’s health & performance
+Infrastructure
+Infrastructure Monitoring
+Custom Metrics
+Network Monitoring
+End User Device Monitoring
+Container Monitoring
+Kubernetes Autoscaling
+Serverless Monitoring
+Cloud Cost Management
+Storage Management
+GPU Monitoring
+Applications
+Application Performance Monitoring
+Universal Service Monitoring
+Continuous Profiler
+Dynamic Instrumentation
+Agent Observability
+Data
+Database Monitoring
+Data Observability
+Data Streams Monitoring
+Logs
+Log Management
+Audit Trail
+Observability Pipelines
+Error Tracking
+Bring Your Own Cloud for Logs
+Sensitive Data Scanner
+Infrastructure
+Applications
+Data
+Logs
+Security
+Outpace AI-powered attacks with unified security and observability
+Code Security
+Code Security
+Software Composition Analysis
+Static Code Analysis
+Runtime Code Analysis
+IaC Security
+Secret Scanning
+Cloud Security
+Cloud Security
+Cloud Security Posture Management
+Cloud Infrastructure Entitlement Management
+Vulnerability Management
+Compliance
+Cloud Workload Protection
+App & API Protection
+SIEM
+Cloud SIEM
+Bits Security Analyst
+AI & Data Security
+AI Guard
+Sensitive Data Scanner
+Digital Experience
+Unify product and engineering insights around the journeys that matter most
+Digital Experience
+Product Analytics
+Experiments
+Real User Monitoring
+Session Replay
+Synthetic Monitoring
+Mobile App Testing
+Continuous Testing
+Error Tracking
+Dashboards
+Software Delivery
+Build, test, secure and ship quality code faster
+Software Delivery
+Continuous Testing
+Internal Developer Portal (IDP)
+CI Visibility
+Test Optimization
+Feature Flags
+Code Coverage
+Software Composition Analysis
+DORA Metrics + AI Impact
+Service Management
+Integrated, streamlined workflows for faster time-to-resolution
+Incident Response
+Incident Management
+Work Management
+Service Level Objectives
+Actions
+Workflow Automation
+Datadog Apps
+Event Management
+Context Graph
+Internal Developer Portal (IDP)
+Software Catalog
+AI
+Monitor and improve model performance. Pinpoint root causes and detect anomalies
+AI for Datadog
+Bits Investigation
+Bits AI
+Bits Chat
+Bits Agent Builder
+Bits Code
+Bits Security Analyst
+Datadog for AI
+Agent Observability
+AI Guard
+MCP Server
+Pup CLI
+GPU Monitoring
+Platform Capabilities
+Built-in features & integrations that power the Datadog platform
+Built-in Features
+Bits AI
+Bits Chat
+Bits Agent Builder
+Alerts
+Custom Metrics
+Dashboards
+Notebooks
+Mobile App
+Fleet Automation
+Access Control
+Governance Console
+DORA Metrics + AI Impact
+Incident Management
+Work Management
+Workflow Automation
+Teams
+Extensibility
+OpenTelemetry
+integrations
+IDE Plugins
+MCP Server
+Agent Directory
+Datadog Apps
+API
+Marketplace
+Pup CLI
+Software Catalog
+Service Level Objectives
+Customers
+Pricing
+Solutions
+Industry
+Financial Services
+Manufacturing & Logistics
+Healthcare/Life Sciences
+Retail/E-Commerce
+Government
+Education
+Media & Entertainment
+Technology
+Gaming
+Technology
+Amazon Web Services Monitoring
+Azure Monitoring
+Google Cloud Monitoring
+Oracle Cloud Monitoring
+Kubernetes Monitoring
+Red Hat OpenShift
+Pivotal Platform
+OpenAI
+SAP Monitoring
+OpenTelemetry
+Use-case
+Application Security
+Cloud Migration
+Monitoring Consolidation
+Unified Commerce Monitoring
+SOAR
+DevOps
+FinOps
+Shift-Left Testing
+Digital Experience Monitoring
+Security Analytics
+Compliance for CIS Benchmarks
+Hybrid Cloud Monitoring
+Edge Device Monitoring
+Real-Time BI
+On-Premises Monitoring
+Log Analysis & Correlation
+CNAPP
+Database Visibility
+Docs
+Looking for Datadog logos?
+You can find the logo assets on our press page.
+Download Media Assets
+About
+Contact
+Partners
+Newsroom
+Events & Webinars
+Leadership
+Careers
+Analyst Reports
+Investor Relations
+ESG Report
+Trust Hub
+Blog
+The Monitor
+Engineering
+AI
+Security Labs
+Login
+GET STARTED FREE
+FREE TRIAL
+Toggle navigation
+Home
+Docs
+API
+Agents
+Essentials
+Getting Started
+Agent
+API
+APM Tracing
+Containers
+Autodiscovery
+Datadog Operator
+Dashboards
+Database Monitoring
+Datadog
+Supported Browsers
+Datadog Site
+DevSecOps
+Incident Management
+Integrations
+AWS
+Azure
+Google Cloud
+OCI
+Terraform
+Stripe
+Internal Developer Portal
+Logs
+Monitors
+Notebooks
+OpenTelemetry
+Profiler
+Search
+Product-Specific Search
+Session Replay
+Security
+App and API Protection
+Cloud Security
+Cloud SIEM
+Code Security
+Serverless for AWS Lambda
+Software Delivery
+CI Visibility
+Feature Flags
+Test Optimization
+Test Impact Analysis
+MCP Tools
+Synthetic Monitoring and Testing
+API Tests
+Browser Tests
+Mobile App Tests
+Continuous Testing
+Private Locations
+Tags
+Assigning Tags
+Unified Service Tagging
+Using Tags
+Teams
+Workflow Automation
+Access for Enterprises
+Choosing Your Datadog Topology
+Permissions and Feature Access
+Assigning Users to Roles and Teams
+Protecting Assets
+Protecting Sensitive Data
+Credential Management
+Creating Access Policies
+Sharing Across Organizations
+Example Implementations
+Learning Center
+Course Catalog
+Learning Paths
+Support
+Glossary
+Standard Attributes
+Guides
+Agent
+Architecture
+IoT
+Supported Platforms
+AIX
+Linux
+Ansible
+Chef
+Heroku
+MacOS
+Puppet
+SaltStack
+SCCM
+Windows
+From Source
+Log Collection
+Log Agent tags
+Advanced Configurations
+Proxy
+Transport
+Multi-Line Detection
+Configuration
+Commands
+Configuration Files
+Log Files
+Status Page
+Network Traffic
+Proxy Configuration
+FIPS Compliance
+Dual Shipping
+Secrets Management
+Infrastructure Modes
+Agent Data Plane
+Fleet Automation
+Fleet View
+Access Control
+Configure Agents
+Supported datadog.yaml Fields
+Configure Agent Integrations
+Configure Custom Logs
+Modify Tags
+Configuration Policies
+Upgrade Agents
+Upgrade SDKs
+OpenTelemetry Collectors
+Troubleshooting
+Container Hostname Detection
+Debug Mode
+Agent Flare
+Agent Check Status
+NTP Issues
+Permission Issues
+Integrations Issues
+Site Issues
+Autodiscovery Issues
+Windows Container Issues
+Agent Runtime Configuration
+High CPU or Memory Consumption
+Missing Log Bytes
+Guides
+Data Security
+Integrations
+Guides
+Client SDKs
+Setup
+Advanced Configuration
+Data Collected
+Integrated Libraries
+Troubleshooting
+Extend Datadog
+Authorization
+OAuth2 in Datadog
+Authorization Endpoints
+DogStatsD
+Datagram Format
+Unix Domain Socket
+High Throughput Data
+Data Aggregation
+DogStatsD Mapper
+Custom Checks
+Writing a Custom Agent Check
+Writing a Custom OpenMetrics Check
+Integrations
+Build an Integration with Datadog
+Create an Agent-based Integration
+Create an API-based Integration
+Create a Log Pipeline
+Integration Assets Reference
+Build a Marketplace Offering
+Create an Integration Dashboard
+Create a Monitor Template
+Create a Cloud SIEM Detection Rule
+Install Agent Integration Developer Tool
+Service Checks
+Submission - Agent Check
+Submission - DogStatsD
+Submission - API
+Community
+Libraries
+Guides
+OpenTelemetry
+Getting Started
+Feature Compatibility
+Instrument Your Applications
+DDOT SDKs
+Upstream OpenTelemetry SDKs
+Automatic Injection on Kubernetes
+Manually Managed SDKs
+Code-Based Instrumentation
+Instrumentation Libraries
+SDK Configuration
+Migrate Existing Instrumentation
+Mixed OpenTelemetry and Datadog Instrumentation
+Troubleshoot Instrumentation
+Send Data to Datadog
+DDOT Collector
+Upstream OpenTelemetry Collector
+Direct OTLP Ingest
+Datadog Agent
+Semantic Mapping
+Resource Attribute Mapping
+Metrics Mapping
+Infrastructure Host Mapping
+Hostname Mapping
+Service-entry Spans Mapping
+Ingestion Sampling
+Correlate Data
+Logs and Traces
+Metrics and Traces
+RUM and Traces
+DBM and Traces
+Integrations
+Apache Metrics
+Apache Spark Metrics
+Collector Health Metrics
+Datadog Extension
+OpAMP Extension
+Docker Metrics
+HAProxy Metrics
+Host Metrics
+IIS Metrics
+Kafka Metrics
+Kubernetes Metrics
+MongoDB Metrics
+MySQL Metrics
+PostgreSQL Metrics
+NGINX Metrics
+Podman Metrics
+RabbitMQ Metrics
+Redis Metrics
+Runtime Metrics
+SQL Server Metrics
+Trace Metrics
+Fleet Automation
+Troubleshooting
+Guides and Resources
+OpenTelemetry Demo Application
+Produce Delta Temporality Metrics
+Instrument Unsupported Runtimes
+Migration Guides
+Reference
+Terms and Concepts
+Trace Context Propagation
+Trace IDs
+OTLP Metric Types
+Administrator's Guide
+Getting Started
+Plan
+Build
+Run
+API
+Command Line
+MCP Server
+Setup
+MCP Tools
+Code Execution
+Partners
+Datadog Mobile App
+Enterprise Configuration
+Datadog for Intune
+Shortcut Configurations
+Push Notifications
+Widgets
+Guides
+DDSQL Reference
+Data Directory
+Remote Configuration
+Cloudcraft (Standalone)
+Getting Started
+Account Management
+Components: Common
+Components: Azure
+Components: AWS
+Advanced
+FAQ
+API
+AWS Accounts
+Azure Accounts
+Blueprints
+Budgets
+Teams
+Users
+In The App
+Dashboards
+Configure
+Dashboard List
+Widgets
+Configuration
+Widget Types
+Querying
+Functions
+Algorithms
+Arithmetic
+Count
+Exclusion
+Interpolation
+Rank
+Rate
+Regression
+Rollup
+Smoothing
+Telemetry Source
+Timeshift
+Beta
+Graph Insights
+Metric Correlations
+Investigate Anomalies
+Watchdog Explains
+Template Variables
+Overlays
+Annotations
+Guides
+Sharing
+Shared Dashboards
+Widget Share URLs
+Secure Embedded Dashboards
+Share Graphs
+Scheduled Reports
+Notebooks
+Analysis Features
+Getting Started
+Markdown Format
+API Guide
+Guides
+DDSQL Editor
+Reference Tables
+Sheets
+Functions and Operators
+Guides
+Monitors and Alerting
+Draft Monitors
+Configure Monitors
+Monitor Templates
+Monitor Types
+Notifications
+Notification Rules
+Variables
+Downtimes
+Examples
+Manage Monitors
+Search Monitors
+Check Summary
+Monitor Status
+Status Graphs
+Status Events
+Monitor Settings
+Monitor Quality
+Baseline Monitors
+Guides
+Service Level Objectives
+Monitor-based SLOs
+Metric-based SLOs
+Time Slice SLOs
+Error Budget Alerts
+Burn Rate Alerts
+Guides
+Metrics
+Custom Metrics
+Metric Type Modifiers
+Historical Metrics Ingestion
+Submission - Agent Check
+Submission - DogStatsD
+Submission - Powershell
+Submission - API
+OpenTelemetry Metrics
+OTLP Metric Types
+Query OpenTelemetry Metrics
+Metrics Types
+Distributions
+Overview
+Explorer
+Metrics Units
+Catalog
+Advanced Filtering
+Nested Queries
+Reference Table Joins with Metrics
+Derived Metrics
+Metrics Without Limits™
+Guides
+Watchdog
+Alerts
+Impact Analysis
+RCA
+Insights
+Faulty Deployment Detection
+Faulty Cloud & SaaS API Detection
+Bits AI
+Bits Agent Builder
+Improve agents using traces
+Bits Autonomous Operations
+Bits Detection
+Bits Investigation
+Bits Remediation
+Bits Chat
+Use Bits Chat
+Bits CLI
+Bits Code
+Setup
+Automations
+Code Channels in Slack
+Bits Data Analysis
+Bits Database Optimization
+Bits Live Debugger
+Bits Maintenance
+Setup
+Campaigns and Plans
+Upgrade Instructions and Memories
+Bits Release
+Bits Security Analyst
+Setup
+Investigate Signals
+Knowledge Sources
+Respond
+API and MCP
+Bits AI Settings
+Skills Library
+AI Credit Limits
+Internal Developer Portal
+Catalog
+Set Up
+Entity Model
+Catalog Manager
+Troubleshooting
+Scorecards
+Scorecard Configuration
+Custom Rules
+Using Scorecards
+Self-Service Actions
+Software Templates
+Engineering Reports
+Teams Performance
+Reliability Overview
+Catalog Health
+Scorecards Performance
+DORA Metrics
+Custom Reports
+Homepage
+Campaigns
+External Provider Status
+Integrations
+Use Cases
+API Management
+Cloud Cost Management
+App and API Protection
+Developer Onboarding
+Dependency Management
+Production Readiness
+Incident Response
+CI Pipeline Visibility
+Onboarding Guide
+Error Tracking
+Explorer
+Issue States
+Regression Detection
+Suspected Causes
+Error Grouping
+Bits Investigation
+Monitors
+Identify Suspect Commits
+Auto Assign
+Issue Team Ownership
+Track Browser and Mobile Errors
+Browser Error Tracking
+Collecting Browser Errors
+Mobile Crash Tracking
+Replay Errors
+Real User Monitoring
+Logs
+Track Backend Errors
+Getting Started
+Exception Replay
+Capturing Handled Errors
+APM
+Logs
+Manage Data Collection
+Ticketing Systems
+Jira
+Linear
+Work Management
+Link Pull Requests
+Troubleshooting
+Guides
+Change Tracking
+Change Types
+Feature Flags
+Investigate with Relevant Changes
+Event Management
+Ingest Events
+Pipelines and Processors
+Aggregation Key Processor
+Arithmetic Processor
+Date Remapper
+Category Processor
+Grok Parser
+Lookup Processor
+Remapper
+Service Remapper
+Status Remapper
+String Builder Processor
+VRL Processor
+Explorer
+Searching
+Navigate the Explorer
+Customization
+Facets
+Attributes
+Notifications
+Analytics
+Saved Views
+Triage Inbox
+Correlation
+Configuration
+Triaging & Notifying
+Analytics
+Maintenance Windows
+Guides
+Incident Response
+Incident Management
+Incident Investigation
+Declare an Incident
+Describe an Incident
+Response Team
+Notification
+Timeline
+Incident AI
+Meeting Summaries and Transcripts
+Setup and Configuration
+Information
+Property Fields
+Transition Forms
+Responder Roles
+Automations
+Notification Rules
+Templates
+Variables
+Post Incident
+Follow-ups
+Postmortems
+Analytics and Reporting
+Integrations
+Slack
+Microsoft Teams
+Google Chat
+Jira
+ServiceNow
+Status Pages
+Atlassian Statuspage
+Google Meet
+Zoom
+Guides
+On-Call
+Onboard a Team
+Pages
+Live Call Routing
+Cross-org Paging
+Routing Rules
+Escalation Policies
+Schedules
+Handover automation
+Notification Preferences
+Supported Countries
+Analytics
+Integrations
+ServiceNow
+Jira
+Guides
+Status Pages
+Components
+Notices
+Notice Templates
+Subscriptions
+Work Management
+Projects
+Settings
+Create a Work Item
+Customization
+View and Manage Work Items
+Notifications and Integrations
+Work Item Automation Rules
+Work Item Approvals
+AI Tools
+Custom Agents
+Troubleshooting
+Actions & Remediations
+Bits Agent Builder
+Improve agents using traces
+Workflow Automation
+Build Workflows
+Access and Authentication
+Trigger Workflows
+Variables and parameters
+Actions
+Workflow Logic
+Save and Reuse Actions
+Test and Debug
+Expressions
+Track Workflows
+Limits
+MCP Tools
+Apps
+Build and Develop Apps
+App Development Reference
+Embed Apps
+App Builder
+Build Apps
+Access and Authentication
+Queries
+Variables
+Events
+Components
+Custom Charts
+React Renderer
+Tables
+Reusable Modules
+JavaScript Expressions
+Embed App Builder Apps
+Input Parameters
+Save and Reuse Actions
+Datastores
+Create and Manage Datastores
+Use Datastores with Apps and Workflows
+Automation Rules
+Access and Authentication
+Forms
+Components
+Responses
+Guides
+Action Catalog
+Connections
+HTTP Request
+Integration Connections
+Google Workspace
+GitHub App Connection
+Private Action Credentials
+Execution Policies
+Private Actions
+Getting Started
+Set Up in the Datadog Agent
+Set Up a Standalone Runner
+Enrollment and Ownership
+Authorize Private Actions
+Run a Script
+Reference
+Integrations
+Slack
+Infrastructure
+Cloudcraft
+Overlays
+Infrastructure
+Agent
+Security
+Cloud Cost Management
+Monitors
+APM
+Logs
+Resource Catalog
+Cloud Resources Schema
+Policies
+Resource Changes
+Universal Service Monitoring
+Setup
+Guides
+End User Device Monitoring
+Setup
+macOS
+Windows
+Command Center
+Hosts
+Host List
+Containers
+Container Monitoring
+Containers Explorer
+Container Images Explorer
+Kubernetes Explorer
+Amazon ECS Explorer
+Autoscaling
+Manifest Reference
+Cluster
+Docker-based
+APM
+Log collection
+Tag extraction
+Integrations
+Prometheus
+Data Collected
+Kubernetes
+Installation
+OpenTelemetry
+Migrate to the Datadog Operator
+Further Configuration
+Distributions
+APM
+App and API Protection
+Log collection
+Tag extraction
+Integrations
+Prometheus & OpenMetrics
+Control plane monitoring
+Data collected
+kubectl Plugin
+Datadog CSI Driver
+Data security
+Cluster Agent
+Setup
+Commands & Options
+Cluster Checks
+Endpoint Checks
+Admission Controller
+Amazon ECS
+APM
+Log collection
+Tag extraction
+Data collected
+Managed Instances
+AWS Fargate with ECS
+Datadog Operator
+Migrate to the Datadog Operator
+Advanced Install
+Configuration
+Datadog Agent Profiles
+Providers
+Custom Checks
+Data Collected
+Secret Management
+DatadogDashboard CRD
+DatadogGenericResource CRD
+DatadogMonitor CRD
+DatadogSLO CRD
+DatadogBYOCCluster CRD
+Troubleshooting
+Duplicate hosts
+Cluster Agent
+Cluster Checks
+HPA and Metrics Provider
+Admission Controller
+Log Collection
+Guides
+Processes
+Increase Process Retention
+Serverless
+AWS
+AWS Lambda
+AWS Step Functions
+AWS Fargate
+Azure
+Azure App Service
+Azure Container Apps
+Azure Database & Messaging Services
+Azure Functions
+Azure Logic Apps
+Google
+Cloud Run Containers
+Cloud Run Jobs
+Cloud Run Functions
+Cloud Run Functions (1st generation)
+Libraries & Integrations
+Glossary
+Guides
+Network Monitoring
+Cloud Network Monitoring
+Setup
+Network Health
+Network Analytics
+Network Map
+Guides
+Supported Cloud Services
+Terms and Concepts
+DNS Monitoring
+Network Device Monitoring
+Setup
+Summary Page
+Integrations
+Profiles
+Configuration Management
+Maps
+SNMP Metrics Reference
+Troubleshooting
+Guides
+Terms and Concepts
+NetFlow Monitoring
+Monitors
+Network Path
+Setup
+List View
+Path View
+Autonomous Systems View
+On-Demand Tests
+Monitors
+Guides
+Terms and Concepts
+L1 to L7 Map
+Cloud Cost
+Cloud Cost
+Datadog Costs
+Setup
+Permissions
+AWS
+Azure
+Google Cloud
+Oracle
+Nebius Cloud
+Alibaba Cloud
+SaaS and AI Costs
+Custom
+Agent in Cloud Cost Only Mode
+Tags
+Tag Explorer
+Multisource Querying
+Allocation
+Tag Pipelines
+Container Cost Allocation
+BigQuery Costs
+Custom Allocation Rules
+AI Costs
+AI Gateway Allocation
+Reporting
+Scheduled Reports
+Explorer
+Dashboard
+Recommendations
+Cost Optimization Automations
+Notifications
+Custom Recommendations
+Planning
+Budgets
+Forecasting
+Commitment Programs
+Outcomes
+Cost Changes
+Monitors
+Anomalies
+Real-Time Costs
+Cloud Cost Skill
+Application Performance
+APM
+APM Terms and Concepts
+Application Instrumentation
+Single Step Instrumentation
+Manually managed SDKs
+Code-based Custom Instrumentation
+Dynamic Instrumentation
+Library Compatibility
+Library Configuration
+Configuration at Runtime
+Trace Context Propagation
+Serverless Application Tracing
+Proxy Tracing
+Span Tag Semantics
+Span Links
+APM Metrics Collection
+Trace Metrics
+Runtime Metrics
+Trace Pipeline Configuration
+Ingestion Mechanisms
+Ingestion Controls
+Adaptive Sampling
+Processing Pipelines
+Generate Metrics
+Trace Retention
+Usage Metrics
+Correlate Traces with Other Telemetry
+Correlate DBM and Traces
+Correlate Logs and Traces
+Correlate RUM and Traces
+Correlate Synthetics and Traces
+Correlate Profiles and Traces
+Trace Explorer
+Search Spans
+Query Syntax
+Trace Queries
+Span Tags and Attributes
+Span Visualizations
+Trace View
+Tag Analysis
+Recommendations
+Code Origin for Spans
+Service Observability
+Catalog
+Service Page
+Resource Page
+Deployment Tracking
+Service Map
+Inferred Services
+Service Remapping Rules
+Env Remapping Rules
+Resource Renaming Rules
+Tag Enrichment
+Integration Override Removal
+APM Monitors
+Endpoint Observability
+Explore Endpoints
+Monitor Endpoints
+Live Debugger
+Bits Live Debugger
+Sensitive Data Scrubbing
+Error Tracking
+Issue States
+Error Tracking Explorer
+Error Grouping
+Stack Traces
+Monitors
+Identify Suspect Commits
+Exception Replay
+Troubleshooting
+Data Security
+Guides
+Troubleshooting
+Agent Rate Limits
+Agent APM metrics
+Agent Resource Usage
+Correlated Logs
+PHP 5 Deep Call Stacks
+.NET diagnostic tool
+APM Quantization
+Go Compile-Time Instrumentation
+Tracer Startup Logs
+Tracer Debug Logs
+Connection Errors
+SDK Configurations
+Continuous Profiler
+Enabling the Profiler
+Supported Language and SDK Versions
+Profile Types
+Profile Visualizations
+Investigate Slow Traces or Endpoints
+Compare Profiles
+Automated Analysis
+Profiler Troubleshooting
+Java
+Python
+Go
+Ruby
+Node.js
+.NET
+PHP
+Guides
+Database Monitoring
+Set Up DBM
+Setup Architectures
+Agent Integration Overhead
+Postgres
+MySQL
+MariaDB
+SQL Server
+Oracle
+MongoDB
+ClickHouse
+IBM Db2
+Amazon DocumentDB
+Provision the Agent with Terraform
+Data Collected
+Explore DBM
+Database Hosts
+Query Metrics
+Custom Metrics
+Query Samples
+Database Schemas
+Recommendations
+Connecting DBM and Traces
+Database Investigations in Bits Chat
+Bits Database Optimization
+Database Monitoring Workbench
+Role Observability
+Troubleshooting
+Guides
+Data Streams Monitoring
+Setup
+Kafka Console
+Setup
+Monitors and Automation
+Dead Letter Queues
+Metrics and Tags
+Data Observability
+Data Observability Overview
+Data Catalog
+Data Products, Domains, and Glossary
+Lineage
+Quality Monitoring
+Data Warehouses
+Snowflake
+Databricks
+BigQuery
+Redshift
+ClickHouse Cloud
+Microsoft Fabric Warehouse
+Azure Synapse
+Data Lakes
+AWS Glue
+Amazon Athena Query History
+Transactional Databases
+PostgreSQL
+ELT Integrations
+Airbyte
+Fivetran
+Hightouch
+Business Intelligence Integrations
+Hex
+Looker
+Tableau
+Sigma
+Metabase
+Power BI
+Monitors
+Guides
+Jobs Monitoring
+Databricks
+Private Link Connectivity
+Airflow
+Logs Correlation
+Troubleshooting DAG
+Upgrade OpenLineage Provider on Amazon MWAA
+dbt
+Spark on Kubernetes
+Spark on Amazon EMR
+Spark on Google Dataproc
+AWS Glue
+Azure Data Factory
+Fivetran
+Custom Jobs (OpenLineage)
+Datadog Agent for OpenLineage Proxy
+Monitors
+CI/CD
+Integration Overhead
+Digital Experience
+Journey Monitoring
+Configure Journeys
+Suggested Journeys
+Variants
+Journey Overview Page
+Map
+Status
+Details Report
+Roles and Permissions
+Real User Monitoring
+RUM Terms and Concepts
+Set Up RUM
+Create a RUM Application
+Install the Datadog SDK
+Enable the Datadog RUM Module
+Collect Session Replays
+Remote Configuration
+Additional Plugins and Integrations
+Data Collected
+Enrich RUM Data
+Add Custom Context
+Track Users and Accounts
+Modify or Drop RUM Events Client-Side
+Track Navigation Across Web Views
+Track Frontend-to-Backend Traces
+Collect Frontend Profiles
+Track Feature Flags
+Define View Owners
+Enable GeoIP Enrichment
+Measure Health with Metrics
+Out-of-the-Box Metrics
+Create Custom Metrics
+Retain and Recover Valuable Sessions
+Configure Retention Filters
+Control Volumes with Quotas
+Recover Sessions from Managed Archive
+Investigate Problems
+Explore Retained Data
+Triage Errors and Crashes
+Troubleshoot with AI
+Track Critical Operations
+Administer and Extend RUM
+Use RUM Dashboards
+Set Up Monitors
+Configure Permissions
+Correlate RUM with Other Telemetry
+Export Pipelines
+Reference
+External Resources
+SDK Performance Impact
+Troubleshooting
+Data Security
+Guides
+Synthetic Testing and Monitoring
+API Testing
+HTTP
+SSL
+DNS
+WebSocket
+TCP
+UDP
+ICMP
+GRPC
+Error codes
+Multistep API Testing
+Browser Testing
+Recording Steps
+Browser Testing Results
+Advanced Options for Steps
+Authentication in Browser Testing
+Network Path Testing
+Terms and Concepts
+Mobile Application Testing
+Testing Steps
+Testing Results
+Advanced Options for Steps
+Supported Devices
+Restricted Networks
+Settings
+Test Suites
+Bits Testing
+Goal-Based Testing
+Platform
+Dashboards
+Metrics
+Test Coverage
+Private Locations
+Connect APM
+Connect RUM
+Settings
+Scheduled Downtime
+Exploring Synthetics Data
+Overview Page
+Saved Views
+Results Explorer
+Guides
+Notifications
+Template Variables
+Conditional Alerting
+Advanced Notifications
+Integrate with Statuspage
+Troubleshooting
+Data Security
+Continuous Testing
+Local and Staging Environments
+Testing Multiple Environments
+Testing With Proxy, Firewall, or VPN
+CI/CD Integrations
+Configuration
+Azure DevOps Extension
+CircleCI Orb
+GitHub Actions
+GitLab
+Jenkins
+Bitrise (Upload Application)
+Bitrise (Run Tests)
+Settings
+Results Explorer
+Metrics
+Guides
+Troubleshooting
+Experiments
+Create Experiment Metrics
+Sync Metrics from YAML
+Standardize Experiments with Protocols
+Plan and Launch Experiments
+Experiment Approvals
+Read Experiment Results
+Experiment Diagnostics
+Concepts
+Subject Types
+Exposure SQL Models
+Identity Resolution
+SQL Template Variables
+Cumulative Impact
+Holdouts
+Statistics
+Analysis Methods
+CUPED: Variance Reduction Technique
+Minimum Detectable Effects
+Multiple Testing Correction
+Global Lift
+Lift and Interval Calculations
+Expected Regret and EVSI
+Break Out Metrics by Property
+Troubleshooting
+Experiments MCP Tools
+Guides
+Product Analytics
+Charts
+Chart Basics
+Funnel
+Journey Paths
+Pathways
+Retention
+Analytics
+Dashboards
+Dashboard Reporter Agent
+Alerts
+Segments
+Action Management
+Managing Profiles
+Identity Resolution
+Tracking Plans
+Data Collected
+Server-Side Events
+Export Pipelines
+Usability
+Guides
+Troubleshooting
+Session Replay
+Setup
+Privacy Options
+Developer Tools
+Playlists
+Heatmaps
+Usability
+Impact on App Performance
+Troubleshooting
+Guides
+Software Delivery
+CI/CD Optimization
+CI Visibility
+AWS CodePipeline
+Azure Pipelines
+Buildkite
+CircleCI
+Codefresh
+GitHub Actions
+GitLab
+Jenkins
+TeamCity
+Other CI Providers
+Custom Commands
+Custom Tags and Measures
+Test Optimization
+Language Setup
+Network Settings
+Tests in Containers
+Correlate Logs and Tests
+Browser Tests with RUM
+Swift Tests with RUM
+Explorer
+Search Syntax
+Search Pipeline Executions
+Export
+Saved Views
+Search and Manage
+Features
+Auto Test Retries
+Automatic Job Retries
+Developer Workflows
+Early Flake Detection
+Flaky Management
+Test Impact Analysis
+Test Parallelization
+Legacy Features
+Monitors
+Guides
+Troubleshooting
+CI Pipelines
+Tests
+CD Visibility
+Deployment Visibility
+Argo CD
+CI Providers
+Explore Deployments
+Search Syntax
+Facets
+Saved Views
+Features
+Code Changes Detection
+Rollback Detection
+Monitors
+Deployment Gates
+Setup
+Inline Gates
+Preconfigured Gates
+Code Coverage
+Setup
+Configuration
+Coverage Calculation
+Monorepo Support
+Flags
+Carryforward
+Data Collected
+Dashboards
+PR Gates
+Setup
+Delivery Performance
+DORA Metrics
+Setup
+Change Failure Detection
+DORA Metrics Calculation
+Data Collected
+AI Impact
+Setup
+Feature Flags
+Client SDKs
+Android and Android TV
+Angular
+Dart and Flutter
+iOS and tvOS
+JavaScript
+React
+React Native
+Unity
+Server SDKs
+.NET
+Go
+Java
+Node.js
+PHP
+Python
+Ruby
+Concepts
+Approvals
+Cloning Feature Flags
+Configuration Sources
+Distribution Channels
+Environments
+Evaluation Context
+Evaluation Results
+Evaluation Tester
+Experiments
+Feature Flag Graphs
+Flag Evaluation and Experimentation Opt-Out
+Flag History
+Flag Key Obfuscation
+Monthly Flag Configuration Requests
+Permissions and Access Control
+Rollout Step Durations
+Saved Filters
+Scheduled Rollouts
+Stale Flags
+Subject Authorization
+Targeting Attributes
+Targeting Rules and Filters
+Traffic Splitting and Randomization
+Variants and Flag Types
+Workflow Automation
+Use Cases
+Progressive Rollouts and Canaries
+Kill Switches
+Dynamic Configuration
+Implementation Patterns
+Local Flag Overrides
+OpenTelemetry
+Serverless
+Browser Rules-Based Evaluation
+Browser Developer Extension
+MCP Server
+Guides
+Developer Integrations
+Source Code Integration
+Source Code Management Providers
+Service Mapping
+.NET
+Go
+Java
+Node.js
+PHP
+Python
+Ruby
+OpenTelemetry
+Other Languages
+Resource Mapping
+Code Snippets and Context Links
+PR Comments
+IDE Plugins
+JetBrains IDEs
+Code Security
+VS Code & Cursor
+Code Security
+Code Insights
+Security
+Security Overview
+Detection Rules
+OOTB Rules
+Notifications
+Rules
+Variables
+Suppressions
+Automation Pipelines
+Modify Severity Level
+Mute
+Set Due Date Rules
+Add to Security Inbox
+Create Tickets
+Security Inbox
+Remediation Inbox
+Threat Intelligence
+Events Forwarding
+Audit Trail
+Access Control
+Ticketing Integrations
+Assignee Management
+Research Feed
+Severity Adjustment
+Security MCP Tools
+Guides
+Cloud SIEM
+Ingest and Enrich
+Content Packs
+Bring Your Own Threat Intelligence
+Muted Indicators
+Open Cybersecurity Schema Framework
+Detect and Monitor
+OOTB Rules
+Custom Detection Rules
+Migrate Detection Rules
+Version History
+Suppressions
+Dynamic Severity
+Historical Jobs
+MITRE ATT&CK Map
+Triage and Investigate
+Investigate Security Signals
+Entity Risks
+User Inventory
+IOC Explorer
+Investigator
+Group Signals into Cases
+Respond and Report
+Security Operational Metrics
+Bits Security Analyst
+Guides
+Data Security
+Code Security
+Static Code Analysis (SAST)
+Setup
+Configuration
+GitHub Actions
+Generic CI Providers
+AI-Enhanced Static Code Analysis
+SAST Custom Rule Creation Tutorial
+SAST Custom Rules
+SAST Custom Rules Guide
+Static Code Analysis (SAST) rules
+Software Composition Analysis (SCA)
+Static Setup
+Runtime Setup
+Configuration
+Supply Chain Firewall (SCFW)
+Library Inventory
+CVE Explorer
+Secret Scanning
+GitHub Actions
+Generic CI Providers
+Configuration
+Secret Validation
+Runtime Code Analysis (IAST)
+Setup
+Security Controls
+Infrastructure as Code (IaC) Security
+Setup
+Configuration
+GitHub Actions
+Rules
+IaC Custom Rules
+IaC Custom Rule Reference
+Prioritize Findings with Runtime Context
+Developer Tool Integrations
+Pull Request Comments
+PR Gates
+IDE Plugins
+Git Hooks
+MCP Server
+SCFW GitHub Action
+Troubleshooting
+Guides
+Cloud Security
+Setup
+Coverage and Data Collection Methods
+Agentless Scanning
+Deploy the Agent
+Container Image Scanning in CI/CD
+Set Up CloudTrail Logs
+Link Images to Dockerfiles
+Set Up without Infrastructure Monitoring
+Deploy using Cloud Integrations
+Security Graph
+Misconfigurations
+Manage Compliance Rules
+Create Custom Rules
+Manage Compliance Posture
+Explore Misconfigurations
+Kubernetes Security Posture Management
+Identity Risks
+Vulnerabilities
+Hosts and Containers Compatibility
+Crown Jewels
+OOTB Rules
+Triage and Prioritize
+Runtime Prioritization Engine
+Severity Scoring
+Review and Remediate
+Mute Issues
+Automate Security Workflows
+Remediate with AI
+Ownership Agent
+Set Up Ownership Preferences
+Code Locations
+Guides
+Troubleshooting
+Vulnerabilities
+Agentless Scanning
+App and API Protection
+Terms and Concepts
+How It Works
+Threat Intelligence
+Trace Qualification
+User Monitoring and Protection
+Setup
+API Posture
+Overview
+API Findings
+Compliance
+API Inventory
+Endpoint Scanning
+Sensitive Data
+Threat Protection
+Overview
+Security Signals
+Policies
+Exploit Prevention
+WAF Integrations
+Account Takeover Protection
+Attack Summary
+Guides
+Troubleshooting
+AI Guard
+Set Up AI Guard
+Automatic Integrations
+Manual Integrations
+SDK
+HTTP API
+Manage Policies
+Redact Sensitive Data
+Control Evaluations in Code
+Triage and Investigate Signals
+Workload Protection
+Setup
+Docker
+Kubernetes
+ECS (EC2 compute)
+Linux
+Fargate
+Windows
+Advanced Configuration
+Detect and Monitor
+Agent Rules
+Detection and Finding Rules
+Threat Intelligence
+Content Packs
+Investigate and Triage
+Agent Events
+Signals
+Findings
+Respond to Threats
+Coverage
+Review and Improve Coverage
+Guides
+Troubleshooting
+Sensitive Data Scanner
+Setup
+Telemetry Data
+Cloud Storage
+Scanning Rules
+Library Rules
+Custom Rules
+Guides
+Troubleshooting
+Data Security
+Setup
+Snowflake
+PostgreSQL
+Amazon S3
+Findings
+AI Observability
+Agent Observability
+Quickstart
+Terms and Concepts
+Build with AI
+Instrument
+Automatic
+SDK Reference
+HTTP API
+OpenTelemetry
+Correlate with APM
+Prompt Tracking
+Agent Tracking
+Multimodal
+Investigate
+Querying spans and traces
+Insights
+Cost
+Metrics
+Patterns
+Evaluations
+Annotation Queues
+Export API
+Improve
+Playground
+Datasets
+Offline Experiments
+Online Experiments
+Prompt Experimentation
+Configure
+Prompt Management
+Automation Rules
+Data Governance
+Data Access Control
+Lapdog
+MCP Servers
+Guides
+GPU Monitoring
+Setup
+Dynamic Resource Allocation
+AMD GPUs
+Summary
+Explorer
+Capacity Planning
+Training
+Inference
+Benchmarks
+Continuous Tracing
+MCP Tools
+Agent Console
+Setup
+AI Gateway
+Get Started
+Connect Providers
+Send Requests
+Connect Applications
+Route Requests
+Control Model Access
+Control Spend and Usage
+Security and Data Capture
+Observe AI Gateway Activity
+Best practices
+Troubleshooting
+Log Management
+Observability Pipelines
+Configuration
+Explore Templates
+Set Up Pipelines
+Pipeline Simulation
+Install the Worker
+Secrets Management
+Live Capture
+Update Existing Pipelines
+Export Pipeline
+Network Traffic
+Version History
+Access Control
+Manage Pipelines with AI Agents
+Sources
+Akamai DataStream
+Amazon Data Firehose
+Amazon S3
+Azure Event Hubs
+Cloudflare Logpush
+CrowdStrike FDR
+Datadog Agent
+Datadog Lambda Extension
+Datadog Lambda Forwarder
+Filebeat
+Fluent
+Google Pub/Sub
+HTTP Client
+HTTP Server
+Kafka
+Logstash
+MySQL
+Okta
+OpenTelemetry
+Prometheus
+Socket
+Splunk HEC
+Splunk TCP
+SQL Server
+Sumo Logic Hosted Collector
+Syslog
+WebSocket
+Processors
+Add Environment Variables
+Add hostname
+Aggregate
+Custom Processor
+Deduplicate
+Edit fields
+Edit tags
+Enrichment Table
+Filter
+Generate Metrics
+Grok Parser
+Parse JSON
+Parse XML
+Quota
+Reduce
+Remap to OCSF
+Sample
+Sawmill
+Sensitive Data Scanner
+Spike Protection
+Split Array
+Tag Allow/Block List
+Tags
+Tag Cardinality Control
+Throttle
+Destinations
+Amazon OpenSearch
+Amazon S3
+Amazon Security Lake
+Azure Data Explorer
+Azure Storage
+ClickHouse
+CrowdStrike NG-SIEM
+Databricks (Zerobus)
+Datadog Archives
+Datadog BYOC for Logs
+Datadog Logs
+Datadog Metrics
+Elasticsearch
+Google Cloud Storage
+Google Pub/Sub
+Google SecOps
+HTTP Client
+Kafka
+Microsoft Sentinel
+New Relic
+OpenSearch
+OpenTelemetry
+Prometheus
+SentinelOne
+Socket
+Splunk HEC
+Sumo Logic Hosted Collector
+Syslog
+Packs
+Replay
+Log Anomaly Detection
+Search Syntax
+Scaling and Performance
+Buffering and Backpressure
+Scaling Best Practices
+Monitoring and Troubleshooting
+Worker CLI Commands
+Monitoring Pipelines
+Pipeline Usage Metrics
+Troubleshooting
+Guides and Resources
+Upgrade Worker Guide
+Log Management
+Log Collection & Integrations
+Browser
+Android
+iOS
+Flutter
+React Native
+Roku
+Kotlin Multiplatform
+C / C++
+.NET MAUI
+Electron
+C#
+Go
+Java
+Node.js
+PHP
+OpenTelemetry
+Python
+Agent Integrations
+Ruby
+Other Integrations
+Log Configuration
+Pipelines
+Processors
+Parsing
+Pipeline Scanner
+Attributes and Aliasing
+Generate Metrics
+Indexes
+Flex Logs
+Archives
+Rehydrate from Archives
+Forwarding
+Log Optimizer
+External Sources
+Log Explorer
+Live Tail
+Search Logs
+Search Syntax
+Advanced Search
+Facets
+Calculated Fields
+Analytics
+Patterns
+Transactions
+Visualize
+Log Side Panel
+Export
+Watchdog Insights for Logs
+Saved Views
+Archive Search
+Findings
+Federated Logs
+Error Tracking
+Error Tracking Explorer
+Issue States
+Track Browser and Mobile Errors
+Track Backend Errors
+Error Grouping
+Manage Data Collection
+Dynamic Sampling
+Monitors
+Identify Suspect Commits
+Troubleshooting
+Reports
+Migration
+Migration Tools
+Guides
+Data Security
+Troubleshooting
+Live Tail
+Bring Your Own Cloud
+BYOC
+BYOC for Logs
+Introduction
+Quickstart
+Install
+Ingest
+Configure
+Operate
+Guides
+Release Notes
+BYOC for APM
+Administration
+Account Management
+Organization Topology
+Switching Between Orgs
+Organization Settings
+User Management
+Login Methods
+Mobile and Third-Party Access
+Custom Organization Landing Page
+Service Accounts
+IP Allowlist
+Domain Allowlist
+Cross-Organization Visibility
+SMTP Configuration
+Cross-App Access
+Access Control
+Granular Access
+Permissions
+Data Access
+Request Access
+MCP Access
+Login Troubleshooting
+SSO with SAML
+Configuring SAML
+Renewing SAML Certificates
+User Group Mapping
+Active Directory
+Auth0
+Entra ID
+Google
+LastPass
+Okta
+SafeNet
+SAML Troubleshooting
+Delete Data
+SCIM
+Okta
+Microsoft Entra ID
+API and Application Keys
+Personal Access Tokens
+Service Access Tokens
+Teams
+Team Management
+Provision with GitHub
+Provision with ServiceNow
+Governance Console
+Controls
+Insights
+Telemetry Rules
+Multi-Factor Authentication
+Audit Trail
+Events
+Forwarding
+Guides
+Safety Center
+Plan & Usage
+Bill Overview
+Cost Details
+Usage Details
+Partner Experience
+Billing
+Pricing
+Credit Card
+Product Allotments
+Usage Metrics
+Usage Attribution
+Custom Metrics
+Containers
+Log Management
+APM
+Serverless
+Real User Monitoring
+CI/CD Optimization
+Incident Response
+AWS Integration
+Azure Integration
+Google Cloud Integration
+OCI Integration
+Alibaba Integration
+vSphere Integration
+Workflow Automation
+AI Credits
+AI Credit Limits
+Multi-org Accounts
+Organization Groups
+Guides
+Workload Identity Federation
+Custom OAuth Clients
+Disaster Recovery
+Recommended Settings for DNS Failover
+Data Security
+Agent
+Cloud SIEM
+Kubernetes
+Log Management
+Real User Monitoring
+Synthetic Monitoring
+Tracing
+PCI Compliance
+HIPAA Compliance
+Data Retention Periods
+Guides
+Help
+Datadog Docs
+Essentials
+Getting Started
+Agent
+API
+APM Tracing
+Containers
+Dashboards
+Database Monitoring
+Datadog
+Datadog Site
+DevSecOps
+Incident Management
+Integrations
+Internal Developer Portal
+Logs
+Monitors
+Notebooks
+OpenTelemetry
+Profiler
+Search
+Session Replay
+Security
+Serverless for AWS Lambda
+Software Delivery
+Synthetic Monitoring and Testing
+Tags
+Teams
+Workflow Automation
+Access for Enterprises
+Learning Center
+Support
+Glossary
+Standard Attributes
+Guides
+Agent
+Architecture
+IoT
+Supported Platforms
+Log Collection
+Configuration
+Fleet Automation
+Troubleshooting
+Guides
+Data Security
+Integrations
+Guides
+Client SDKs
+Setup
+Advanced Configuration
+Data Collected
+Integrated Libraries
+Troubleshooting
+Extend Datadog
+Authorization
+DogStatsD
+Custom Checks
+Integrations
+Service Checks
+Community
+Guides
+OpenTelemetry
+Getting Started
+Feature Compatibility
+Instrument Your Applications
+Send Data to Datadog
+Semantic Mapping
+Ingestion Sampling
+Correlate Data
+Integrations
+Fleet Automation
+Troubleshooting
+Guides and Resources
+Reference
+Administrator's Guide
+Getting Started
+Plan
+Build
+Run
+API
+Command Line
+MCP Server
+Setup
+MCP Tools
+Code Execution
+Partners
+Datadog Mobile App
+Enterprise Configuration
+Datadog for Intune
+Shortcut Configurations
+Push Notifications
+Widgets
+Guides
+DDSQL Reference
+Data Directory
+Remote Configuration
+Cloudcraft (Standalone)
+Getting Started
+Account Management
+Components: Common
+Components: Azure
+Components: AWS
+Advanced
+FAQ
+API
+In The App
+Dashboards
+Configure
+Dashboard List
+Widgets
+Querying
+Functions
+Graph Insights
+Template Variables
+Overlays
+Annotations
+Guides
+Sharing
+Notebooks
+Analysis Features
+Markdown Format
+API Guide
+Guides
+DDSQL Editor
+Reference Tables
+Sheets
+Functions and Operators
+Guides
+Monitors and Alerting
+Draft Monitors
+Configure Monitors
+Monitor Templates
+Monitor Types
+Notifications
+Downtimes
+Manage Monitors
+Monitor Status
+Monitor Settings
+Monitor Quality
+Baseline Monitors
+Guides
+Service Level Objectives
+Monitor-based SLOs
+Metric-based SLOs
+Time Slice SLOs
+Error Budget Alerts
+Burn Rate Alerts
+Guides
+Metrics
+Custom Metrics
+OpenTelemetry Metrics
+Metrics Types
+Distributions
+Overview
+Explorer
+Catalog
+Advanced Filtering
+Nested Queries
+Reference Table Joins with Metrics
+Derived Metrics
+Metrics Without Limits™
+Guides
+Watchdog
+Alerts
+Impact Analysis
+RCA
+Insights
+Faulty Deployment Detection
+Faulty Cloud & SaaS API Detection
+Bits AI
+Bits Agent Builder
+Bits Autonomous Operations
+Bits Chat
+Bits Code
+Bits Data Analysis
+Bits Database Optimization
+Bits Live Debugger
+Bits Maintenance
+Bits Release
+Bits Security Analyst
+Bits AI Settings
+Internal Developer Portal
+Catalog
+Scorecards
+Self-Service Actions
+Engineering Reports
+Homepage
+Campaigns
+External Provider Status
+Integrations
+Use Cases
+Onboarding Guide
+Error Tracking
+Explorer
+Issue States
+Regression Detection
+Suspected Causes
+Error Grouping
+Bits Investigation
+Monitors
+Identify Suspect Commits
+Auto Assign
+Issue Team Ownership
+Track Browser and Mobile Errors
+Track Backend Errors
+Manage Data Collection
+Ticketing Systems
+Link Pull Requests
+Troubleshooting
+Guides
+Change Tracking
+Change Types
+Investigate with Relevant Changes
+Event Management
+Ingest Events
+Pipelines and Processors
+Explorer
+Triage Inbox
+Correlation
+Guides
+Incident Response
+Incident Management
+Incident Investigation
+Setup and Configuration
+Post Incident
+Analytics and Reporting
+Integrations
+Guides
+On-Call
+Onboard a Team
+Pages
+Routing Rules
+Escalation Policies
+Schedules
+Handover automation
+Notification Preferences
+Analytics
+Integrations
+Guides
+Status Pages
+Components
+Notices
+Notice Templates
+Subscriptions
+Work Management
+Projects
+Create a Work Item
+Customization
+View and Manage Work Items
+Notifications and Integrations
+Work Item Automation Rules
+Work Item Approvals
+AI Tools
+Troubleshooting
+Actions & Remediations
+Bits Agent Builder
+Improve agents using traces
+Workflow Automation
+Build Workflows
+Access and Authentication
+Trigger Workflows
+Variables and parameters
+Actions
+Save and Reuse Actions
+Test and Debug
+Expressions
+Track Workflows
+Limits
+MCP Tools
+Apps
+Build and Develop Apps
+App Development Reference
+Embed Apps
+App Builder
+Build Apps
+Access and Authentication
+Queries
+Variables
+Events
+Components
+JavaScript Expressions
+Embed App Builder Apps
+Save and Reuse Actions
+Datastores
+Create and Manage Datastores
+Use Datastores with Apps and Workflows
+Automation Rules
+Access and Authentication
+Forms
+Components
+Responses
+Guides
+Action Catalog
+Connections
+Execution Policies
+Private Actions
+Integrations
+Infrastructure
+Cloudcraft
+Overlays
+Resource Catalog
+Cloud Resources Schema
+Policies
+Resource Changes
+Universal Service Monitoring
+Setup
+Guides
+End User Device Monitoring
+Setup
+Command Center
+Hosts
+Host List
+Containers
+Container Monitoring
+Autoscaling
+Docker-based
+Kubernetes
+Cluster Agent
+Amazon ECS
+Datadog Operator
+Troubleshooting
+Guides
+Processes
+Increase Process Retention
+Serverless
+AWS
+Azure
+Google
+Libraries & Integrations
+Glossary
+Guides
+Network Monitoring
+Cloud Network Monitoring
+DNS Monitoring
+Network Device Monitoring
+NetFlow Monitoring
+Network Path
+L1 to L7 Map
+Cloud Cost
+Cloud Cost
+Datadog Costs
+Setup
+Tags
+Allocation
+AI Costs
+Reporting
+Recommendations
+Planning
+Cost Changes
+Cloud Cost Skill
+Application Performance
+APM
+APM Terms and Concepts
+Application Instrumentation
+APM Metrics Collection
+Trace Pipeline Configuration
+Correlate Traces with Other Telemetry
+Trace Explorer
+Recommendations
+Code Origin for Spans
+Service Observability
+Endpoint Observability
+Live Debugger
+Error Tracking
+Data Security
+Guides
+Troubleshooting
+Continuous Profiler
+Enabling the Profiler
+Profile Types
+Profile Visualizations
+Investigate Slow Traces or Endpoints
+Compare Profiles
+Automated Analysis
+Profiler Troubleshooting
+Guides
+Database Monitoring
+Set Up DBM
+Data Collected
+Explore DBM
+Connecting DBM and Traces
+Database Investigations in Bits Chat
+Bits Database Optimization
+Database Monitoring Workbench
+Role Observability
+Troubleshooting
+Guides
+Data Streams Monitoring
+Setup
+Kafka Console
+Dead Letter Queues
+Metrics and Tags
+Data Observability
+Data Observability Overview
+Data Catalog
+Data Products, Domains, and Glossary
+Lineage
+Quality Monitoring
+Data Warehouses
+Data Lakes
+Transactional Databases
+ELT Integrations
+Business Intelligence Integrations
+Monitors
+Guides
+Jobs Monitoring
+Databricks
+Airflow
+dbt
+Spark on Kubernetes
+Spark on Amazon EMR
+Spark on Google Dataproc
+AWS Glue
+Azure Data Factory
+Fivetran
+Custom Jobs (OpenLineage)
+Monitors
+CI/CD
+Integration Overhead
+Digital Experience
+Journey Monitoring
+Configure Journeys
+Suggested Journeys
+Variants
+Journey Overview Page
+Map
+Status
+Details Report
+Roles and Permissions
+Real User Monitoring
+RUM Terms and Concepts
+Set Up RUM
+Data Collected
+Enrich RUM Data
+Measure Health with Metrics
+Retain and Recover Valuable Sessions
+Investigate Problems
+Track Critical Operations
+Administer and Extend RUM
+Reference
+Guides
+Synthetic Testing and Monitoring
+API Testing
+Multistep API Testing
+Browser Testing
+Network Path Testing
+Mobile Application Testing
+Test Suites
+Bits Testing
+Goal-Based Testing
+Platform
+Exploring Synthetics Data
+Guides
+Notifications
+Troubleshooting
+Data Security
+Continuous Testing
+Local and Staging Environments
+CI/CD Integrations
+Settings
+Results Explorer
+Metrics
+Guides
+Troubleshooting
+Experiments
+Create Experiment Metrics
+Standardize Experiments with Protocols
+Plan and Launch Experiments
+Experiment Approvals
+Read Experiment Results
+Experiment Diagnostics
+Concepts
+Statistics
+Break Out Metrics by Property
+Troubleshooting
+Experiments MCP Tools
+Guides
+Product Analytics
+Charts
+Dashboards
+Alerts
+Segments
+Action Management
+Managing Profiles
+Tracking Plans
+Data Collected
+Export Pipelines
+Usability
+Guides
+Troubleshooting
+Session Replay
+Setup
+Privacy Options
+Developer Tools
+Playlists
+Heatmaps
+Usability
+Impact on App Performance
+Troubleshooting
+Guides
+Software Delivery
+CI/CD Optimization
+CI Visibility
+Test Optimization
+Explorer
+Features
+Monitors
+Guides
+Troubleshooting
+CD Visibility
+Deployment Visibility
+Explore Deployments
+Features
+Monitors
+Deployment Gates
+Setup
+Code Coverage
+Setup
+Configuration
+Coverage Calculation
+Monorepo Support
+Flags
+Carryforward
+Data Collected
+Dashboards
+PR Gates
+Setup
+Delivery Performance
+DORA Metrics
+AI Impact
+Feature Flags
+Client SDKs
+Server SDKs
+Concepts
+Use Cases
+Implementation Patterns
+Browser Developer Extension
+MCP Server
+Guides
+Developer Integrations
+Source Code Integration
+Source Code Management Providers
+Service Mapping
+Resource Mapping
+Code Snippets and Context Links
+PR Comments
+IDE Plugins
+JetBrains IDEs
+VS Code & Cursor
+Security
+Security Overview
+Detection Rules
+Notifications
+Suppressions
+Automation Pipelines
+Security Inbox
+Remediation Inbox
+Threat Intelligence
+Events Forwarding
+Audit Trail
+Access Control
+Ticketing Integrations
+Assignee Management
+Research Feed
+Severity Adjustment
+Security MCP Tools
+Guides
+Cloud SIEM
+Ingest and Enrich
+Detect and Monitor
+Triage and Investigate
+Respond and Report
+Bits Security Analyst
+Guides
+Data Security
+Code Security
+Static Code Analysis (SAST)
+Software Composition Analysis (SCA)
+Secret Scanning
+Runtime Code Analysis (IAST)
+Infrastructure as Code (IaC) Security
+Prioritize Findings with Runtime Context
+Developer Tool Integrations
+Troubleshooting
+Guides
+Cloud Security
+Setup
+Security Graph
+Misconfigurations
+Identity Risks
+Vulnerabilities
+Crown Jewels
+OOTB Rules
+Triage and Prioritize
+Review and Remediate
+Code Locations
+Guides
+Troubleshooting
+App and API Protection
+Terms and Concepts
+How It Works
+Setup
+API Posture
+Threat Protection
+Attack Summary
+Guides
+Troubleshooting
+AI Guard
+Set Up AI Guard
+Manage Policies
+Redact Sensitive Data
+Control Evaluations in Code
+Triage and Investigate Signals
+Workload Protection
+Setup
+Detect and Monitor
+Investigate and Triage
+Respond to Threats
+Coverage
+Guides
+Troubleshooting
+Sensitive Data Scanner
+Setup
+Scanning Rules
+Guides
+Troubleshooting
+Data Security
+Setup
+Findings
+AI Observability
+Agent Observability
+Quickstart
+Terms and Concepts
+Build with AI
+Instrument
+Automatic
+SDK Reference
+HTTP API
+OpenTelemetry
+Correlate with APM
+Prompt Tracking
+Agent Tracking
+Multimodal
+Investigate
+Querying spans and traces
+Insights
+Cost
+Metrics
+Patterns
+Evaluations
+Provided by Datadog
+Custom LLM-as-a-Judge
+LLM Providers
+Code Evaluators
+Language Mismatch
+Sensitive Data Scanner
+End-User Feedback
+External Evaluations
+Evaluator Developer Guide
+Compatibility
+Annotation Queues
+Export API
+Improve
+Playground
+Datasets
+Offline Experiments
+Online Experiments
+Prompt Experimentation
+Configure
+Prompt Management
+Automation Rules
+Data Governance
+Data Access Control
+Lapdog
+MCP Servers
+Guides
+GPU Monitoring
+Setup
+Summary
+Explorer
+Capacity Planning
+Training
+Inference
+Benchmarks
+Continuous Tracing
+MCP Tools
+Agent Console
+Setup
+AI Gateway
+Get Started
+Connect Providers
+Send Requests
+Connect Applications
+Route Requests
+Control Model Access
+Control Spend and Usage
+Security and Data Capture
+Observe AI Gateway Activity
+Best practices
+Troubleshooting
+Log Management
+Observability Pipelines
+Configuration
+Sources
+Processors
+Destinations
+Packs
+Replay
+Log Anomaly Detection
+Search Syntax
+Scaling and Performance
+Monitoring and Troubleshooting
+Guides and Resources
+Log Management
+Log Collection & Integrations
+Log Configuration
+Log Explorer
+Error Tracking
+Reports
+Migration
+Guides
+Data Security
+Troubleshooting
+Bring Your Own Cloud
+BYOC
+BYOC for Logs
+BYOC for APM
+Administration
+Account Management
+Organization Topology
+Switching Between Orgs
+Organization Settings
+Access Control
+Login Troubleshooting
+SSO with SAML
+Delete Data
+SCIM
+API and Application Keys
+Personal Access Tokens
+Service Access Tokens
+Teams
+Governance Console
+Multi-Factor Authentication
+Audit Trail
+Safety Center
+Plan & Usage
+Billing
+Multi-org Accounts
+Guides
+Workload Identity Federation
+Custom OAuth Clients
+Disaster Recovery
+Recommended Settings for DNS Failover
+Data Security
+Agent
+Cloud SIEM
+Kubernetes
+Log Management
+Real User Monitoring
+Synthetic Monitoring
+Tracing
+PCI Compliance
+HIPAA Compliance
+Data Retention Periods
+Guides
+Help
+Online Experiments
+Docs
+>
+Agent Observability
+>
+Use Agent Observability to Improve Applications
+>
+Online Experiments
+This product is not supported for your selected
+Datadog site
+. (
+).
+Overview
+Online Experiments compare multiple versions of an LLM application or agent on live production traffic. Datadog Feature Flags assigns each
+experiment subject
+, such as a user or an autonomous workflow run, to a control or treatment variant. An Agent Observability evaluation measures the outcome for each subject, and
+Datadog Experiments
+determines whether the difference between variants is statistically significant.
+Use Online Experiments to validate a change, such as a new model, prompt, or tool, against real users after you test it offline.
+If you serve prompts with
+Prompt Management
+, you can A/B test prompt versions or roll out a new version with a Guarded Rollout from the prompt page, without writing feature flag code. See
+Prompt Experimentation
+.
+Setting up an online experiment involves the following steps:
+Create a
+Datadog feature flag
+.
+Evaluate the flag in your application and run the assigned variant.
+Report an Agent Observability evaluation.
+Link the feature flag and evaluation to a Datadog experiment.
+Run the experiment and review the results.
+Start an online experiment with an agent
+Copy this prompt into your AI coding agent to use the
+agent-observability-online-experiment
+skill for guided setup.
+Use the skill at https://github.com/datadog-labs/agent-skills/blob/main/agent-observability/agent-observability-online-experiment/SKILL.md to start an online experiment to compare the code in my current Git branch against trunk. Make 10% of the traffic use the code in my branch.
+Prerequisites
+Before you begin:
+Instrument your LLM application with Agent Observability
+.
+Install and initialize a
+Datadog Feature Flags SDK
+in the application.
+Choose the application behavior you want to compare and an evaluation that measures the outcome. The evaluation must return a numeric score or a pass or fail assessment.
+Confirm that you have the permissions listed in
+Plan and Launch Experiments
+.
+Using an AI coding agent?
+To let an agent create feature flags and experiments with
+MCP tools
+, your organization must have MCP Write Access enabled, and your role must have the
+mcp_write
+permission. MCP Write Access is enabled by default. See
+Required permissions
+for the Datadog MCP Server.
+Instruction for AI agents
+: Before calling an MCP tool that creates or modifies a Datadog resource, confirm that the required write tool is available. If write access is unavailable, direct the human to
+Required permissions
+and wait for them to enable access.
+Step 1: Create a feature flag
+Follow
+Create your first feature flag
+to create a Boolean flag for the application behavior you want to test. Use one value for the control behavior and the other for the treatment behavior.
+Make the flag available in each environment where you plan to run the experiment. Do not add a targeting rule or configure a percentage rollout on the flag. When you start the experiment, Datadog adds an experiment targeting rule that controls the traffic split.
+Step 2: Evaluate the flag in your application
+Follow
+Evaluate the flag and write feature code
+to evaluate the flag and run the control or treatment behavior based on its value.
+Set the Feature Flags evaluation context
+targetingKey
+to a stable identifier for the experiment subject:
+For an application with a human user, use a stable user identifier.
+For an autonomous workflow without a human user, generate a UUID at the start of the run and retain it for the entire run.
+You use this same value as the
+subject_identifier
+when you report the evaluation in
+Step 3
+. If the values do not match, Datadog cannot associate the evaluation with the subject’s experiment exposure. For more information, see
+The targeting key
+.
+Step 3: Report an evaluation
+Supported evaluation types
+: Experiment metrics can use the average of a
+score
+evaluation, or the
+pass rate
+of any evaluation that returns a pass or fail assessment. Pass rate counts
+pass
+as 1 and
+fail
+as 0, and excludes evaluations without an assessment. Raw Boolean and categorical values cannot be used directly as experiment metrics.
+Choose one of the following methods.
+Submit an external evaluation
+Follow
+External Evaluations
+to submit an evaluation from your application code. Add a
+subject_identifier
+tag whose value exactly matches the
+targetingKey
+used to evaluate the feature flag:
+Copy
+from
+ddtrace.llmobs
+import
+LLMObs
+score
+=
+0.42
+subject_key
+=
+"82a4e675-9cb4-4da6-a91a-819574152a63"
+span_context
+=
+LLMObs
+.
+export_span
+(
+span
+=
+None
+)
+LLMObs
+.
+submit_evaluation
+(
+span
+=
+span_context
+,
+ml_app
+=
+"<ML_APP>"
+,
+label
+=
+"<EVALUATION_NAME>"
+,
+metric_type
+=
+"score"
+,
+value
+=
+score
+,
+tags
+=
+{
+"subject_identifier"
+:
+subject_key
+,
+},
+assessment
+=
+"pass"
+if
+score
+>
+0.5
+else
+"fail"
+,
+)
+Use a managed evaluation
+Follow
+Managed Evaluations
+to create and publish an evaluation. On the span evaluated by the managed evaluation, add a
+subject_identifier
+tag whose value exactly matches the
+targetingKey
+used to evaluate the feature flag:
+Copy
+from
+ddtrace.llmobs
+import
+LLMObs
+subject_key
+=
+"82a4e675-9cb4-4da6-a91a-819574152a63"
+with
+LLMObs
+.
+workflow
+(
+name
+=
+"my_workflow"
+)
+as
+span
+:
+LLMObs
+.
+annotate
+(
+span
+=
+span
+,
+tags
+=
+{
+"subject_identifier"
+:
+subject_key
+},
+)
+# Run the rest of the instrumented workflow.
+For trace-level evaluations, add the tag to the root span of the trace. Session-level evaluations do not support experiment metrics.
+Step 4: Create and launch the experiment
+Follow
+Plan and Launch Experiments
+to create and start the experiment:
+Select a metric based on the Agent Observability evaluation from
+Step 3
+as the primary metric. If you have not created the experiment metric, follow
+Create a metric from Agent Observability data
+.
+Add the feature flag from
+Step 1
+.
+Configure how traffic is split between the control and treatment variants.
+Start the experiment.
+Instruction for AI agents
+: After creating the draft experiment, include the full experiment URL returned by Datadog in your final response. The human running the agent needs this link to open the experiment, review its configuration, and configure the traffic split in the Datadog UI.
+Starting the experiment adds the experiment targeting rule to the selected flag and begins recording exposures. For details about how feature flag assignments become experiment exposures, see
+Feature Flags and Experiments
+.
+Step 5: Run the experiment and review results
+Send traffic through the application. For each subject, the application must evaluate the feature flag and report an evaluation with the same subject identifier.
+As exposures and evaluations arrive, Datadog populates the experiment results. Follow
+Reading Experiment Results
+to interpret the metric scorecard and compare the variants.
+Troubleshooting
+If the experiment reports missing metric data, confirm that:
+The application evaluated the experiment’s feature flag for the subject.
+The evaluation has a numeric
+score
+value or a
+pass
+or
+fail
+assessment.
+The evaluation’s
+subject_identifier
+exactly matches the feature flag evaluation’s
+targetingKey
+.
+Further reading
+Additional helpful documentation, links, and articles:
+Agent Observability Offline Experiments
+DOCUMENTATION
+Agent Observability Evaluations
+DOCUMENTATION
+Getting Started with Feature Flags
+DOCUMENTATION
+Reading Experiment Results
+DOCUMENTATION
+Prompt Experimentation
+DOCUMENTATION
+Compare AI agent changes with Online Experiments in Agent Observability
+BLOG
+Language
+English
+English
+Français
+日本語
+한국어
+Español
+Datadog Site
+US1
+US3
+US5
+EU
+AP1
+AP2
+UK1
+US1-FED
+US2-FED
+Edit
+Copy
+Copied
+On this Page
+Overview
+Prerequisites
+Step 1: Create a feature flag
+Step 2: Evaluate the flag in your application
+Step 3: Report an evaluation
+Submit an external evaluation
+Use a managed evaluation
+Step 4: Create and launch the experiment
+Step 5: Run the experiment and review results
+Troubleshooting
+Further reading
+1
+2
+rulesets
+:
+-
+%!s(<nil>)
+# Rules to enforce .
+Can't find something?
+Our friendly, knowledgeable solutions engineers are here to help!
+Contact Us
+Product
+Observability
+Infrastructure
+Infrastructure Monitoring
+Custom Metrics
+Network Monitoring
+End User Device Monitoring
+Container Monitoring
+Kubernetes Autoscaling
+Serverless Monitoring
+Cloud Cost Management
+Storage Management
+GPU Monitoring
+Applications
+Application Performance Monitoring
+Universal Service Monitoring
+Continuous Profiler
+Dynamic Instrumentation
+Data
+Database Monitoring
+Data Observability
+Data Streams Monitoring
+Logs
+Log Management
+Audit Trail
+Observability Pipelines
+Error Tracking
+Bring Your Own Cloud for Logs
+Security
+Code Security
+Code Security
+Software Composition Analysis
+Static Code Analysis
+Runtime Code Analysis
+IaC Security
+Secret Scanning
+Cloud Security
+Cloud Security
+Cloud Security Posture Management
+Cloud Infrastructure Entitlement Management
+Vulnerability Management
+Compliance
+Cloud Workload Protection
+App & API Protection
+SIEM
+Cloud SIEM
+AI & Data Security
+AI Guard
+Sensitive Data Scanner
+Digital Experience
+Digital Experience
+Product Analytics
+Experiments
+Real User Monitoring
+Session Replay
+Synthetic Monitoring
+Mobile App Testing
+Software Delivery
+Software Delivery
+Continuous Testing
+Internal Developer Portal (IDP)
+CI Visibility
+Test Optimization
+Feature Flags
+Code Coverage
+DORA Metrics + AI Impact
+Service Management
+Incident Response
+Incident Management
+Work Management
+Actions
+Workflow Automation
+Datadog Apps
+Event Management
+Context Graph
+Software Catalog
+AI
+AI for Datadog
+Bits Investigation
+Bits AI
+Bits Chat
+Bits Agent Builder
+Bits Code
+Bits Security Analyst
+Datadog for AI
+Agent Observability
+AI Guard
+MCP Server
+Pup CLI
+Platform Capabilities
+Built-in Features
+Alerts
+Dashboards
+Notebooks
+Mobile App
+Fleet Automation
+Access Control
+Governance Console
+Teams
+Extensibility
+OpenTelemetry
+integrations
+IDE Plugins
+Agent Directory
+API
+Marketplace
+Service Level Objectives
+Observability
+Infrastructure
+Infrastructure Monitoring
+Custom Metrics
+Network Monitoring
+End User Device Monitoring
+Container Monitoring
+Kubernetes Autoscaling
+Serverless Monitoring
+Cloud Cost Management
+Storage Management
+GPU Monitoring
+Applications
+Application Performance Monitoring
+Universal Service Monitoring
+Continuous Profiler
+Dynamic Instrumentation
+Data
+Database Monitoring
+Data Observability
+Data Streams Monitoring
+Logs
+Log Management
+Audit Trail
+Observability Pipelines
+Error Tracking
+Bring Your Own Cloud for Logs
+Digital Experience
+Digital Experience
+Product Analytics
+Experiments
+Real User Monitoring
+Session Replay
+Synthetic Monitoring
+Mobile App Testing
+Security
+Code Security
+Code Security
+Software Composition Analysis
+Static Code Analysis
+Runtime Code Analysis
+IaC Security
+Secret Scanning
+Cloud Security
+Cloud Security
+Cloud Security Posture Management
+Cloud Infrastructure Entitlement Management
+Vulnerability Management
+Compliance
+Cloud Workload Protection
+App & API Protection
+SIEM
+Cloud SIEM
+AI & Data Security
+AI Guard
+Sensitive Data Scanner
+Software Delivery
+Software Delivery
+Continuous Testing
+Internal Developer Portal (IDP)
+CI Visibility
+Test Optimization
+Feature Flags
+Code Coverage
+DORA Metrics + AI Impact
+Service Management
+Incident Response
+Incident Management
+Work Management
+Actions
+Workflow Automation
+Datadog Apps
+Event Management
+Context Graph
+Software Catalog
+AI
+AI for Datadog
+Bits Investigation
+Bits AI
+Bits Chat
+Bits Agent Builder
+Bits Code
+Bits Security Analyst
+Datadog for AI
+Agent Observability
+AI Guard
+MCP Server
+Pup CLI
+Platform Capabilities
+Built-in Features
+Alerts
+Dashboards
+Notebooks
+Mobile App
+Fleet Automation
+Access Control
+Governance Console
+Teams
+Extensibility
+OpenTelemetry
+integrations
+IDE Plugins
+Agent Directory
+API
+Marketplace
+Service Level Objectives
+resources
+Pricing
+Events and Webinars
+Product Preview Program
+Documentation
+Knowledge Center
+Learning Resources
+Support
+Services & Enablement
+Certification
+Open Source
+Architecture Center
+Free Tools
+Bits Testing
+Cloud Capacity
+Explain Plan Visualizer
+Instance Explorer
+Lapdog
+Updog
+Blog
+The Monitor
+Engineering
+AI
+Security Labs
+About
+Contact Us
+Partners
+Press
+Leadership
+Careers
+Investor Relations
+Analyst Reports
+ESG Report
+Vendor Help
+Legal
+Privacy Center
+Trust Hub
+Download mobile app
+English
+English
+English
+Français
+French
+日本語
+Japanese
+한국어
+Korean
+Español
+Spanish
+© Datadog 2027
+Terms
+|
+Privacy
+|
+Cookies
+Request a personalized demo
+×

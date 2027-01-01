@@ -1,7 +1,7 @@
 # https://www.growthbook.io/platform/mcp-server
 MCP Server for Agentic Workflows & Analysis | GrowthBook
-Live Group Demo | Led by a GrowthBook technical expert →
-Choose Your Date
+Live Jan 21: How Breeze Airways scaled experimentation with AI →
+Save your spot
 Products
 Product
 Experimentation
@@ -60,85 +60,105 @@ Start for Free
 Sign In
 Book a Demo
 Start for Free
-MCP Server for Agentic Workflows & Analysis
-Develop faster with AI, safer with GrowthBook
-Connect GrowthBook to Claude, Cursor, Codex, and more to enable feature flags and experimentation for agentic workflows and analysis.
-Start for Free
-Request a Demo
-Trusted by 4,000+ companies worldwide
-Add GrowthBook to your AI tool in minutes
-Self-hosting GrowthBook, or want the server on your own machine? See the setup guide.
-View Setup Guide
+MCP Server
+Build, test, and ship from your AI agent.
+The open-source GrowthBook MCP server lets Claude, Cursor, Codex, and any MCP client create flags, run experiments, and query results. Sign in with OAuth. Nothing to install.
+https://mcp.growthbook.io/mcp
+View setup guide
+Connect the MCP in three steps.
+GrowthBook Cloud
+Self-hosted
 01
-Connect to the hosted server
-Add "https://mcp.growthbook.io/mcp" to your AI tool's MCP settings. Nothing to install.
+Add the URL
+Paste
+https://mcp.growthbook.io/mcp
+into your AI tool's MCP settings.
 02
-Approve access
-Sign in to GrowthBook in your browser and approve the OAuth prompt. No API key required.
+Choose access
+Decide what the connection can do: read only, Human in the Loop, full access, or custom. No API key.
 03
 Start prompting
-Ask your AI assistant to create flags, check experiments, analyze past experiments. No switching tabs.
-Start learning with these prompts
-Start for Free
+Ask your AI agent to create flags, check experiments, analyze past tests, and more.
 01
-Automatically add feature gates
-Every new feature built, wrap in a flag, gradually deploy
+Pick how to run it
+A local stdio process in your editor, or the official Docker image as your own HTTP endpoint.
 02
-Set up experiments from your editor
-Set up an A/B test for the new pricing page with 50/50 traffic split
+Add credentials
+Running it locally? Pass an API key or personal access token and your API URL. Running the Docker image? Clients connect with OAuth, no API key needed.
 03
-Clean up automatically
-Identify and clean up stale flags. Schedule to run weekly.
-04
-Ask Claude for updates
-Give me an update on my banner test for the pricing page
-05
-Start planning with a brainstorm
-Analyze all past checkout flow experiments. Find the top 3 win / lose reasons.
-Go from coding velocity to shipping with confidence
-Ship fast from your workflow
-AI coding tools make it easy to write and deploy features quickly. Feature flags let you control who sees what and measure the impact. With the MCP server, you can automate feature flag setup and you’re one chat away from an experiment.
-See Feature Flags
-More context for prompts and agents
-The MCP server brings GrowthBook context and capabilities to your AI tool. Bring your policies and templates from GrowthBook to your AI tool for context. Review your entire experimentation program before your next sprint planning session. Reduce technical debt with a stale-flag cleanup agent.
-Set up MCP
-Build a culture of experimentation
-Just because you can build it, doesn’t mean you should. Only 20% of product changes have a positive impact on core business metrics. For teams already living in Cursor or Claude Code, GrowthBook fits into your workflow rather than interrupting it.
-See Experimentation
-One warehouse-native platform for modern product development
-Experimentation
-Add rigorous experimentation to any feature flag in minutes.
-See Experimentation
-Feature Flags
-Ship features instantly, ramp safely rollout, scale without lag.
-See Feature Flags
-Product Analytics
-Turn data into insights anyone can explore, act on, and share.
-See Product Analytics
-Customer testimonials
-“People only see the wins, but there’s actually greater value in avoiding losses. We’ve stopped changes that could have cost millions.”
-Merritt Aho
-Digital Analytics Lead at Breeze Airways
-“GrowthBook has changed the way we think about experiments... It allowed us to uplevel our code, speed up decision-making, and focus on what we do best.”
-Diego Accame
-Director of Engineering, Upstart
-“Experimentation showed what customers actually do rather than what we assume they’ll do.”
-Marek Maciusowicz
-Head of Engineering, Treatwell
-“GrowthBook was a game-changer for our speed. We can launch new test iterations without code changes or app releases, and that has dramatically increased our experimentation velocity.”
-Alejandro Martí
-Engineering Manager, Lingokids
-GrowthBook gives us a way to standardize experimentation while respecting the way Wikimedia projects actually work: open source, self-hosted, privacy-first, and deeply integrated with our existing data infrastructure.
-Adam Baso
-Principal Engineer, Wikimedia
-GrowthBook is the only platform that lets us automate analysis at this level. It gives us the flexibility to measure accurately and the speed to help teams learn every day.
-Andy Thäger
-Founder of Creatistas (toom partner)
+Start prompting
+The server runs on your infrastructure and talks only to your GrowthBook instance.
+Setup for Cursor, VS Code, Claude Code, and other clients in the docs →
+Try these MCP prompts.
+Wrap the new checkout flow in a feature flag, off by default, and roll it out to 10% of logged-in users.
+Set up an A/B test on the new pricing page with a 50/50 split, measuring checkout conversion.
+Build a dashboard of daily signups by country for the last 30 days.
+Conclude the pricing test with variation B as the winner and roll it out to everyone.
+Give me an update on my banner test for the pricing page.
+Which feature flags are stale and safe to clean up?
+What the MCP server gives your agent.
+Playbooks, built in
+Your agent follows GrowthBook's open-source Agent Skills: tested workflows for flags, experiments, and analytics.
+Your program as context
+Your agent can read your metric catalog, experiment templates, past results, and Learnings, so the tests it sets up use your definitions, not guesses.
+Bring your own workflows
+Connect to
+/mcp/api
+for just the authenticated read and write tools, and let your team's own playbooks drive.
+Secure by default.
+OAuth acts as you
+The hosted server uses your own GrowthBook permissions.
+Human in the Loop
+Risky changes wait for a person to confirm them in GrowthBook.
+Self-host
+Run the server yourself, locally or as a Docker image.
+100% open source
+Inspect the server on GitHub. We shipped the first open-source MCP server for experimentation in 2025.
+See all agent guardrails for AI-native development →
+Customer story
+A four-person team, 541 A/B tests in a year.
+Agents follow the same rules as your team. Every change they make goes through the permissions, approvals, and audit log you already use.
+How Fyxer used AI-powered experimentation to grow from $1M to $35M ARR
+“Experimentation is core to how Fyxer runs. GrowthBook gives us a way to measure what’s happening, learn from wins and losses, and avoid shipping every risky idea to 100%.”
+Kameron Tanseli, Head of Growth Engineering
+Read the Fyxer story
+MCP or Agent Skills?
+MCP Server
+Agent Skills
+Setup
+One URL + OAuth (Cloud)
+Install the plugin
+Best for
+MCP hosts, chat apps without a shell
+Coding agents that run shell commands
+Playbooks
+Same
+Same
 FAQs
-What is MCP?
-MCP (Model Context Protocol) is a standard that connects AI models with external software, databases, workflows, and tools. GrowthBook launched the first open-source production MCP server for experimentation and product development in early 2025. It brings feature flags and testing into AI development environments so engineering teams can measure what they ship without breaking flow.
-Which AI tools are supported by GrowthBook?
-Any AI tool that supports the Model Context Protocol works with the GrowthBook MCP server, including Claude Code, Cursor, VS Code, and Codex. For tools without MCP support, custom agents you build yourself, or any HTTP client, the REST API exposes the same functionality.
+What if I am not using an MCP-compatible tool?
+GrowthBook also exposes a REST API that delivers the same capabilities to any HTTP client, including custom agents, CI jobs, and internal tools. See our
+AI-native development
+page for the full picture of how GrowthBook supports humans and agents working together.
+Do I have to run the MCP server myself?
+Not on GrowthBook Cloud. Point your AI tool at
+https://mcp.growthbook.io/mcp
+and approve the OAuth prompt in your browser. There is no API key to create and nothing to install. If you self-host GrowthBook, you run the server yourself, either as a locally on your machine or as your own HTTP endpoint using the official Docker image.
+Do I need an API key?
+An API key is only for self-hosted setups. The hosted server authenticates with OAuth, so it acts with your own GrowthBook permissions instead of a shared key in a config file. Self-hosted local setups still pass an API key or personal access token.
+What can I do through the GrowthBook MCP server?
+Anything you can do in the GrowthBook app, from your editor. Create and update feature flags, set targeting and ramp schedules, launch experiments from your templates, check experiment health and results, query product metrics, ship winners, and archive stale flags. It also includes GrowthBook's AI skills, so the agent follows best practices by default.
+‍
+What about data privacy and the MCP server?
+You can connect to the
+hosted MCP server
+or run the server yourself.
+The hosted server runs on GrowthBook Cloud and calls the GrowthBook API on your behalf. Its access is limited to what your GrowthBook account can already see.
+Hosting or running it yourself keeps that traffic in your own infrastructure. The server talks only to the GrowthBook instance you point it at. Run it as a local process in your editor with an API key, or deploy the official Docker image as your own HTTP endpoint.
+In both cases your AI tool decides what goes into a tool call, so review that tool's privacy policy alongside this one.
+Can I use this to test different AI models?
+Yes. Teams use GrowthBook to run A/B tests comparing LLM providers, prompt variations, and model versions — measuring impact on real user metrics rather than benchmark scores. The MCP server lets you set up those experiments from your editor.
+How do I connect Claude Code, Cursor, or Codex to the GrowthBook MCP server?
+Add the GrowthBook MCP server URL in your agent's settings and sign in with OAuth. The agent then works with your GrowthBook permissions. Setup takes a few minutes, and the docs have steps for each tool.
 Is the MCP server open source?
 Yes, GrowthBook's MCP server is 100% open source. You can inspect the code, verify the implementation, and contribute improvements at
 github.com/growthbook/growthbook-mcp
@@ -146,30 +166,16 @@ github.com/growthbook/growthbook-mcp
 github.com/growthbook/growthbook
 . The REST API runs on code you can read.
 ‍
-Do I need GrowthBook set up first?
-Yes. The MCP server connects to your GrowthBook instance (cloud or self-hosted) to create and manage feature flags and experiments. Setup takes minutes. See
-docs.growthbook.io/integrations/mcp
-for tool-specific instructions.
-Can I use this to test different AI models?
-Yes. Teams use GrowthBook to run A/B tests comparing LLM providers, prompt variations, and model versions — measuring impact on real user metrics rather than benchmark scores. The MCP server lets you set up those experiments from your editor.
-What about data privacy and the MCP server?
-You can connect to the hosted MCP server or run the server yourself.
-The hosted server runs on GrowthBook Cloud and calls the GrowthBook API on your behalf. Its access is limited to what your GrowthBook account can already see.
-Running it yourself keeps that traffic in your own infrastructure. The server talks only to the GrowthBook instance you point it at. Run it as a local process in your editor with an API key, or deploy the official Docker image as your own HTTP endpoint.
-In both cases your AI tool decides what goes into a tool call, so review that tool's privacy policy alongside this one.
-Do I have to run the MCP server myself?
-Not on GrowthBook Cloud. Point your AI tool at
-https://mcp.growthbook.io/mcp
-and approve the OAuth prompt in your browser. There is no API key to create and nothing to install. If you self-host GrowthBook, you run the server yourself, either as a local stdio process in your editor or as your own HTTP endpoint using the official Docker image.
-What if I am not using an MCP-compatible tool?
-GrowthBook also exposes a REST API that delivers the same capabilities to any HTTP client, including custom agents, CI jobs, and internal tools. See our AI-native development page for the full picture of how GrowthBook supports humans and agents working together.
-‍
-Do I need an API key?
-Only for self-hosted setups. The hosted server authenticates with OAuth, so it acts with your own GrowthBook permissions instead of a shared key in a config file. Self-hosted local setups still pass an API key or personal access token.
-Ready to ship faster?
-No credit card required. Start with feature flags, experimentation, and product analytics — free.
+Can I give my AI agent read-only access to GrowthBook?
+Yes. You can connect an agent with read-only permissions so it can look up flags, experiments and results without making changes. Many teams start read-only while security reviews write access, then turn on human-in-the-loop approvals.
+What is MCP?
+MCP (Model Context Protocol) is a standard that connects AI models with external software, databases, workflows, and tools. GrowthBook launched the first open-source production MCP server for experimentation and product development in early 2025. It brings feature flags and testing into AI development environments so engineering teams can measure what they ship without breaking flow.
+Using a custom agent, CI, or a Slackbot?
+See AI-Native Development
+Try it on GrowthBook Cloud.
+No credit card required. Connect your agent with one URL and start with feature flags, experiments, and product analytics.
 Get Started
-Book a Demo
+View Setup Guide
 GrowthBook is the warehouse-native platform for experimentation, feature flags, and product analytics trusted by AI-native product teams at 4,000+ companies worldwide.
 Product
 Feature Flags
@@ -208,6 +214,7 @@ Slack Community
 Insights
 Customer Stories
 Get Started for Free
+GrowthBook Answers
 Company
 About
 Careers

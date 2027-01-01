@@ -43,7 +43,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Sensitive Data Scanner
 Infrastructure
 Applications
@@ -51,7 +51,6 @@ Data
 Logs
 Security
 Outpace AI-powered attacks with unified security and observability
-Learn More
 Code Security
 Code Security
 Software Composition Analysis
@@ -74,7 +73,7 @@ AI & Data Security
 AI Guard
 Sensitive Data Scanner
 Digital Experience
-Optimize front-end performance and enhance user experiences
+Unify product and engineering insights around the journeys that matter most
 Digital Experience
 Product Analytics
 Experiments
@@ -237,6 +236,7 @@ Datadog Operator
 Dashboards
 Database Monitoring
 Datadog
+Supported Browsers
 Datadog Site
 DevSecOps
 Incident Management
@@ -291,6 +291,8 @@ Creating Access Policies
 Sharing Across Organizations
 Example Implementations
 Learning Center
+Course Catalog
+Learning Paths
 Support
 Glossary
 Standard Attributes
@@ -401,6 +403,14 @@ Feature Compatibility
 Instrument Your Applications
 DDOT SDKs
 Upstream OpenTelemetry SDKs
+Automatic Injection on Kubernetes
+Manually Managed SDKs
+Code-Based Instrumentation
+Instrumentation Libraries
+SDK Configuration
+Migrate Existing Instrumentation
+Mixed OpenTelemetry and Datadog Instrumentation
+Troubleshoot Instrumentation
 Send Data to Datadog
 DDOT Collector
 Upstream OpenTelemetry Collector
@@ -554,6 +564,7 @@ Status Graphs
 Status Events
 Monitor Settings
 Monitor Quality
+Baseline Monitors
 Guides
 Service Level Objectives
 Monitor-based SLOs
@@ -615,6 +626,11 @@ Campaigns and Plans
 Upgrade Instructions and Memories
 Bits Release
 Bits Security Analyst
+Setup
+Investigate Signals
+Knowledge Sources
+Respond
+API and MCP
 Bits AI Settings
 Skills Library
 AI Credit Limits
@@ -622,6 +638,7 @@ Internal Developer Portal
 Catalog
 Set Up
 Entity Model
+Catalog Manager
 Troubleshooting
 Scorecards
 Scorecard Configuration
@@ -685,6 +702,7 @@ Guides
 Change Tracking
 Change Types
 Feature Flags
+Investigate with Relevant Changes
 Event Management
 Ingest Events
 Pipelines and Processors
@@ -799,6 +817,8 @@ Track Workflows
 Limits
 MCP Tools
 Apps
+Build and Develop Apps
+App Development Reference
 Embed Apps
 App Builder
 Build Apps
@@ -846,7 +866,7 @@ Infrastructure
 Cloudcraft
 Overlays
 Infrastructure
-Observability
+Agent
 Security
 Cloud Cost Management
 Monitors
@@ -863,6 +883,7 @@ End User Device Monitoring
 Setup
 macOS
 Windows
+Command Center
 Hosts
 Host List
 Containers
@@ -948,7 +969,7 @@ Azure Functions
 Azure Logic Apps
 Google
 Cloud Run Containers
-Cloud Run Jobs (Preview)
+Cloud Run Jobs
 Cloud Run Functions
 Cloud Run Functions (1st generation)
 Libraries & Integrations
@@ -987,10 +1008,6 @@ Monitors
 Guides
 Terms and Concepts
 L1 to L7 Map
-Storage Management
-Amazon S3
-Google Cloud Storage
-Azure Blob Storage
 Cloud Cost
 Cloud Cost
 Datadog Costs
@@ -1000,8 +1017,11 @@ AWS
 Azure
 Google Cloud
 Oracle
+Nebius Cloud
+Alibaba Cloud
 SaaS and AI Costs
 Custom
+Agent in Cloud Cost Only Mode
 Tags
 Tag Explorer
 Multisource Querying
@@ -1159,7 +1179,6 @@ Connecting DBM and Traces
 Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
-Database Monitoring PR Reviews
 Role Observability
 Troubleshooting
 Guides
@@ -1168,12 +1187,12 @@ Setup
 Kafka Console
 Setup
 Monitors and Automation
-Schema Tracking
 Dead Letter Queues
 Metrics and Tags
 Data Observability
 Data Observability Overview
 Data Catalog
+Data Products, Domains, and Glossary
 Lineage
 Quality Monitoring
 Data Warehouses
@@ -1183,6 +1202,7 @@ BigQuery
 Redshift
 ClickHouse Cloud
 Microsoft Fabric Warehouse
+Azure Synapse
 Data Lakes
 AWS Glue
 Amazon Athena Query History
@@ -1214,6 +1234,7 @@ Spark on Amazon EMR
 Spark on Google Dataproc
 AWS Glue
 Azure Data Factory
+Fivetran
 Custom Jobs (OpenLineage)
 Datadog Agent for OpenLineage Proxy
 Monitors
@@ -1230,64 +1251,49 @@ Status
 Details Report
 Roles and Permissions
 Real User Monitoring
-Application Monitoring
-Browser
-Android and Android TV
-Apple Platforms
-Flutter
-Kotlin Multiplatform
-C / C++
-React Native
-Electron
-Roku
-Unity
-.NET MAUI
-Platform
-Dashboards
-Monitors
-Generate Custom Metrics
-Exploring RUM Data
-Search RUM Events
-Search Syntax
-Group
-Visualize
-Events
-Export
-Saved Views
-Watchdog Insights for RUM
-Correlate RUM with Other Telemetry
-Correlate LLM with RUM
-Correlate Logs with RUM
-Correlate Profiling with RUM
-Correlate Synthetics with RUM
-Correlate Traces with RUM
-Feature Flag Tracking
-Setup
-Using Feature Flags
-Error Tracking
-Explorer
-Issue States
-Track Browser Errors
-Track Mobile Errors
-Error Grouping
-Monitors
-Identify Suspect Commits
-Troubleshooting
-Bits in RUM
-Optimize Performance
-Investigate Regressions
-Bits Chat in RUM
-RUM Without Limits
-Metrics
-Retention Filters
-Retention Quotas
-Operations Monitoring
-Managed Archive
-Export Pipelines
-Ownership of Views
+RUM Terms and Concepts
+Set Up RUM
+Create a RUM Application
+Install the Datadog SDK
+Enable the Datadog RUM Module
+Collect Session Replays
 Remote Configuration
-Guides
+Additional Plugins and Integrations
+Data Collected
+Enrich RUM Data
+Add Custom Context
+Track Users and Accounts
+Modify or Drop RUM Events Client-Side
+Track Navigation Across Web Views
+Track Frontend-to-Backend Traces
+Collect Frontend Profiles
+Track Feature Flags
+Define View Owners
+Enable GeoIP Enrichment
+Measure Health with Metrics
+Out-of-the-Box Metrics
+Create Custom Metrics
+Retain and Recover Valuable Sessions
+Configure Retention Filters
+Control Volumes with Quotas
+Recover Sessions from Managed Archive
+Investigate Problems
+Explore Retained Data
+Triage Errors and Crashes
+Troubleshoot with AI
+Track Critical Operations
+Administer and Extend RUM
+Use RUM Dashboards
+Set Up Monitors
+Configure Permissions
+Correlate RUM with Other Telemetry
+Export Pipelines
+Reference
+External Resources
+SDK Performance Impact
+Troubleshooting
 Data Security
+Guides
 Synthetic Testing and Monitoring
 API Testing
 HTTP
@@ -1393,6 +1399,7 @@ Retention
 Analytics
 Dashboards
 Dashboard Reporter Agent
+Alerts
 Segments
 Action Management
 Managing Profiles
@@ -1410,6 +1417,7 @@ Privacy Options
 Developer Tools
 Playlists
 Heatmaps
+Usability
 Impact on App Performance
 Troubleshooting
 Guides
@@ -1524,9 +1532,11 @@ Flag History
 Flag Key Obfuscation
 Monthly Flag Configuration Requests
 Permissions and Access Control
+Rollout Step Durations
 Saved Filters
 Scheduled Rollouts
 Stale Flags
+Subject Authorization
 Targeting Attributes
 Targeting Rules and Filters
 Traffic Splitting and Randomization
@@ -1616,6 +1626,7 @@ Investigator
 Group Signals into Cases
 Respond and Report
 Security Operational Metrics
+Bits Security Analyst
 Guides
 Data Security
 Code Security
@@ -1663,7 +1674,7 @@ Troubleshooting
 Guides
 Cloud Security
 Setup
-Supported Deployment Types
+Coverage and Data Collection Methods
 Agentless Scanning
 Deploy the Agent
 Container Image Scanning in CI/CD
@@ -1804,10 +1815,12 @@ Automation Rules
 Data Governance
 Data Access Control
 Lapdog
+MCP Servers
 Guides
 GPU Monitoring
 Setup
 Dynamic Resource Allocation
+AMD GPUs
 Summary
 Explorer
 Capacity Planning
@@ -1851,6 +1864,7 @@ Amazon Data Firehose
 Amazon S3
 Azure Event Hubs
 Cloudflare Logpush
+CrowdStrike FDR
 Datadog Agent
 Datadog Lambda Extension
 Datadog Lambda Forwarder
@@ -1859,15 +1873,16 @@ Fluent
 Google Pub/Sub
 HTTP Client
 HTTP Server
-OpenTelemetry
-Prometheus
 Kafka
 Logstash
 MySQL
 Okta
+OpenTelemetry
+Prometheus
 Socket
 Splunk HEC
 Splunk TCP
+SQL Server
 Sumo Logic Hosted Collector
 Syslog
 WebSocket
@@ -1907,7 +1922,7 @@ ClickHouse
 CrowdStrike NG-SIEM
 Databricks (Zerobus)
 Datadog Archives
-Datadog BYOC Logs
+Datadog BYOC for Logs
 Datadog Logs
 Datadog Metrics
 Elasticsearch
@@ -2012,39 +2027,18 @@ Guides
 Data Security
 Troubleshooting
 Live Tail
-BYOC Logs
+Bring Your Own Cloud
+BYOC
+BYOC for Logs
 Introduction
-Architecture
-Network
-Supported Features
 Quickstart
 Install
-AWS EKS
-Azure AKS
-GCP GKE
-Docker (Local)
-Datadog Operator
 Ingest
-Datadog Agent
-Observability Pipelines
-REST API
 Configure
-Indexes
-Ingress
-Lambda Search Offloading
 Operate
-Sizing
-Object Storage Request Estimation
-Autoscaling
-Monitoring
-Search Logs
-Production Best Practices
-Disk Buffer Durability
-Releases and Updates
-Troubleshooting
-Rename a Cluster
 Guides
 Release Notes
+BYOC for APM
 Administration
 Account Management
 Organization Topology
@@ -2066,6 +2060,7 @@ Permissions
 Data Access
 Request Access
 MCP Access
+Login Troubleshooting
 SSO with SAML
 Configuring SAML
 Renewing SAML Certificates
@@ -2077,7 +2072,7 @@ Google
 LastPass
 Okta
 SafeNet
-Troubleshooting
+SAML Troubleshooting
 Delete Data
 SCIM
 Okta
@@ -2091,6 +2086,8 @@ Provision with GitHub
 Provision with ServiceNow
 Governance Console
 Controls
+Insights
+Telemetry Rules
 Multi-Factor Authentication
 Audit Trail
 Events
@@ -2129,6 +2126,7 @@ Multi-org Accounts
 Organization Groups
 Guides
 Workload Identity Federation
+Custom OAuth Clients
 Disaster Recovery
 Recommended Settings for DNS Failover
 Data Security
@@ -2283,6 +2281,7 @@ Manage Monitors
 Monitor Status
 Monitor Settings
 Monitor Quality
+Baseline Monitors
 Guides
 Service Level Objectives
 Monitor-based SLOs
@@ -2355,6 +2354,7 @@ Troubleshooting
 Guides
 Change Tracking
 Change Types
+Investigate with Relevant Changes
 Event Management
 Ingest Events
 Pipelines and Processors
@@ -2412,6 +2412,8 @@ Track Workflows
 Limits
 MCP Tools
 Apps
+Build and Develop Apps
+App Development Reference
 Embed Apps
 App Builder
 Build Apps
@@ -2449,6 +2451,7 @@ Setup
 Guides
 End User Device Monitoring
 Setup
+Command Center
 Hosts
 Host List
 Containers
@@ -2477,10 +2480,6 @@ Network Device Monitoring
 NetFlow Monitoring
 Network Path
 L1 to L7 Map
-Storage Management
-Amazon S3
-Google Cloud Storage
-Azure Blob Storage
 Cloud Cost
 Cloud Cost
 Datadog Costs
@@ -2527,19 +2526,18 @@ Connecting DBM and Traces
 Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
-Database Monitoring PR Reviews
 Role Observability
 Troubleshooting
 Guides
 Data Streams Monitoring
 Setup
 Kafka Console
-Schema Tracking
 Dead Letter Queues
 Metrics and Tags
 Data Observability
 Data Observability Overview
 Data Catalog
+Data Products, Domains, and Glossary
 Lineage
 Quality Monitoring
 Data Warehouses
@@ -2558,6 +2556,7 @@ Spark on Amazon EMR
 Spark on Google Dataproc
 AWS Glue
 Azure Data Factory
+Fivetran
 Custom Jobs (OpenLineage)
 Monitors
 CI/CD
@@ -2573,21 +2572,17 @@ Status
 Details Report
 Roles and Permissions
 Real User Monitoring
-Application Monitoring
-Platform
-Exploring RUM Data
-Correlate RUM with Other Telemetry
-Feature Flag Tracking
-Error Tracking
-Bits in RUM
-RUM Without Limits
-Operations Monitoring
-Managed Archive
-Export Pipelines
-Ownership of Views
-Remote Configuration
+RUM Terms and Concepts
+Set Up RUM
+Data Collected
+Enrich RUM Data
+Measure Health with Metrics
+Retain and Recover Valuable Sessions
+Investigate Problems
+Track Critical Operations
+Administer and Extend RUM
+Reference
 Guides
-Data Security
 Synthetic Testing and Monitoring
 API Testing
 Multistep API Testing
@@ -2627,6 +2622,7 @@ Guides
 Product Analytics
 Charts
 Dashboards
+Alerts
 Segments
 Action Management
 Managing Profiles
@@ -2642,6 +2638,7 @@ Privacy Options
 Developer Tools
 Playlists
 Heatmaps
+Usability
 Impact on App Performance
 Troubleshooting
 Guides
@@ -2717,6 +2714,7 @@ Ingest and Enrich
 Detect and Monitor
 Triage and Investigate
 Respond and Report
+Bits Security Analyst
 Guides
 Data Security
 Code Security
@@ -2783,6 +2781,7 @@ Improve
 Configure
 Data Governance
 Lapdog
+MCP Servers
 Guides
 GPU Monitoring
 Setup
@@ -2831,21 +2830,17 @@ Migration
 Guides
 Data Security
 Troubleshooting
-BYOC Logs
-Introduction
-Quickstart
-Install
-Ingest
-Configure
-Operate
-Guides
-Release Notes
+Bring Your Own Cloud
+BYOC
+BYOC for Logs
+BYOC for APM
 Administration
 Account Management
 Organization Topology
 Switching Between Orgs
 Organization Settings
 Access Control
+Login Troubleshooting
 SSO with SAML
 Delete Data
 SCIM
@@ -2862,6 +2857,7 @@ Billing
 Multi-org Accounts
 Guides
 Workload Identity Federation
+Custom OAuth Clients
 Disaster Recovery
 Recommended Settings for DNS Failover
 Data Security
@@ -2964,7 +2960,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Security
 Code Security
 Code Security
@@ -3070,7 +3066,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Digital Experience
 Digital Experience
 Product Analytics
@@ -3162,6 +3158,13 @@ Services & Enablement
 Certification
 Open Source
 Architecture Center
+Free Tools
+Bits Testing
+Cloud Capacity
+Explain Plan Visualizer
+Instance Explorer
+Lapdog
+Updog
 Blog
 The Monitor
 Engineering
@@ -3192,7 +3195,7 @@ Japanese
 Korean
 Español
 Spanish
-© Datadog 2026
+© Datadog 2027
 Terms
 |
 Privacy
@@ -3200,4 +3203,3 @@ Privacy
 Cookies
 Request a personalized demo
 ×
-Get Started with Datadog

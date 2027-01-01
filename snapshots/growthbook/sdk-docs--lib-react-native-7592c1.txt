@@ -1,0 +1,1536 @@
+# https://docs.growthbook.io/lib/react-native
+React Native SDK - GrowthBook Documentation
+Documentation Index
+Fetch the complete documentation index at:
+/llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+GrowthBook Documentation
+home page
+Docs
+SDKs
+API
+Search...
+⌘
+K
+Product Updates
+Github
+Open App
+Start For Free
+GrowthBook Documentation
+home page
+Search or ask...
+Navigation
+Client
+React Native SDK
+SDK Overview
+Quickstart
+Client
+HTML Script Tag
+JavaScript
+React
+Vue
+Kotlin (Android)
+Flutter
+Swift (iOS)
+React Native SDK
+Roku
+Server
+Edge
+OpenFeature Providers
+Build Your Own
+Client
+React Native SDK
+Copy page
+Copy page
+Use the GrowthBook React Native SDK to evaluate feature flags and run A/B tests in iOS and Android apps, including targeting and tracking.
+Copy page
+Copy page
+This is a thin wrapper on top of the
+JavaScript Library
+, so you might want to view those docs first to familiarize yourself with the basic classes and methods.
+For a worked mobile experiment,
+test a new onboarding flow across app versions and offline launches
+.
+Installation
+Install with a package manager
+npm2yarn
+npm
+install
+--save
+@growthbook/growthbook-react
+Expo
+The SDK is pure JavaScript with no native modules, so it works in Expo Go and in development builds without a config plugin or prebuild step. Install it the same way:
+npx
+expo
+install
+@growthbook/growthbook-react
+Core features (flags, experiments, tracking, and forced variations) work without any extra setup. These optional features need a polyfill, as in any React Native app:
+Streaming updates
+need an
+EventSource
+polyfill.
+A
+persistent cache
+needs a
+localStorage
+polyfill.
+Encrypted payloads
+need a
+SubtleCrypto
+polyfill.
+Quick Usage
+Step 1: Configure your app
+import
+{
+useEffect
+}
+from
+"react"
+;
+import
+{
+GrowthBook
+,
+GrowthBookProvider
+}
+from
+"@growthbook/growthbook-react"
+;
+// Create a GrowthBook instance
+const
+gb
+=
+new
+GrowthBook
+({
+apiHost:
+"https://cdn.growthbook.io"
+,
+clientKey:
+"sdk-abc123"
+,
+// Only required for A/B testing
+// Called every time a user is put into an experiment
+trackingCallback
+:
+(
+experiment
+,
+result
+,
+user
+)
+=>
+{
+console
+.
+log
+(
+"Experiment Viewed"
+, {
+experimentId:
+experiment
+.
+key
+,
+variationId:
+result
+.
+key
+,
+attributes:
+user
+?.
+attributes
+,
+});
+},
+});
+gb
+.
+init
+()
+export
+default
+function
+App
+()
+{
+useEffect
+(()
+=>
+{
+// TODO: Set user attributes for targeting
+gb
+.
+setAttributes
+({
+id:
+user
+.
+id
+,
+company:
+user
+.
+company
+,
+});
+}, [
+user
+])
+return
+(
+<
+GrowthBookProvider
+growthbook
+=
+{
+gb
+}
+>
+<
+OtherComponent
+/>
+</
+GrowthBookProvider
+>
+);
+}
+Step 2: Start feature flagging!
+There are a few ways to use feature flags in GrowthBook:
+Feature Hooks
+import
+{
+useFeatureValue
+,
+useFeatureIsOn
+}
+from
+"@growthbook/growthbook-react"
+;
+export
+default
+function
+OtherComponent
+()
+{
+// Boolean on/off features
+const
+newLogin
+=
+useFeatureIsOn
+(
+"new-login-form"
+);
+// String/Number/JSON features with a fallback value
+const
+buttonColor
+=
+useFeatureValue
+(
+"login-button-color"
+,
+"blue"
+);
+if
+(
+newLogin
+) {
+return
+<
+NewLogin
+color
+=
+{
+buttonColor
+}
+/>
+;
+}
+else
+{
+return
+<
+Login
+color
+=
+{
+buttonColor
+}
+/>
+;
+}
+}
+Feature Wrapper Components
+import
+{
+IfFeatureEnabled
+,
+FeatureString
+}
+from
+"@growthbook/growthbook-react"
+;
+export
+default
+function
+OtherComponent
+()
+{
+return
+(
+<
+View
+>
+<
+Text
+style
+=
+{
+heading
+}
+>
+<
+FeatureString
+feature
+=
+"app-title"
+default
+=
+"My App"
+/>
+</
+Text
+>
+<
+IfFeatureEnabled
+feature
+=
+"welcome-message"
+>
+<
+Text
+>
+Welcome to our app!
+</
+Text
+>
+</
+IfFeatureEnabled
+>
+</
+View
+>
+);
+}
+useGrowthBook hook
+If you need low-level access to the GrowthBook instance for any reason, you can use the
+useGrowthBook
+hook.
+One example is updating targeting attributes when a user logs in:
+import
+{
+useGrowthBook
+}
+from
+"@growthbook/growthbook-react"
+;
+export
+default
+function
+Auth
+()
+{
+const
+growthbook
+=
+useGrowthBook
+();
+const
+user
+=
+useUser
+();
+useEffect
+(()
+=>
+{
+if
+(
+!
+user
+)
+return
+;
+growthbook
+.
+setAttributes
+({
+loggedIn:
+true
+,
+id:
+user
+.
+id
+,
+company:
+user
+.
+company
+,
+isPro:
+user
+.
+plan
+===
+"pro"
+})
+}, [
+user
+,
+growthbook
+])
+...
+}
+Loading Features
+In order for the GrowthBook SDK to work, it needs to have feature definitions from the GrowthBook API. There are 2 ways to get this data into the SDK.
+Built-in Fetching and Caching
+If you pass an
+apiHost
+and
+clientKey
+into the GrowthBook constructor, it will handle the network requests, caching, retry logic, etc. for you automatically. If your feature payload is encrypted, you can also pass in a
+decryptionKey
+(this needs a polyfill; see
+Encrypted Payloads
+).
+const
+gb
+=
+new
+GrowthBook
+({
+apiHost:
+"https://cdn.growthbook.io"
+,
+clientKey:
+"sdk-abc123"
+,
+});
+await
+gb
+.
+init
+({
+// If the network request takes longer than this (in milliseconds), continue
+// Default: `0` (no timeout)
+timeout:
+2000
+,
+})
+Until features are loaded, all features will evaluate to
+null
+. If you’re ok with a potential flicker in your application (features going from
+null
+to their real value), you can call
+init
+without awaiting the result.
+If you want to refresh the features at any time (e.g. when a navigation event occurs), you can call
+gb.refreshFeatures()
+.
+Encrypted Payloads
+Decrypting an encrypted payload requires the Web Crypto
+SubtleCrypto
+API. Hermes, the default JavaScript engine for React Native and Expo, does not provide it. Without it, decryption fails with
+No SubtleCrypto implementation found
+and the SDK keeps any features it already loaded. If none were loaded, features evaluate to
+null
+, so
+getFeatureValue
+returns the fallback passed in code, not the default value set in GrowthBook.
+To use encryption, pass a
+SubtleCrypto
+implementation that supports AES-CBC to
+setPolyfills
+before calling
+init
+:
+import
+{
+setPolyfills
+}
+from
+"@growthbook/growthbook"
+;
+setPolyfills
+({
+// Any implementation of the Web Crypto SubtleCrypto interface
+SubtleCrypto:
+mySubtleCrypto
+,
+});
+Libraries that include native code, such as most crypto libraries, require an Expo development build and do not run in Expo Go.
+Error Handling
+In the case of network issues, the
+init
+call will not throw an error. Instead, it will stay in the default state where every feature evaluates to
+null
+.
+You can still get access to the error if needed:
+const
+res
+=
+await
+gb
+.
+init
+({
+timeout:
+1000
+});
+console
+.
+log
+(
+res
+);
+The return value has 3 properties:
+success
+-
+true
+if the GrowthBook instance was populated with features/experiments. Otherwise
+false
+source
+- Where this result came from. One of the following values:
+network
+,
+cache
+,
+init
+,
+error
+, or
+timeout
+error
+- If success is
+false
+, this will contain an
+Error
+object with more details about the error
+Fallback Payload
+To use a bundled payload only when features can’t be downloaded, pass it to
+init
+as
+fallbackPayload
+(SDK version 2.1.0+):
+await
+gb
+.
+init
+({
+timeout:
+2000
+,
+fallbackPayload
+});
+The fallback is only used when the request fails or times out and there’s nothing usable in the cache. The return value still reports the failure (
+success: false
+) so you can log it.
+Don’t pass the fallback as
+payload
+because that skips the network request entirely. On older SDK versions, call
+gb.setPayload(fallbackPayload)
+yourself when
+init
+returns
+success: false
+.
+The fallback stays in place until a later request succeeds. If
+init
+timed out and
+streaming
+or
+pollingInterval
+is enabled, the SDK applies the original request when it finishes. After a network error, only
+pollingInterval
+retries.
+See
+Bundling a fallback at build time
+for how to produce the file in CI/CD.
+Custom Integration
+If you prefer to handle the network and caching logic yourself, you can pass in a full JSON “payload” directly into the SDK. For example, you might store features in Postgres and send it down as part of your app’s initial bootstrap API call.
+await
+gb
+.
+init
+({
+payload:
+{
+features:
+{
+"feature-1"
+:
+{
+...
+},
+"feature-2"
+:
+{
+...
+},
+"another-feature"
+:
+{
+...
+},
+}
+}
+})
+The data structure for “payload” is exactly the same as what is returned by the GrowthBook SDK endpoints and webhooks.
+You can update the payload at any time by calling
+setPayload(newPayloadJSON)
+.
+Note: you don’t need to specify
+clientKey
+or
+apiHost
+on your GrowthBook instance unless you want to enable streaming (see below) or call
+refreshFeatures()
+later.
+Synchronous Init
+There is an alternate synchronous version of init named
+initSync
+, which can be especially useful in SSR to prevent hydration mismatches. There are some restrictions/differences:
+You MUST pass in
+payload
+The
+payload
+MUST NOT have encrypted features or experiments
+If using sticky bucketing, you should use an instance of
+StickyBucketServiceSync
+.
+The return value is the GrowthBook instance to enable easy method chaining
+Waiting for Features to Load
+There is a helper component
+<FeaturesReady>
+that lets you render a fallback component until features are done loading. This works for both built-in fetching and custom integrations.
+<
+FeaturesReady
+timeout
+=
+{
+500
+}
+fallback
+=
+{
+<
+LoadingSpinner
+/>
+}
+>
+<
+ComponentThatUsesFeatures
+/>
+</
+FeaturesReady
+>
+timeout
+is the max time you want to wait for features to load (in ms). The default is
+0
+(no timeout).
+fallback
+is the component you want to display before features are loaded. The default is
+null
+.
+If you want more control, you can use the
+useGrowthBook()
+hook and the
+ready
+flag:
+const
+gb
+=
+useGrowthBook
+();
+if
+(
+gb
+.
+ready
+) {
+// Do something
+}
+Streaming Updates
+The GrowthBook SDK supports streaming with Server-Sent Events (SSE). When enabled, changes to features within GrowthBook will be streamed to the SDK in realtime as they are published. This is only supported on GrowthBook Cloud or if running a GrowthBook Proxy Server.
+React Native does not support SSE out-of-the-box, but there is a small helper library you can install:
+npm2yarn
+npm
+install
+--save
+react-native-sse
+Then, tell GrowthBook to use this polyfill:
+import
+{
+setPolyfills
+}
+from
+"@growthbook/growthbook"
+;
+import
+EventSource
+from
+"react-native-sse"
+;
+// Configure GrowthBook to use the eventsource library
+setPolyfills
+({
+EventSource:
+EventSource
+});
+And finally, you can simply pass
+streaming: true
+into your init calls:
+gb
+.
+init
+({
+streaming:
+true
+,
+})
+Remote Evaluation
+The React Native SDK may be run in Remote Evaluation mode. This mode brings the security benefits of a backend SDK to mobile by evaluating feature flags exclusively on a private server. Using Remote Evaluation ensures that any sensitive information within targeting rules or unused feature variations are never seen by the client.
+You must enable Remote Evaluation in your SDK Connection settings. Cloud customers are also required to self-host a GrowthBook Proxy Server or custom remote evaluation backend.
+To use Remote Evaluation, add the
+remoteEval: true
+property to your SDK instance. A new evaluation API call will be made any time a user attribute or other dependency changes. You may optionally limit these API calls to specific attribute changes by setting the
+cacheKeyAttributes
+property (an array of attribute names that, when changed, trigger a new evaluation call).
+const
+gb
+=
+new
+GrowthBook
+({
+apiHost:
+"https://gb-proxy.mydomain.io/"
+,
+clientKey:
+"sdk-abc123"
+,
+// Enable remote evaluation
+remoteEval:
+true
+,
+// Optional: only trigger a new evaluation call when the `id` and `email` attributes change
+cacheKeyAttributes:
+[
+"id"
+,
+"email"
+],
+});
+Sticky Bucketing with Remote Evaluation
+If you would like to implement Sticky Bucketing while using Remote Evaluation, you must configure your remote evaluation backend to support Sticky Bucketing. In the case of the GrowthBook Proxy Server, this means implementing a Redis database for sticky bucketing use. You will not need to provide a StickyBucketService instance to the client side SDK.
+Caching
+The React Native SDK has 2 caching layers:
+In-memory cache (enabled by default)
+Persistent localStorage cache (disabled by default, requires configuration)
+Configuring Local Storage
+In order to use persistent storage, you must provide a polyfill with the same method signature as the browser’s localStorage.
+Here’s an example using AsyncStorage
+npm2yarn
+npm
+install
+--save
+@react-native-async-storage/async-storage
+import
+AsyncStorage
+from
+'@react-native-async-storage/async-storage'
+;
+import
+{
+setPolyfills
+}
+from
+"@growthbook/growthbook"
+;
+setPolyfills
+({
+localStorage:
+{
+getItem
+:
+(
+key
+)
+=>
+AsyncStorage
+.
+getItem
+(
+key
+),
+setItem
+:
+(
+key
+,
+value
+)
+=>
+AsyncStorage
+.
+setItem
+(
+key
+,
+value
+),
+}
+});
+Cache Settings
+There are a number of cache settings you can configure within GrowthBook. This must be done BEFORE creating a GrowthBook instance.
+Below are all of the default values. You can call
+configureCache
+with a subset of these fields and the rest will keep their default values.
+import
+{
+configureCache
+}
+from
+"@growthbook/growthbook"
+;
+configureCache
+({
+// The localStorage key the cache will be stored under
+cacheKey:
+"gbFeaturesCache"
+,
+// Consider features stale after this much time (60 seconds default)
+staleTTL:
+1000
+*
+60
+,
+// Cached features older than this will be ignored (4 hours default)
+maxAge:
+1000
+*
+60
+*
+60
+*
+4
+,
+// For Remote Eval only - limit the number of cache entries (~1 entry per user)
+maxEntries:
+10
+,
+// Set to `true` to completely disable both in-memory and persistent caching
+disableCache:
+false
+,
+})
+Experimentation (A/B Testing)
+In order to run A/B tests, you need to set up a tracking callback function. This is called every time a user is put into an experiment and can be used to track the exposure event in your analytics system (Segment, Mixpanel, GA, etc.).
+const
+gb
+=
+new
+GrowthBook
+({
+apiHost:
+"https://cdn.growthbook.io"
+,
+clientKey:
+"sdk-abc123"
+,
+trackingCallback
+:
+(
+experiment
+,
+result
+,
+user
+)
+=>
+{
+// Example using Segment
+analytics
+.
+track
+(
+"Experiment Viewed"
+, {
+experimentId:
+experiment
+.
+key
+,
+variationId:
+result
+.
+key
+,
+attributes:
+user
+?.
+attributes
+,
+});
+},
+});
+Starting in version 1.7.0, the callback receives a third
+user
+argument: a
+TrackingUserContext
+containing the
+attributes
+and optional
+url
+used when the experiment was evaluated. We recommend recording attributes from this argument so exposure events consistently reflect the attributes GrowthBook used for targeting and assignment.
+This same tracking callback is used for both feature flag experiments and AI Visual Editor experiments.
+Feature Flag Experiments
+Evaluating the feature is what enrolls a user and fires
+trackingCallback
+. See
+Feature Flag Experiments
+.
+// If this has an active experiment and the user is included,
+// it will call trackingCallback automatically
+useFeatureIsOn
+(
+"new-signup-form"
+)
+If the experiment came from a feature rule,
+result.featureId
+in the trackingCallback will contain the feature id, which may be useful for tracking/logging purposes.
+AI Visual Editor Experiments
+AI Visual Editor experiments are not supported in React Native at this time.
+URL Redirect Experiments
+URL Redirect experiments are not supported in React Native at this time.
+Sticky Bucketing
+Sticky bucketing ensures that users see the same experiment variant, even when user session, user login status, or experiment parameters change. See the
+Sticky Bucketing docs
+for more information. If your organization and experiment support sticky bucketing, you must implement an instance of the
+StickyBucketService
+to use Sticky Bucketing.
+The JS SDK exports several implementations of this service for reference, although you will need to build your own to work in a React Native environment.
+Implement the abstract
+StickyBucketService
+class and connect to your own data store, or custom wrap multiple service implementations.
+import
+Cookies
+from
+'js-cookie'
+;
+const
+gb
+=
+new
+GrowthBook
+({
+apiHost:
+"https://cdn.growthbook.io"
+,
+clientKey:
+"sdk-abc123"
+,
+stickyBucketService:
+new
+MyStickyBucketService
+(),
+// ...
+});
+API Reference
+There are a number of configuration options and settings that control how GrowthBook behaves.
+Attributes
+You can specify attributes about the current user and request. These are used for two things:
+Feature targeting (e.g. paid users get one value, free users get another)
+Assigning persistent variations in A/B tests (e.g. user id “123” always gets variation B)
+The following are some commonly used attributes, but use whatever makes sense for your application.
+new
+GrowthBook
+({
+attributes:
+{
+id:
+"123"
+,
+loggedIn:
+true
+,
+deviceId:
+"abc123def456"
+,
+company:
+"acme"
+,
+paid:
+false
+,
+url:
+"/pricing"
+,
+browser:
+"chrome"
+,
+mobile:
+false
+,
+country:
+"US"
+,
+},
+});
+Updating Attributes
+If attributes change, you can call
+setAttributes()
+to update. This will completely overwrite any existing attributes. To do a partial update, use the following pattern:
+gb
+.
+setAttributes
+({
+// Only update the `url` attribute, keep the rest the same
+...
+gb
+.
+getAttributes
+(),
+url:
+"/new-page"
+})
+Secure Attributes
+When
+secure attribute hashing
+is enabled, all targeting conditions in the SDK payload referencing attributes with datatype
+secureString
+or
+secureString[]
+will be anonymized via SHA-256 hashing. This allows you to safely target users based on sensitive attributes. You must enable this feature in your SDK Connection for it to take effect.
+If your SDK Connection has secure attribute hashing enabled, you will need to manually hash any
+secureString
+or
+secureString[]
+attributes that you pass into the GrowthBook SDK.
+To hash an attribute, use a cryptographic library with SHA-256 support, and compute the SHA-256 hashed value of your attribute
+plus
+your organization’s secure attribute salt.
+const
+salt
+=
+"f09jq3fij"
+;
+// Your organization's secure attribute salt (see Organization Settings)
+// hashing a secureString attribute
+const
+userEmail
+=
+sha256
+(
+salt
++
+user
+.
+email
+);
+// hashing a secureString[] attribute
+const
+userTags
+=
+user
+.
+tags
+.
+map
+(
+tag
+=>
+sha256
+(
+salt
++
+tag
+));
+gb
+.
+setAttributes
+({
+id:
+user
+.
+id
+,
+loggedIn:
+true
+,
+email:
+userEmail
+,
+tags:
+userTags
+,
+});
+await
+gb
+.
+init
+();
+// In this example, we are using Node.js's built-in crypto library
+function
+sha256
+(
+str
+) {
+return
+crypto
+.
+createHash
+(
+"sha256"
+).
+update
+(
+str
+).
+digest
+(
+"hex"
+);
+}
+Note that in a browser context, we will not be able to natively access the Node.js crypto library. In modern browsers
+window.crypto.subtle
+is available, although calls are asynchronous. You would need to await all attribute hashing to complete before calling
+gb.setAttributes()
+.
+async
+function
+sha256
+(
+str
+) {
+const
+buffer
+=
+await
+crypto
+.
+subtle
+.
+digest
+(
+"SHA-256"
+,
+new
+TextEncoder
+().
+encode
+(
+str
+));
+const
+hashArray
+=
+Array
+.
+from
+(
+new
+Uint8Array
+(
+buffer
+));
+return
+hashArray
+.
+map
+(
+byte
+=>
+byte
+.
+toString
+(
+16
+).
+padStart
+(
+2
+,
+"0"
+)).
+join
+(
+""
+);
+}
+Alternatively, CryptoJS (
+https://www.npmjs.com/package/crypto-js
+) provides a synchronous API:
+import
+sha256
+from
+'crypto-js/sha256'
+;
+const
+userEmail
+=
+sha256
+(
+salt
++
+user
+.
+email
+).
+toString
+();
+Feature Usage Callback
+GrowthBook can fire a callback whenever a feature is evaluated for a user. This can be useful to update 3rd party tools like New Relic or Datadog.
+new
+GrowthBook
+({
+onFeatureUsage
+:
+(
+featureKey
+,
+result
+)
+=>
+{
+console
+.
+log
+(
+"feature"
+,
+featureKey
+,
+"has value"
+,
+result
+.
+value
+);
+},
+});
+Note: If you evaluate the same feature multiple times (and the value doesn’t change), the callback will only be fired the first time.
+Inline Experiments
+Depending on how you configure feature flags, they may run A/B tests behind the scenes to determine which value gets assigned to the user.
+Sometimes though, you want to run an inline experiment without going through a feature flag first. For this, you can use either the
+useExperiment
+hook or the Higher Order Component
+withRunExperiment
+:
+View the
+JavaScript SDK Docs
+for all of the options available for inline experiments
+useExperiment hook
+import
+{
+useExperiment
+}
+from
+"@growthbook/growthbook-react"
+;
+export
+default
+function
+OtherComponent
+()
+{
+const
+{
+value
+}
+=
+useExperiment
+({
+key:
+"new-headline"
+,
+variations:
+[
+"Hello"
+,
+"Hi"
+,
+"Good Day"
+]
+});
+return
+<
+h1
+>
+{
+value
+}
+</
+h1
+>
+;
+}
+withRunExperiment (class components)
+Note:
+This library uses hooks internally, so still requires React 16.8 or above.
+import
+{
+withRunExperiment
+}
+from
+"@growthbook/growthbook-react"
+;
+class
+OtherComponent
+extends
+React
+.
+Component
+{
+render
+() {
+// The `runExperiment` prop is identical to the `useExperiment` hook
+const
+{
+value
+}
+=
+this
+.
+props
+.
+runExperiment
+({
+key:
+"headline-test"
+,
+variations:
+[
+"Hello World"
+,
+"Hola Mundo"
+]
+});
+return
+<
+h1
+>
+{
+value
+}
+</
+h1
+>
+;
+}
+}
+// Wrap your component in `withRunExperiment`
+export
+default
+withRunExperiment
+(
+OtherComponent
+)
+;
+TypeScript support
+Register your feature flag and attribute types once, in any
+.ts
+file that imports the SDK, such as the one where you create your GrowthBook instance (SDK version 2.1.0+):
+import
+{
+GrowthBook
+}
+from
+"@growthbook/growthbook-react"
+;
+interface
+AppFeatures
+{
+dark_mode
+:
+boolean
+;
+donut_price
+:
+number
+;
+}
+interface
+AppAttributes
+{
+id
+:
+string
+;
+loggedIn
+:
+boolean
+;
+}
+declare
+module
+"@growthbook/growthbook-react"
+{
+interface
+Register
+{
+features
+:
+AppFeatures
+;
+attributes
+:
+AppAttributes
+;
+}
+}
+Every hook and component is now strictly typed, with no generics or wrapper hooks:
+// Typed as `boolean` and `number`
+const
+isDarkModeOn
+=
+useFeatureIsOn
+(
+"dark_mode"
+);
+const
+price
+=
+useFeatureValue
+(
+"donut_price"
+,
+1.5
+);
+// Typos and wrong fallback types cause compile-time errors
+useFeatureIsOn
+(
+"dark_mod"
+);
+useFeatureValue
+(
+"donut_price"
+,
+"1.50"
+);
+// A `null` fallback is always allowed. Typed as `number | null`
+const
+maybePrice
+=
+useFeatureValue
+(
+"donut_price"
+,
+null
+);
+// The instance is typed too, including attributes
+const
+growthbook
+=
+useGrowthBook
+();
+growthbook
+.
+setAttributes
+({
+id:
+"123"
+});
+// missing "loggedIn"
+<
+IfFeatureEnabled
+feature
+=
+"dark_mode"
+>
+...
+</
+IfFeatureEnabled
+>
+Instead of writing any of this by hand, you can
+generate both types and the registration from your GrowthBook account and keep them up to date automatically
+. See
+JavaScript → TypeScript → Strict Typing
+for more details.
+On older SDK versions, or to type a single call without registering, pass your types as generics:
+useGrowthBook<AppFeatures>()
+and
+useFeatureIsOn<AppFeatures>("dark_mode")
+.
+Examples
+React Native
+TypeScript example app with strict typing
+.
+Supported Features
+Was this page helpful?
+Yes
+No
+Swift (iOS)
+Previous
+Roku SDK
+Next
+⌘
+I
+On this page
+Back to top
+Installation
+Expo
+Quick Usage
+Step 1: Configure your app
+Step 2: Start feature flagging!
+Feature Hooks
+Feature Wrapper Components
+useGrowthBook hook
+Loading Features
+Built-in Fetching and Caching
+Encrypted Payloads
+Error Handling
+Fallback Payload
+Custom Integration
+Synchronous Init
+Waiting for Features to Load
+Streaming Updates
+Remote Evaluation
+Caching
+Configuring Local Storage
+Cache Settings
+Experimentation (A/B Testing)
+Feature Flag Experiments
+AI Visual Editor Experiments
+URL Redirect Experiments
+Sticky Bucketing
+API Reference
+Attributes
+Updating Attributes
+Secure Attributes
+Feature Usage Callback
+Inline Experiments
+useExperiment hook
+withRunExperiment (class components)
+TypeScript support
+Examples
+Supported Features
+GrowthBook Documentation
+home page
+x
+linkedin
+github
+slack
+Community
+Join us on Slack
+Open an Issue
+Company
+About
+Blog
+x
+linkedin
+github
+slack

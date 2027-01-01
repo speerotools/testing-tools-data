@@ -9,29 +9,31 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Copy page
 97% of companies use PostHog
@@ -73,12 +75,14 @@ PostHog AI
 500 credits (worth $5)
 Inbox
 1,000 credits, first month only
+Support
+Unlimited tickets and seats
 Workflows
 10K messages per channel
 Logs
 10 GB ingested
 Replay Vision
-2500 credits (worth $25)
+1,000 credits (worth $10)
 PostHog Desktop
 Beta
 2000 credits (worth $20)
@@ -114,12 +118,14 @@ PostHog AI
 500 credits (worth $5)
 Inbox
 1,000 credits, first month only
+Support
+Unlimited tickets and seats
 Workflows
 10K messages per channel
 Logs
 10 GB ingested
 Replay Vision
-2500 credits (worth $25)
+1,000 credits (worth $10)
 PostHog Desktop
 Beta
 2000 credits (worth $20)
@@ -195,7 +201,7 @@ $0
 PostHog AI
 $0
 Add a product
-13
+14
 more
 Platform packages
 $0
@@ -221,9 +227,13 @@ You can set billing limits on most products so you never get a surprise bill
 We also offer
 discounts
 for startups and non-profits
-We're transparent about
-what you actually pay for
-so you can decide whether to build or buy each part of our stack.
+We're transparent about what you actually pay for with
+events
+,
+recordings
+, and
+feature flags
+, so you can decide whether to build or buy each part of our stack.
 Estimating usage
 Not sure what your volume looks like?
 Generate an AI estimate
@@ -244,8 +254,10 @@ Tell us if we're not!
 (Note: This doesn't include your buddy's two-person startup.)
 We don't charge extra to store your events or to query them.
 Here's what you actually get when you pay for an event
-or
+,
 a session recording
+, or
+a feature flag
 .
 We have significant revenue and are
 default alive
@@ -265,6 +277,14 @@ What does the price of an event include?
 Collecting the event, processing it, storing it, and every query you run on it in PostHog. It also pays for the engineers who keep that pipeline running, so your data arrives complete and correct.
 Our docs
 explains each step.
+What does the price of a session recording include?
+Recording the session without slowing your product down, masking private data on the device, storing the recording, and playback for everyone on your team.
+Our docs
+explain each step.
+What does the price of a feature flag include?
+Answering on every page load, giving each user the same answer every time, targeting on your user data, and keeping your product working when something fails. You pay per flag request, not per flag, and experiments bill as flag requests too.
+Our docs
+explain each step.
 How long does PostHog retain data (events, recordings, logs)?
 Events are retained for 1 year on free plans and 2 years on pay-as-you-go plans. Platform packages let you set a custom retention policy to keep events for longer: up to 3 years on Boost, 5 years on Scale, and 7 years on Enterprise. For more information on data retention, see the
 events data retention docs
@@ -336,7 +356,7 @@ Mixpanel
 ,
 Heap
 ,
-FullStory
+Fullstory
 ,
 Hotjar
 ,

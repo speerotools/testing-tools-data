@@ -9,29 +9,31 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Overview
 Setup
@@ -45,6 +47,7 @@ Overview
 Use cases
 MCP tools reference
 FAQ and advanced setup
+Gateway tool policies
 Enterprise-managed authorization
 Claude Code
 Claude Desktop
@@ -113,7 +116,7 @@ Set or clear one member's access rule for a scope (execute)
 access-control-member-rule-set-prepare
 Set or clear one member's access rule for a scope (prepare)
 access-control-members-list
-Resolve every member's access in the project
+Resolve member access in the project
 access-control-role-objects-list
 List a role's object-level rules
 access-control-role-properties-list
@@ -142,12 +145,14 @@ actions-get-all
 Get all actions
 AI citation tracking
 (
-40
+45
 MCP
 tools
 )
 aeo-brands-create
 Add a brand to the AI citation catalog
+aeo-brands-detail-get
+Get what AI answers say about a brand
 aeo-brands-get
 Get a brand from the AI citation catalog
 aeo-brands-list
@@ -186,14 +191,20 @@ aeo-prompts-create-dashboard
 Create the AI visibility weekly dashboard
 aeo-prompts-get
 Get a tracked AI prompt
+aeo-prompts-head-to-head-prompts-get
+Compare the project with one competitor across a topic's prompts
 aeo-prompts-import
 Import AI prompts to track
 aeo-prompts-list
 List tracked AI prompts
+aeo-prompts-movers-get
+List the AI prompts and pages that moved most
 aeo-prompts-overview-get
 Get the AI citation overview of the whole prompt set
 aeo-prompts-rankings-get
 Rank the project against its competitors in AI answers
+aeo-prompts-search-detail-get
+Get what one AI web search tells
 aeo-prompts-set-topic
 Set the topic of several tracked AI prompts
 aeo-prompts-stats-get
@@ -202,6 +213,8 @@ aeo-prompts-suggest
 Suggest AI prompts to track
 aeo-prompts-suggestion-get
 Get suggested AI prompts
+aeo-prompts-topic-brand-prompts-get
+Compare the project with one brand across a topic's AI prompts
 aeo-prompts-topics-list
 List tracked AI prompt topics
 aeo-prompts-topics-merge
@@ -490,12 +503,14 @@ change-feed-list
 List recent production changes
 Autoresearch
 (
-24
+25
 MCP
 tools
 )
 autoresearch-create
 Create a pipeline
+autoresearch-limits-partial-update
+Change the project training budget
 autoresearch-list
 List pipelines
 autoresearch-materialize-features
@@ -544,7 +559,7 @@ autoresearch-validate-create
 Validate a pipeline definition
 Billing
 (
-15
+22
 MCP
 tools
 )
@@ -560,8 +575,22 @@ billing-product-get
 Get one product
 billing-products-summary-get
 Get every product in summary
+billing-project-features-get
+Get a project's available features
+billing-project-products-summary-get
+Get every product in summary for a project
+billing-project-spend-timeseries-get
+Get a project's spend over time
+billing-project-usage-status-get
+Get a project's usage limit status
+billing-project-usage-summary-get
+Get a project's usage this billing period
+billing-project-usage-timeseries-get
+Get a project's usage over time
 billing-projects-list
 List projects with usage
+billing-self-build-cost-get
+Estimate the cost of building or self-hosting instead of PostHog
 billing-spend-get
 Get spend breakdown
 billing-spend-summary-get
@@ -662,7 +691,7 @@ canvas-validate-create
 Validate canvas source project
 Cohorts
 (
-7
+9
 MCP
 tools
 )
@@ -674,6 +703,10 @@ cohorts-list
 List all cohorts
 cohorts-partial-update
 Update cohort
+cohorts-realtime-join-execute
+Join the real-time cohorts beta (execute)
+cohorts-realtime-join-prepare
+Join the real-time cohorts beta (prepare)
 cohorts-retrieve
 Get cohort
 cohorts-rm-person-from-static-cohort-partial-update
@@ -740,7 +773,7 @@ conversations-views-update
 Update saved ticket view
 Core
 (
-23
+24
 MCP
 tools
 )
@@ -748,6 +781,8 @@ domains-list
 List organization authentication domains
 file-system-list
 List project tree entries
+file-system-most-viewed-list
+List the most viewed items
 file-system-move
 Move a project tree entry
 identity-provider-configs-create-execute
@@ -964,7 +999,7 @@ usage-metrics-retrieve
 Get usage metric
 Dashboards
 (
-19
+20
 MCP
 tools
 )
@@ -1006,6 +1041,8 @@ dashboards-bulk-delete
 Delete dashboards in bulk
 dashboards-get-all
 Get all dashboards
+dashboards-v2-boards-list
+List dashboards v2 boards
 Data catalog
 (
 20
@@ -1362,6 +1399,28 @@ error-tracking-alerts-list
 List error tracking alerts
 error-tracking-alerts-partial-update
 Update error tracking alert
+Error tracking platform alerts
+(
+8
+MCP
+tools
+)
+error-tracking-platform-alerts-create
+Create an Error tracking platform alert
+error-tracking-platform-alerts-delete
+Delete an Error tracking platform alert
+error-tracking-platform-alerts-destinations-create
+Add an Error tracking alert destination
+error-tracking-platform-alerts-destinations-delete
+Remove Error tracking alert destinations
+error-tracking-platform-alerts-destinations-list
+List Error tracking alert destinations
+error-tracking-platform-alerts-list
+List Error tracking platform alerts
+error-tracking-platform-alerts-partial-update
+Update an Error tracking platform alert
+error-tracking-platform-alerts-retrieve
+Get an Error tracking platform alert
 Events & properties
 (
 4
@@ -1486,7 +1545,7 @@ llma-prompt-update
 Update prompt
 Feature flags
 (
-33
+34
 MCP
 tools
 )
@@ -1496,6 +1555,8 @@ delete-feature-flag
 Delete feature flag
 feature-flag-archive
 Archive feature flag
+feature-flag-delete-in-projects
+Delete feature flag in projects
 feature-flag-disable
 Disable feature flag
 feature-flag-enable
@@ -1998,7 +2059,7 @@ persons-values-retrieve
 Get person property values
 Platform Features
 (
-29
+33
 MCP
 tools
 )
@@ -2030,12 +2091,20 @@ comment-thread
 Get all replies in a comment thread.
 comments-create
 Create a comment or reply
+comments-link-slack-thread-execute
+Link a Slack thread as a discussion (execute)
+comments-link-slack-thread-prepare
+Link a Slack thread as a discussion (prepare)
 comments-list
 List comments and discussion threads.
 comments-send-to-slack-execute
 Send a discussion to Slack (execute)
 comments-send-to-slack-prepare
 Send a discussion to Slack (prepare)
+comments-unlink-slack-thread-execute
+Unlink a Slack thread from a discussion (execute)
+comments-unlink-slack-thread-prepare
+Unlink a Slack thread from a discussion (prepare)
 org-member-get-github-login
 Get an organization member's GitHub username.
 org-members-list
@@ -2382,7 +2451,7 @@ session-recording-playlists-list
 List session recording playlists
 Signals
 (
-120
+122
 MCP
 tools
 )
@@ -2402,6 +2471,10 @@ inbox-my-settings-get
 Get your inbox overrides
 inbox-my-settings-update
 Update your inbox overrides
+inbox-project-settings-get
+Get Self-driving project settings
+inbox-project-settings-update
+Update Self-driving project settings
 inbox-ranking-outcomes-list
 List inbox ranking outcomes
 inbox-report-actions-list
@@ -2826,6 +2899,36 @@ tasks-runs-retrieve
 Get task run
 tasks-runs-session-logs-retrieve
 Get task run session logs
+Today
+(
+12
+MCP
+tools
+)
+places-create
+Create a place on the navigation rail
+places-delete
+Remove a place from the navigation rail
+places-display-update
+Show the rail with or without labels
+places-icon-update
+Change the icon of a place or a link
+places-icons-list
+List the icons for places and links
+places-items-add
+Add links and sections to a place
+places-items-move
+Move or copy a link or section
+places-items-remove
+Remove a link or section from a place
+places-items-update
+Rename a link or section in a place
+places-list
+List the places on the navigation rail
+places-reset
+Reset the navigation rail to its defaults
+places-update
+Rename, restyle or move a place
 Tracing
 (
 13

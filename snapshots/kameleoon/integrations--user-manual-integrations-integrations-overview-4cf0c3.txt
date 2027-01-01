@@ -1,0 +1,164 @@
+# https://docs.kameleoon.com/user-manual/integrations/integrations-overview
+Integrations overview - Kameleoon Documentation
+Documentation Index
+Fetch the complete documentation index at:
+/llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
+Kameleoon Documentation
+home page
+Welcome
+User manual
+Developer docs
+MCP
+SDKs
+APIs
+Integrations
+Log In
+Kameleoon login
+Kameleoon login
+Search...
+Navigation
+Integrations
+Integrations overview
+Search...
+⌘
+K
+Kameleoon Academy
+Slack Community
+Product updates
+Kameleoon Academy
+Slack Community
+Product updates
+Integrations
+Integrations overview
+As a destination
+As a source
+CMS e-commerce
+Data warehouses
+English
+Integrations
+Integrations overview
+Copy page
+Copy page
+Connect Kameleoon with major web analytics platforms such as Google Analytics, Adobe Analytics, and Piano Analytics to track and analyze your campaigns.
+Copy page
+Copy page
+To view a video tutorial on connecting an analytics solution, visit
+the Kameleoon academy
+.
+Several systems are available to analyze and track your campaigns. Kameleoon integrates all major Web Analytics solutions (Google Analytics, Piano Analytics, Webtrends, Adobe Analytics, Eulerian).
+The
+IP exclusion setting
+only filters Kameleoon events and the Results pages in the Kameleoon platform. It doesn’t apply to integration tracking, so excluded visitors can still appear in the data that Kameleoon sends to Google Analytics 4 and other integrations.
+Access the Integrations page
+To access the Integrations page:
+Log in to your Kameleoon App.
+Click
+Admin
+>
+Integrations
+.
+You will find all the solutions you can integrate with Kameleoon on the Integrations page.
+Kameleoon configures its reporting tool by default, so it doesn’t appear on this list.
+For each tool,
+Status
+shows whether you have set up the solution:
+If an
+Install
+icon appears, the tool isn’t set up, and you can’t select it.
+If
+OFF
+appears, the tool is set up but turned off, and you can’t select it.
+If
+ON
+appears, the tool is set up and turned on, and you can select it.
+If a padlock appears, your plan doesn’t give you access to this tool.
+Go to the
+Installed
+tab to see the solutions you’ve set up and the number of projects where you’ve installed them.
+Add a new reporting tool
+To activate a reporting tool on a project, install it from the Integrations page:
+Click
+Admin
+>
+Integrations
+.
+Search for the integration, then click it.
+Click
+Install
+.
+Select the project on which you want to activate the tool.
+Click
+Install
+.
+Turn off a reporting tool
+If the tool is still linked to campaigns on the project, you can’t turn it off for that project. Deactivate the tool in each of those campaigns first.
+To turn off an integration on a project:
+Click
+Admin
+>
+Integrations
+.
+Search for the integration, then click it.
+Click the
+Projects
+tab.
+Click the
+three dots
+menu at the end of the project’s row.
+Click
+Disable
+. The
+Disable integration
+popup opens.
+Under
+Confirm to continue
+, type the integration name in the field.
+Click
+Disable integration
+.
+If the three-dots menu has no
+Disable
+option, clear the checkbox for every project, then click
+Validate
+.
+For details, see
+Disable the integration for a project
+.
+Set an integration as the default for a project
+To set an integration as the default for a project, open its
+Projects
+tab. The
+Projects
+tab works for natively supported and custom integrations.
+Click
+Admin
+>
+Integrations
+.
+Search for the integration, then click it.
+Click the
+Projects
+tab.
+Click the
+three dots
+menu at the end of the project’s row.
+Click
+Set as default
+.
+When you set an integration as the default for a project, Kameleoon pre-selects it for all future campaigns in that project.
+Was this page helpful?
+Yes
+No
+⌘
+I
+On this page
+Back to top
+Access the Integrations page
+Add a new reporting tool
+Turn off a reporting tool
+Set an integration as the default for a project

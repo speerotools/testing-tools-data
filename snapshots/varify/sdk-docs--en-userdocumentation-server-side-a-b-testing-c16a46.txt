@@ -39,198 +39,114 @@ Edit HTML
 Experiment API
 Server-side A/B testing
 Experiment JavaScript & Experiment CSS
+Global JavaScript & Global Tracking JS
+Server-side Delivery API (legacy)
 Security
 Further useful content
 Expert features
 Server-side A/B testing
 On this page
 Server-side A/B testing
-Last updated on Sep 09, 2026
-3 min read
+Last updated on Dec 14, 2026
+2 min read
 Table of contents
 In short
-How it works
+Create a server-side experiment
+Choose your integration
+How the SDKs work
+Another language or framework
 Developer documentation
 In short
 ​
-The server-side delivery API is aimed at in-house development teams who want to fully integrate A/B testing into their own infrastructure. Variations are assigned on the server side before the page is rendered and delivered - without any client-side JavaScript. This eliminates flickering, gives the development team full control over the implementation and makes testing possible in architectures where a classic client-side snippet does not work: Headless setups, server-side rendered applications or native mobile apps.
-How it works
+With server-side A/B testing, your server decides which variation a visitor sees and renders it before the page is delivered. No client-side JavaScript changes the page, so there is no flicker. It also works where a classic client-side snippet does not: headless setups, server-side rendered applications and native mobile apps.
+The experiment itself, with its traffic distribution, start and stop, is managed in the Varify dashboard as usual.
+Create a server-side experiment
 ​
-Create a new experiment in the Varify dashboard and select
-Server Side Experiment
-from.
-You will then find the experiment in the dashboard and from there you can control the traffic distribution and start the experiment. There you will also find the
+In the Varify dashboard, click
+Create new Experiment
+.
+Under
+Experiment Type
+, select
+Server-Side
+.
+Enter an
+Experiment Name
+and click
+Create Experiment
+.
+The experiment now appears in your experiment list. There you set the traffic distribution and start the experiment.
+Note the
 Experiment ID
 and the
 Variation IDs
-, that you need for integration.
-The integration runs via two API endpoints, which your development team integrates directly into the existing backend logic.
-1. create user
-POST /ss/{teamId}/users
+of the experiment. Your code needs them to render the right variation.
+Choose your integration
 ​
-The first time a new visitor makes a request, a user is created via this endpoint. The API provides a
-userId
-(UUID), which your system must persist - for example in a cookie, a session or your database. This ID identifies the user for all future requests.
-Response example:
-{
-"userId"
-:
-"a9533ef0-bbc4-47a1-90b8-2f2d3bba43a3"
-}
-Call up 2nd variation
-GET /ss/{teamId}/experiments/{experimentId}/variations/{userId}
+Your setup
+Use
+Next.js with the App Router
+@varify-io/nextjs
+(npm)
+Another JavaScript or TypeScript backend or framework
+@varify-io/core
+(npm)
+Shopware 6.7
+varify-io/shopware
+(Packagist)
+Another PHP application or framework
+varify-io/core
+(Packagist)
+ASP.NET Core on .NET 10 or later
+Varify.AspNetCore
+(NuGet)
+Another .NET application (.NET Framework 4.6.2 or later, .NET 8, 9 and 10)
+Varify
+(NuGet)
+Another language or framework
+Request an SDK
+An existing Delivery API integration
+Delivery API (legacy)
+. It still works unchanged.
+Installation, setup, API and options of each SDK are documented on its package page on npm, Packagist or NuGet.
+How the SDKs work
 ​
-With the saved
-userId
-Use the saved UUID to query the assigned variation for a specific experiment. If no variation has yet been assigned, it will be assigned automatically the first time it is called up. The assignment is deterministic - the same user always receives the same variation for the same experiment, regardless of how often the endpoint is called.
-Response example (user has been assigned a variation):
-{
-"variation"
-:
-48838
-,
-"tracking"
-:
-{
-"experiment"
-:
-{
-"id"
-:
-32596
-,
-"name"
-:
-"Homepage CTA Test"
-}
-,
-"variation"
-:
-{
-"id"
-:
-48838
-,
-"name"
-:
-"variation-1"
-}
-}
-}
-Response example (user receives the originals):
-​
-{
-"variation"
-:
-null
-,
-"tracking"
-:
-{
-"experiment"
-:
-{
-"id"
-:
-32596
-,
-"name"
-:
-"Homepage CTA Test"
-}
-,
-"variation"
-:
-{
-"id"
-:
-null
-,
-"name"
-:
-null
-}
-}
-}
-The field
-variation
-contains either the
-ID of the assigned variation
-(e.g.
-48838
-) - you can find these IDs in the Varify dashboard - or
-null
-, if the user has the
-Original variation
-should see. The
-tracking
--object with experiment context is returned in both cases.
-Your backend then uses the returned variation ID to decide which version of the page or content is rendered and delivered. To do this, map each variation ID to the corresponding rendering variation in your backend logic -
-null
-always means: show the original version.
-The experiment configuration itself - target groups, traffic distribution, start and stop - can still be conveniently managed in the Varify dashboard.
-3. Set up tracking
-​
-To ensure that the server experiment can be analyzed in the dashboard, the
-tracking
--Block from the response from
-GET /ss/{teamId}/experiments/{experimentId}/variations/{userId}
-be integrated on the client side:
-The content of the
-tracking
--Object unchanged as JSON in a
-type="application/json" data-varify-tracking>
-Write the -tag in the rendered HTML.
-Varify then automatically triggers the tracking functions—taking into account the user's consent status. This also applies when
+Your server loads the experiment configuration of your team.
+The SDK assigns the visitor to a variation locally, without a network call per visitor. The assignment is deterministic and stored in a cookie, so the visitor keeps their variation on later requests.
+Your server renders the variation.
 varify.js
-the client-side is not involved in the test at all otherwise; a manual
-window.varify.setTracking(true)
-is not necessary for that.
-If this step is omitted, only the experiment configuration will be visible in the dashboard—no evaluation data, since the Delivery API itself does not have an endpoint for reporting events.
-Sample markup:
-With the saved
-userId
-Use the saved UUID to query the assigned variation for a specific experiment. If no variation has yet been assigned, it will be assigned automatically the first time it is called up. The assignment is deterministic - the same user always receives the same variation for the same experiment, regardless of how often the endpoint is called.
-Response example (user has been assigned a variation):
-<script type=
-"application/json"
-data-varify-tracking>
-{
-"experiment"
-:
-{
-"id"
-:
-32596
-,
-"name"
-:
-"Homepage CTA Test"
-}
-,
-"variation"
-:
-{
-"id"
-:
-48838
-,
-"name"
-:
-"variation-1"
-}
-}
-</script>
-If
-variation.id
-and
-variation.name
-null
-(original version), the block is still rendered—Varify then treats it as an original playback.
+on the page receives the tracking event and delivers it to your tracking provider, while considering the visitor's consent.
+varify.js
+must therefore be on the page. Without tracking, the dashboard shows the experiment configuration but no evaluation data.
+If the configuration cannot be loaded in time, every experiment shows the original and your pages keep working.
+Another language or framework
+​
+The SDKs cover JavaScript, TypeScript, PHP and .NET today. If you work with another stack, for example:
+Python (Django, Flask, FastAPI)
+Ruby (Rails)
+Java or Kotlin (Spring)
+Go
+iOS (Swift) or Android (Kotlin)
+send a short request to
+[email protected]
+. Tell us your language and framework, and how your application renders pages. This helps us to decide which SDK to build next.
+Until then, you can integrate with the
+Delivery API (legacy)
+. It is a REST interface and works from any language.
 Developer documentation
 ​
-The complete API reference (OpenAPI 3.1) with all endpoints, parameters and error codes for your development team:
-https://app.varify.io/ss/docs
+Next.js SDK:
+@varify-io/nextjs on npm
+JavaScript Core SDK:
+@varify-io/core on npm
+Shopware plugin:
+varify-io/shopware on Packagist
+PHP Core SDK:
+varify-io/core on Packagist
+ASP.NET Core SDK:
+Varify.AspNetCore on NuGet
+.NET Core SDK:
+Varify on NuGet
 Notice: Varify assumes no responsibility for the functionality of the code and information.
 It is the user's responsibility to
 test code thoroughly
@@ -241,39 +157,63 @@ Next
 Experiment JavaScript & Experiment CSS
 On this page
 In short
-How it works
+Create a server-side experiment
+Choose your integration
+How the SDKs work
+Another language or framework
 Developer documentation
-Platform
-Registration
-Login
+Product
+All features
+Integrations
 Pricing
-For agencies
-Features
-Roadmap
+Agencies
 BigQuery
-Knowledge
-Blog
-Knowledge
-A/B Testing Guide
-Compare
-Varify vs. VWO
-Varify vs. Optimizely
-Varify vs. AB Tasty
-Varify vs. Kameleoon
-Varify vs. Convert
-All comparisons
+Product roadmap
+Changelog
+Try for free
+Login
 Support
-Contact
+Docs & help center
 Tutorials
-User documentation
-Demo Call
-Information on data protection
+Contact
+Get a demo
+Platform security
+Data protection
+Alternatives
+Optimizely alternative
+VWO alternative
+AB Tasty alternative
+Kameleoon alternative
+Convert alternative
+Adobe Target alternative
+Google Optimize alternative
+All A/B testing tool comparisons
 Company
-About us
+About Varify
+Career
+Success stories
 Affiliate
+A/B testing
+A/B testing guide
+Split testing
+Multivariate testing
+A/B testing tools
+Shopify A/B testing
+CRO & statistics
+Website optimization
+Landing page optimization
+Conversion funnel
+Heatmaps
+Confidence interval
+Resources
+Significance calculator
+Runtime calculator
+Blog
+Webinars
 More about us
 OMR
 G2
+Trust Center
 Imprint
 Terms of Service
 Privacy

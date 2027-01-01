@@ -9,29 +9,31 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 SDKs
 Choosing an SDK
@@ -66,6 +68,8 @@ Beta
 Ruby
 Rust
 Unity
+Unreal Engine
+Beta
 C#/.NET
 SDK bootstrapping
 Frameworks
@@ -123,7 +127,12 @@ Kotlin Multiplatform
 0.11
 to
 0.12
-Every other SDK, including the JavaScript Web SDK and React Native, stays on legacy capture for now.
+React Native
+5.0.0
+4.x.x
+to
+5.0.0
+Every other SDK, including the JavaScript Web SDK, stays on legacy capture for now.
 For how capture v1 handles events, see the
 Capture API (v1)
 .
@@ -152,6 +161,7 @@ Godot
 iOS
 Java
 JavaScript web
+JavaScript web
 Kotlin Multiplatform
 Next.js
 Node.js
@@ -164,6 +174,7 @@ Roblox
 Ruby
 Rust
 Unity
+Unreal Engine
 Vue.js
 Developer tools
 In addition to SDKs, PostHog offers tools for managing your analytics infrastructure programmatically:

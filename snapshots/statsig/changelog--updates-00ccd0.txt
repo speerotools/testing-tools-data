@@ -84,17 +84,37 @@ Statsig University
 Product Updates
 We ship fast to help you ship faster
 Subscribe to updates
+Dec 2026
+⚡ Faster Reads and Writes for Exposure Tables
+📇 Custom Exposure Pipelines (Beta)
+🔄 Faster, More Reliable Warehouse Exports
+🛼 Easier Gradual Rollouts for Feature Gates
+🧪 Shared Control for Experiments
+📊 Pre-Experiment Data and Bias Checks
+📅 Manage Reload Schedules Through the Console API
+⚡ Faster, More Reliable CURE Runs
+🔐 Keyless Authentication for Statsig MCP
+🚫 Exclude Attributes from Contextual Autotune Training
+🎯 Shipped-Only Holdouts
+📈 CURE-Adjusted Impact for Ratio Metrics
 Nov 2026
+💡 Troubleshooting Hints for Failed Pulse Loads
+📏 One-Sided and One-Sample Metric Defaults
 🦾 Statbot
 🔬 Agent Experimentation
+🛡️ Pre-Commit Webhooks for Resource Creation
+🗓️ Scheduled Switch Rollouts for Dynamic Configs
+🧹 Automatic Warehouse Table Cleanup
 📊 Expanded Dashboard Support
 Oct 2026
 🔑 Enterprise Auth for MCP
 🔭 Pipeline and Editing for WHN
 🗂️ Update to User Dimensions
 ⏱️ Schedule Experiment Stop
+🚪 Exposure Tracking for 0% and 100% Gates
 📝 AI-Powered Experiment Reports
 🧮 Power Analysis Calculator V2
+🗂️ More Consistent Console Tables
 🎛️ Filter Dashboards by Status
 👀 Preview Changes
 🩺 Warehouse Export Observability
@@ -287,174 +307,154 @@ Dec 2024
 🎯 Add Dashboard Widgets in Place
 🔍 Filter Analysis by Features and Experiments
 💘 Improvement to CUPED for Ratio Metrics
-📊 Storytelling with Experiments
-📡 IPV6 Support
-Nov 2024
-➡ Horizontal Bar Charts
-📊 Warehouse Native on Athena
-🅰️ Angular Support
-⏱️Experiment Compute Overview
-🏭 Autoscale on Snowflake WHN
-👁️ Single value views
-🧐 SDK Observability Integrations
-➕Cumulative Sum Rollups
-📐Retention Metrics on WHN
-Oct 2024
-🎉 SCIM User Provisioning
-📋 Dynamic Configs Now Have Templates!
-⏱️WHN Compute Transparency
-🥇 First-Value metrics
-⚡Inline Power Analysis
-🔍 Focused Analysis with Top Group Limits
-🪵🪄 Log transforms
-⌚💰📊 Latest value metrics
-Chad Swenson
-Principal Product Manager, Statsig + Amplitude
-11/17/2026
+Xuan Wang
+Staff Software Engineer, Statsig + Amplitude
+12/18/2026
 Permalink ›
-🦾 Statbot
-Your experimentation assistant built right into Statsig. Open it from any page in the console and ask away!
-What you can do now
-Get plain explanations of your experiment results, personalized to you
-Find out why an experiment isn’t working and apply the fix Statbot suggests
-Create gates, configs, and experiments with natural language, set up for you with best practices
-Expand rollouts, modify experiments, and more
+⚡ Faster Reads and Writes for Exposure Tables
+Statsig has improved how Warehouse Native reads and writes forwarded exposure tables across Athena, BigQuery, Snowflake, Redshift, and Databricks.
+How it works
+On Athena, eligible new tables are partitioned by statsig_ds so queries can skip dates outside the requested window.
+On BigQuery, new tables are clustered by experiment_id.
+On BigQuery, Snowflake, Redshift, and Databricks, Statsig now limits how far back it looks when checking for the latest forwarded exposures.
+On Redshift and Databricks, timestamp filters help the warehouse skip unrelated data during reads and daily exports, respectively.
 Why this matters
-There are so many questions you can answer with Statsig, but figuring out how to get those answers takes a certain amount of technical know-how. Now, Statbot can do that for you. Ask it the questions you already have, even if it’s your first day in Statsig, and get agentic responses tailored to your needs.
+As your exposure history grows, checking for recent data can mean scanning years of records. Limiting those scans helps reloads finish faster and reduces warehouse work.
+Learn how Statsig forwards exposure data
+Cary Schwartzstein
+Product Manager, Statsig + Amplitude
+12/18/2026
+Permalink ›
+📇 Custom Exposure Pipelines (Beta)
+Warehouse Native teams can now log experiment exposures through their own pipeline. Statsig still assigns users to experiment groups and reads your warehouse table for analysis.
+What you can do now
+Use an SDK adapter to send exposures to Segment, RudderStack, a queue, or your own collector.
+Set Exposure Logging under Settings → Data Connection and choose a default assignment source for new Assign & Analyze experiments.
+Get diagnostics based on your own exposure table.
+Why this matters
+You can reuse your existing logging pipeline and meet data residency requirements while keeping targeting and assignment in Statsig.
 Try it out
-Statbot is now available to everyone in the Statsig console. Learn more
-in the docs
+Contact your Statsig account team to enable the beta for your Warehouse Native project. Map your table to the required format before switching. Switching a live project can leave experiments that rely on forwarded exposures without fresh data.
+The beta supports experiments only. Switchbacks and Autotune are excluded.
+Set up a custom exposure pipeline
+Tom Zhang
+Senior Software Engineer, Statsig + Amplitude
+12/15/2026
+Permalink ›
+🔄 Faster, More Reliable Warehouse Exports
+Warehouse Native exports now recover automatically from more interruptions. Statsig also retries failed jobs sooner to speed up daily exports.
+What you can do now
+Get missing days of exposure data back through automatic catch-up runs.
+Let Statsig resume stuck hourly exports automatically when possible.
+Check the Console or API to distinguish a successful export with zero rows from a run that never started.
+Why this matters
+A delayed job can leave a gap in a downstream report. Automatic retries and catch-up runs help fill those gaps without a manual rerun.
+Try it out
+Check your export status in the Console or through the Console API. If an export fails, look for the reported reason before troubleshooting.
+Monitor your export status
+Madelyn Tarr
+Senior Product Manager, Statsig + Amplitude
+12/15/2026
+Permalink ›
+🛼 Easier Gradual Rollouts for Feature Gates
+The Gradual Rollout dialog on feature gate rules has been redesigned so that scheduling a safe ramp takes a few clicks.
+What you can do now
+Pick a two- to five-phase preset, such as 5% → 25% → 100%, and edit the percentages and durations.
+Schedule by duration or switch to exact dates.
+Preview the ramp and follow its progress on a timeline.
+Edit upcoming phases while completed phases stay locked.
+Why this matters
+You can schedule a rollout ahead of time and adjust what’s coming next without changing phases that have already shipped.
+Try it out
+Open a feature gate rule’s menu and select Apply Gradual Rollout. Preview the schedule, save it, then publish the gate.
+Scheduled rollouts
+Tim Yiu
+Software Engineer, Statsig + Amplitude
+12/7/2026
+Permalink ›
+🧪 Shared Control for Experiments
+Shared Control lets teams reuse one control population across concurrent experiments in a layer.
+What you can do now
+Give each treatment its own test traffic, run dates, and results page.
+Let Statsig match control exposures automatically.
+Why this matters
+Separate controls use traffic that could go toward testing more ideas. Shared Control helps teams with limited traffic run more experiments in parallel.
+Closed beta
+Shared Control is in closed beta for Warehouse Native A/B feature experiments. Contact your Statsig account team to discuss whether the beta fits your use case. Choose your layer before starting the experiments.
+Working with layers
+Akhil Prakash
+Staff Machine Learning Scientist, Statsig + Amplitude
+12/4/2026
+Permalink ›
+📊 Pre-Experiment Data and Bias Checks
+You can now see pre-experiment data and pre-period bias calculations even when the check passes.
+What you can do now
+Inspect the exact p-value for the pre-period comparison.
+Compare group means before exposure to see how far apart the groups started.
+Why this matters
+Previously, these details appeared only when a check failed. Seeing the underlying values helps you understand how CUPED uses pre-exposure data to adjust for differences between groups.
+Try it out
+Open the pre-period bias check in your experiment results and compare the group means.
+How CUPED works
+Cynthia Li
+Software Engineer, Statsig + Amplitude
+12/2/2026
+Permalink ›
+📅 Manage Reload Schedules Through the Console API
+Warehouse Native customers can now list and change reload schedules from a script.
+What you can do now
+List schedules for experiments, gates, and holdouts with GET /console/v1/reload_schedules and filter by hour.
+Check eligibility and inspect skipReasons to see which scheduler rules an item fails.
+Update reload schedules for gates and holdouts through their Console API endpoints.
+Why this matters
+Data teams can move reloads off a crowded hour without editing entities one at a time in the Console.
+Try it out
+Start by listing schedules for your busiest hour. Experiment schedule changes follow experiment review rules. If a review is required, change the schedule in the Console.
+Scheduled reloads API guide
+Nikhil Shaganti
+Staff Data Scientist, Statsig + Amplitude
+12/2/2026
+Permalink ›
+⚡ Faster, More Reliable CURE Runs
+We’ve improved how Statsig runs CURE, its extension of CUPED for reducing variance in Warehouse Native experiments.
+What you can do now
+Get more reliable variance reduction with fixes that reduce invalid model fits.
+Run CURE with fewer warehouse-specific failures.
+Reduce redundant regression work so eligible runs finish sooner and can scan less data as the efficiency improvements roll out.
+Why this matters
+Variance reduction helps you get more precise experiment results. More reliable fits help preserve that benefit, and less warehouse work makes it easier to use CURE at scale.
+Try it out
+Learn how to use CURE in Warehouse Native experiments.
+Read the CURE guide
 .
-Chad Swenson
-Principal Product Manager, Statsig + Amplitude
-11/17/2026
+Harman Kaur
+Senior Software Engineer, Statsig + Amplitude
+12/2/2026
 Permalink ›
-🔬 Agent Experimentation
-Move past a simple eval score to get a rigorous, holistic picture of how agentic features perform and improve.
+🔐 Keyless Authentication for Statsig MCP
+You can now connect to Statsig MCP without creating a long-lived personal API key. Sign in to Statsig and approve the connection. Your client uses short-lived tokens that refresh automatically.
 What you can do now
-Version prompts, models, and settings with AI configs.
-Compare agent versions with offline evals.
-Learn from real customer interactions with online evals.
-Run experiments to measure impact on task completion, conversion, retention, and more.
+Authorize the connection by signing in to your Statsig account.
+Revoke access any time from Settings → My Account → My MCP connections in the Statsig Console.
 Why this matters
-When eval scores go up, does that actually make your product better? The only way to know whether a change to an AI feature truly works is to validate it with real users and real outcomes. Agent Experimentation lets you connect what scores well with what works for your customers, and use what you learn to improve the next version of your agentic feature.
+You can set up Statsig MCP without storing a long-lived key in your client, and you can manage access from your Statsig account.
 Try it out
-Agent Experimentation is now available to everyone in Statsig. Learn more in the
-Agent Experimentation docs
-or the
-launch blog
+Read the docs on
+how to connect to the Statsig MCP
 .
-11/5/2026
+Shreya Prakash
+Senior Data Scientist, Statsig + Amplitude
+12/1/2026
 Permalink ›
-📊 Expanded Dashboard API and MCP Support
-You can now create, edit, and analyze more dashboard charts through the Console API and the Statsig MCP.
+🚫 Exclude Attributes from Contextual Autotune Training
+You can now exclude specific user attributes from Contextual Autotune training in Cloud and Warehouse Native.
 What you can do now
-Work with line, bar, pie, table, number, and geo-map charts alongside funnels
-Use catalog metrics like WAU and formulas in your charts
-Edit individual widgets without touching the rest of the dashboard
-Rely on safeguards against accidental deletion and conflicting updates
+Specify which attributes you want the contextual bandit to leave out of training.
+Configure exclusions in Statsig or through the Console API and Statsig MCP.
 Why this matters
-Dashboards can now be built and maintained programmatically beyond funnels, so your scripts and agents can cover the charts your team actually uses, with protections against overwriting each other’s changes.
+You can keep passing a shared set of contextual attributes while keeping selected attributes out of what the model learns from.
 Try it out
-If you have the Statsig MCP set up, try a prompt like:
-“Using the Statsig MCP, create a dashboard with a line chart of WAU.”
-Learn more in the
-Dashboard API docs
-.
-10/30/2026
-Permalink ›
-🔑 Enterprise-Managed Authorization for the Statsig MCP
-Admins can now connect Claude to Statsig once for the whole organization.
-What you can do now
-Let members use Statsig in Claude without individual OAuth prompts or personal API keys
-Keep access tied to each member’s existing Statsig permissions, with admin controls for read-only or read and write access
-Choose between Claude-issued identity and Okta / OIDC Cross App Access
-Set it up in any Statsig organization. An organization admin configures and enables it
-Why this matters
-Rolling out the MCP across a company shouldn’t mean every person authorizing separately or managing a personal key. Now one admin setup covers the organization, and permissions still follow each member.
-Try it out
-Follow the
-Enterprise-managed authorization setup guide
-.
-10/28/2026
-Permalink ›
-🔭 Pipeline Activity and Schedule Editing
-Teams using Statsig Warehouse-Native can now see what is running in their warehouse and adjust schedules in one click.
-What you can do now
-Use the new Pipeline Activity page to see the jobs that have run in your warehouse and how long they ran
-Open the details behind any job in one click, including the DAG and the SQL that will run
-See every experiment and gate schedule on the data connection reload settings page, and edit any of them in one click
-Why this matters
-Two questions come up constantly, “What’s running in my warehouse?” and “Why is this experiment taking so long to refresh?” Now you can answer both yourself and tune schedules to reduce warehouse load.
-Try it out
-Open Data → Pipeline Activity in the Statsig Console. To edit schedules, open your data connection’s reload settings.
-Learn more in the
-Pipeline Activity docs
-.
-10/27/2026
-Permalink ›
-🗂️ Fewer Tables for Pre-Computed User Dimensions
-Statsig Warehouse Native can creates far fewer tables for pre-computed user dimensions, with the same results.
-What you can do now
-Get 60 to 80% fewer PCUD-related tables for a standard 4-dimension setup, with larger savings as you add dimensions
-Keep healthy dimensions computing when the source for one dimension is missing
-Spend less on table creation and S3 / catalog management on Athena
-Why this matters
-Separate pipelines for each dimension meant table counts grew quickly. Now one combined path keeps your warehouse cleaner, and one failing dimension no longer blocks the rest.
-Try it out
-Learn more in the
-Slicing by User Properties docs
-.
-10/23/2026
-Permalink ›
-⏱️ Schedule Experiment Stop
-You can now schedule when a Cloud or Warehouse Native assign-and-analyze experiment stops.
-What you can do now
-Choose Stop New Assignments or Conclude & Defer Decision. At the scheduled time, Console runs the same action as clicking it by hand
-Set a date and time up to a year out
-Edit or cancel from the experiment header
-Save a scheduled start and stop together as one request
-Why this matters
-Stopping an experiment at a specific moment used to mean someone had to be at the keyboard. Now you can set it and leave it.
-Try it out
-To request early access, contact your Statsig account team.
-10/16/2026
-Permalink ›
-📝 AI-Powered Experiment Reports
-A new Report tab turns experiment results into a shareable readout.
-What you can do now
-Generate an experiment report with AI analysis and key metric cards
-Edit and reorder sections, and add your own context
-Export the report as a PDF
-Why this matters
-Teams spend real time assembling numbers and writing the narrative after an experiment ends. Now you start from a generated draft and edit it.
-Try it out
-To request early access, contact your Statsig account team.
-10/15/2026
-Permalink ›
-🧮 Power Analysis Calculator V2
-Planning an experiment is now one connected workflow in Cloud and Warehouse Native.
-What you can do now
-Configure a population and metrics, run an analysis, and compare MDE, duration, and allocation tradeoffs
-Review results in a Scenario Matrix, Week-by-Week view, and Advanced Statistics
-Save settings, rerun or duplicate an analysis, and attach it to an experiment
-Find past analyses on their own report pages, restore reports, and get completion notifications
-Why this matters
-Estimated duration is now the direct answer, so PMs and non-data-scientists can complete the calculator and trust what it tells them.
-Try it out
-Go to Console → Experimentation → Power Analysis.
-10/9/2026
-Permalink ›
-🎛️ Filter Dashboards by Experiment Status
-Dashboards can now focus on the experiments that are running right now.
-What you can do now
-Choose Add Filter → Experiment Status on any dashboard, including dashboards generated automatically from tags
-Share the filtered view by URL, or save your selection as the dashboard’s default filter
-Experiment widgets that don’t match the filter are dimmed in place, so your layout stays intact
-Why this matters
-Experiment overview dashboards get cluttered as tests start and finish. Now you can keep the view focused on running experiments without removing widgets by hand.
-Try it out
-Open any dashboard, choose Add Filter, and select Experiment Status.
+Open your Contextual Autotune’s training settings to configure which attributes to exclude.
 Older updates
 Subscribe to product updates
 Get the latest Statsig updates in your inbox every month.

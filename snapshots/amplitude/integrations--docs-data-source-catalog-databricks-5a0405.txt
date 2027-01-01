@@ -5,6 +5,7 @@ Get Started
 Products
 Admin
 Developers
+Early Access
 Search docs…
 ⌘ K
 /
@@ -15,7 +16,7 @@ Source catalog
 /
 Databricks
 Databricks
-Amplitude's Databricks import source lets you import data from Databricks to your Amplitude account. Databricks import uses the
+Amplitude's Databricks import source imports data from your Databricks workspace into your Amplitude account. It uses the
 Databricks Change Data Feed
 (CDF) feature to securely access and extract live data from your Databricks workspace.
 For guided setup instructions, view the
@@ -144,9 +145,9 @@ or
 service principal
 . Choose workspace user authentication for the fastest setup, or a service principal for finer-grained control.
 OAuth 2.0 (service principal)
-(Beta): Authenticate with a Databricks-managed OAuth service principal using a client ID and client secret (OAuth machine-to-machine, or M2M). Choose this method if your organization doesn't permit personal access tokens.
+: Authenticate with a Databricks-managed OAuth service principal using a client ID and client secret (OAuth machine-to-machine, or M2M). Choose this method if your organization doesn't permit personal access tokens.
 OAuth 2.0 with Microsoft Entra ID
-(Beta): For Azure Databricks, authenticate with a Microsoft Entra ID service principal using a client ID, client secret, and tenant ID.
+: For Azure Databricks, authenticate with a Microsoft Entra ID service principal using a client ID, client secret, and tenant ID.
 For more information, refer to
 Authentication for Databricks Automation
 .
@@ -171,8 +172,6 @@ Databricks personal access tokens for service principals
 If you use Azure-based Databricks, follow the instructions in the article
 Manage personal access tokens for a service principal
 .
-Beta
-OAuth 2.0 authentication methods for Databricks import are in beta. Behavior may change before general availability.
 Configure OAuth 2.0 (service principal) authentication
 Use OAuth machine-to-machine (M2M) authentication if your organization doesn't permit personal access tokens. This method authenticates with a Databricks-managed OAuth secret instead of a PAT.
 Create a
@@ -274,13 +273,13 @@ Authentication Method
 Personal Access Token
 : the PAT for the workspace user or service principal.
 OAuth 2.0 (Service Principal)
-(Beta): the OAuth
+: the OAuth
 client ID
 and
 client secret
 .
 OAuth 2.0 — Microsoft Entra ID (Azure)
-(Beta): the OAuth
+: the OAuth
 client ID
 ,
 client secret
@@ -498,11 +497,11 @@ Copy
 [Databricks][JDBCDriver](700100) Connection timeout expired. Details: None.
 Root cause
 : This means Amplitude was unable to establish a JDBC connection to the Databricks endpoint. It often occurs because:
-The Databricks cluster was stopped and is taking too long to restart, causing the connection attempt to time out.
+The Databricks cluster stopped and is taking too long to restart, causing the connection attempt to time out.
 The Databricks workspace may have reached resource limits (for example, maximum concurrent SQL endpoints, cluster quota, and so forth).
 Solution
 :
-Check the Databricks workspace and cluster status to confirm whether the cluster was stopped or is restarting during the connection attempt.
+Check the Databricks workspace and cluster status to confirm whether the cluster stopped or is restarting during the connection attempt.
 Review cluster auto-start and auto-termination settings to ensure clusters can restart quickly when needed.
 Monitor for resource limits in Databricks (such as concurrent connection caps or cluster capacity issues) and adjust quotas if necessary.
 plaintext
@@ -511,7 +510,9 @@ Copy
 Root cause
 : This means Amplitude couldn't retrieve data from the table for a specific version range. It occurs because:
 You enabled change data feed (CDF) after the specific table version, so the change data doesn't exist for the range.
-The specific table version has been vacuumed and Amplitude has deleted corresponding data files.
+A
+VACUUM
+operation removed the specific table version, and Amplitude has deleted the corresponding data files.
 Solution
 :
 Create a new source which starts importing from the latest table version.
@@ -556,26 +557,11 @@ Connect to Databricks
 Select data to import
 Verify data import
 Troubleshooting
-Products
-Data
-Analytics
-Session Replay
-Zoning Insights
-Heatmaps
-Amplitude AI
-Agent Analytics
-Wave
-AI Assistant
-Web Experiment
-Feature Experiment
-Guides and Surveys
-More
 Get Started
+Products
 Admin
 Developers
-SDKs
-APIs
-CLI
+Early Access
 Source catalog
 Ad Networks
 Attribution

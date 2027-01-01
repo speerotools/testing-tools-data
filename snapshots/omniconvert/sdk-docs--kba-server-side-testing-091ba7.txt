@@ -53,6 +53,7 @@ Track Sales on Shopify (Custom Pixel)
 Reports
 Assisted conversion vs Linear distribution
 Differences Between Omniconvert & Analytics Tools
+Filter Results with Advanced Filters
 Read an Experiment Report
 Understand Statistical Significance & SRM
 Use the Sample Size Calculator
@@ -78,7 +79,6 @@ Integrate with FreshMail
 Integrate with GetResponse
 Integrate with HubSpot
 Integrate with MailChimp
-Integrate with SalesManago
 Integrate with SharpSpring (via Zapier)
 Integrate with Zapier
 AI & MCP / SSO
@@ -119,8 +119,10 @@ A/B Testing
 and select
 Server-Side Testing
 , then press
-Create an A/B test
-.
+New Server-Side test
+(or
+Create a Server-Side test
+, if you don't have any server-side experiments yet).
 Fill in:
 Title
 - the experiment's name.
@@ -159,22 +161,18 @@ URL ends with
 URL contains
 ,
 URL does not contain
-,
-URL RegEx
 , or
-Page contains keyword
+URL RegEx
 . See
 Create an A/B Test
 for the full explanation of each.
 Segment
-By default, a new server-side experiment has
-no segment
-- press
+A new server-side experiment starts with the
+All visitors
+segment, so it targets all your traffic. To narrow it down, press
 Select or create segment
-to set one.
-To target all your traffic, create a segment using
-Count pageviews in current session → Greater than → 0
-.
+and pick or create another one.
+The segment's conditions are checked by the SDK against the values your application passes in the context and session parameters (see Step 7), so make sure your code sends every value your segment uses.
 Warning
 Segments for server-side experiments are entirely
 separate
@@ -195,15 +193,13 @@ In
 Traffic Allocation & Goals
 , choose the percentage of your segment's visitors to include, then split that traffic between Control and Variation using the slider.
 Goals
-There are 3 default goal options:
+A new server-side experiment starts with the
 Sale
-,
+goal.
 Engagement
-, and
+and
 Bounce Rate
-, with
-Sale
-selected by default. Some goals require integration on your website before they'll record data. Add existing goals, create custom ones, or delete any you don't need.
+, which web experiments get by default, aren't added. Add existing goals, create custom ones, or delete any you don't need. Every goal is tracked from your code through the SDK (see Step 9).
 You can also set a
 Goal Timeout
 - the window after which conversions stop being counted for this experiment.
@@ -213,13 +209,17 @@ Scheduling
 , with an option to be notified by email when it ends, and
 Excluded hours intervals
 for specific days or times.
-While the experiment is inside an excluded interval, it shows a calendar icon next to
+Unlike web experiments, a server-side experiment does not switch to the
+Waiting
+status during excluded days or hours: it keeps showing as
 Active
-. Hover over it to see the excluded days.
+.
 Note
-Scheduling dates and times are interpreted using your account's
+Scheduling dates and times are interpreted using your website's
 Display Timezone
-setting.
+setting (see
+Configure Website Settings
+).
 Choose
 Save & Continue
 or
@@ -373,7 +373,7 @@ Mobile App Testing
 Set Up Okta SSO
 Set Up Single-Page Application (SPA) Support
 Updated
-17 November 2026
+9 December 2026
 Article sections
 What is server-side testing?
 Step 1 - Create the experiment

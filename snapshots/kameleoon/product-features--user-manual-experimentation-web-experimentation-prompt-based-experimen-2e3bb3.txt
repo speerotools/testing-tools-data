@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -49,6 +52,7 @@ Best practices and safeguards
 Import designs from Figma
 Contentsquare X PBX integration
 PBX Ideate
+PBX Automate
 Graphic-based experiments
 Code-based experiments
 Configure and launch
@@ -94,7 +98,8 @@ Create a project
 Manage your projects
 Consent management
 Kai
-Kai
+Kai overview
+Use Kai with other MCP servers
 AI opportunity detection
 Get started
 Audiences — Key metrics
@@ -117,6 +122,9 @@ Prepare for launch
 to enter PBX Configure. This article walks you through each configuration step and explains how to launch the experiment.
 For help generating a variation, see
 Create a prompt-based experiment
+.
+PBX Automate can build the goals, segment, trigger, and traffic split for you from one description in Kai. Use PBX Configure to set them yourself in the PBX builder. For the Automate workflow, see
+PBX Automate
 .
 To open PBX Configure, click the
 cog icon
@@ -273,10 +281,8 @@ Click
 Launch
 to activate the experiment. PBX begins tracking performance in real time.
 After launch, experiment data appears in reporting as visitors are exposed to the variation, and configured integrations begin receiving experiment information.
-To view results, go to
-Experiences
->
-A/B Test
+To view results, click
+A/B test
 , open the experiment, and click
 Results
 .
@@ -296,6 +302,3 @@ Configure goals
 Configure integrations
 Review the experiment configuration
 Launch the experiment
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

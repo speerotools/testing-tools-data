@@ -1,0 +1,221 @@
+# https://www.statsig.com/blog/introducing-agent-experimentation
+Introducing Agent Experimentation: From better evals to better products
+Products
+Solutions
+Resources
+Docs
+Pricing
+Sign In
+Talk to Sales
+Products
+Solutions
+Resources
+PRODUCTS
+Experimentation
+Feature Flags
+Product Analytics
+Session Replay
+Web Analytics
+Infra Analytics
+Marketing Experiments
+Agent Experimentation
+PLATFORM
+Warehouse Native
+Infrastructure
+SDKs
+Integrations
+ROLES
+Engineering
+Dev Ops
+Data Science
+Product Management
+INDUSTRIES
+Gaming
+B2B Saas
+E-Commerce
+Startups
+Blog
+Customer Stories
+Partner Program
+Product Updates
+Support
+Sample Size Calculator
+Statsig Lite
+Statsig University
+Products
+Solutions
+Resources
+Docs
+Pricing
+Sign In
+Talk to Sales
+PRODUCTS
+Experimentation
+Feature Flags
+Product Analytics
+Session Replay
+Web Analytics
+Infra Analytics
+Marketing Experiments
+Agent Experimentation
+PLATFORM
+Warehouse Native
+Infrastructure
+SDKs
+Integrations
+ROLES
+Engineering
+Dev Ops
+Data Science
+Product Management
+INDUSTRIES
+Gaming
+B2B Saas
+E-Commerce
+Startups
+Blog
+Customer Stories
+Partner Program
+Product Updates
+Support
+Sample Size Calculator
+Statsig Lite
+Statsig University
+Back to Blog home
+Chad Swenson
+Principal Product Manager, Statsig + Amplitude
+STATSIG
+FEATURED
+Introducing Agent Experimentation: From better evals to better products
+Tue Nov 17 2026
+You’ve built v1 of your agent, but how do you know it’s actually working?
+Your eval score went up last week. Your customer engagement metrics went down. You’re left scratching your head.
+The only way to know whether a change to an AI feature truly works is to validate it with real users and real outcomes. That is an experimentation problem. And that’s exactly the kind of problem we like to solve.
+New from Statsig,
+Agent Experimentation
+lets you move past a simple eval score to get a rigorous, holistic picture of how agentic features perform and improve. By accurately testing and measuring the impact of your changes, you’ll be able to build agents that work better for your users and for your business metrics.
+What is Agent Experimentation?
+From building our own agents, we understand very well that a good eval score is only half the battle.
+That’s because AI succeeds and fails differently from traditional software. Every change to a prompt, model, or tool can shift quality in ways that are hard to predict. Evals help you catch regressions, but an LLM judge is still a model and hypothetical. A change can pass every offline test and fall flat with your customers.
+To deal with these often-frustrating complexities, we built Agent Experimentation to connect the whole process of building and testing agentic features:
+AI configs
+to standardize changes to your agents, just like you’d do for A/B variants
+Offline evals
+let you grade agents on your own with LLM judges or golden datasets
+Online evals
+for shadow-testing on live traffic
+Experiments
+to prove how agents actually affect your users and metrics
+You get the same path from an idea to a measured result that you’d take for traditional software, but with all the non-deterministic bases covered.
+AI configs: The control plane for your agent
+Just like with anything, if you’re trying to improve an agent, you need to be clear on what you’re changing so you can understand the results of those changes.
+In Agent Experimentation, you do this with AI configs. This agent control plane lets you manage versions of your prompts, models, and settings. For example, maybe you want to explore how your agent runs on GPT-6.1 Sol versus GPT-6.1 Luna. Just make a new config and change the model in the dropdown.
+AI configs are the starting point for any eval or experiment you run on your agent, but even without the rest of the Agent Experimentation suite, you can use AI configs to set up an LLM in your app.
+Offline evals: Choose what to ship
+Once you have your AI configs going, offline evals let you run those versions against a shared dataset or use evaluators to compare their behavior before releasing changes.
+Teams with existing workflows can also run evaluations programmatically with datasets and evaluators managed in code.
+Your team can iterate on the agent and the way you judge it together. A designer can help define tone and interaction behavior. A PM can clarify what successful task completion means. An engineer can inspect traces to debug failed tool calls, understand what went wrong in individual interactions, and improve the tools and context the agent needs. Together, they can refine prompts, datasets, and evaluator instructions.
+Online evals: Learn from real customer interactions
+Offline evaluations give you a consistent place to test. Online evals show you what those tests missed in production.
+Use traces and online evaluations to inspect live interactions and check whether the behavior you saw offline holds up with customers. When an interaction reveals a gap, add it directly from the trace to your dataset inside Statsig.
+A question your agent couldn't answer today becomes a test for its next version. Your dataset grows from real customer needs, and your team can check that a fix works before releasing it.
+Experimentation: Measure real AI value
+A higher eval score is a good start, but to tell whether a change actually improves the outcomes and metrics you care about, you need an experiment.
+The core feature that gives Agent Experimentation its name, this lets you compare agent versions in an A/B test and measure evaluator scores alongside product metrics such as task completion, engagement, conversion, or retention.
+Say you’ve been using evals to gauge how different models improve an agent’s answers to user questions. Do those better answers actually help customers complete their work? Experimenting can show you. If evaluator scores improve but customer outcomes don't, that's a reason to revisit your dataset, your evaluators, or your assumptions about quality.
+Connecting evaluations with experiments helps you improve both your agent and the measurement system you use to guide it.
+Start improving your agent scientifically
+Every release should help you understand what to improve next. Agent Experimentation connects your team's work across evaluations, production, and experiments so what you learn carries into the next version of what you build.
+Agent Experimentation is now available to everyone in Statsig.
+Start with one AI config, a small dataset, and a few evaluators.
+Explore Agent Experimentation
+and give it a try.
+We'd love to hear what works, what's missing, and what would make this more useful for your team. We'll be improving Agent Experimentation every week based on your feedback.
+Permalink:
+https://www.statsig.com/blog/introducing-agent-experimentation
+Interested in learning more? Subscribe to our blogs.
+Blogs of interest *
+Experimentation
+Engineering
+Please select at least one blog to continue.
+Subscribe
+Recent Posts
+STATSIG
+FEATURED
+Statsig’s 2026 year in review
+Chris Yu
+Tue Dec 22 2026
+Celebrating all your change and growth in 2026 by looking at the numbers and backing them up with rigorous analysis!
+STATSIG
+FEATURED
+Statsig on Ice | Color Commentary, Dec 2026
+Eric Metelka
+Wed Dec 16 2026
+December's features remove friction to help make using Statsig like gliding on ice. Here's why we shipped what we did.
+EXPERIMENTATION
+Reviewing the 2026 “Top Challenges in Online Experimentation” Paper: A Practitioner’s Perspective
+Pritul Patel
+Tue Dec 15 2026
+Our analysis of this major new report on where mature experimentation programs struggle, and how to map the paper's recommendations onto Statsig.
+EXPERIMENTATION
+Peeking across experiments: The rerun problem
+Sunita Verma
+Tue Dec 08 2026
+If a test result isn't significant and you want to rerun, how you do that decides whether you're adding evidence or just another chance for a false win. Here's how.
+AI
+Build or buy versus AI
+Eric Metelka
+Wed Dec 02 2026
+Does AI change the build-versus-buy equation for experimentation and feature management?
+AI
+STATSIG
+Designing Statbot, the experimentation agent
+Maya Brennan
+Thu Nov 19 2026
+Learn how we brought usability and delight to a deeply technical product.
+We use cookies to ensure you get the best experience on our website.
+Privacy Policy
+Got it!
+Platform
+Feature Management
+Experimentation
+Data Warehouse
+Product Analytics
+Session Replay
+Marketing Experiments
+Web Analytics
+Test Drive Now
+Why Statsig
+Product Observability
+How It Works
+Build vs Buy
+Pricing
+Customer Stories
+Testimonials
+Resources
+Docs
+Code
+Blog
+Perspectives
+Comparisons
+Product Updates
+A/B Test Calculator
+Bayesian Calculator
+Power Calculator
+Integrations
+Glossary
+Developer Dictionary
+FAQs
+Join Community
+Events
+Feedback
+Status
+Company
+About Us
+Careers
+Pets
+Terms
+Privacy Policy
+Contact Us
+© 2026 Statsig, LLC
+Hello from Bellevue, WA

@@ -1,5 +1,5 @@
 # https://docs.absmartly.com/docs/apis-and-sdks/overview/
-Overview | The ABsmartly Docs
+Developer Tools Overview | The ABsmartly Docs
 Skip to main content
 ABsmartly Docs
 Product Documentation
@@ -12,18 +12,28 @@ Product Documentation
 Developer Tools
 Overview
 SDK Guide
+SDK API
+Web Console API
 MCP Server
 CLI Documentation
 Federated Authentication
-SDK-API
-Web-Console-API
 Integrations
 Release Notes
 Glossary
 Developer Tools
 Overview
 On this page
-Overview
+For AI agents: this page is available as Markdown at
+https://docs.absmartly.com/docs/apis-and-sdks/overview.md
+. The full documentation index is at
+https://docs.absmartly.com/llms.txt
+.
+Copy page
+Copy page as Markdown
+View as Markdown
+Open in Claude
+Open in ChatGPT
+Developer Tools Overview
 The
 Developer Tools
 section is the technical home of ABsmartly. It covers every way you can integrate, automate, extend or operate the platform from code or AI tools — from running your first experiment in a web app to driving the entire system from a Claude or Cursor chat.
@@ -63,10 +73,10 @@ reference documents the
 ABsmartly Collector API
 — the HTTP endpoints the SDKs talk to. Use this when you are building a custom integration in a language that doesn't have an official SDK, or when you need to inspect the raw protocol the SDKs use to fetch contexts and publish exposures.
 It includes endpoints for context creation, exposure publishing (single and batch), experiment lookup and collector health checks.
-Platform API
+Web Console API
 ​
 The
-Platform API
+Web Console API
 is the full HTTP API behind the ABsmartly Web Console. Anything you can do in the UI you can do through the API: list and create experiments, manage metrics and goals, control teams and permissions, manage applications and unit types, post annotations and comments, fetch experiment results, and configure webhooks.
 This is the right surface for:
 CI/CD automation (e.g. create experiments from a deploy pipeline)
@@ -131,9 +141,9 @@ SDK Guide
 Integrate ABsmartly in a language with no official SDK
 SDK API
 Create, manage or query experiments programmatically
-Platform API
+Web Console API
 Build automation, internal tools, or CI/CD integrations
-Platform API
+Web Console API
 Drive ABsmartly from Claude, Cursor or another AI assistant
 MCP Server
 Manage experiments from a terminal or CI/CD script
@@ -161,12 +171,15 @@ Follow
 Running your first experiment
 in the language of your choice
 Skim the
-Platform API introduction
+Web Console API introduction
 so you know what's available when you need it
 Try the
 MCP Server Quick Start
 if you'd like to drive ABsmartly from your AI assistant
 Edit this page
+Last updated
+on
+Dec 8, 2026
 Previous
 Get Started with Warehouse Native
 Next
@@ -174,7 +187,7 @@ SDK Guide
 What's in this section
 SDK Guide
 SDK API
-Platform API
+Web Console API
 MCP Server
 Federated Authentication
 CLI

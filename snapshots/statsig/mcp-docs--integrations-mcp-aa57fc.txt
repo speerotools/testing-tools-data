@@ -30,10 +30,10 @@ Set up Statsig MCP in Claude Code.
 Manual setup
 Manual configuration for any MCP-compatible tool.
 Enterprise-managed auth
-Connect Claude through your identity provider.
+Connect Claude or ChatGPT through your identity provider.
 Enterprise-managed authorization
-Admins can configure Claude's connection to Statsig centrally instead of asking each member to authenticate. Claude acts as the person already signed in, and Statsig applies that person's project permissions and review requirements.
-Statsig supports two identity modes: Claude-issued identity, which works without Statsig SSO, and Okta OIDC Cross App Access, which reuses your existing Statsig SSO configuration. Both modes need the target project's Tenant ID. To set either one up, go to
+Admins can configure Claude's or ChatGPT's connection to Statsig centrally instead of asking each member to authenticate. The AI client acts as the person already signed in, and Statsig applies that person's project permissions and review requirements.
+Claude-issued and ChatGPT-issued identity work without Statsig SSO. Okta OIDC Cross App Access uses your existing Statsig SSO configuration. You can trust several issuers at once. Every mode needs the target project's Tenant ID. For setup instructions, go to
 Enterprise-managed authorization for Statsig MCP
 .
 Reference and automation
@@ -62,7 +62,7 @@ dynamic_config_read
 metric_read
 , and
 log_read
-list and inspect gates, experiments, dynamic configs, metrics, metric sources, audit logs, and Logs Explorer data. Each takes an
+list and inspect gates, experiments, Dynamic Configs, metrics, metric sources, audit logs, and Logs Explorer data. Each takes an
 action
 .
 Create tools
@@ -106,6 +106,12 @@ api_destructive
 covers sensitive updates and review actions, not only deletion.
 Project permissions and review policies still apply. Approving a review doesn't commit its changes.
 Legacy V1 resources
+Existing V1 connections remain supported. To update an existing connection, go to
+Migrate to Statsig MCP V3
+.
+For the legacy tools, go to the
+V1 tool reference
+.
 Use cases
 The Statsig MCP server supports both
 GET
@@ -209,6 +215,8 @@ Control Panel
 Early Access
 Data & Metrics
 Tutorials
+Build Your First Feature
+Create your first Dynamic Config
 Parameterizing your Code
 Device-Level Experiments
 Using Custom ID Types
@@ -251,5 +259,5 @@ Pets
 Terms
 Privacy Policy
 Contact Us
-© 2026 Statsig, LLC
+© 2027 Statsig, LLC
 Hello from Bellevue, WA

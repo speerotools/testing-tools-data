@@ -1,10 +1,13 @@
 # https://developers.kameleoon.com/feature-management-and-experimentation/versions/
-Versions - Kameleoon Documentation
+SDK changelog - Kameleoon Documentation
 Documentation Index
 Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -14,82 +17,95 @@ MCP
 SDKs
 APIs
 Integrations
+Log In
 Kameleoon login
 Kameleoon login
 Search...
 Navigation
 SDKs
-Versions
+SDK changelog
 Search...
 ⌘
 K
 Kameleoon Academy
 Slack Community
-Product changelog
+Product updates
+Kameleoon Academy
+Slack Community
+Product updates
 SDKs
-Versions
+Quickstart
+SDK changelog
 Web SDKs
 Mobile SDKs
 English
 SDKs
-Versions
+SDK changelog
 Copy page
 Copy page
-This article describes the latest versions of Kameleoon SDKs and their release dates.
+Current version of every Kameleoon SDK, with a link to each SDK’s full changelog on GitHub.
 Copy page
 Copy page
+Use this page as the index of Kameleoon SDK releases. Each row shows the SDK’s current version and its most recent release month. Click the release month to open that SDK’s full
+CHANGELOG.md
+on GitHub for the complete version history, breaking changes, and fixes.
 SDK
 Current Version
 Release Date / Changelog
 Android (Kotlin/Java)
-4.26.3
-July 2026
+4.30.1
+December 2026
 iOS (Swift)
-4.27.3
-July 2026
+4.31.0
+December 2026
 JS/TS
-4.24.5
-July 2026
+4.30.1
+December 2026
 Flutter
-3.8.0
-July 2026
+3.13.1
+December 2026
 React/React Native
-10.26.5
-July 2026
+10.32.1
+December 2026
 Java
-4.23.0
-July 2026
+4.28.1
+December 2026
 C#
-4.23.0
-August 2026
+4.27.0
+December 2026
 PHP
-4.23.0
-May 2026
+4.28.0
+December 2026
 NodeJS
-5.26.2
-July 2026
+5.31.1
+December 2026
 Ruby
-3.21.0
-July 2026
+3.25.0
+December 2026
 Python
-3.20.0
-May 2026
+3.25.0
+December 2026
 Go
-3.20.0
-May 2026
+3.25.0
+December 2026
 Rust
-0.9.5
-June 2026
+0.9.11
+December 2026
 Elixir
-0.9.0
-June 2026
+0.9.7
+December 2026
+C++
+0.8.9
+December 2026
+Serverless edge compute starter kits
+Kameleoon also extends and embeds the NodeJS SDK into starter kits for running feature flags and experiments at the edge on Fastly, Cloudflare Workers, Vercel, AWS Lambda, and Akamai. See
+Serverless edge compute starter kits
+for details.
 Was this page helpful?
 Yes
 No
-C# SDK
-Next
 ⌘
 I
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support
+On this page
+Back to top
+Serverless edge compute starter kits

@@ -1,33 +1,185 @@
 # https://developer.monetate.com/
-Monetate Developer Hub - Monetate Developer Hub
-Skip to content
+Monetate Core Components
+For AI agents: the docs index is at https://developer.monetate.com/llms.txt. Append .md to any documentation page URL to get its markdown version.
+Jump to Content
+Guides
+API Reference
+Guides
+Release Notes
 Knowledge Base
 Support
-Monetate Platform Login
-Monetate Developer Hub
-⌘
-K
+Monetate Platform
+Jump to Content
+Guides
+API Reference
+Monetate Core Components
 Get to Know Monetate
-Monetate uses real-time behavior, contextual data, and more to personalize customer experiences.
+Monetate Core Components
+Types of Implementations
+Browser Privacy and Monetate
 JavaScript API
-The JavaScript API passes page-level data to drive targeted, personalized, browser-based site changes.
+Getting Started with the JavaScript API
+Baseline Implementation
+Baseline API Call Matrix
+Test an Implementation
+ID Workaround for Safari Intelligent Tracking Protection
+Page Retracks
+Troubleshooting an 'Unknown' Track
+Integrate with Third-Party Analytics
+Code Samples for Third-Party Analytics Integrations
+Method Calls
+Method Calls and Monetate Features Unlocked
+Example Implementations by Page Type
+trackData
+setPageType
+addCategories
+addBreadcrumbs
+addProducts
+addProductDetails
+addCartRows
+addPurchaseRows
+addConversionRows
+setCustomVariables
+trackEvent
+addPollForElement
+addSearch
+setDebug
+removeDebug
+addCruiseSearch
+addCruiseReview
+addCruiseBooking
+addHotelSearch
+addHotelReview
+addHotelBooking
+addFlightSearch
+addFlightReview
+addFlightBooking
+Getting Started with the Monetate Travel API
+Programmatically Download Session Stream Files
+Making Use of Session Stream Data
+Getting Started with Feature Flags
+Create a Feature Flag
+Enable a Flagged Feature
+Integrate with Shopify
+Connect Shopify Checkout Extensibility to Monetate
+Monetate JavaScript API FAQ
 Engine API
-The Engine API provides direct entry to Monetate's decision engine for omnichannel personalization.
+Getting Started with the Engine API
+Calling the Engine API
+Request Requirements
+User Identity Persistence in Requests
+Context vs Events for Analytics
+Managed Impressions
+Request Filtering
+Annotated Example Engine API Request
+Engine API and Caching Rules
+Implement Third-Party Analytics
+Target, Event, & Condition Mapping
+WHO Targets in Omnichannel Experiences
+Preview an Omnichannel Experience
+Omnichannel Recommendations Action Requests
+Omnichannel Recommendations Reporting Requests
+Omnichannel Personalized Search Action Request
+Omnichannel Dynamic Bundle Action Request
+Omnichannel Product Badging Action Request
+Omnichannel Social Proof Action Requests
+Best Practices for Omnichannel Experiences
+Programmatically Download Session Stream Files
+Making Use of Session Stream Data
+Connect Monetate and Tealium AudienceStream
 SDKs
-The SDKs simplify Engine API calls to quickly serve personalization experiences for any channel.
+Getting Started with Monetate SDKs
+SDK Version updates
+Install the Monetate SDKs
+SDK Objects
+Context Layer Implementation Guide
+Engine Endpoint Configuration
+SDK Methods
+Report Methods
+GetActions
+Context Events Parameters
+SDK Event and Action Types
+SDK Event Details
+Event Code Samples
+React Web Event Code Samples
+React Native Event Code Samples
+iOS Event Code Samples
+Android Event Code Samples
+Create a Banner Message Action
+Create an Image-Based Badging Action
+Create a Recommendations Action
+Create Social Proof Actions
+Create a Data Collection Action
+Create a No Action Handler
 Personalized Search API
-The Personalized Search API works with the Engine API to personalize site searches.
+Getting Started with the Personalized Search API
+Calling the Personalized Search API
+Auto-Suggestions
+Personalized Site Search Queries
+Personalized Category Page Queries
+Retrieve and Apply Facets
+URL Redirects
+Analytics
 Auth API
-Use the Auth API to manage JSON Web Tokens (JWT) for authentication with Monetate.
-Data API
-Use the Data API to create and send data across any channel to Monetate's decision engine.
+Monetate Auth API
+Introduction
+Token
+Refresh a Token
 Metadata API
-Use the Metadata API to retrieve interpretable values for experiences, page events, and targets.
+Get Interpretable Values with the Metadata API
+Monetate Metadata API
+Metadata
+List Custom Targets
+Get Custom Target Details
+List Page Events
+Get Page Event Details
+List Experience Details
+Get Experience Details
+List Experience Summaries
+Get Experience Summary Details
+List Accounts
+Get Account
 Data Privacy APIs
-Use the Data Privacy APIs to comply with customer data privacy requests and regulations.
-Copyright © 2025 Monetate. All Rights Reserved |
-Terms & Conditions
-|
-Website Privacy Policy
-|
-Release Notes
+Consumer Data Access API
+Consumer Data Privacy API
+Powered by
+Get to Know Monetate
+Monetate Core Components
+Monetate allows you to create, test, and deploy real-time personalized experiences across digital channels.
+Capturing any interaction, behavior, or visitor segment and storing this data against an anonymous customer profile is an essential part of the platform. The customer profile develops on an on-going and continuous basis. This allows you to drive personalization with real-time, in-the-moment behavior, contextual data, and historical customer interactions. You can further enrich this profile with data from other systems via options available based on your
+Monetate implementation
+. This infrastructure ensures that you provide relevant and engaging experiences for all of your customers at scale.
+Interacting with Monetate
+The Monetate sentence-based experience structure allows you to create and manage any personalized experience in the platform. It consists of four parts: WHO, WHAT, WHEN, and WHY.
+Automated Personalization experiences that you can build in the platform includes a fifth part—HOW, also known as Engine Context. See
+Engine Context
+in the Monetate Knowledge Base for more information.
+WHO — Audience Targets
+Segment customers by marketing referral channels, new versus returning visitors, location, behavioral interactions, device information, weather, and more. You can also use WYSIWYG tools to leverage information available from within the page or data layer as well as import any first-party data from customer relationship management (CRM) tools, point-of-sale (POS) systems, or business intelligence (BI) platforms.
+WHAT — Site Changes
+Monetate allows you to make
+any
+change to the online experience, including inserting, editing, or hiding any content of your site. These actions may include but aren't limited to inserting content, lightboxes, or countdown timers; full-page and customer journey changes; product recommendations; and editing functional aspects of the site, such as its navigation. Create any of those actions within a WYSIWYG editor designed for business users who have little to no coding experience. Advanced users can also deploy JavaScript, CSS, and HTML code via the Monetate platform and make them available in a business user-friendly way.
+WHEN — Campaign Timing
+Fixed start/stop times and dayparting are available for scheduling multichannel experiences. These options allow you to dynamically delivery changes when you need. For example, you can provide specific timing for flash sales, call center availability, and much more.
+WHY — Experience Purpose
+The testing element of the platform ensures any experience is evaluated against any business KPI. Monetate offers a range of testing strategies: full-page tests, A/B and A/B/n tests, multivariate tests, and tests with dynamic auto-optimized traffic allocation.
+HOW — Context
+Monetate's
+Automated Personalization experience
+makes use of
+context variables
+, distinct data points with assorted values. Each context variable (for example, device type) is a piece of information about your customers that Monetate uses when it makes one-to-one decisions. The values of each context variable directly influence the engine and the results you can achieve.
+Updated
+18 days ago
+Types of Implementations
+Did this page help you?
+Yes
+No
+Copy Page
+Interacting with Monetate
+WHO — Audience Targets
+WHAT — Site Changes
+WHEN — Campaign Timing
+WHY — Experience Purpose
+HOW — Context

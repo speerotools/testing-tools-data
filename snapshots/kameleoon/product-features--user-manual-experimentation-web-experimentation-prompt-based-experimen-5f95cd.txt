@@ -1,0 +1,655 @@
+# https://docs.kameleoon.com/user-manual/experimentation/web-experimentation/prompt-based-experiments/pbx-automate/pbx-automate
+PBX Automate - Kameleoon Documentation
+Documentation Index
+Fetch the complete documentation index at:
+/llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
+Kameleoon Documentation
+home page
+Welcome
+User manual
+Developer docs
+MCP
+SDKs
+APIs
+Integrations
+Log In
+Kameleoon login
+Kameleoon login
+Search...
+Navigation
+PBX Automate
+PBX Automate
+Search...
+⌘
+K
+Kameleoon Academy
+Slack Community
+Product updates
+Kameleoon Academy
+Slack Community
+Product updates
+Home
+User manual overview
+Get started
+Installation
+Kameleoon homepage
+Experimentation
+Web Experimentation
+Prompt-based experiments
+Get started with prompt-based experimentation
+PBX Build
+PBX Ideate
+PBX Automate
+PBX Automate
+Graphic-based experiments
+Code-based experiments
+Configure and launch
+Manage your web experiments
+Advanced experiment types
+Advanced experiment features
+Feature Experimentation
+Assets
+Advanced targeting tools
+Custom data
+Goals
+Images
+Segments
+Themes
+Triggers
+Widgets
+Experiment analytics
+Data and metrics
+Results page
+Results page tabs
+Feature flag results
+Advanced analysis
+Statistical methods
+Takeaways
+Troubleshooting
+Web personalization
+Set up and launch a personalization
+Manage personalizations
+Recommendations and merchandising
+Merchandising
+Recommendations
+Product targeting and social proofing
+Get started
+Product targeting
+Social proofing
+Tracking counters in the Widget Studio
+Account and team management
+Profile and authentication
+Users and teams
+Organization settings
+Project management
+Create a project
+Manage your projects
+Consent management
+Kai
+Kai overview
+Use Kai with other MCP servers
+AI opportunity detection
+Get started
+Audiences — Key metrics
+Audiences — Segment analysis
+AI Targeting
+AI Targeting
+Enable AI Targeting on a goal
+Use AI Targeting in a segment
+English
+PBX Automate
+PBX Automate
+Copy page
+Copy page
+Build a complete A/B test from one prompt with PBX Automate, review each asset it creates, and sync the approved assets to your dashboards.
+Copy page
+Copy page
+PBX Automate is in beta. Its behavior may change before it is released to all users. To try it,
+join the Kameleoon Beta Program
+.
+Building an A/B test by hand means you set up the page change, the goals, the audience segment, the trigger, and the traffic split as separate steps. PBX Automate, an agent in Kai, sets up all of these parts from one plain-language description, and you approve its plan before the build starts.
+Automate runs in a virtual browser in the cloud, not in your own browser, and it builds the experiment in the background after you approve the plan. Automate never launches the experiment, so the experiment stays a draft until you start it yourself.
+Before you start
+PBX Automate doesn’t require the Kameleoon PBX extension. You create automations in Kai, in the Kameleoon app, and the virtual browser runs in the cloud.
+Automate works on any page that doesn’t require a login. Pages behind a login aren’t supported, so Automate can’t build a test on them.
+How PBX Automate fits into your workflow
+PBX Build and PBX Configure run on your computer, in your own browser.
+PBX Build
+generates a variation in the PBX editor, on the page you’re changing.
+PBX Configure
+is the setup step of PBX Build, where you set the targeting, triggers, traffic allocation, and goals.
+PBX Automate runs in a virtual browser in the cloud instead. From one description, it creates the variation, the goals, the segment, the trigger, and the traffic split. It then holds each asset until you check it.
+Use PBX Build when you want to create a variation on your computer and adjust it yourself, step by step. Use PBX Automate when you want Kameleoon to create the test from a description and then review what it created. Once an automation is running, you can step away and close your computer. The automation keeps running in the cloud, but you return to it to answer questions, approve the plan, and review the assets.
+PBX Automate works through these areas in order:
+Find your automations:
+Open the Automations dashboard, then search, sort, and filter it, or delete an automation.
+Write a prompt:
+Describe the page, the variations, the goal, the audience, the trigger, and the traffic split in one description.
+Create an automation:
+Describe the test in a prompt, and answer any questions the planner asks.
+Approve the plan:
+Check the groups of tasks that Automate plans to run, and approve them to start.
+Follow a running automation:
+Watch the progress, and pause or retry a task.
+Review and sync assets:
+Check each goal, segment, trigger, and variation that Automate created, then sync them.
+Launch the experiment:
+Check the targeting and trigger that Automate chose, then launch the experiment.
+Find your automations
+The Automations dashboard lists the automations in your account. To learn more about Kai, see
+Kai
+.
+Kai’s left navigation also lists your recent automations under
+Recent Automations
+.
+Open the Automations dashboard
+To find an automation, open the Automations dashboard.
+Click
+Ask Kai
+in the left sidebar of the Kameleoon app.
+Click
+Automations
+in Kai’s left navigation.
+The Automations dashboard opens and lists the automations in your account.
+Delete an automation
+To remove an automation, delete it. You can delete an automation only before you sync it. After a sync, its goals, segments, and triggers are in your dashboards, and deleting the automation fails.
+Open the three-dot menu at the top of the side panel.
+Click
+Delete automation
+.
+In the confirmation, click
+Delete
+.
+The automation disappears from the Automations dashboard. If the automation is already synced, the deletion fails with the message
+Couldn’t delete this automation
+, and the automation stays in the dashboard.
+Dashboard controls
+Search automations:
+Type in the
+Search automations
+box to find an automation.
+List and Kanban:
+Switch between a list and a board. The Kanban view has one column for each status.
+Status tabs:
+Click
+All
+to show every automation, or click a status tab to show only the automations with that status. Each tab shows how many automations it contains.
+Sort:
+Click the icon to the right of the List and Kanban switch, and choose
+Newest first
+or
+Oldest first
+.
+Automation statuses
+The Automations dashboard shows one of these statuses for each automation.
+Status
+Meaning
+Draft
+The automation is created, and its plan is not approved yet.
+Awaiting approval
+The plan is ready. Approve it to start the automation.
+Scheduled
+The automation is set to start at the date and time you chose.
+Running
+The approved tasks are running.
+Action required
+A task needs your input.
+Paused
+The automation is paused.
+Review results
+Every task is finished. Review the assets before you sync them.
+Failed
+A task failed. Retry or skip it to continue.
+Done
+Every asset is reviewed and synced to the dashboards.
+Write a prompt that Automate can build
+Automate plans the test from your prompt and from any image or Figma file you attach, so the prompt decides what the plan contains. A detail that the prompt leaves out becomes a question for you before the plan is ready.
+One automation creates one experiment. To set up several tests, write a separate prompt and create a separate automation for each test. Description for AI accepts up to 2,000 characters, so keep each prompt within that limit. Automate never launches the experiment, so the prompt doesn’t need to ask it to stay a draft.
+Details to include in a prompt
+Each detail below becomes part of the plan, so include every detail that your test needs.
+Page:
+Give the URL of the page that the test runs on, and the section or element to change. Name the element by the heading or label that a visitor views, because the page may not have an anchor ID that you can use.
+Variations:
+Describe the layout and the changed element for each variation, such as “Variation A puts the text on the left and the phone image on the right.” Attach an image or Figma file to show the design.
+Content to keep:
+List the text, images, links, and buttons that must stay unchanged. Also name what the variations must not add, such as claims, statistics, reviews, or logos.
+Goal:
+Name the goal and the control whose clicks it counts. If the goal should count clicks only on certain pages, say which pages.
+Audience:
+Name the device, traffic source, or other visitor condition, and the visitors to exclude, such as “Mobile phone visitors only. Exclude tablets and desktops.”
+Trigger:
+Name the condition that starts the test, such as an element on the page, a number of seconds since the page loaded, or a landing page URL that contains a parameter.
+Traffic split:
+Give the percentage for the original page and for each variation, such as “50% to the original page, 25% to variation A, and 25% to variation B.”
+Tips for a clear prompt
+Put each control’s label in quotes, such as “Explore app features,” so the label is unambiguous in the prompt.
+Attach an image or Figma file when the layout matters, and describe where each element sits in words as well.
+Complete example prompt
+This prompt includes each detail that one test needs.
+Create an A/B test on
+https://www.example.com/
+in the hero section headed “Get the app.” Add an “Explore app features” button that scrolls to the Features section, and offset the scroll so that the fixed navigation bar doesn’t cover the section. Keep the headline, the paragraph, the phone image, and the App Store and Google Play badges unchanged, including their links. Don’t add claims, statistics, or reviews.
+Variation A: Use a light lavender split layout, with the text on the left and the phone on the right. Keep the badges together, and add a filled purple “Explore app features” button below them.
+Variation B: Use a deep purple gradient, with centered text on top of the phone. Keep the badges visible, and add a white outlined “Explore app features” pill on top of them.
+Goal: Count clicks on the new “Explore app features” button. Name the goal “Explore app features click.”
+Audience: Mobile phone visitors only. Exclude tablets and desktops.
+Trigger: Start the test when the hero section is on the page.
+Traffic: 50% to the original page, 25% to variation A, and 25% to variation B.
+Check each part of the plan before you approve it, as described in
+Approve the plan
+.
+Prompt that leaves out a detail
+This prompt names the change, the audience, the goals, and the split, but it leaves out the page URL. Automate asks for the URL before it builds the plan.
+Test a sticky Add to cart bar on the product page for mobile visitors. Measure clicks on Add to cart and checkout starts, and split traffic 50/50 between the original page and the variation.
+Create an automation
+An automation is one description and everything Automate builds from it. Automate starts planning when you click
+Build
+, and it asks questions first if the description leaves out a detail it needs.
+Create an automation from Kai
+To describe a test and start planning it, create an automation from Kai.
+On the Automations dashboard, click
+New
+.
+Enter a name in
+Automation name
+.
+In
+Project
+, choose the project that the experiment belongs to. The list shows the projects in your account, and you can type in the search box to filter it by name or URL.
+Describe the test in
+Description for AI
+, using the details in
+Write a prompt that Automate can build
+.
+Under
+When would you like to run this automation?
+, select
+As soon as approved
+.
+Click
+Build
+.
+Description for AI accepts up to 2,000 characters. The AI uses this description to build your automation, so a more specific description gives a better result.
+Below the description, the image icon attaches an image, and the Figma icon adds a Figma file. PBX Automate bases the design of the experiment on the attached image or Figma file.
+Automate starts planning the test. The automation appears in the Automations dashboard, and its status changes to
+Awaiting approval
+when the plan is ready.
+Answer the planner’s questions
+To let the planner build the plan, answer each of its questions.
+When the prompt is ambiguous, the planner stops and asks questions before it plans. The questions appear in an
+Action required
+card, under a
+More information is required
+heading. Each question is numbered. Some questions offer buttons, such as
+Yes
+or
+No
+, and others ask for a value, such as a page URL, in a text box.
+To answer a question with a button, click the button. To answer with text, click in the text box and type your answer.
+Before you click
+Send
+, you can change any answer. Click a different button, or edit the text in the text box, and the new answer replaces the old one.
+When the card has a text box, a
+Send
+button appears at the bottom of the card. It stays unavailable until you answer every question. Click
+Send
+to submit all of your answers at once. When every question offers buttons only, clicking the answer to the last question submits your answers.
+After you submit your answers, they are locked, and the card no longer lets you edit them. To correct an answer, change the plan instead. Once the plan is ready, click
+Refine
+on the approval card, describe the correction, and click
+Send
+. The planner updates the plan to match. See
+Refine the plan
+.
+The planner then builds the plan, or it asks the next round of questions. When your account already has a goal and a segment that match the description, the planner can skip the questions and go straight to the plan.
+Approve the plan
+When the plan is ready, the canvas shows the plan from left to right. It starts at
+Start
+with the
+Create experiment
+node, runs the task groups in order, and ends at
+Finish
+with
+Automation complete
+. The groups cover the segments, the variations, and the experiment configuration, such as its goals, targeting, and traffic split. A group appears only when the prompt needs it, so a simple test has fewer groups. For example, a plan that needs new goals includes a
+Create assets
+group with one task per goal. Nothing runs until you approve the plan.
+The approval card asks
+Do you approve this automation plan?
+It has
+Refine
+and
+Approve
+buttons. After you approve the plan, you can’t edit the automation, so check the plan before you approve it.
+Refine the plan
+To change the plan before you approve it, describe the changes to Automate.
+Click
+Refine
+in the approval card.
+In
+Specify the changes you want to make to your automation
+, enter the changes.
+Click
+Send
+.
+Automate updates the plan, and the chat explains what it changed. The approval card then asks you to approve the updated plan.
+Send
+stays unavailable until you enter a change.
+Approve the plan to start the automation
+To start the automation, approve its plan.
+Review the plan on the canvas. Check that it includes each part of your prompt, such as the variations, the goals, the segment, and the traffic split. If a part is missing, click
+Refine
+and describe the change before you approve.
+Click
+Approve
+.
+The approval card shows
+Your automation has been approved
+with the
+Running
+status, and the side panel shows the progress of the run.
+Follow a running automation
+While the automation runs, the canvas shows a status icon on each task. The side panel shows the progress of the run, such as
+Task 3 of 5
+, and the task that is running under
+Currently
+. Finished assets appear under
+For review
+, and tasks that are still running appear under
+In-progress
+. The legend on the canvas lists the task statuses:
+In progress
+,
+Action required
+,
+Ready for review
+,
+Done
+,
+Failed
+, and
+Discarded
+.
+Automate generates variations in a virtual browser. If all of the virtual browsers are busy, the automation waits in a queue until one is free.
+Answer a task’s questions
+To continue a task that stopped for your input, answer its questions.
+When a task needs your input, the side panel lists it under
+Action required
+.
+Click
+Answer
+to open the task.
+In the task view, answer every question. Each question is a text box, or
+Yes
+and
+No
+buttons.
+Click
+Send
+.
+The task view then shows
+You are all set
+, and the automation continues on its own.
+Retry or skip a failed task
+To continue an automation after a task fails, retry the task or skip it.
+In the side panel, find the task under
+Action required
+.
+Click
+Retry
+to run the task again, or click
+Skip
+to move past it.
+When a retry succeeds, the task’s status changes, and the
+Action required
+section disappears from the side panel. If the retry fails again, the task returns to
+Action required
+, and the same two buttons appear.
+Pause an automation
+To stop an automation from running, pause it.
+Open the three-dot menu at the top of the side panel.
+Click
+Pause automation
+.
+The status of the automation changes to
+Paused
+. The side panel keeps the current task in place, and the three-dot menu then offers
+Run automation
+instead of
+Pause automation
+.
+View the activity log
+To see what Automate did during a run, open the activity log.
+Open the three-dot menu at the top of the side panel.
+Click
+View activity log
+.
+The activity log lists the events for the automation, newest first. The events include when the automation was created, when it waited for an answer, when it started running, when it was awaiting approval, and when you approved it. The log doesn’t list the review or the sync.
+Inspect tasks in Debug Mode
+Debug Mode shows the details of each task on the canvas, so you can see what each task asked its tool to do and what the tool returned. Turn on the
+Debug Mode
+switch on the automation’s canvas view, next to
+Back to automations
+.
+When Debug Mode is on, each task shows the name of the tool it called, such as
+experiment_create
+, and two blocks of detail:
+Instructions:
+The request sent to the tool. A task with no request shows
+No instructions
+.
+Result:
+The data the tool returned, such as the experiment ID and variation IDs from
+experiment_create
+, or the spec IDs from
+Write specs
+.
+A task that produces specs, such as
+Write specs
+, also lists them under
+Specs
+.
+Review and sync assets
+Automate creates the goals, segments, and triggers in the dashboards you already use. Variations have no dashboard of their own, so you select them in the experiment. Until you sync, the assets stay out of your dashboards, so the experiment doesn’t appear in the A/B Test dashboard while the automation runs. Syncing makes the reviewed assets available in your account. Goals, segments, and triggers appear in the dashboards you already use. The experiment appears in the A/B Test dashboard as a draft, where you select the synced variations. Syncing doesn’t launch the experiment.
+When every task finishes, the automation’s status changes to
+Review results
+, and the side panel lists the assets under
+For review
+.
+The side panel shows a progress bar and a count of the reviewed assets, such as
+1 of 2 assets reviewed
+. Sync is available only after you review every asset. Until then, the sync button stays unavailable, and it states how many assets remain.
+Review an asset
+To check an asset before you sync it, review it.
+In the side panel, expand
+For review
+.
+Click
+Review
+next to an asset that you haven’t reviewed yet. An asset that you already reviewed shows
+View
+instead.
+Check the asset, and then click
+Approve
+.
+A variation opens in a virtual browser, where you can check it on desktop, tablet, and mobile views. Check that the layout in each view matches your prompt, and that the content you asked to keep is unchanged. To read the JavaScript and CSS that the variation runs, see
+View the code of a variation
+.
+When you approve an asset, it’s marked as reviewed, and the counter updates. Goals show a check mark in the list.
+A segment or a trigger shows its conditions in the review panel, with an
+Edit manually
+button. If a condition doesn’t match your prompt, click
+Edit manually
+to correct it.
+A trigger is reviewed the same way. Its page condition appears in the review panel, with the same buttons.
+View the code of a variation
+To check the JavaScript and CSS that a variation runs, open its code view.
+In the side panel, expand
+For review
+, and click
+Review
+next to the variation. If you already reviewed the variation, click
+View
+instead.
+Click the code icon, which looks like
+</>
+, at the top right of the variation view.
+If the variation has more than one version, choose the version that you want to check in the
+Selected version
+dropdown.
+The code view shows the code of the version that
+Selected version
+lists, on the
+JS
+and
+CSS
+tabs. To copy the code, click the copy icon next to
+Edit code
+. To change the code by hand, click
+Edit code
+. You can change only the current version.
+Refine a variation
+To change a variation after you review it, refine it instead of approving it. Refining a variation creates a new version of it, and that version uses another credit.
+In the side panel, expand
+For review
+, click
+Review
+next to the variation, and then click
+Refine
+.
+In the
+Describe your changes
+box, describe the change by typing it or
+dictating it
+, and then click
+Apply
+.
+The panel confirms that your changes were sent and that the variation returns for review. When the new version is ready, its status changes to
+Ready for review
+, and you review it again before you sync. For how credits work, see
+Prompt-based experimentation plans
+.
+Dictate your changes to a variation
+To describe a change to a variation by voice, dictate it instead of typing it.
+Click the microphone icon in the
+Describe your changes
+box.
+Speak the change.
+The microphone’s tooltip shows the shortcut ⌘+⇧+Space. When you stop recording, the dictated words appear in the box as editable text, so check them before you click
+Apply
+. The dictation controls match Kai’s message field. For how to use them, see
+Dictate your message
+.
+Sync assets to dashboards
+To release the reviewed assets to your dashboards, click
+Sync assets to dashboards
+at the bottom of the side panel. The button stays unavailable until every asset is reviewed.
+When the sync finishes, the automation’s status changes to
+Done
+, the side panel shows
+Synced to dashboards
+, and the experiment appears in the A/B Test dashboard as a draft.
+Manage synced assets
+After the sync, the side panel lists each asset under
+Synced to dashboards
+, so you can open it, copy a link to it, or discard it.
+Each segment and variation row has a
+View
+button, which opens the asset’s review view. Each row also has a three-dot menu. Open it to find
+Copy link
+and
+Discard asset
+. The goal row has no
+View
+button.
+Launch the experiment
+Automate never launches the experiment, so you launch it yourself after the sync.
+Find and launch the experiment
+To start the experiment, check its configuration, and then launch it.
+Open
+A/B test
+, and find the experiment.
+Open the three-dot menu on the experiment’s row, and click
+Edit configuration
+.
+Check the targeting and the trigger that Automate chose.
+Click
+Launch
+in the header.
+FAQ
+Do I need to keep my computer on while an automation runs?
+No. Automate runs in a virtual browser in the cloud, so an automation keeps running after you close your computer. Return to the automation to answer questions, approve the plan, and review the assets.
+Can PBX Automate launch my experiment?
+No. The experiment stays a draft until you start it yourself. See
+Launch the experiment
+.
+Can I change an automation after I approve its plan?
+No. After you approve the plan, you can’t edit the automation. To change the plan, click
+Refine
+on the approval card before you approve it. See
+Refine the plan
+.
+What happens when all of the virtual browsers are busy?
+The automation waits in a queue until a virtual browser is free.
+Do I need the Kameleoon PBX extension to use PBX Automate?
+No. Automate doesn’t use the extension, so you can create automations without installing it. PBX Build still requires the extension. See
+Prerequisites
+.
+Can PBX Automate build a test on a page that requires a login?
+No. Automate works on pages that don’t require a login. It can’t build a test on a page behind a login.
+Does PBX Automate use credits?
+Yes. PBX Automate is included in your PBX plan. Each automation uses 1 credit, because one automation creates one experiment. A new version of a variation uses another credit, the same way it does in PBX Build. For example, if you refine a variation after review to get a new version, the refinement uses another credit, so the automation uses 2 credits, 1 for the automation and 1 for the new version. For how credits work, see
+Prompt-based experimentation plans
+.
+Where is the data for PBX Automate processed, and which model reads it?
+PBX Automate processes page data the same way as PBX Build, and it uses the same AI model. See
+Where is the data for PBX processed?
+and
+Which LLM does PBX use as its thinking model?
+.
+Was this page helpful?
+Yes
+No
+⌘
+I
+On this page
+Back to top
+Before you start
+How PBX Automate fits into your workflow
+Find your automations
+Open the Automations dashboard
+Delete an automation
+Dashboard controls
+Automation statuses
+Write a prompt that Automate can build
+Details to include in a prompt
+Tips for a clear prompt
+Complete example prompt
+Prompt that leaves out a detail
+Create an automation
+Create an automation from Kai
+Answer the planner’s questions
+Approve the plan
+Refine the plan
+Approve the plan to start the automation
+Follow a running automation
+Answer a task’s questions
+Retry or skip a failed task
+Pause an automation
+View the activity log
+Inspect tasks in Debug Mode
+Review and sync assets
+Review an asset
+View the code of a variation
+Refine a variation
+Dictate your changes to a variation
+Sync assets to dashboards
+Manage synced assets
+Launch the experiment
+Find and launch the experiment
+FAQ

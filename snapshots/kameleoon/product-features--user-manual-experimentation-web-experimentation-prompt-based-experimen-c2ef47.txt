@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -41,6 +44,7 @@ Prompt-based experiments
 Get started with prompt-based experimentation
 PBX Build
 PBX Ideate
+PBX Automate
 Graphic-based experiments
 Code-based experiments
 Configure and launch
@@ -86,7 +90,8 @@ Create a project
 Manage your projects
 Consent management
 Kai
-Kai
+Kai overview
+Use Kai with other MCP servers
 AI opportunity detection
 Get started
 Audiences — Key metrics
@@ -155,6 +160,14 @@ What powers PBX Ideate?
 . To learn how to add pages for analysis and review ideas, see
 Generate test ideas
 .
+Build a complete test with PBX Automate
+PBX Automate
+is an agent in Kai, the AI assistant in the Kameleoon app. Describe a test in one prompt, and Automate plans the page change, goals, segment, trigger, and traffic split. You approve the plan, then check each asset that Automate creates before you sync it to your dashboards. Automate runs in the cloud, so you can close your computer while an automation runs, and it doesn’t require the Kameleoon PBX extension. Automate works on any page that doesn’t require a login. It never launches the experiment, so you start it yourself.
+For the full workflow, see
+PBX Automate
+. To change the variation yourself in the PBX editor, use
+PBX Build
+instead.
 Analyze results with PBX Analyze
 PBX Analyze
 is Kameleoon’s AI engine for interpreting experiment results. After you launch an experiment built with PBX Build, PBX Analyze surfaces AI-generated insights, such as notable changes in conversion rate, revenue, and other key metrics, directly on the
@@ -278,14 +291,14 @@ A general-purpose AI tool requires more effort, more QA, more maintenance, and g
 Does prompt-based experimentation work on all websites?
 You can use PBX on most websites, including single-page applications. Each time you submit a prompt, Kameleoon sends page context, such as HTML code or screenshots, to help the AI interpret the content. However, the AI might not properly handle context within iframes or a shadow DOM. If you frequently experience this issue, contact your Customer Success Manager.
 Where is the data for PBX processed?
-Kameleoon processes PBX data in the PBX editor, not in a separate data warehouse or analytics pipeline. When you build an experiment, the Kameleoon PBX extension captures the content visible on that page, including the HTML structure, text, and screenshots, and sends it to the AI model as context for your prompt.
+For PBX Build, Kameleoon processes PBX data in the PBX editor, not in a separate data warehouse or analytics pipeline. When you build an experiment, the Kameleoon PBX extension captures the content visible on that page, including the HTML structure, text, and screenshots, and sends it to the AI model as context for your prompt.
 Kameleoon processes this page content only when you create or edit an experiment from a page you control. Kameleoon doesn’t process or transmit data for each individual site visitor.
 For more information, see
 How does PBX protect personal or sensitive data?
 .
 How does PBX protect personal or sensitive data?
 PBX keeps your data secure and meets industry standards, including those for regulated sectors.
-PBX invokes the LLM only when you create an experiment from a webpage you control. This setup ensures that:
+For PBX Build, PBX invokes the LLM only when you create an experiment from a webpage you control. This setup ensures that:
 PBX sends no end-user data to the LLM.
 The model processes only the page content visible to you as the creator, excluding site visitor data.
 PBX doesn’t dynamically generate experiments for each user. PBX creates them once from your environment.
@@ -310,6 +323,7 @@ What’s prompt-based experimentation?
 Examples of what you can create
 Build experiments with PBX Build
 Generate test ideas with PBX Ideate
+Build a complete test with PBX Automate
 Analyze results with PBX Analyze
 Benefits of prompt-based experimentation
 Before and after with PBX
@@ -318,6 +332,3 @@ Fix login issues caused by blocked third-party cookies
 PBX extension capabilities
 Data privacy and security
 FAQ
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

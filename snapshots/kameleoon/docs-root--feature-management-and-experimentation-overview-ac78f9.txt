@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -14,6 +17,7 @@ MCP
 SDKs
 APIs
 Integrations
+Log In
 Kameleoon login
 Kameleoon login
 Search...
@@ -25,7 +29,10 @@ Search...
 K
 Kameleoon Academy
 Slack Community
-Product changelog
+Product updates
+Kameleoon Academy
+Slack Community
+Product updates
 Home
 Developer docs overview
 Web Experimentation
@@ -58,17 +65,7 @@ Data collection (backend)
 Developer tools
 VS Code extension
 Kameleoon Debug Assistant extension
-FAQ
 English
-On this page
-Supported platforms
-Server-side SDKs
-Client-side or mobile SDKs
-Serverless edge compute platforms
-OpenFeature providers
-Web Server Modules
-API
-Selecting a JavaScript SDK
 Get started
 Overview
 Copy page
@@ -77,22 +74,50 @@ Explore Kameleoon’s server-side feature management and experimentation support
 Copy page
 Copy page
 In addition to the client-side capabilities, Kameleoon has extensive support for server-side feature management and experimentation on web apps, mobile apps, TV and gaming apps, or any other apps connected to the internet.
+To install and initialize an SDK, see the
+quickstart guide
+.
 Here are a few additional features available using Kameleoon SDKs:
 Use
 feature flags and feature experiments
 with advanced rollout and targeted delivery rules.
+Keep a stateful visitor in client-side and server-side SDKs, so evaluations use the visitor’s stored data without you sending it with every call. See
+Stateful visitor sessions
+.
 Combine server-side experiments with client-side native capabilities using
 Hybrid experimentation
+. For a working Node.js example, see the
+hybrid starter kit
 .
 Join the
 Slack Community
-to ask questions about product features and get access to the latest updates.
-​
+to ask questions about product features and get updates.
+Stateful visitor sessions
+Targeting decisions depend on what the SDK knows about a visitor, such as custom data, earlier visits, and conversions. Kameleoon SDKs keep that data for each visitor, so each evaluation reads the stored data.
+Client-side SDKs
+Client-side SDKs store the visitor’s data in the device’s local storage. This storage holds the custom data you add with
+addData()
+and the data you fetch with
+getRemoteVisitorData()
+. Each evaluation reads that stored data, so you make no load request before an evaluation and no save request after it.
+The local storage persists across browser sessions and app restarts, so the data is still there when the visitor returns. To use data that isn’t on the device, such as visits on another device, call
+getRemoteVisitorData()
+. After the SDK loads that data, it evaluates targeting conditions on it locally.
+Server-side SDKs
+By default, server-side SDKs keep the visitor’s data in the server’s memory, and each piece of data expires 30 minutes after the SDK last stored it. You can change that window. To load the visitor’s history from earlier visits, call
+getRemoteVisitorData()
+at the start of each visitor session. The SDK loads that history in one request and then evaluates targeting conditions on it for the rest of the session.
+See
+Data storage
+for lifetimes and for how server-side and edge SDKs store visitor data, and
+Target users with native segmentation criteria
+for when to call
+getRemoteVisitorData()
+.
 Supported platforms
 Kameleoon continually adds support for new languages and enhances existing SDKs with new features and methods. The minimum version required for specific SDK features varies depending on the language. The SDK compatibility table shows which features are available in each language and the minimum SDK version required for implementation. For comprehensive version history, see the changelog file in the
 SDK Github repository
-. Subscribing to receive email notifications is recommended.
-​
+. Subscribe to receive email notifications.
 Server-side SDKs
 SDK
 Java
@@ -206,7 +231,6 @@ Cross-device experimentation
 3.1.0
 3.1.0
 3.1.0
-​
 Client-side or mobile SDKs
 SDK
 Android (Kotlin/Java)
@@ -286,8 +310,7 @@ Cross-device experimentation
 1.8.0
 3.0.0
 7.6.0
-All Kameleoon SDKs are zero-latency SDKs, which means client-side code performs all campaign allocations. Because the allocations are not completed using a remote server call, the impact on website performance is under a millisecond compared to ~50 ms on average for API-based technologies.
-​
+All Kameleoon SDKs are zero-latency SDKs, which means client-side code performs all campaign allocations. Because the allocations don’t use a remote server call, the impact on website performance is under a millisecond compared to ~50 ms on average for API-based technologies.
 Serverless edge compute platforms
 Kameleoon also supports feature management and experimentation at the edge by providing a set of starter kits to implement feature flags and experiments using
 serverless edge compute platforms
@@ -303,8 +326,8 @@ and
 Vercel Edge Functions
 .
 Module
-Current Version
-Release Date
+Current version
+Release date
 Fastly starter kit
 0.2.2
 September 2023
@@ -320,24 +343,21 @@ July 2024
 Vercel Edge Functions
 0.1.0
 April 2023
-​
 OpenFeature providers
-Kameleoon supports OpenFeature, an open-source standard for feature flag management backed by the CNCF. OpenFeature ensures seamless compatibility across tools and custom solutions.
+Kameleoon supports OpenFeature, an open source standard for feature flag management backed by the CNCF. OpenFeature ensures seamless compatibility across tools and custom solutions.
 Kameleoon provides OpenFeature support for several SDKs. The full list is available in the
 dedicated article
 .
-​
-Web Server Modules
+Web server modules
 Module
-Current Version
-Release Date
+Current version
+Release date
 Nginx web server module
 1.0.24
 September 2022
-The web server module for Nginx currently only supports experiments.
-​
+The web server module for Nginx only supports experiments.
 API
-If Kameleoon SDKs do not support the language used in the application, build a service using one of the existing SDKs or implement a custom integration with the API.
+If Kameleoon SDKs don’t support the language used in the app, build a service using one of the existing SDKs or implement a custom integration with the API.
 When low latency is a priority for updating targeting conditions and feature flag configurations in real time, opting for an API implementation instead of an SDK may result in increased latency. Use the SDKs whenever possible, as they provide better performance, automatic error handling, and ensure a more seamless integration with the codebase.
 Kameleoon supports all modern JavaScript frameworks, such as Angular, Vue.js, and Next.js, so you can always use a
 JavaScript-based SDK
@@ -345,7 +365,6 @@ for front-end development instead of relying on the API approach.
 Visit the
 API documentation
 to learn more about the available methods.
-​
 Selecting a JavaScript SDK
 In addition to the JavaScript/TypeScript SDK, Kameleoon also provides other JavaScript-based SDKs: the React SDK, React Native SDK, and NodeJS SDK. Most JavaScript frameworks work with the JavaScript/TypeScript SDK, but some are better suited to one of the other SDKs depending on the implementation. For example, apps that use server-side rendering (SSR) or
 Edge integrations
@@ -392,12 +411,18 @@ Next.js starter kits repository
 Was this page helpful?
 Yes
 No
-Impact of Kameleoon on your website's performance
-Previous
-Demo: Feature Experimentation
-Next
 ⌘
 I
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support
+On this page
+Back to top
+Stateful visitor sessions
+Client-side SDKs
+Server-side SDKs
+Supported platforms
+Server-side SDKs
+Client-side or mobile SDKs
+Serverless edge compute platforms
+OpenFeature providers
+Web server modules
+API
+Selecting a JavaScript SDK

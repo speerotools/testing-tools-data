@@ -14,7 +14,7 @@ SDKs & APIs
 /
 Console API Overview
 Console API Overview
-Introduction to the Statsig Console API for programmatically managing feature gates, experiments, dynamic configs, metrics, and project settings.
+Introduction to the Statsig Console API for programmatically managing Feature Gates, experiments, Dynamic Configs, metrics, and project settings.
 The Console API is the CRUD API for performing the actions available on console.statsig.com without using the web UI.
 If you have feature requests, post them in the
 Slack channel
@@ -90,6 +90,8 @@ SDK Getting Started
 User (StatsigUser) Object
 Initializing SDKs
 How Evaluation Works
+Custom exposure pipeline
+Beta
 SDK Debugging
 Client vs Server SDKs
 Data Privacy for Mobile
@@ -161,6 +163,7 @@ Segments
 Settings
 Tags
 Target App
+Traces
 Unit ID Types
 Usage
 Users
@@ -210,5 +213,5 @@ Pets
 Terms
 Privacy Policy
 Contact Us
-© 2026 Statsig, LLC
+© 2027 Statsig, LLC
 Hello from Bellevue, WA

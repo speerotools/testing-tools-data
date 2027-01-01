@@ -1,0 +1,2226 @@
+# https://www.growthbook.io/product-updates
+GrowthBook Product Updates
+Live Jan 21: How Breeze Airways scaled experimentation with AI →
+Save your spot
+Products
+Product
+Experimentation
+Feature Flags
+Product Analytics
+Platform
+Warehouse Native
+Deployment Options
+Integrations
+AI-Native Development
+Security & Compliance
+MCP Server
+SDKs
+AI Visual Editor
+New
+Explore
+GrowthBook 5.2: Interleaving experiments and Human in the Loop for agents
+Solutions
+By Role
+Engineering
+Product Teams
+Data Teams
+Growth Teams
+By Industry
+Fintech
+Healthtech
+Edtech
+AI Software
+Explore
+Dropbox uses GrowthBook to safely drive AI product development
+Resources
+Resources
+Blog
+Customer Stories
+Podcast
+Games
+Events
+Guides
+Product Updates
+New
+Compare
+Why GrowthBook
+GrowthBook vs Others
+ROI Calculator
+Ecosystem
+Community
+Partners
+Explore
+The Optimizely hack and what it means for experimentation platform security
+Pricing
+Docs
+Sign In
+Book a Demo
+Start for Free
+-
+Sign In
+Book a Demo
+Start for Free
+Product Updates
+What’s new in GrowthBook
+View our
+changelog
+for the full list of features and bug fixes
+Date
+December 8, 2026
+Get alerts when your GrowthBook Proxy stops receiving updates
+December 8, 2026
+Set a decrease goal on funnel metrics
+December 8, 2026
+Adjusted p-values stay consistent across filtered results
+December 8, 2026
+Update only newly added metrics with the experiment snapshot API
+December 8, 2026
+Run a separate Event Forwarder for each environment
+December 8, 2026
+Use Remote Groups from Python, Go, Ruby, PHP, C#, Swift, Kotlin, and Flutter
+December 7, 2026
+Async evaluation and non-blocking sticky bucketing in the Java SDK
+December 1, 2026
+Kotlin SDK 10.3.0 shows where your feature definitions came from
+November 24, 2026
+Remote Groups Redis loader adds cluster options and out-of-memory recovery
+November 20, 2026
+Go SDK 0.8.0 adds a handler for feature refresh outcomes
+November 18, 2026
+The Swift SDK moves from CocoaPods to Swift Package Manager
+November 18, 2026
+Read experiment health and decisions through the REST API
+November 18, 2026
+Tune contextual bandits with period weighting and exploration
+November 17, 2026
+C# SDK 2.1.0 adds a multi-user GrowthBookClient
+November 16, 2026
+Run type-safe feature flags from your TypeScript repo
+November 6, 2026
+Evaluate GrowthBook flags through OpenFeature in Kotlin and Swift
+November 3, 2026
+Event Forwarder adds a free tier on Starter plans
+November 3, 2026
+Roll back ramp-ups from Datadog alerts
+November 3, 2026
+Expanded REST API coverage in GrowthBook 5.2
+November 3, 2026
+Sync dbt semantic layer metrics to GrowthBook
+November 3, 2026
+Personalize AI Visual Editor variations with contextual bandits
+November 3, 2026
+Redesigned data source setup for connecting your warehouse
+November 3, 2026
+Create threshold and active days metrics and preview the results
+November 3, 2026
+Redesigned experiment page with inline editing and a To Do tab
+November 3, 2026
+See what drives warehouse usage on each data source
+November 3, 2026
+Inspect experiment exposure logs on the Health tab
+November 3, 2026
+Target lists with millions of IDs using Remote Saved Groups
+November 3, 2026
+Confirm risky agent changes with Human in the Loop
+November 3, 2026
+Compare ranking algorithms with interleaving experiments (private beta)
+October 15, 2026
+Evaluate multiple Java feature flags in one call
+October 12, 2026
+Inspect warehouse query statistics and audit records
+October 12, 2026
+See how analysis adjustments affect a metric's results
+October 9, 2026
+Reuse Saved Groups and find broken targeting references
+October 5, 2026
+Connect LLM traces to experiment metrics
+September 29, 2026
+Set up GrowthBook SDKs with your coding agent
+September 22, 2026
+Explore user journeys in Product Analytics
+September 22, 2026
+Explore SQL results and turn them into charts
+September 22, 2026
+New Slack integration
+September 22, 2026
+Connect agents to hosted MCP with OAuth
+September 22, 2026
+Measure multi-step funnels inside experiments
+September 22, 2026
+Personalize variations with contextual bandits (beta)
+September 11, 2026
+Keep Managed Warehouse event data in the EU
+August 27, 2026
+Capture reusable Learnings across experiments
+August 18, 2026
+Analyze Adobe Experience Platform data in GrowthBook
+August 15, 2026
+Use typed feature values in Swift and Kotlin
+July 24, 2026
+Share feature flags across projects
+July 23, 2026
+Validate string and number flags with schemas and scoped hooks
+July 22, 2026
+Connect Databricks with service principal OAuth
+July 20, 2026
+Product Analytics is generally available
+July 20, 2026
+Build website variations with the AI Visual Editor
+July 20, 2026
+Use the in-app AI Assistant across GrowthBook
+July 20, 2026
+Use agent skills and the rebuilt GrowthBook CLI
+July 20, 2026
+Create experiment drafts before finishing analysis setup
+July 16, 2026
+Apply custom validation before experiment changes
+July 14, 2026
+Scheduled analysis refreshes for monitored ramps
+June 30, 2026
+Remote evaluation in Python, PHP, and Java
+June 29, 2026
+Review and schedule changes to Saved Groups
+June 19, 2026
+Override selected fields in JSON flag values
+May 28, 2026
+Use incremental refresh with Snowflake
+May 27, 2026
+Run bandits without sticky bucketing
+May 27, 2026
+Run Product Analytics explorations through MCP and REST
+May 27, 2026
+Ask the AI Data Analyst about your product metrics
+May 27, 2026
+Plan gradual releases with ramp schedules
+May 27, 2026
+Manage the experiment lifecycle through the REST API
+All Topics...
+AI Platform
+Experimentation
+Feature Flags
+Integrations
+Product Analytics
+SDKs
+Clear Filters
+Thank you! Your submission has been received!
+Oops! Something went wrong while submitting the form.
+Subscribe to the Uplift
+December 8, 2026
+Feature Flags
+Get alerts when your GrowthBook Proxy stops receiving updates
+If you run your own GrowthBook Proxy, event webhooks can now tell you when GrowthBook can't deliver feature payloads to it. Oversized pushes and unanswered pushes also show up on the SDK Connection without counting toward disabling the proxy.
+Three proxy events
+Three events follow a proxy's delivery status.
+sdkConnection.proxy.failing
+fires after the proxy has failed to receive its payload for an hour, then again each day it keeps failing.
+sdkConnection.proxy.disabled
+fires when GrowthBook disables the proxy after too many consecutive failures.
+sdkConnection.proxy.recovered
+fires when a push succeeds after either of those events.
+The failing and disabled events include an
+error
+field that says why the push failed. GrowthBook also emails admins when a proxy is failing or disabled. These alerts cover a GrowthBook Proxy you run yourself.
+Clearer push errors
+GrowthBook disables a proxy connection after too many consecutive failed pushes. Two kinds of failure are now visible on the SDK Connection without counting toward that limit.
+An oversized push (HTTP 413) means the proxy is up but its size limit is too low. The error no longer counts toward disabling, and it names the proxy setting to raise.
+A push with no response, such as a timeout or a refused connection, now appears on the connection. Before, a proxy in that state could look healthy.
+GrowthBook also waits up to 30 seconds for the proxy to respond, up from 5. The proxy replies only after it stores and broadcasts the payload, which takes longer as the payload grows.
+Getting started
+As an admin, open
+Settings → Webhooks
+, click
+Add webhook
+, and subscribe to the three
+sdkConnection.proxy
+events. If a proxy is disabled, fix the cause, then use
+Recheck
+on the SDK Connection, or publish an approved change if the connection needs approval. The
+webhook events reference
+describes each event.
+Permalink
+false
+December 8, 2026
+Experimentation
+Set a decrease goal on funnel metrics
+Funnel metrics now support the
+Metric goal
+setting that other metrics use. Choose
+Decrease the metric value
+when fewer units reaching the last step is the better outcome, such as a funnel that ends in a cancellation.
+How the goal applies
+Until this change, the metric editor didn't show the goal setting for funnel metrics. You now set one goal for the whole funnel, and it covers every step, not only the last one.
+Each step's row in the experiment results treats a decrease as an improvement.
+Every step inherits the funnel's goal. You can't give individual steps different goals.
+Choose
+Increase the metric value
+for funnels where more completions is better.
+A variation that sends fewer units through a cancellation flow then reads as an improvement at each step.
+Getting started
+Funnel metrics are available on Pro and Enterprise plans.
+Go to
+Metrics
+and click
+Add Metric
+, choose your
+Data Source
+, then select
+Funnel
+. For an existing funnel, edit the metric instead.
+Set
+Metric goal
+to
+Decrease the metric value
+, then save the metric.
+The
+funnel metrics docs
+cover step settings and the goal setting.
+Permalink
+false
+December 8, 2026
+Experimentation
+Adjusted p-values stay consistent across filtered results
+When you use a multiple testing correction, GrowthBook now computes adjusted p-values each time an experiment's results update and saves them with those results. Filtering or hiding metrics in the results table no longer changes which tests are corrected together.
+Why the view mattered
+Before this change, the results page could recompute adjusted p-values against only the metrics in your current filter. The same Goal metric could then show a different adjusted p-value depending on how you were looking at it.
+The result view now defines the correction family:
+Overall results correct across all Goal metrics and variations.
+Dimension results correct across every dimension value, Goal metric, and variation, separately from the overall results.
+Secondary and guardrail metrics are left out of the correction.
+After you change the method
+Because adjusted values are saved with the results, changing the correction method doesn't recompute results you already have. The new method applies the next time the experiment's results update.
+Corrections apply only to the frequentist engine. Adjusted p-values appear in the UI and in downloadable CSVs, not through the API.
+Getting started
+Choose a correction method, Holm-Bonferroni or Benjamini-Hochberg, in your organization settings. Then update an experiment's results to see the adjusted p-values. Read
+how GrowthBook corrects for multiple comparisons
+for guidance on choosing between the two methods.
+Permalink
+false
+December 8, 2026
+Experimentation
+Update only newly added metrics with the experiment snapshot API
+When you add metrics to an experiment that already has results, you can ask GrowthBook to compute just those metrics. The Create Experiment Snapshot endpoint accepts an
+updateScope
+option, and the added metrics use the same results end date as the metrics you already have.
+How a new-metrics update works
+A new-metrics update builds a new snapshot from your latest results. Existing metrics keep their values, and GrowthBook queries only the metrics you added. The results end date doesn't move, so every metric in the snapshot covers the same date range.
+updateScope
+accepts three values:
+auto
+is the default. GrowthBook computes only the added metrics when nothing else changed and the latest results are recent. Otherwise it updates every metric.
+new_metrics
+computes only the added metrics and returns a 409 error when it can't.
+all_metrics
+computes every metric.
+The returned snapshot includes its own
+updateScope
+field, set to
+new_metrics
+or
+all_metrics
+. Check it to see which kind of update actually ran.
+When GrowthBook needs a full update
+An explicit
+new_metrics
+request can be refused. GrowthBook then returns a 409
+new_metrics_update_unavailable
+error with a
+reason
+. Reasons include changed analysis settings or dates, an ended phase, a phase other than the latest, and an unsupported data source or metric. In those cases, send
+"updateScope": "all_metrics"
+instead. If every metric already has results, the endpoint returns
+metrics_already_up_to_date
+.
+Getting started
+Add the new metrics to your experiment first. Then send
+POST /v1/experiments/{id}/snapshot
+to your API base URL with a secret key from
+Settings → API Keys
+:
+{
+"updateScope"
+:
+"new_metrics"
+}
+Leave out
+updateScope
+to let
+auto
+decide. Poll the returned snapshot until its status is
+success
+. The
+Create Experiment Snapshot API reference
+lists every option and error code.
+Permalink
+false
+December 8, 2026
+Integrations
+Product Analytics
+Run a separate Event Forwarder for each environment
+You can now run one Event Forwarder per environment in each data region. Events from production and staging, for example, can go through separate forwarders instead of sharing one.
+How environments work
+Previously, each organization could have one Event Forwarder, and it received events from every environment. GrowthBook takes an event's environment from the SDK Connection it arrives on.
+An existing forwarder keeps receiving all environments. You can narrow it to a single environment.
+GrowthBook won't add another forwarder in a data region while one there still receives all environments. Narrow that forwarder first, so events aren't sent twice.
+Once a forwarder has an environment, you can't change it. Set up another forwarder for any other environment you need.
+Usage is counted across all of your forwarders.
+One environment in two regions
+If the same environment has a forwarder in both data regions, the host your SDK sends events to decides which one receives them. GrowthBook's setup snippets can't choose for you in that case, so set the host for the region you want.
+Getting started
+Event Forwarder is available on GrowthBook Cloud. Open
+Settings > Data Sources
+, add or edit a BigQuery, Snowflake, or Databricks Data Source, and set up forwarding from its
+Event Forwarder
+card. In the setup flow, pick the environment the forwarder should forward events from. If another forwarder in that region already uses the environment, choose a free one before saving. The
+Event Forwarder docs
+cover permissions, regions, and usage limits.
+Permalink
+false
+December 8, 2026
+SDKs
+Feature Flags
+Use Remote Groups from Python, Go, Ruby, PHP, C#, Swift, Kotlin, and Flutter
+Remote Groups keep very large ID lists out of the SDK payload. New releases of eight more SDKs accept a user's Remote Group membership through their own APIs. You no longer need to set an internal attribute by hand in these SDKs.
+What each SDK adds
+Previously, the Proxy and the JavaScript SDK could look up a user's groups for you. In other SDKs, you set the internal
+__gb_remoteGroupIds
+attribute yourself after your own lookup. These releases give you a supported option instead:
+Python 4.1.0: pass
+remote_group_ids
+, or resolve the IDs with
+add_remote_saved_groups
+on the async
+GrowthBookClient
+.
+Go 0.8.0: pass
+WithRemoteGroupIds
+, or resolve the IDs with
+AddRemoteSavedGroups
+.
+Ruby 2.1.0: set
+remote_group_ids
+on the context, or resolve the IDs with a resolver.
+PHP 3.1.0: call
+setRemoteGroupIds
+, or resolve the IDs per user with
+addRemoteSavedGroups
+.
+C# 2.2.0: set
+RemoteGroupIds
+on
+Context
+or
+UserContext
+.
+Swift 2.1.0, Kotlin 10.2.0, and Flutter 5.1.0: call
+setRemoteGroupIds
+.
+Python, Go, Ruby, and PHP include a Redis resolver that batches lookups when the Redis client supports it. In Go,
+AddRemoteSavedGroups
+needs a payload with v2 Saved Group references. With an inline or v1 payload, resolve membership in your app and pass
+WithRemoteGroupIds
+. In C# and the mobile SDKs, your app looks up the groups, for example in your backend, and passes the IDs. The Swift, Kotlin, and Flutter releases also evaluate Saved Group references.
+Unresolved is not the same as empty
+The SDKs treat a missing list and an empty list differently:
+Leave the IDs unset (
+null
+,
+None
+, or
+nil
+) while the lookup is pending. Rules that use a Remote Group then match no one, including "not in group" rules.
+Pass an empty list only after the lookup confirms the user is in no groups. "Not in group" rules then match.
+An empty list sent too early would let users who belong to a group pass its exclusion rules.
+Getting started
+Remote Groups are an Enterprise feature. Upgrade to the SDK version listed above. On your SDK Connection, set
+Pass Saved Groups by reference
+to
+All Saved Groups
+so the payload lists Remote Groups. Then supply each user's group IDs, or run the resolver, before you evaluate features. The
+custom Remote Group lookups guide
+explains how to load IDs into Redis and how lookups behave.
+Permalink
+false
+December 7, 2026
+SDKs
+Async evaluation and non-blocking sticky bucketing in the Java SDK
+Java SDK 0.13.0 adds async versions of the evaluation methods on
+GrowthBookClient
+, the multi-user client. Each one returns a
+CompletableFuture
+. With the new non-blocking Lettuce sticky bucket service, an async evaluation holds no thread while it waits on Redis.
+What you can call
+These methods mirror the synchronous API:
+initializeAsync()
+completes with
+false
+if features could not be loaded, rather than failing.
+isOnAsync
+,
+isOffAsync
+,
+evalFeatureAsync
+,
+getFeatureAsync
+,
+getFeatureValueAsync
+, and
+runAsync
+evaluate a feature or experiment for a user.
+prefetchStickyBuckets(user)
+reads a user's sticky bucket documents once, so several evaluations in one request don't each hit the store.
+evalFeatures
+and typed getters such as
+getStringFeature
+have no async version.
+How waiting works
+Before 0.13.0, the SDK's Redis sticky bucket services for Jedis and Lettuce were all blocking. The new
+LettuceAsyncStickyBucketService
+uses Lettuce's async API. It writes the same data under the same keys as the blocking services, so both kinds can share one Redis.
+An async sticky bucket service holds no thread while the store responds.
+A blocking service called through an async method holds one executor thread per store call.
+Synchronous methods still wait for the sticky bucket read on the calling thread, even with an async service.
+Async methods never throw on the calling thread.
+stickyBucketTimeout
+defaults to 5 seconds. The client runs async work on its own thread pool unless you pass an executor with
+asyncExecutor
+.
+Getting started
+Upgrade the Java SDK to 0.13.0 or later and call the async methods on
+GrowthBookClient
+. Version 0.13.1 is also published to Maven Central as
+io.growthbook.sdk:growthbook-sdk-java
+. For the non-blocking Redis service, add the
+growthbook-cache-redis
+module and a Lettuce client, because the module doesn't include one. Set either
+stickyBucketService
+or
+asyncStickyBucketService
+on
+Options
+, not both. Sticky Bucketing is available on Pro and Enterprise plans, and you turn it on with the
+Sticky Bucketing
+toggle in
+Settings → General → Experiment Settings
+.
+Three
+GrowthBookClient
+behaviors change in 0.13.0:
+It reads sticky bucket documents only for the attributes experiments hash on, plus
+stickyBucketIdentifierAttributes
+.
+If a sticky bucket read fails or times out, the user is still bucketed by hash, but nothing is saved. Before 0.13.0, that assignment was saved.
+A tracking callback that throws no longer fails the evaluation. The per-request
+GrowthBook
+class still propagates the exception.
+The
+Java SDK guide
+covers async evaluation, the executor, timeouts, and prefetching.
+Permalink
+false
+December 1, 2026
+SDKs
+Kotlin SDK 10.3.0 shows where your feature definitions came from
+Kotlin SDK 10.3.0 adds two methods for checking which feature definitions your app is running on.
+getFeaturesStatus()
+reports where the active definitions came from and how many features are loaded.
+featureWithSource(id)
+returns a feature's evaluation together with that definition source.
+What the definition source tells you
+Feature results already include
+source
+, which explains why a value was assigned, such as a default value, an experiment, or an override. The new methods tell you which set of definitions produced that result.
+The definition source shows where the active definitions came from, such as a network fetch, the local cache, or definitions you passed to the builder.
+If you enable
+setServeStaleOnError(true)
+, an expired cache applied after a network error is reported as stale.
+Freshness checks don't relabel the source. A cache hit is still reported as cache, and an HTTP 304 response keeps the existing source.
+featureWithSource(id)
+reads the evaluation and the definition source from the same snapshot, so both describe the same set of definitions.
+Missing flags versus overrides
+The result of
+featureWithSource(id)
+also includes
+definitionPresent
+. It is
+false
+when the loaded definitions don't contain the feature, so your app can pick its own fallback for an unknown key.
+definitionPresent
+is also
+false
+for a value forced with
+setForcedFeatures
+when no definition exists, even if the result is on. Check
+definitionPresent
+before treating a flag as defined.
+Getting started
+Set your
+io.growthbook.sdk:GrowthBook
+dependency to
+10.3.0
+or later, which is published on Maven Central. Call
+getFeaturesStatus()
+after initialization to confirm the definition source and feature count. Use
+featureWithSource(id)
+where you need provenance for a single flag. Upgrading from a version before 10.0.0 crosses major versions, so review breaking changes first. For setup and feature evaluation basics, see the
+Kotlin SDK docs
+.
+Permalink
+false
+November 24, 2026
+Feature Flags
+Remote Groups Redis loader adds cluster options and out-of-memory recovery
+If you load Remote Groups into your own Redis with GrowthBook's standalone loader, version 0.2.0 adds a setting for Redis Cluster connection options. You can use it to pass TLS settings and credentials for the cluster's nodes. The loader also undoes a load that fails because Redis ran out of memory, then retries that version later.
+Connect to a secured Redis Cluster
+The loader command already accepted
+REMOTE_SAVED_GROUPS_USE_CLUSTER
+and
+REMOTE_SAVED_GROUPS_CLUSTER_ROOT_NODES_JSON
+for cluster mode. Version 0.2.0 adds one more variable.
+REMOTE_SAVED_GROUPS_CLUSTER_OPTIONS_JSON
+takes a JSON object of ioredis
+ClusterOptions
+.
+Put the TLS settings and credentials for the cluster's nodes in its
+redisOptions
+.
+The command reads this variable. If you start the loader from your own Node.js service, you create and pass in the Redis client yourself.
+When Redis runs out of memory
+A load can fail partway through when Redis reaches its memory limit. Version 0.2.0 changes how the loader recovers from failed and stopped loads.
+It removes what the failed load wrote to Redis.
+It retries that version later and waits longer after each failure.
+If a load stops or its undo fails, the loader keeps that load's full ID set for up to 7 days after its last try. A later load or clear can then undo it.
+This recovery doesn't fix a Redis that stays full. If Redis stays over its memory limit, the loader can't take its lock, and nothing recovers until you free memory.
+Getting started
+Remote Groups are an Enterprise feature. Run
+npx @growthbook/remote-saved-groups-redis-loader@0.2.0
+with
+GROWTHBOOK_API_HOST
+,
+SECRET_API_KEY
+,
+REMOTE_SAVED_GROUPS_STORE_ID
+, and your cluster variables. Give the API key publish access so the loader can report its loads to GrowthBook. See
+custom Remote Group lookups and storage
+for the loader's other settings.
+Permalink
+false
+November 20, 2026
+SDKs
+Go SDK 0.8.0 adds a handler for feature refresh outcomes
+Go SDK 0.8.0 adds
+WithFeaturesRefreshHandler
+, a client option that calls your function after each feature refresh attempt. You can use it to alert on failed refreshes, track how current your definitions are, or clear caches when definitions change.
+What the handler receives
+Before 0.8.0, failed background polling and SSE refreshes appeared only in the SDK's logs, and the SDK had no refresh callback. Now each refresh passes a
+RefreshResult
+to your handler, and exactly one of three fields describes the outcome.
+Updated
+is true when new definitions were applied to at least one section (features, saved groups, or contextual bandits).
+NotModified
+is true when nothing was replaced. This covers an HTTP 304, a response older than the current data, and a payload with nothing to apply.
+Error
+is set when the attempt failed, such as a network error, an unexpected status, or a features payload that can't be decoded or decrypted.
+Source
+tells you whether polling, SSE, or a manual
+RefreshFeatures
+call produced the event.
+DateUpdated
+is the definitions timestamp the client holds after the attempt.
+This excerpt assumes the SDK is imported as
+gb
+alongside
+context
+and
+time
+, a
+ctx
+context exists, and the client uses polling:
+client, err := gb.NewClient( ctx, gb.WithClientKey("sdk-XXXX"), gb.WithPollDataSource(60*time.Second), gb.WithFeaturesRefreshHandler(func(ctx context.Context, r gb.RefreshResult) { switch { case r.Error != nil: // Record a refresh failure. case r.NotModified: // Stored definitions are still current. case r.Updated: // Clear caches built from flag values. } }), )
+Limits to plan around
+A failure to decrypt encrypted saved groups or encrypted contextual bandits is logged, not reported as
+Error
+. Don't treat the handler as a complete health signal.
+The handler also runs on the initial load, before the client is ready.
+EnsureLoaded
+waits for it, so don't call
+EnsureLoaded
+from inside the handler.
+Keep the handler fast so it doesn't block the datasource. The SDK recovers and logs a panic in the handler.
+Child clients share the handler, so register it once on the root client.
+Getting started
+Run
+go get github.com/growthbook/growthbook-golang@v0.8.0
+, then pass
+gb.WithFeaturesRefreshHandler
+to
+gb.NewClient
+. If you're upgrading from a version before 0.7.0, review the 0.7.0 changes to condition typing and hashing first. For every result field and source value, see the
+Go SDK 0.8.0 package reference
+.
+Permalink
+false
+November 18, 2026
+SDKs
+The Swift SDK moves from CocoaPods to Swift Package Manager
+The GrowthBook Swift SDK now installs through the Swift Package Manager. Version 1.3.4 of the
+GrowthBook-IOS
+pod is the last one published to CocoaPods. If your app installs the SDK from a
+Podfile
+, switch to the Swift package to receive later versions.
+What changed
+Earlier Swift SDK docs listed CocoaPods first and offered the Swift Package Manager as an alternative. The SDK's release process no longer publishes to CocoaPods, and the install docs now use only the Swift Package Manager, starting from version 2.0.0. CocoaPods Trunk itself becomes read-only on December 2, 2026.
+Moving an existing app
+The migration takes three steps:
+Remove
+pod 'GrowthBook-IOS'
+from your
+Podfile
+and run
+pod install
+. If it was your only pod, run
+pod deintegrate
+instead.
+Add the Swift package, either in Xcode or in
+Package.swift
+.
+Build. The module is still named
+GrowthBook
+, so your
+import GrowthBook
+statements don't change.
+In a
+Package.swift
+, add the
+growthbook-swift
+package and its
+GrowthBook-IOS
+product. This excerpt uses
+MyApp
+as the target name:
+dependencies: [ .package(url: "https://github.com/growthbook/growthbook-swift.git", from: "2.0.0") ], targets: [ .target( name: "MyApp", dependencies: [.product(name: "GrowthBook-IOS", package: "growthbook-swift")] ) ]
+Getting started
+In Xcode, choose
+File → Add Package Dependencies…
+and enter
+https://github.com/growthbook/growthbook-swift
+. Choose
+Up to Next Major Version
+from
+2.0.0
+, then add the
+GrowthBook-IOS
+library to your target. The
+Swift SDK docs
+cover installation and the full CocoaPods migration.
+Permalink
+false
+November 18, 2026
+Experimentation
+Integrations
+Read experiment health and decisions through the REST API
+Experiment results in the REST API include the same health checks and decision status that GrowthBook shows in the app. A script, dashboard, or agent can check for problems such as sample ratio mismatch and read the app's current recommendation before it acts on the numbers. Agents using GrowthBook's
+AI-native feature flags and experimentation
+get the same checks a person sees in the app.
+What the responses include
+GET /v1/experiments/{id}/results
+can return two objects alongside the analysis:
+result.health
+covers the snapshot as a whole. It reports sample ratio mismatch (SRM), multiple exposures, unknown variation IDs, a mid-experiment power estimate, and covariate imbalance. The SRM and multiple-exposure checks return
+healthy
+,
+unhealthy
+, or
+not-enough-traffic
+against your organization's thresholds.
+experiment.enhancedStatus
+can include
+needsAttention
+, which matches whether the app flags the experiment. For a running experiment, it can also include a
+decision
+with a status, the reason the app shows, and the variations it applies to.
+A
+null
+power or covariate-imbalance check means the snapshot didn't produce one. Treat it as unknown, not healthy.
+GET /v1/experiments/results
+lists the latest results for many experiments and can include
+health
+for each one.
+GET /v1/experiments/{id}
+can return
+enhancedStatus
+with the same
+needsAttention
+and
+decision
+fields.
+Reading the decision
+decision
+uses the latest successful standard snapshot of the latest phase. It's omitted when there is nothing to report yet. If you request an earlier phase, the response omits
+enhancedStatus
+.
+ship-now
+,
+rollback-now
+, and
+ready-for-review
+are recommendations from the Experiment Decision Framework. They appear only when your organization has the Decision Framework enabled, which is available on Pro and Enterprise plans. Each listed variation then has an action of
+ship
+,
+rollback
+, or
+review
+, or
+null
+when no rule applied.
+When
+decision.status
+is
+unhealthy
+,
+healthIssues
+names the failing checks. When it's
+data-incomplete
+,
+erroredMetricIds
+lists the metrics that couldn't be computed.
+Getting started
+Create a Secret Key under
+Settings → API Keys
+. Then request an experiment's results and inspect
+result.health
+and
+experiment.enhancedStatus
+:
+curl https://api.growthbook.io/api/v1/experiments/EXPERIMENT_ID/results \
+-H
+"Authorization: Bearer YOUR_SECRET_KEY"
+Self-hosted instances use their own
+API_HOST
+in place of
+https://api.growthbook.io/api
+. The
+Get results for an experiment
+reference documents every field.
+Permalink
+false
+November 18, 2026
+Experimentation
+Feature Flags
+Beta
+Tune contextual bandits with period weighting and exploration
+You can now tune how GrowthBook updates contextual bandit weights with two optional settings, both off by default. Period weighting corrects results when the mix of users shifts over time. A prior sample size makes a bandit more cautious, so it explores more.
+Weight results across update periods
+As a bandit moves traffic, each variation collects a different mix of early and recent users. That mix can make two identical variations look different. With period weighting on, GrowthBook groups users into cohorts by the period of their first exposure, then weights the data by cohort shares.
+The setting applies to every contextual bandit in your organization. You can't set it per bandit.
+Your Contextual Bandit Assignment Query must select
+bandit_version
+, which GrowthBook uses to identify each period.
+Only bandits created after period weighting shipped are eligible. They pick up the change on their next refresh.
+Weighting reduces bias from shifting traffic but adds some variance to your decision metric estimates.
+Multi-armed bandits already weight results across periods by default, independent of this setting.
+Explore more with a prior sample size
+By default, each variation's posterior comes only from its own data. The bandit starts favoring a variation as soon as a difference appears. A prior sample size pulls every variation's mean toward a shared mean, which flattens the weights. Larger values explore more.
+You set the prior sample size per bandit, and you can change it while the bandit runs. The new value takes effect on the next refresh. Turning exploration back off returns each variation to its own independent posterior.
+Getting started
+Contextual bandits are an Enterprise beta feature. For period weighting, go to
+Settings → General → Bandit Settings
+, enable
+Weight results across update periods
+, and save. For exploration, open
+Edit Analysis & Metrics
+on the bandit's page, turn on
+Increase Bandit exploration
+, and set
+Prior variation sample size
+. That value defaults to 50. The
+contextual bandit setup guide
+covers both settings.
+Permalink
+false
+November 17, 2026
+SDKs
+C# SDK 2.1.0 adds a multi-user GrowthBookClient
+C# SDK 2.1.0 adds
+GrowthBookClient
+, which loads features once and evaluates them for a user you pass with each call. One instance can serve many users, and you can register it as a singleton with dependency injection.
+One client for many users
+The SDK's
+GrowthBookFactory
+creates one
+GrowthBook
+instance per user.
+GrowthBookFactory
+is now marked obsolete in favor of
+GrowthBookClient
+.
+You build a
+UserContext
+for the user being evaluated and pass it with the call.
+UserContext
+is now public.
+The client's options hold your SDK connection's client key, an API host that defaults to
+https://cdn.growthbook.io
+, and an optional decryption key for encrypted payloads.
+The existing
+IGrowthBook
+interface does not change.
+GrowthBookClient
+is a new type alongside it.
+Registration and the first load
+AddGrowthBookClient
+registers the client as a singleton and loads features before its first use.
+A response with no
+features
+payload counts as a failed load, not an empty one.
+Set
+ThrowOnInitializationFailure
+if a failed initial load should stop the client from resolving. The registration then disposes the client and rethrows.
+The package now depends on
+Microsoft.Extensions.DependencyInjection.Abstractions
+.
+Safer typed reads
+In the existing
+GrowthBook
+class,
+GetFeatureValue
+and
+GetFeatureValueAsync
+now return your fallback when a value can't be converted to the requested type. Reading
+"off"
+as a
+bool
+used to throw a
+FormatException
+. When a logger is configured, the SDK also logs a warning.
+Getting started
+Install or upgrade the package with
+dotnet add package growthbook-c-sharp --version 2.1.0
+. Then call
+AddGrowthBookClient
+in your service registration, or construct
+GrowthBookClient
+with options that include your client key. Pass a
+UserContext
+with each evaluation.
+The
+C# SDK documentation
+covers installation and the existing
+GrowthBook
+class.
+Log in to GrowthBook
+to copy the client key from the SDK connection your application uses.
+Permalink
+false
+November 16, 2026
+SDKs
+Run type-safe feature flags from your TypeScript repo
+Your coding agent can add targeted feature flags and percentage rollouts to a TypeScript or React project without a GrowthBook account or client key. Give it the local flags guide, and it defines each audience and rollout in a checked-in
+flags.ts
+file. The open-source GrowthBook SDK evaluates those rules inside your app.
+A checkout rollout, defined in code
+Say you want a new checkout for 20% of UK shoppers on Safari who have a user ID. Your app supplies each shopper's country, browser, and ID. The rule sets the audience, the percentage, and the ID that keeps each shopper's assignment stable:
+// flags.ts
+import
+type
+{ LocalFeatures }
+from
+"@growthbook/growthbook"
+;
+export
+type
+AppFeatures = { newCheckout: boolean; };
+export
+type
+AppAttributes = { userId?: string;
+// logged-in shoppers only
+country: string; browser: string; };
+export
+const
+features: LocalFeatures = {
+// New checkout for 20% of UK shoppers on Safari
+newCheckout: { defaultValue:
+false
+, rules: [
+// UK Safari shoppers with a user ID, rolled out to 20%
+{ condition: { country:
+"GB"
+, browser:
+"safari"
+}, force:
+true
+, coverage:
+0.2
+, hashAttribute:
+"userId"
+, }, ], }, };
+declare
+module
+"@growthbook/growthbook"
+{
+interface
+Register { features: AppFeatures; attributes: AppAttributes; } }
+The condition values assume the strings your app passes. Each eligible shopper gets the same checkout on repeat visits. Raising
+coverage
+to
+0.5
+keeps the original 20% in the rollout. The rollout skips shoppers without a
+userId
+, so they see the default. The launch post on
+free feature flags for coding agents
+walks through this example in more detail.
+What TypeScript checks
+JavaScript and React SDK 2.1.0, published November 16, added the
+Register
+interface. You declare your feature, attribute, and event types once, and every GrowthBook instance and React hook is typed without generics. The
+LocalFeatures
+annotation checks
+flags.ts
+against the same types. The compiler then rejects:
+Misspelled flag keys, such as
+newChekout
+.
+Values of the wrong type, in rules and in-code fallbacks.
+Conditions on attributes you haven't declared, or values outside an attribute's type.
+A new instance that's missing a required attribute.
+Event names and properties in
+logEvent
+calls that don't match a registered
+events
+type.
+Versions and limits
+The guide's
+flags.ts
+needs SDK 2.2.0 or later, which both packages published on November 18. A local file also has the limits of any flag defined in code:
+Changing a rule takes a commit, a build, and a deploy, so there's no instant kill switch.
+Only engineers can change flags, and there's no UI.
+You can't run or analyze experiments.
+GrowthBook Cloud or Self-Hosted provides these when you need them.
+Getting started
+Install
+@growthbook/growthbook
+2.2.0 or later, plus
+@growthbook/growthbook-react
+for React apps. Then give your agent the prompt at the top of the
+local flags.ts guide
+. It asks the agent to create
+flags.ts
+, read every flag through the SDK, and report how it verified each flag.
+Permalink
+true
+November 6, 2026
+SDKs
+Integrations
+Evaluate GrowthBook flags through OpenFeature in Kotlin and Swift
+GrowthBook's OpenFeature providers now cover Kotlin and Swift. The Kotlin provider is a new
+GrowthBookOpenFeature
+module on Maven Central for Android and the JVM, and the Swift provider is a Swift package for Apple platforms. App code that calls the OpenFeature API can read GrowthBook features through either one.
+How the providers work
+You register a provider once, and your existing OpenFeature calls then evaluate GrowthBook flags.
+The Kotlin provider creates and manages its own GrowthBook SDK instance from your SDK Connection key and API host.
+On registration, each provider waits up to 10 seconds for the first feature fetch. It is ready immediately when features are already cached.
+Context attributes become GrowthBook attributes, and the OpenFeature targeting key maps to the GrowthBook
+id
+by default.
+Evaluations are synchronous and read the global evaluation context. Each call to
+setEvaluationContextAndWait
+replaces all attributes.
+After registration, a Kotlin flag check looks like any other OpenFeature call:
+val client = OpenFeatureAPI.getClient() val enabled = client.getBooleanValue("dark-mode", false)
+What still needs the native SDK
+Both providers evaluate flags locally. Sticky Bucketing, AI Visual Editor experiments, and inline experiment definitions require the native SDK for your language. The Swift provider throws an error if you configure
+remoteEval
+or a sticky bucket service. The Kotlin provider fails to initialize if you configure a sticky bucket service.
+Getting started
+Create an SDK Connection key under
+Settings → SDK Connections
+.
+Add the provider. On Android or the JVM, add the Gradle artifact
+io.growthbook.sdk:GrowthBookOpenFeature
+from Maven Central, plus a network dispatcher artifact such as
+NetworkDispatcherOkHttp
+. On Apple platforms, add the
+GrowthBookOpenFeature
+product through Swift Package Manager.
+Register the provider with
+setProviderAndWait
+and an initial context, then evaluate a flag with a default value.
+The
+OpenFeature providers guide
+has the install snippets, setup code, and configuration options for each language.
+Permalink
+false
+November 3, 2026
+Integrations
+Event Forwarder adds a free tier on Starter plans
+Event Forwarder sends the events you track with GrowthBook SDKs or the Ingestion API to your own BigQuery, Snowflake, or Databricks warehouse. In GrowthBook 5.2, Starter plans can forward 1M events per month for free, and Pro plans include 2M events per month.
+When it helps
+Event Forwarder fits a team that already has a warehouse but no event pipeline for experiments. GrowthBook creates
+events
+,
+experiment_viewed
+, and
+feature_usage
+tables in your warehouse and streams enriched events into them. GrowthBook then builds a Fact Table and customizes the data source's experiment assignment queries.
+How the plan allowances work
+Before this release, Event Forwarder was available only to Pro and Enterprise accounts that GrowthBook enabled on request. The allowances now depend on your plan:
+Starter plans can forward up to 1M events per calendar month (UTC). GrowthBook notifies you at 80% of the limit. Once you exceed the limit, forwarding stops for the rest of the month and resumes automatically on the 1st. Events that arrive while forwarding is stopped are accepted but not delivered.
+Pro plans include 2M events per month and have no cap. Events beyond the included amount are billed at the rate on the
+GrowthBook pricing page
+.
+Enterprise allowances are custom.
+Event Forwarder runs on GrowthBook Cloud only, and each organization can have one.
+Getting started
+Open
+Data Sources
+, add or edit a BigQuery, Snowflake, or Databricks data source, and set up forwarding from its
+Event Forwarder
+card. Your warehouse connection needs write access. Snowflake also must use key-pair authentication. You can track forwarded events on
+Settings > Usage
+. The
+Event Forwarder docs
+list the required permissions, SDK versions, and regions.
+Permalink
+false
+November 3, 2026
+Feature Flags
+Integrations
+Roll back ramp-ups from Datadog alerts
+When a Datadog monitor alerts, a webhook can roll back or pause the GrowthBook ramp-ups that match filters you choose, such as a feature tag. You set the webhook up once, and it also covers ramp-ups that start after you create it.
+How matching works
+The REST API has two bulk actions for ramp schedules. Each one finds ramp-ups by the features they run on:
+/api/v1/ramp-schedules/actions/rollback
+rolls back running or paused ramp-ups that match. It needs at least one filter.
+/api/v1/ramp-schedules/actions/pause
+stops further progression and keeps current exposure. With no filters, it pauses every running ramp-up.
+The filters are
+environment
+,
+project
+,
+tag
+,
+feature
+, and
+customFields[<key>]
+. Each takes comma-separated values, and different filters must all match.
+The per-schedule actions need a schedule ID, so a webhook built on them has to change with each release. A filter such as
+tag=checkout
+keeps working as you tag new features.
+What to expect
+A rollback restores the rule's saved base state, which isn't necessarily zero exposure.
+Completed ramp-ups aren't matched, so the webhook can't undo a release after its ramp finishes.
+The response lists each match as
+applied
+or
+skipped
+with a reason, such as an API key that can't publish that feature. A successful response can still contain skipped entries.
+Nothing resumes when the monitor recovers. After the incident, someone resumes or restarts the schedule.
+Getting started
+Ramp-ups need a paid plan that includes Ramp Schedules. Create a Secret Key under
+Settings → API Keys
+with a role that can publish features in the affected environments. Use a key that doesn't have
+Require confirmation
+turned on. In Datadog, create a webhook that points to the rollback action with your filters. Send
+Authorization: Bearer <key>
+as a custom header, and include a
+reason
+in its payload. Then mention the webhook inside
+{{#is_alert}}
+in each monitor that should trigger it. Datadog's Test Notifications sends a real request, so try it on a disposable ramp-up in staging first. The
+Datadog integration guide
+covers the full setup, plus a flag-toggle option for features without a ramp-up.
+Permalink
+false
+November 3, 2026
+Integrations
+Expanded REST API coverage in GrowthBook 5.2
+GrowthBook 5.2 adds 30 new REST API endpoints and updates 60+ more. The goal is to close the gap between what you can do in the GrowthBook app and what a script or an agent can do through the API.
+Finding what's available
+The REST API reference documents current endpoints by resource, such as Settings, Experiments, Data Sources, and Feature Flags. A few conventions apply across them:
+Paths are versioned.
+/v1/...
+endpoints are stable, and
+/v2/...
+endpoints use updated shapes. For a new integration, use v2 where it exists.
+A Secret Key gets the access of the role you give it, so it can only reach what that role allows.
+GrowthBook Cloud allows 60 requests per minute. A self-hosted server sets its own limit.
+Getting started
+Create a Secret Key under
+Settings → API Keys
+, or a Personal Access Token under
+Personal Access Tokens
+in your user menu. Send requests to
+https://api.growthbook.io/api
+on GrowthBook Cloud, or to your
+API_HOST
+if you self-host. A safe first call is
+GET /v1/settings
+, which reads your organization settings without changing them. If you self-host,
+GET /v1/version
+shows which build your server runs. The
+GrowthBook REST API reference
+covers authentication, base URLs, and the documented endpoints for each resource.
+Permalink
+false
+November 3, 2026
+Integrations
+Sync dbt semantic layer metrics to GrowthBook
+Use dbt Sync to bring your semantic layer definitions into GrowthBook. The new @growthbook/dbt CLI turns dbt semantic models into GrowthBook fact tables and dbt metrics into fact metrics. Each run of the CLI updates them.
+How the sync works
+The CLI reads target/manifest.json, which dbt writes after dbt parse. It needs no warehouse connection and no dbt runtime of its own. It uses the same bulk import API as the
+GitHub metrics workflow
+, but it reads dbt's definitions instead of a GrowthBook-format YAML file.
+Each semantic model becomes a fact table, with its agg_time_dimension as the timestamp column.
+Most simple metrics become Mean metrics, ratio metrics become Ratio metrics, and conversion metrics become two-step Funnel metrics. Median and percentile aggregations become Quantile metrics.
+Synced fact tables and fact metrics are managed by dbt and read-only in the GrowthBook UI. You change them in dbt and sync again.
+Definitions the CLI can't map, such as min aggregations, are skipped with a message.
+Settings with no dbt equivalent, such as conversion windows and capping, go under config.meta.growthbook. The CLI upserts by ID, so renaming a dbt metric creates a new GrowthBook metric. Run with --prune to archive the old one.
+Check with a dry run, then automate
+Start with --dry-run. It validates the sync against the GrowthBook API without writing anything and lists what it would skip. This excerpt from the docs assumes ds_abc123 is your Data Source ID and maps a dbt customer entity to user_id:
+export GROWTHBOOK_API_KEY=secret_admin_... npx @growthbook/dbt sync
+--datasource
+ds_abc123
+--entities
+customer=user_id
+--dry-run
+Remove --dry-run to apply the changes. If your API key requires a person to confirm writes, the CLI prints a confirmation link and waits. You can run the same command by hand or as a CI step after dbt parse. Add --strict in CI so the job exits with an error when anything is skipped.
+Getting started
+Open
+Metrics and Data
+→
+Data Sources
+, open the Data Source your dbt project writes to, and copy its ID from the URL.
+Go to
+Settings
+→
+API Keys
+and create a Secret Key with the Admin role.
+Synced Quantile and Funnel metrics need a plan that includes those metric types. If you self-host, use GrowthBook 5.2 or later for this workflow.
+Follow the
+dbt semantic layer sync guide
+for the full mapping, selectors, and overrides.
+Permalink
+false
+November 3, 2026
+Experimentation
+Beta
+Personalize AI Visual Editor variations with contextual bandits
+Contextual bandits can now serve variations you build in the AI Visual Editor. You design page changes without code, and the bandit decides which variation each user gets based on their context. Contextual bandits also gain a new Health tab.
+What changes
+Until now, a contextual bandit served its variations through a contextual bandit rule on a linked feature flag. Each variation was a flag value that your code had to read. With this release you can:
+Build variations in the
+AI Visual Editor
+and let the bandit pick one for each user context.
+Review the bandit on a new Health tab.
+On a marketing page, that means you can try headline, banner, or call-to-action variations without waiting on a deploy. The bandit still learns separate weights for contexts such as country or device.
+Setup notes
+Visual contextual bandits need the JavaScript or React SDK 2.0.0 or later.
+The SDK Connection that serves your site needs
+Include Visual Experiments
+enabled.
+The setup guide recommends adding the optional leaf_id, bandit_version, and variation_weights columns to your assignment query for health checks like SRM.
+Getting started
+Contextual bandits remain a beta feature on Enterprise plans. You create a contextual bandit under
+Experiments → Contextual Bandits
+. The
+contextual bandit setup guide
+walks through the tracking callback and the assignment query. Create the page variations you want to test in the AI Visual Editor.
+Permalink
+false
+November 3, 2026
+Integrations
+Redesigned data source setup for connecting your warehouse
+Connecting GrowthBook to your data now starts with a clear choice of setup path. Experiment assignment queries can be set up by mapping table columns instead of writing SQL that renames each one.
+Three ways to bring in data
+When your organization has no data sources yet, the
+Data Sources
+page opens with a side-by-side comparison of three options.
+Managed Warehouse gives you a warehouse that GrowthBook hosts, with built-in event tracking.
+Event Forwarder sends events to your own BigQuery, Snowflake, or Databricks warehouse without a pipeline to maintain.
+Custom connects a warehouse you already run. GrowthBook uses read access and queries it with SQL you define.
+Managed Warehouse and Event Forwarder are available on GrowthBook Cloud. Self-hosted installations use the Custom option.
+Fewer steps for a custom connection
+To set up a custom connection, choose your warehouse and enter its connection details.
+Assignment queries tell GrowthBook who saw which variation. Before, you wrote SQL that returned the exact column names GrowthBook expects. Now you can map columns from your table to their roles:
+the experiment ID, variation ID, and timestamp columns
+one column for each identifier type the query covers
+GrowthBook checks that the three required columns and at least one identifier column are mapped before it saves the query. Columns whose names need quoting may still require writing the query in SQL.
+Getting started
+Go to
+Data Sources
+in GrowthBook, add a data source, and pick the option that fits your setup. For Custom, choose your warehouse and enter its connection details. Add an identifier type to the data source before you add an assignment query, because adding a query stays disabled until one exists. Use the
+warehouse connection guides
+to prepare credentials and access for your warehouse.
+Permalink
+false
+November 3, 2026
+Experimentation
+Create threshold and active days metrics and preview the results
+GrowthBook 5.2 redesigns how you create metrics. There are now 12 metric types, including new threshold and active days metrics. You can also preview a metric's result on your warehouse data before you save it.
+Metrics that used to take a recipe
+You could measure these ideas before 5.2, but you had to know which settings to combine. The
+metric examples in the docs
+show two of these recipes:
+The docs build "users who purchased multiple times" as a Proportion metric with a User Filter on Count of Rows set to >= 2.
+The docs build active days per user as a Mean metric with Distinct Dates as the column.
+In 5.2, threshold and active days are metric types of their own. A threshold metric answers questions such as "what percentage of users placed at least 2 orders?"
+Check the result before you save
+Run a preview in the new metric editor to see the metric's result on your warehouse data. Use it to confirm the metric returns the numbers you expect and to catch errors before you save.
+Getting started
+Log in to GrowthBook
+and create a new metric on one of your fact tables. Choose a metric type, such as threshold or active days. Run a preview and check the result before you save.
+Permalink
+false
+November 3, 2026
+Experimentation
+Redesigned experiment page with inline editing and a To Do tab
+GrowthBook 5.2 redesigns the experiment page with inline editing and clear next steps. It's part of a broader effort to simplify common workflows across the app, including metric creation, data onboarding, and settings. A draft experiment shows its remaining pre-launch steps in one place.
+What changed on the experiment page
+Setting up a draft often happens in pieces, so the page now makes it easier to see what still needs attention.
+A draft experiment's details panel has a
+To Do
+tab that holds the pre-launch checklist.
+The header's date details show how long a single-phase experiment has been running, or how long it ran.
+You can drop or paste screenshots into a variation card's upload area, and the card shows progress while images upload.
+What the To Do tab tracks
+The checklist includes setup steps such as:
+Selecting a data source and experiment assignment table
+Adding at least one goal metric
+Linking a feature flag, an AI Visual Editor change, or a URL redirect
+Creating the draft itself is covered in
+Create experiment drafts before finishing analysis setup
+. Once an experiment is running, changes to targeting, traffic, or variation weights still go through
+Make Changes
+at the top of the experiment page.
+Getting started
+Go to the Experiments page and open a draft experiment. Open the
+To Do
+tab in its details panel to see what's left, then complete each item from the experiment page. The
+experiment configuration docs
+cover the checklist and each setup section.
+Permalink
+false
+November 3, 2026
+Experimentation
+See what drives warehouse usage on each data source
+In GrowthBook 5.2, each data source has a Usage dashboard. It totals the past 30 days of queries GrowthBook ran against that warehouse and shows which experiments, fact tables, and people account for them. You can also review recent queries and get tips for reducing what your queries scan.
+What the dashboard shows
+Totals for the past 30 days, broken out by experiment, fact table, person, and query type.
+Bytes scanned plus duration or slot time for BigQuery, Snowflake, and Athena. Other data sources show duration.
+A list of recent queries run against the data source.
+Optimization tips, such as turning on Data Pipeline Mode or adding a date template variable to SQL without a startDate variable.
+How it fits with View Queries
+The
+View Queries statistics
+cover the queries behind one analysis. The Usage dashboard looks across the whole data source instead. Use its totals to decide which experiment or fact table to investigate first.
+The date template tip checks your SQL text for a startDate-based variable such as {{startDate}}.
+SQL template variables
+give your warehouse a hint about the date range a query needs. Because the check reads the SQL text, treat the tip as a prompt to review that query rather than a measured saving.
+Usage collection starts with this release. The dashboard begins empty, and earlier queries are not backfilled.
+Getting started
+Go to
+Metrics and Data
+→
+Data Sources
+, select a data source, and open its Usage dashboard. If a tip suggests Data Pipeline Mode, note that
+Data Pipeline Mode
+is available on Enterprise plans for supported warehouses.
+Permalink
+false
+November 3, 2026
+Experimentation
+Inspect experiment exposure logs on the Health tab
+GrowthBook 5.2 adds exposure logs to a new Diagnostics section on an experiment's Health tab. You can filter individual exposure records and see who entered the experiment and which variation they saw, without writing a query.
+From aggregate counts to individual rows
+The Health tab
+charts experiment traffic and checks variation balance
+using aggregate counts. When one of those numbers looks wrong, the next question is often about specific records. Exposure logs show the rows behind the experiment's assignment data, so you can trace a data quality question to individual events.
+What you can do
+Filter the log to one variation, a user ID, or a dimension value.
+Expand any row to see the full exposure record as JSON.
+Page through the results without leaving the Health tab.
+Check a targeting question directly, such as whether exposures appear under a dimension value the experiment wasn't meant to reach.
+Getting started
+Open an experiment and select its Health tab. If the Health tab isn't enabled yet, enabling it runs one additional query per experiment analysis and requires permission to run queries. The exposure logs appear below the traffic chart. Filter to one variation, then expand a row to check the full record.
+Log in to GrowthBook
+to try it on one of your experiments.
+Permalink
+false
+November 3, 2026
+Feature Flags
+Target lists with millions of IDs using Remote Saved Groups
+Remote Saved Groups let you target very large lists, such as millions of user or account IDs. GrowthBook keeps the IDs outside the SDK payload, so you can target them in feature and experiment rules without growing what each client downloads.
+Why ID Lists stop scaling
+An ID List Saved Group travels inside the SDK payload, and each list is limited to 1 MB. Large lists make the payload bigger for every client that fetches it.
+Use Remote Saved Groups for lists too large for an ID List. You still target with the same
+Saved Groups
+rule or the
+is in the saved group
+and
+is not in the saved group
+conditions.
+How lookups work
+You upload a CSV of IDs, up to 100 MB by default, or roughly 3 to 5 million IDs. You can also keep the IDs in your own storage.
+Each upload creates a new version. It changes targeting only after you add it to a revision and publish it through your normal review flow.
+With remote evaluation, GrowthBook Proxy 1.6.0 or later loads the IDs into Redis and looks up each user's groups before evaluating. Your app needs no changes, and the Proxy ignores any group IDs the client sends.
+Without the Proxy, the JavaScript SDK 2.0.0 or later can run the lookup with a resolver. Other SDKs can set the user's groups after your own lookup.
+If the Proxy can't check a user's group membership, it skips rules that depend on that remote group, including rules that exclude the group. That can happen if the group hasn't loaded or if the lookup times out.
+Getting started
+Remote Saved Groups are an Enterprise feature. Go to
+SDK Configuration
+→
+Saved Groups
+, open the Remote Groups tab, and click
+Add Remote Group
+. Choose the attribute the IDs belong to, which must be a string or number, then click
+Upload CSV
+on the group's page. Self-hosted GrowthBook needs UPLOAD_METHOD set to s3 or google-cloud to accept uploads.
+The
+Remote Groups documentation
+covers Proxy setup, custom lookups, and the REST API upload flow.
+Permalink
+true
+November 3, 2026
+AI Platform
+Confirm risky agent changes with Human in the Loop
+Agents that work through a personal access token or the hosted MCP server can now propose a risky change and wait for a person to confirm it in GrowthBook. Routine work, such as creating drafts, keeps running without a stop, so the agent stays fast where the stakes are low. Human in the Loop adds a safety check to GrowthBook's
+AI-native feature flags and experimentation
+.
+How a held change works
+With Human in the Loop enabled, GrowthBook doesn't run a covered write right away. It holds the request and answers with a link to a confirmation page. You open the link, review the change, and confirm or reject it, optionally with a note for the agent.
+By default, the recommended actions wait for you. They include:
+Publishing, archiving, and deleting
+Starting, stopping, or changing live experiments and ramps
+Skipping checks, such as ignoreWarnings
+Editing settings, members, teams, environments, Projects, SDK Connections, metrics, segments, and similar configuration
+Your confirmation rules can cover all actions instead, so every write waits, including creates and drafts. Reads never wait. A held request expires after an hour, and a confirmed request runs once with the token's permissions. Each decision is recorded in the audit log with the person who made it.
+Confirming is not a review approval. A change that needs approval under your existing workflow still needs that approval.
+Controls for the credentials agents use
+GrowthBook 5.2 also adds controls for the credentials themselves:
+You can set a key or token to expire after a preset period of up to 365 days, on a date you pick, or never. Admins can require keys and personal access tokens to expire within a maximum lifetime.
+Under
+Customize
+, you pick a base role and limit it by Project or environment, so a token can do less than its owner. Plans with only the admin role offer Full access alone.
+When an integration names the teammate who requested a change, you can see what the agent did and who it acted for in revision history, reviews, and webhooks.
+Getting started
+Human in the Loop requires an Enterprise plan. Open Personal Access Tokens from your user menu, create a token, and choose
+Human-in-the-Loop
+under Permissions. For the hosted MCP server, choose it on the consent page when you sign in. The
+API keys for agents documentation
+covers confirmation rules, expiration policies, and who can confirm a held request.
+Permalink
+true
+November 3, 2026
+Experimentation
+Beta
+Compare ranking algorithms with interleaving experiments (private beta)
+Interleaving experiments compare two ranking algorithms by merging both rankers' results into one list for each user. Each user sees results from both rankers, so their interactions give you a direct comparison. In published examples, interleaving reached a ranking decision with about 1–2% of the traffic of a traditional A/B test, a 50–100× reduction. Interleaving is in private beta for Enterprise customers.
+How the merged list works
+Changes to a mature search or recommendation ranker tend to produce small effects, and small effects need large samples in an A/B test. Interleaving shows each user items from both rankers instead of splitting users between them. GrowthBook uses team-draft interleaving to build that list.
+Each round, a coin flip decides which ranker picks first.
+Each ranker then adds its highest-ranked item that isn't already in the list.
+When both rankers want the same item in the same round, the item is shared and credits neither ranker.
+Two ways to pick a winner
+Paired analysis compares the rankers within each merged list and credits each engagement to the ranker that drafted the item. It needs a ranking_id on exposures and engagement events, and suits in-list actions such as clicks or add-to-cart.
+Preference analysis gives each user one vote for the ranker whose items they engaged with more. It works from item_id alone, so it fits outcomes logged elsewhere, such as orders or bookings.
+Use the results to see which ranker users prefer as they interact with a single list.
+Getting started
+Contact your GrowthBook account team to request private beta access on an Enterprise plan. The JavaScript, React, and Node.js SDKs support interleaving from version 2.0.0.
+In your app, register interleavePlugin and replace your ranking fetch with interleave(). Send its exposure payload to your warehouse, and add item_id to engagement events, plus ranking_id for paired analysis.
+In your data source settings, add a query under
+Interleaving Exposure Queries
+.
+Go to
+Experiments → Interleaving
+and select
+Add Interleaving Experiment
+. The first ranker you add is the control.
+Follow the
+interleaving setup guide
+for metric requirements and SDK options.
+Permalink
+true
+October 15, 2026
+SDKs
+Evaluate multiple Java feature flags in one call
+The Java SDK adds evalFeatures for evaluating several feature keys for the same user. Instead of calling the single-feature API repeatedly, pass a list of keys and receive a map of individual FeatureResult objects.
+Get results by feature key
+Both the single-user and multi-user clients use one evaluation context for the batch. The result map preserves the first appearance of each key and deduplicates repeated top-level keys. Use Object.class when the requested flags contain different value types.
+For an initialized multi-user client and an existing userContext, a call can look like this:
+Map<String, FeatureResult<Object>> results = gb.evalFeatures(
+Arrays.asList(
+"new-checkout"
+,
+"button-color"
+),
+Object.class,
+userContext
+);
+Inspect each result by its feature key. If evaluating a key throws a RuntimeException, that key receives an UNKNOWN_FEATURE result with a null value, while the remaining keys can still be evaluated. This does not turn the batch into a single success-or-failure result.
+Getting started
+Follow the
+Java SDK setup guide
+, confirm your installed package exposes evalFeatures, and try it with a small set of flags for one user. Check result handling and tracking callbacks before replacing existing single-feature calls.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+October 12, 2026
+Product Analytics
+Inspect warehouse query statistics and audit records
+GrowthBook adds more query-level diagnostics to help you investigate the warehouse work behind an analysis. The update expands statistics for Snowflake and Athena, corrects collection for BigQuery, Presto and ClickHouse, and adds query audit-log recording.
+Investigate the query behind an analysis
+Use View Queries to inspect the available warehouse statistics alongside the generated SQL. For example, when an analysis takes longer than expected, start with its queries to identify which work needs closer investigation before changing your metric definitions.
+The updated SQL execution path records diagnostic metadata for both successful and failed queries. Failed-query records can include the warehouse's error message and code, helping distinguish a database failure from an unexpected analysis result.
+Available statistics depend on the warehouse and its monitoring response. Treat the audit records as diagnostic context rather than a guarantee that every query path has complete statistics.
+Getting started
+Open View Queries for an analysis and inspect the statistics available for your data source. Use the
+query optimization guide
+to investigate relevant changes to SQL templates, fact tables or pipeline settings.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+October 12, 2026
+Product Analytics
+See how analysis adjustments affect a metric's results
+Experiment results now give you more context for understanding adjusted estimates. Explanations beside CUPED and post-stratification settings point you toward the metric drilldown, where an adjustment summary helps you investigate the differences.
+Follow the explanation into the result
+For applicable analyses, the summary highlights the influence of CUPED, post-stratification, Bayesian priors and capping. Select an adjustment to jump to its existing detailed section rather than searching through the drilldown yourself.
+For example, if an adjusted revenue estimate looks different from the raw variation averages, open that metric and inspect the relevant adjustment. The summary's small, moderate and large labels describe differences between analytical estimates; they do not measure additional business impact or introduce a new statistical method.
+The explanations appear when the analysis contains the relevant data and uses the adjustment. Available details depend on the analysis and statistical engine.
+Getting started
+Open an experiment's Results tab and select a metric row to open its drilldown. Use the Debug tab to inspect applicable adjustments, following the
+experiment results guide
+.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+October 9, 2026
+Feature Flags
+Reuse Saved Groups and find broken targeting references
+Saved Group references let you reuse targeting definitions without copying each group's contents into every rule. Enterprise teams can send each group once in an SDK payload, then reference it wherever it is needed.
+Configure references and check targeting health
+The SDK Connection offers ID Lists only and All Saved Groups formats. The broader format requires a compatible SDK, so check every application consuming the connection before changing it. Updating the connection does not upgrade the SDKs in those applications.
+Broken-reference diagnostics help identify targeting that points to missing or invalid groups. For example, if a rule references a group that has been removed, inspect the flagged condition and repair its reference before relying on that rule for a rollout.
+Missing references, nested conditions and exclusions can behave differently across payload formats and SDK versions. Review those cases when adopting reference-based targeting rather than assuming every SDK handles them identically.
+Getting started
+Review the
+Saved Group reference options
+, confirm compatible SDK versions across the connection, and select the appropriate format. Check affected targeting and any broken-group health warnings before rolling the change out.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+October 5, 2026
+Product Analytics
+Beta
+Connect LLM traces to experiment metrics
+GrowthBook's beta LLM-tracing integrations connect experiment assignments with the observability data you already collect. Compare prompt or model variations using latency, token cost, errors and evaluation scores, alongside relevant business metrics.
+Tie a trace to the variation a user saw
+Attach an assignment tag such as gb.exp:support-prompt=variant-b to the trace. The JavaScript tracing plugin collects assignment tags; your application passes them to its tracing SDK before the trace or root span starts. The recorded user or session identifier must match the identifier used for assignment.
+The generated integrations target self-hosted Langfuse v3 on ClickHouse and Arize Phoenix backed by Postgres. Langfuse Cloud requires exporting data into a warehouse and adapting the SQL. These trackers are in beta, and their underlying database schemas can change.
+For example, test a revised support prompt with helpfulness as a goal and latency or cost as guardrails. Trace metrics tell you how the model behaved; business metrics help assess the product outcome.
+Getting started
+Follow the
+LLM experimentation setup guide
+to tag assignments, connect the appropriate tracing database and validate the generated queries. The public announcement introduces this workflow as a GrowthBook Cloud beta.
+Permalink
+true
+September 29, 2026
+AI Platform
+Set up GrowthBook SDKs with your coding agent
+The GrowthBook Wizard hands SDK setup to the coding agent you already use, the first step toward
+AI-native feature flags and experimentation
+. Choose your SDK language and agent, run one command in your project, and the wizard handles sign-in and the SDK Connection. Your agent then plans the application changes and asks you to approve that plan before it edits anything.
+From connection to application code
+The manual setup path is still available, and it has you follow the installation steps for your language yourself. With the wizard, the work is divided between the wizard and your agent:
+Create an SDK Connection for your chosen environment, or reuse one with matching settings.
+Install GrowthBook Agent Skills so your agent can keep working with flags and experiments later.
+Connect the SDK and check that your project builds.
+Add the targeting attributes you select, such as user ID or plan.
+Flag a behavior you choose, or finish without a flag.
+Open a setup report so you can review created items and failed required checks.
+What setup confirms
+The report's checks inspect your code. Your SDK Connection shows as connected only after your application requests features from GrowthBook. A/B tests still need metrics and a data source, which setup does not create.
+If work is interrupted, your agent can continue from GROWTHBOOK_SETUP.md in your repository root.
+Getting started
+Use Node.js 22.20.0 or newer and a supported coding agent, such as Claude Code, Cursor, Codex, opencode, Gemini CLI, or Antigravity. In GrowthBook, open Get Started → Connect Your SDK. Select your SDK language and coding agent on the AI-assisted tab. Run the copied command from your repository root, then review your agent's plan.
+GrowthBook shows this flow for organizations whose creator selected Engineering at signup. Vercel-managed organizations have their own flow. No-code platforms, Roku, and generic script tags use manual setup. Self-hosted instances need browser sign-in.
+Follow the
+Setup Wizard guide
+for prerequisites and agent-specific instructions.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+September 22, 2026
+Product Analytics
+Explore user journeys in Product Analytics
+User Journeys lets you explore the actions people take around an event in your product. Start with a step you care about, then follow the actions immediately before or after it to discover paths worth investigating.
+Follow the paths around an event
+Choose a starting or ending step and click through neighboring actions to follow a journey further. For example, start with account creation to explore what people do next, or work backward from a conversion to examine the paths leading to it.
+When a path deserves a closer look, you can switch to Funnel Explorer for a focused follow-up analysis. Funnel Builder access depends on your plan, even though User Journeys is listed across GrowthBook's Cloud and self-hosted tiers.
+Getting started
+Choose an event and explore its preceding or following actions. Use the
+GrowthBook 5.1 overview
+for the announced workflow and check
+Product Analytics plan availability
+before moving into Funnel Builder.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+September 22, 2026
+Product Analytics
+Explore SQL results and turn them into charts
+SQL Explorer has been rebuilt around a query-to-chart workflow in Product Analytics. You can write SQL against your warehouse, preview the results, then filter, group, and chart those rows without defining a GrowthBook metric first.
+From query to exploration
+Start with the rows you want to analyze, then configure the view:
+Browse your warehouse schema and write a read-only SELECT query.
+Run the query to preview up to 100 rows. Switch to Explore Dataset to configure values, filters, groupings, and chart type.
+Choose a raw table for unaggregated rows or a chart for an aggregated view.
+A timestamp column is optional. Date filtering, period comparisons, and time-series charts require one. If you change the SQL, run the query again to update the available columns.
+Keep a useful view
+You can save a SQL exploration to a dashboard. Saving requires Pro or Enterprise, the Product Analytics Dashboards entitlement, and permission to create or edit the destination dashboard.
+Existing Custom SQL Reports remain accessible through the legacy-reports banner in SQL Explorer.
+Getting started
+Open Product Analytics → SQL Explorer and choose a data source on Build Dataset. You need the Run SQL Explorer Queries permission. Select Run Query, check the preview, then switch to Explore Dataset.
+Follow the
+SQL Explorer guide
+for the query and chart setup.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+September 22, 2026
+Integrations
+Beta
+New Slack integration
+Connect your Slack workspace to GrowthBook once, then choose the notifications each channel receives. Experiment and feature flag updates reach the channels where teams already discuss that work, including people who rarely open GrowthBook.
+What changed
+Before the app, a Slack connection meant creating your own Slack app and entering its app ID, signing key, and incoming webhook URL in GrowthBook. Now you approve the GrowthBook app for your workspace and add channels from GrowthBook.
+Choose what each channel receives
+You configure each channel separately:
+Choose recommended events, all events, or a custom selection for each event category.
+Limit notifications to selected projects, environments, and tags.
+Pause a channel without losing its settings.
+Send a test notification to check its format and delivery. The test is labeled as sample data and doesn't create a real event, so it doesn't confirm that your filters match live events.
+Existing incoming webhook connections keep working. Once the app is posting to a channel, remove any old webhook that posts there so people don't get every notification twice.
+Getting started
+The Slack app is in beta. You need the manageIntegrations permission in GrowthBook, which the Admin role includes, and permission to install apps in your Slack workspace.
+Go to Settings → Slack, click Connect to Slack, and approve the app for your workspace.
+Click Add channel, choose its events and scope, then click Save settings.
+For a private channel, run /invite @GrowthBook in that channel first.
+Follow the
+Slack app setup guide
+for prerequisites, channel settings, and test notifications.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+September 22, 2026
+AI Platform
+Connect agents to hosted MCP with OAuth
+GrowthBook Cloud has a hosted MCP server at https://mcp.growthbook.io/mcp. Add that URL to an AI tool such as Cursor, VS Code, or Claude, then sign in through your browser. You don't run a local process or paste an API key into the tool's configuration. It's a simple way to start with GrowthBook's
+AI-native feature flags and experimentation
+.
+Work from your AI tool
+The server loads GrowthBook agent skills, which hold the workflows and guardrails for common tasks. It also makes authenticated calls to the GrowthBook REST API. Once you're connected, you ask for an outcome and the agent loads the matching skill. For example, you can ask it to:
+Create a boolean feature flag that defaults to false.
+List stale feature flags that are safe to clean up.
+Summarize an experiment's results and recommend whether to ship the winner.
+If you bring your own skills, connect to https://mcp.growthbook.io/mcp/api instead. That endpoint exposes only the API read and write tools.
+What the connection can do
+The hosted server acts with your own GrowthBook permissions, so an agent reaches only what your account can already see. When you sign in, the consent page asks what the connection may do, such as Read only or Full access. The choices depend on your plan. On Enterprise, Human-in-the-Loop holds risky changes until a person confirms them.
+Getting started
+Use a client that supports remote HTTP MCP with OAuth.
+In the client's MCP server settings, add https://mcp.growthbook.io/mcp.
+Complete the GrowthBook sign-in in your browser and choose the connection's permissions. Then ask your agent for an experiment's results.
+If you self-host GrowthBook, run the official MCP Docker image against your own API instead. Your API must expose its OAuth Authorization Server. On older GrowthBook versions, set OAUTH_AS_ENABLED=1 on the API to turn it on.
+The
+MCP setup guide
+covers each client and the self-hosted options.
+Available on All plans, Cloud only.
+Permalink
+true
+September 22, 2026
+Experimentation
+Measure multi-step funnels inside experiments
+Funnel metrics measure a multi-step journey inside an experiment, such as viewing a product, adding it to a cart, and purchasing. One metric gives you the end-to-end completion rate for each variation. You can expand it to see where units drop off at each step.
+Define the journey once
+Before this, a funnel in an experiment relied on legacy metrics, where a binomial denominator metric acted as a filter on the numerator. Funnel metrics replace that approach. A funnel metric is a Fact Table metric with an ordered list of steps instead of a numerator:
+Define each step with a Fact Table, row filters, and an optional conversion window.
+Point steps at different Fact Tables in the same Data Source, such as product views in an events table and purchases in an orders table.
+Mark a step optional when skipping it should not block later steps.
+Read it in your results
+In the results table, the funnel is one row you can expand into a row per step, with each step's conversion rate and lift. Each step uses all exposed units as its denominator, not only units who reached the previous step. The metric's own value is the share of units who reach the last step.
+This makes funnel metrics a fit for testing marketing funnels, onboarding flows, and other multi-step experiences. For ad-hoc funnel analysis outside an experiment, use the Funnel Explorer in Product Analytics.
+Getting started
+Funnel metrics are available on Pro and Enterprise Cloud plans, and on Enterprise when self-hosted. They need a supported data source, and each step's Fact Table must share an identifier with your experiment's assignment data. Funnel metrics don't yet work with Incremental Refresh, and CUPED is off for a funnel and its steps.
+In Metrics, click Add Metric, choose your Data Source, then select Funnel.
+Add at least 2 steps, save the metric, and add it to an experiment.
+Follow the
+funnel metric setup guide
+for step settings, optional steps, and the API.
+Available on Pro and Enterprise on Cloud, Enterprise on Self-hosted.
+Permalink
+true
+September 22, 2026
+Feature Flags
+Beta
+Personalize variations with contextual bandits (beta)
+Contextual bandits learn which variation works best for each kind of user, not only which one works best overall. You personalize on attributes such as country, device, or plan. Traffic weights then adapt within each context toward one decision metric.
+From one winner to a winner per segment
+A multi-armed bandit shifts traffic toward a single winner for everyone. A standard experiment can show in its dimension breakdowns that segments preferred different variations. You still have to build and ship those targeting rules by hand. A contextual bandit shifts traffic within each segment during the run and keeps adapting after you would have stopped an experiment.
+How it learns within each context
+GrowthBook fits a decision tree over your context attributes, grouping users who share similar context. Within each group, Thompson sampling balances trying variations with sending more traffic to better performers. Every variation keeps at least a small share of traffic in each context.
+Personalize on attributes your SDK knows when it assigns a variation.
+Choose one Fact Metric as the decision metric.
+Watch current weights and per-context results on the bandit's page.
+When to use one
+Contextual bandits fit when you expect the best variation to differ by segment. Examples include checkout copy that lands differently by country, or a layout that helps on mobile but not on desktop. They also suit short-lived tests, such as promotional copy, when performance likely varies by context. Each segment needs enough traffic to learn, and GrowthBook pools smaller segments with similar users. For unbiased effect estimates or several outcome metrics, run a standard experiment.
+Getting started
+Contextual bandits are a beta feature on Enterprise plans.
+Under SDK Configuration → SDK Connections, check that the connection uses a supported SDK language and a compatible version.
+Log the context attributes used for assignment, and include matching columns in your Contextual Bandit Assignment Query.
+Create a bandit under Experiments → Contextual Bandits and link at least one feature flag. Starting the bandit automatically publishes pending drafts on its linked flags.
+Follow the
+contextual bandit setup guide
+for supported SDK versions and the full launch steps.
+Available on Enterprise, Cloud and Self-hosted.
+Permalink
+true
+September 11, 2026
+Product Analytics
+Keep Managed Warehouse event data in the EU
+GrowthBook Managed Warehouse supports event ingestion and storage in AWS's EU region in Ireland (eu-west-1). Teams that need their collected event data to stay in the EU can choose that region when creating a Managed Warehouse data source.
+Choose the region for your event data
+The EU option covers event ingestion and storage in the managed ClickHouse warehouse. GrowthBook's application, login, configuration and computed experiment results remain hosted in the US. This is an event-data residency option, rather than a move of the entire GrowthBook platform to the EU.
+Your SDK must send events to the ingestor that matches the data source. The EU endpoint is https://eu-west-1.gb-ingest.com; an SDK left on the default US endpoint will not deliver events to an EU warehouse. For example, a team creating an EU data source should configure the matching host before checking that its first events arrive.
+Getting started
+Create a Managed Warehouse data source under Metrics and Data → Data Sources, choose the EU region, and configure the corresponding ingestion host. Follow the
+Managed Warehouse setup guide
+for your SDK and verify incoming events in SQL Explorer.
+Available on All plans, Cloud only.
+Permalink
+true
+August 27, 2026
+Experimentation
+Capture reusable Learnings across experiments
+Learnings let you save conclusions from multiple experiments and bring that evidence into future work. Capture a pattern once, keep supporting and contradicting experiments attached, and make the conclusion available to teammates and agents planning the next change.
+Keep the evidence with the conclusion
+Each learning can carry the context needed to interpret it:
+Link experiments that support or contradict the conclusion.
+Scope the learning to projects and tags.
+Use a customizable status to mark unverified or outdated conclusions.
+Update the learning when new evidence arrives.
+You can also capture qualitative findings alongside experiment evidence. Keep the conclusion's scope clear so a pattern from one workflow doesn't become a rule for every part of your product.
+Bring past evidence into new work
+Learnings are accessible through GrowthBook's API and MCP support. Agents can retrieve relevant conclusions before designing or implementing a change, with the underlying experiments still available as evidence.
+Getting started
+Open the Learnings page and add a conclusion with its supporting and contradicting experiments. For API creation and updates, your plan must include Learnings. Semantic search also requires AI access and available embedding capacity.
+See the
+Learning record reference
+for the fields a learning can contain.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+August 18, 2026
+Integrations
+Analyze Adobe Experience Platform data in GrowthBook
+GrowthBook adds Adobe Experience Platform Query Service as a data source, released as an early preview. If your event data lives in Adobe XDM datasets, you can define assignment queries and metrics against it. GrowthBook runs read-only queries on that data to build experiment results.
+Connect with Adobe credentials
+An Adobe System Admin first configures the required sandbox and Query Service permissions. You then connect with a non-expiring OAuth Server-to-Server credential and the connection values Adobe provides.
+The connector reaches Query Service through its PostgreSQL-compatible interface, but it generates SQL tailored to Adobe. Treat it as its own connection type rather than a generic PostgreSQL source. Adobe's interactive-query timeout, result caps, and license-specific concurrency limits still apply.
+Check the supported scope
+Some GrowthBook capabilities are currently unavailable on this connection, so plan your analysis around them:
+Schema browsing doesn't suggest tables or columns while you write queries.
+Funnel metrics and funnel explorations are unavailable.
+Incremental refresh is unavailable.
+If one of these blocks your team, contact GrowthBook support.
+Getting started
+In Metrics and Data → Data Sources, add a data source and choose Manual Set Up. Select Experience Platform, enter Adobe's connection details, and save. GrowthBook tests the connection when you save. Then create assignment queries and fact tables for your XDM datasets. Follow the
+Adobe Query Service setup guide
+for field mapping and current limits.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+August 15, 2026
+SDKs
+Use typed feature values in Swift and Kotlin
+GrowthBook's Swift and Kotlin SDK changes add typed helpers for feature values, with defaults chosen in application code. Swift uses an explicit type argument. Kotlin's companion module keeps a feature key and default together. The fallback rules differ by API.
+Choose values and defaults
+Use the helper that matches the value your application expects:
+Swift's getFeatureValue(feature:as:default:) adds an explicit as: label. The Int overload returns your default when integer conversion is unavailable. The existing JSON-returning getter remains.
+Kotlin's GrowthBookExt module adds Flag<T> declarations and value(flag). Supported defaults are Boolean, String, Int, Long, Float, and Double. Other types throw.
+A Kotlin flag's default covers missing or unreadable values. The separate FAIL_OPEN and FAIL_CLOSED policies apply only to unknown features. Before the first payload loads, a feature may be unknown, so choose startup behavior deliberately.
+Decode Kotlin configuration models
+For custom Kotlin models, decodeAs<T>() uses the optional GrowthBookKotlinxSerialization module. Its default decoder ignores unknown fields, and you can supply custom Json settings.
+Caught decoding exceptions return null, so handle that result in your application. Serialization happens before that catch.
+Getting started
+Compare the helper signatures with your installed SDK before changing feature reads. Check the expected value type and fallback for one feature, including its behavior before definitions load. Review the
+Swift SDK setup
+or
+Kotlin serialization guide
+.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 24, 2026
+Feature Flags
+Share feature flags across projects
+Feature flags can reach multiple projects while keeping one primary project for ownership. You can share a flag with the projects that need it, then scope individual rules within that delivery set. You manage one shared flag instead of copying it into each project.
+Separate ownership from delivery
+A flag used to belong to a single project. If your projects map to services, apps, or teams, a flag that several of them needed didn't fit that model. Feature-level targeting now controls where the flag is delivered:
+Editing and publishing permissions stay tied to the primary project.
+Add specific Targeting Projects, or target all projects.
+SDK connections scoped to the primary project or a targeted project receive the flag.
+Scope individual rules
+A rule's project scope limits that rule to selected projects within the flag's delivery set. Leave the rule unscoped to cover the full set. Its environment scope and targeting conditions still apply.
+A rule scoped to a project outside the flag's delivery set has no effect.
+Getting started
+Sharing needs at least two projects. On current plans, Free includes one project and Pro includes three.
+Open a feature and choose its destinations with Targeting Projects.
+To narrow a rule, set its project scope beneath the rule's environment scope.
+Before publishing, check that you can target each destination project and whether its approval requirements apply.
+Read the
+cross-project delivery guide
+.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 23, 2026
+Feature Flags
+Validate string and number flags with schemas and scoped hooks
+GrowthBook extends schema validation to string and number flags and lets you attach Custom Hooks to a single feature. You can limit a flag to the values your code expects and give one flag its own checks, alongside broader organization and project rules.
+Set boundaries for flag values
+GrowthBook could already validate the shape of JSON flag values.
+Schema validation
+now covers string and number flags too, and is available with GrowthBook Enterprise. With validation enabled, you can:
+Restrict a string flag to approved values, such as classic, compact, or express.
+Set minimum and maximum values for a number flag, such as 10 to 100 results per page.
+This is useful when several people edit a flag and only a few values are safe to serve. When someone tries to save a value that doesn't match the schema, GrowthBook shows an inline error with the reason it failed. Boolean flags can't have a schema.
+Apply checks to one flag
+Custom Hooks previously applied to every feature in an organization or project. On self-hosted GrowthBook Enterprise, you can now attach a hook to a single flag for rules that a schema can't express. For example, require a description before that flag is enabled in production.
+The flag's Validation tab also lists the organization and project hooks that apply to it. Keep hooks fast and free of side effects, because a hook can run more than once during a save.
+Getting started
+Open a string or number flag, go to its Validation tab, and click Enable under Schema Validation. Define the allowed values or numeric bounds, then try a value against them.
+To add a hook for one flag, you need edit access to that flag. Create the hook from the flag's Validation tab, and use the built-in test interface to run it before saving.
+Follow the
+Custom Hooks guide
+for hook types, scopes, and examples.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 22, 2026
+Integrations
+Connect Databricks with service principal OAuth
+Databricks data sources in GrowthBook can authenticate with OAuth machine-to-machine (M2M) using a service principal. You enter the service principal's Client ID and OAuth secret instead of a personal access token. Databricks recommends OAuth over personal access tokens for stronger security.
+How authentication works
+GrowthBook exchanges the service principal's Client ID and OAuth secret for short-lived access tokens at query time and refreshes them automatically. The connection doesn't need a long-lived personal access token.
+Personal access token (PAT) authentication remains supported, and existing Databricks connections keep using their token.
+If you switch an existing connection from a token to OAuth, GrowthBook asks for the new OAuth secret before you save.
+Prepare the connection
+Create or reuse a Databricks service principal and generate an OAuth secret for it. Grant the service principal permission to use your SQL Warehouse and access the data you want to query. Then have these values ready:
+The SQL Warehouse's server hostname, port, and HTTP path, from its Connection Details page in Databricks.
+The service principal's Client ID and OAuth secret. Databricks shows the secret only once, so copy it when you generate it.
+Getting started
+On the Data Sources page under Metrics and Data, add a data source and choose Databricks. Set Authentication method to OAuth (machine-to-machine), then enter the warehouse details, Client ID, and OAuth secret. The
+Databricks setup guide
+walks through each step, including service principal permissions.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 20, 2026
+Product Analytics
+Product Analytics is generally available
+Product Analytics is generally available with GrowthBook 5.0. You can explore product trends and build dashboards from the warehouse data and metrics you already use for experiments. That lets you investigate a KPI without starting an experiment.
+Use the definitions you already have
+If you run experiments in GrowthBook, your data source is connected and your metrics are defined. Product Analytics reuses those definitions, so a KPI chart and an experiment result draw on the same metric. Use it to look for what to test next, or to keep watching a KPI after a change ships.
+Choose the manual explorer that fits your question:
+Chart a metric over time using its existing definition.
+Aggregate a fact table by counts, distinct units, or sums.
+Explore a timestamped warehouse table without first defining a fact table.
+Put findings in one view
+Build a dashboard from explorations, saved SQL results, and Markdown notes. In edit mode, drag and resize blocks to arrange related charts side by side.
+Dashboard date filters coordinate supported exploration blocks, while individual blocks can keep their own range. Follow any refresh prompt after changing the filter before reading the updated results.
+Getting started
+With a connected data source and defined metrics, open Product Analytics and choose Metrics. Select a metric and date range, then click Update to inspect the chart.
+Manual metric, fact table, and data source explorations are available on all plans. Private dashboards require Pro or Enterprise; organization sharing requires Enterprise. Saving an exploration also needs permission to create or edit the destination dashboard.
+Use Save to Dashboard to keep the chart, and follow the
+Product Analytics guide
+for setup.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 20, 2026
+AI Platform
+Build website variations with the AI Visual Editor
+GrowthBook's rebuilt AI Visual Editor lets you create website experiment variations from a Chrome side panel. Describe a change in plain language or edit elements by hand. You can also generate images or start from a Figma frame, then review each change before it reaches visitors.
+Build and review variations
+Open the side panel next to the page you want to test, and work from an idea or an existing design:
+Describe edits in plain language, or use manual controls for individual elements.
+Preview each suggested change on the page, then accept it, reject it, or fine-tune it in Manual mode.
+Generate replacement imagery, or turn a Figma frame or mockup into a page component.
+This lets you try a different headline or hero design without building each variation into your application. Design import handles one component at a time, not whole-page redesigns, so review generated designs before you accept them.
+Prepare your site
+The editor builds variations in your browser. To show them to real visitors, your site needs a GrowthBook front-end SDK, such as the Script Tag, JavaScript, or React SDK, or an Edge SDK. Turn on Include Visual Experiments on that SDK Connection. Without it, visual experiments are left out of the SDK payload and don't render.
+GrowthBook Cloud Pro and Enterprise include the AI Visual Editor. AI mode also needs your organization's AI configuration. Design import needs a compatible GrowthBook server and a vision-capable model, and importing from Figma requires a Figma connection.
+Getting started
+Install the AI Visual Editor extension from the Chrome Web Store, open its side panel, and click Connect with GrowthBook.
+Open the page you want to test, describe an edit, and review the proposal.
+Follow the
+AI Visual Editor setup guide
+to install the extension and connect your account.
+Available on Pro and Enterprise on Cloud, Enterprise on Self-hosted.
+Permalink
+true
+July 20, 2026
+AI Platform
+Use the in-app AI Assistant across GrowthBook
+The in-app AI Assistant brings flag, experiment, and analytics workflows into the GrowthBook app. Ask how an experiment performed, get help with targeting rules, or explore product trends without leaving the place where you manage your tests and releases.
+What you can ask for
+Describe the task in plain language:
+Ask for help creating a feature flag or setting its targeting rules.
+Ask how an experiment performed before deciding what to ship.
+Ask about product trends using your GrowthBook data.
+How it works
+The Assistant uses the same shared GrowthBook skills that cover flag management, experiment design and analytics. It loads the workflow it needs for a request and makes API calls inside your signed-in session. Name the flag, experiment or metric you mean so the request has a clear target, and review any suggested change before you let it proceed.
+Getting started
+Your plan needs to include AI features, and an admin must turn them on for your organization under Settings → General → AI. Self-hosted deployments also need a configured AI provider key. Then open the Assistant from GrowthBook's top navigation and ask about an experiment by name.
+Log in to GrowthBook
+to try it.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 20, 2026
+AI Platform
+Use agent skills and the rebuilt GrowthBook CLI
+GrowthBook's existing MCP server is now complemented by official agent skills and a rebuilt CLI, two more ways to use GrowthBook's
+AI-native feature flags and experimentation
+. Use task-specific playbooks in your coding agent, or manage flags and experiments through terminal commands built on the REST API.
+Choose how you work
+Use agent skills to create flags, configure targeting, and design or analyze experiments.
+Use CLI commands to inspect flags, list experiments, and return JSON for shell pipelines.
+The skills are task-specific playbooks. They give your agent a defined GrowthBook workflow to follow, rather than relying on a one-off prompt. The CLI is generated from GrowthBook's OpenAPI specification, with command groups for API resources. You can use those commands directly in scripts instead of asking an agent to interpret a task. The CLI is a rewrite of the earlier GrowthBook npm package, and the CLI guide covers importing your existing profiles.
+Keep review in the workflow
+The skills guide flag changes through draft, review, and publish steps. Review the prepared targeting and experiment variations before approving publication. The playbooks guide the agent, but they don't prevent every mistaken action. The CLI also includes write commands, so not every command is read-only.
+Getting started
+For terminal access, install the CLI with Node.js 16 or newer. Then authenticate with a GrowthBook Secret Key or Personal Access Token:
+npm install -g growthbook growthbook auth login growthbook features list
+Check that the list contains flags from the organization you intended to access. Self-hosted servers need GrowthBook 4.4.0 or newer for the full CLI command set. Follow the
+CLI setup guide
+for server configuration and other authentication options.
+For agent skills, use a compatible agent that can run shell commands, and Node.js 18 or newer. Follow the
+Agent Skills installation and credential setup
+.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 20, 2026
+Experimentation
+Create experiment drafts before finishing analysis setup
+You can create an experiment draft from the Experiments page before choosing every analysis setting. The creation form asks only for the essentials, then takes you to Overview to finish setup. You can write the hypothesis, pick the assignment attribute and share the draft while you work out the data source, assignment table and metrics.
+Finish setup on Overview
+Options that used to sit in the creation form now live on the experiment's Overview page. For a standard experiment, the pre-launch checklist guides you through the remaining configuration:
+Select a data source and experiment assignment table.
+Add at least one goal metric.
+Link a feature flag, Visual Editor change or URL redirect, depending on how you deliver the experiment.
+Most configuration happens after creation, so you can come back to the draft as each decision is made. Enterprise customers can customize the pre-launch checklist.
+Review automatic selections
+When possible, GrowthBook fills in the data source and experiment assignment table for you. Before launch, check those selections against your assignment attribute. Automatic selection doesn't confirm that the assignment table matches that attribute's identifier type, so take a closer look when you start from a template.
+Getting started
+Go to Experiments, click Add → Create New Experiment, and enter the experiment details. Create the draft, then complete setup on Overview. The
+experiment configuration guide
+covers each field and the remaining settings.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+July 16, 2026
+Experimentation
+Apply custom validation before experiment changes
+Custom Hooks now check experiments as well as feature flags. A validateExperiment hook runs your team's JavaScript against the proposed experiment, including its custom field values. It can warn about or reject a creation, edit, start, or stop that breaks your rules.
+Put your requirements into code
+Use a validateExperiment hook to apply checks such as:
+Require a hypothesis before an experiment starts.
+Require a linked ticket when a checkout surface is selected.
+Check one custom field against another.
+A hook can raise a warning that a person reviews before saving. It can also throw an error that blocks the action.
+Let people finish their drafts
+An experiment created in the app starts as a draft. Metrics, variations, and other settings are often added later. The hook still runs at creation, so a rule that needs those later fields could stop someone from creating the draft. If a check only matters at launch, skip drafts in your hook.
+The hook also runs when an experiment stops. Check that your rules won't prevent someone from ending an experiment.
+Getting started
+Custom Hooks require self-hosted GrowthBook Enterprise. You also need the Custom Hooks permission to configure global or project rules.
+Open Settings → Custom Hooks and create a global or project-scoped validateExperiment hook.
+Use the built-in test interface to try draft and running inputs, then enable the hook.
+Read the
+experiment validation hook docs
+.
+Available on Enterprise, Cloud and Self-hosted.
+Permalink
+true
+July 14, 2026
+Feature Flags
+Scheduled analysis refreshes for monitored ramps
+A monitored ramp watches guardrail metrics as it moves through its steps, and its status updates as new results come in. Scheduled refreshes no longer skip a monitored ramp solely because it lacks a separate Safe Rollout rule. The ramp's own monitoring interval now sets when the next analysis attempt is scheduled.
+What changed
+Before this fix, the scheduled refresh job looked for a classic Safe Rollout rule that a monitored ramp doesn't have. It could skip the ramp, so the ramp kept waiting for fresh analysis. The job now passes that check for monitored ramps, and the rollout's monitoring interval takes precedence over the organization's experiment update schedule.
+How a scheduled refresh behaves
+If an analysis is already running, GrowthBook defers the next attempt instead of starting another.
+A missing or archived feature still stops the refresh.
+A refresh is an attempt to update results. It doesn't mean the analysis has completed or that the ramp has advanced, so review results and step progress separately.
+Getting started
+In the feature's rule editor, choose Monitored Ramp-up as the release plan, or turn on Monitor this release on a ramp schedule.
+Use Refresh results every to set how often GrowthBook re-analyzes your metrics, then publish the revision to start the schedule.
+After it starts, check the status and progress shown on the rule. The
+ramp schedules guide
+covers monitored steps and guardrails.
+Available on Enterprise, Cloud and Self-hosted.
+Permalink
+true
+June 30, 2026
+SDKs
+Remote evaluation in Python, PHP, and Java
+You can use remote evaluation from the Python, PHP and Java SDKs. Send targeting attributes to your evaluation endpoint and use the returned features instead of loading the full feature payload into the calling SDK. Each SDK has its own configuration, so use the option for your language.
+Choose the SDK path
+Python supports remote evaluation in synchronous and asynchronous clients through
+remote_eval
+.
+PHP uses
+remoteEval
+with
+initialize
+, a client key and your proxy URL.
+Java supports
+remoteEval(true)
+on
+GrowthBookClient
+and
+GBContext
+. Leave
+refreshStrategy
+unset for the basic configuration.
+Configure the evaluation backend
+Use a self-hosted proxy or edge endpoint, including when your GrowthBook account runs in Cloud. These remote modes reject a local decryption key or sticky-bucket service.
+Remote evaluation adds a network dependency and infrastructure to maintain. Local evaluation remains the usual choice for an application running on a trusted backend.
+Getting started
+Enable remote evaluation in your SDK Connection settings, then configure your endpoint and client key in the SDK. Test a known flag with the targeting attributes your application sends. Follow the
+remote evaluation setup guide
+.
+Available on Pro and Enterprise on Cloud, Enterprise on Self-hosted.
+Permalink
+true
+June 29, 2026
+Feature Flags
+Review and schedule changes to Saved Groups
+Saved Group revisions support review and scheduled publication. You can prepare a targeting change, request feedback, and choose a future publication date. For groups reused across features or experiments, this puts review and publication timing around a shared targeting change.
+Review a proposed change
+Saved Group revisions let you:
+Submit a draft for review.
+Revise a draft after changes are requested, then submit it again.
+Require approval through your organization's Saved Groups approval flow.
+Required approvals depend on an Enterprise entitlement and your organization's approval settings.
+Choose when to publish
+You can schedule a revision for a future date. When the date arrives, a background job can attempt publication if automatic publication is still enabled and the revision remains active.
+A scheduled date does not guarantee publication at that exact instant.
+Getting started
+Open organization settings and review the Saved Groups approval controls before preparing a revision. Check which approval requirements apply to your organization. If you're setting up GrowthBook,
+get started with the platform
+.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+June 19, 2026
+Feature Flags
+Override selected fields in JSON flag values
+You can change selected fields in a JSON flag rule without copying the flag's entire default object. The rule stores only the keys you override, and GrowthBook fills in the unchanged top-level fields from the default. On a large configuration flag, each rule then holds only what it changes.
+Keep the change small
+For example, start with this default:
+{"theme":"light","pageSize":20}
+A sparse rule value needs only:
+{"theme":"dark"}
+The resolved value is {"theme":"dark","pageSize":20}. The editor displays this expanded value, so you can check the combined configuration.
+Each sparse value merges onto the flag's default, not onto the values of other rules. If you turn sparse mode on for an existing rule, the editor keeps only the keys that differ from the default.
+Know what gets replaced
+Use a JSON flag whose default is a plain object. Arrays, null, and primitive defaults do not support sparse merging.
+Overrides replace top-level properties. If a property contains a nested object, include every nested field you need in the replacement.
+Safe Rollout rules and holdout values are outside this change. A configured JSON schema takes precedence over sparse editing.
+Getting started
+Open a JSON flag with an object default, edit a forced-value rule, and enable sparse mode. Enter the changed keys and inspect the expanded value before saving.
+Get started with GrowthBook
+.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+May 28, 2026
+Product Analytics
+Beta
+Use incremental refresh with Snowflake
+Snowflake experiments can use incremental refresh to reuse intermediate results across updates. GrowthBook scans new assignments and metric facts using the previous update's recorded timestamps, then adds those rows to intermediate warehouse tables. You can start with one compatible experiment before applying incremental refresh more broadly.
+Start with selected experiments
+Incremental refresh is in beta on Enterprise plans. You can opt selected experiments into incremental refresh while retaining ephemeral mode as your data source's default. This lets you evaluate the pipeline on one compatible experiment first.
+Check the data pipeline
+GrowthBook needs a write-enabled destination schema and intermediate tables retained beyond 24 hours. Before starting, check that:
+Your experiment uses metrics defined from fact tables.
+Assignment and fact sources are partitioned on timestamp.
+Metric conversion windows include in-progress conversions.
+This beta does not support activation metrics or dimension breakdowns in Experiment Dashboards. Restated data and late arrivals with older timestamps need a full refresh.
+Getting started
+On your Snowflake data source, open Data Pipeline Settings. Enable pipeline mode, choose Incremental refresh (Recommended), and set the destination schema and retention. Save, then test one compatible experiment and inspect its queries for intermediate tables. Follow the
+Snowflake pipeline setup guide
+.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+May 27, 2026
+Feature Flags
+Run bandits without sticky bucketing
+Multi-armed bandits no longer require sticky bucketing. You can start a bandit without first setting up assignment storage in your SDK, then decide whether returning users keep their original variation. The bandit still shifts traffic based on performance against a single decision metric.
+Choose the assignment behavior
+Bandits used to list sticky bucketing as a setup prerequisite. Now it's a choice you make for each bandit, based on the experience you're testing:
+Leave sticky bucketing disabled when switching variations is acceptable. Returning users can move between variations as weights change.
+Use sticky bucketing when repeat visits should show the same experience, such as a promotional offer.
+Sticky bucketing keeps the experience consistent, but it also keeps users in their first variation. That can limit how much traffic the bandit moves toward better-performing variations.
+Align measurement and weight updates
+When sticky bucketing is disabled, analysis uses a user's first exposure and its conversion window. A returning user may see a different variation later, while conversions can still count toward the original variation.
+Match your conversion window to how long users take to convert, and choose an update cadence that accommodates that window. Your SDK also needs to receive weight updates promptly. Review SDK caches and any CDN or proxy caches against your update cadence.
+Getting started
+Multi-armed bandits are included in GrowthBook Cloud Pro and Enterprise, and Self-Hosted Enterprise. Bandits use the Bayesian engine.
+In the bandit creation flow, choose your assignment attribute and Decision Metric, then enable or disable sticky bucketing for the bandit. If you enable sticky bucketing, also enable it for your organization and configure a sticky-bucketing service and assignment storage in a compatible SDK. Follow the
+bandit setup guide
+.
+Available on Enterprise, Cloud and Self-hosted.
+Permalink
+true
+May 27, 2026
+Product Analytics
+Run Product Analytics explorations through MCP and REST
+GrowthBook 4.4 brings Product Analytics explorations to MCP and the REST API, extending GrowthBook's
+AI-native feature flags and experimentation
+to analytics. You can ask an agent or a script for a chart, such as daily signups by country, and get the data back without building a dashboard first. A deep link opens the same chart in GrowthBook when you want to look closer.
+Choose what to explore
+Run explorations against:
+Existing fact metrics, using your metric definitions.
+Fact tables, to analyze data from a configured fact table.
+Data-source tables, to analyze a table from your SQL data source.
+Responses include the exploration configuration, date range, status, and result rows. The API also returns the first associated query when available. Inspect the returned configuration and dates alongside the values.
+Getting started
+Use a configured SQL data source and an account that can run its queries.
+For REST, create a personal access token under your user menu. Send a valid configuration to POST /api/v1/product-analytics/metric-exploration, then inspect the response.
+For MCP, connect your client and ask for a chart using your metric, date range, and breakdown. Open the returned exploration link to review the chart.
+Use the
+current MCP setup guide
+to connect your client.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+May 27, 2026
+AI Platform
+Beta
+Ask the AI Data Analyst about your product metrics
+GrowthBook 4.4 introduced the AI Data Analyst beta for conversational product analytics. You can ask about your metrics in plain language and get charts and insights using the metrics, fact tables, and data sources already configured in GrowthBook.
+Explore a question, then refine the chart
+The analyst uses GrowthBook's exploration tools to help you:
+Find metrics and fact tables relevant to your question.
+Inspect columns and sample values before running an exploration.
+View a chart in the conversation, then open it in the Explorer for further editing.
+For example, ask how daily active users vary by country. You can investigate that product question without writing a SQL query.
+Getting started
+To use AI Chat today, you need Pro or higher with AI Suggestions and a connected data source. Your organization must enable AI under Settings → General → AI. Ask an organization admin if AI is disabled. Self-hosted installations also need a configured provider API key.
+Open Product Analytics in the sidebar and submit a question through AI Chat. Click the returned chart to review and adjust the exploration. Follow the
+AI Chat documentation
+for the workflow.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+May 27, 2026
+Feature Flags
+Plan gradual releases with ramp schedules
+Ramp schedules let you plan a feature rollout before it starts. You set traffic and targeting for each stage and decide where a teammate must approve the next step. GrowthBook then carries out the stages for you, and you can save the plan to reuse.
+Choose exposure and checkpoints
+Each stage controls who gets the feature and when the rollout moves on:
+Set a rollout percentage and a wait time for each stage.
+Change targeting as the audience grows.
+Add an approval checkpoint so the schedule waits for a teammate before advancing.
+A common pattern is to widen the audience in circles. Release to your own team first, then your whole company, then 10% of all users, and increase from there. An approval checkpoint gives someone a chance to check how the release is going before more people see it.
+You can save the plan as a template and apply it to another feature. Before starting, review who receives the feature at each stage.
+Add Safe Rollouts monitoring
+Ramp schedules control timing, targeting, and approvals. Add Safe Rollouts monitoring when you also want metric checks as exposure grows. Monitoring is optional and configured separately.
+Getting started
+Ramp schedules currently require an Enterprise plan.
+Add a targeting rule to a feature, choose Ramp-up as its release plan, and configure the steps.
+Publish the revision to arm the schedule. A schedule saved inside a draft waits until you publish.
+Follow the
+ramp schedule setup guide
+for step options, approvals, and templates.
+Available on Enterprise, Cloud and Self-hosted.
+Permalink
+true
+May 27, 2026
+Experimentation
+Manage the experiment lifecycle through the REST API
+GrowthBook’s expanded REST API lets you manage experiments from setup through conclusions in your own tools. A script or agent can create experiments, check launch readiness, read results, and record decisions. You choose which steps to automate and where a person reviews the work. It’s one of the building blocks of GrowthBook’s
+AI-native feature flags and experimentation
+.
+Work through the lifecycle
+The API covers an action at each stage of an experiment:
+Create an experiment and use its pre-launch checklist to see what still needs attention.
+Mark manual checklist items complete after you finish those checks.
+Retrieve the latest results for many experiments in one call, with metric and variation names alongside their IDs when names are available.
+Record a result status, the winning variation, and an analysis summary.
+Pulling results across experiments in one request makes a recurring status check practical, such as a daily summary of the latest results across your experiments.
+Getting started
+Create a Secret Key under Settings → API Keys, using a role with the experiment permissions your workflow needs. Use the
+experiment API reference
+to create a draft experiment, then read back its saved configuration before adding launch actions.
+Available on All plans, Cloud and Self-hosted.
+Permalink
+true
+Subscribe to the Uplift
+Ready to ship faster?
+No credit card required. Start with feature flags, experimentation, and product analytics — free.
+Get Started
+Book a Demo
+GrowthBook is the warehouse-native platform for experimentation, feature flags, and product analytics trusted by AI-native product teams at 4,000+ companies worldwide.
+Product
+Feature Flags
+Experiments
+Product Analytics
+MCP Server
+Integrations
+Agent-Ready
+AI Visual Editor
+new
+Pricing
+Solutions
+Developers
+Data Analysts
+Product Managers
+Growth Teams
+Fintech
+Healthtech
+Edtech
+AI Software
+Platform
+Warehouse Native
+Self-Hosted
+Security
+Compare
+Why GrowthBook
+Resources
+Docs
+Blog
+Podcast
+Events
+Product Updates
+new
+Games
+Slack Community
+Insights
+Customer Stories
+Get Started for Free
+GrowthBook Answers
+Company
+About
+Careers
+Contact Us
+Swag Shop
+Support
+Legal
+©2026 GrowthBook, Inc.
+Terms of Use
+Privacy Policy

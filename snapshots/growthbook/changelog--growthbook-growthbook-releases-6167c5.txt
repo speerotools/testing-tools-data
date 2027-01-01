@@ -41,7 +41,7 @@ Your source for the latest features, improvements, and fixes across GitHub produ
 Businesses
 By Stage
 Enterprises
-Team
+Small and medium teams
 Startups
 Nonprofits
 By Industry
@@ -103,14 +103,14 @@ growthbook
 Repository navigation
 Code
 Issues
-545
+555
 (
-545
+555
 )
 Pull requests
-430
+471
 (
-430
+471
 )
 Discussions
 Actions
@@ -126,6 +126,7 @@ items
 Releases
 Tags
 On this page
+v5.2.2
 v5.2.1
 v5.2.0
 v5.1.0
@@ -135,14 +136,64 @@ v4.4.0
 v4.3.0
 v4.2.0
 v4.1.0
-v4.0.0
 Collapse sidebar
 Releases
 Releases · growthbook/growthbook
-v5.2.1
-v5.2.1
+v5.2.2
+v5.2.2
 Latest
 Latest
+Compare
+Choose a tag to compare
+Sorry, something went wrong.
+Filter
+Loading
+Sorry, something went wrong.
+Uh oh!
+There was an error while loading.
+Please reload this page
+.
+No results found
+View all tags
+ahdriel
+released this
+16 Dec 17:36
+v5.2.2
+7dd6b4a
+Security Patch Release
+5.2.2 is a patch release with security fixes and bug fixes. We recommend all self-hosted users update.
+Security fixes
+Access control:
+stricter permission checks across the app and API
+Input handling:
+stricter validation of user-supplied input
+Dependencies:
+many deps bumped to address known vulnerabilities
+Bug fixes
+Small fixes for safe rollouts, metrics and fact tables, and performance
+Full Changelog
+:
+v5.2.1...v5.2.2
+Self-hosted build changes
+Changes since v5.2.1 that affect building the Docker image from source:
+Backport 5.2.2 release (
+#8037
+)
+None. The final image stage no longer pulls
+node:24.22.1-bookworm-slim
+(
+#7924
+).
+Assets
+2
+Loading
+Uh oh!
+There was an error while loading.
+Please reload this page
+.
+All reactions
+v5.2.1
+v5.2.1
 Compare
 Choose a tag to compare
 Sorry, something went wrong.
@@ -1155,7 +1206,8 @@ New Contributors
 @kosmoz
 made their first contribution in
 #4011
-@aalfalah made their first contribution in
+@aalfalah
+made their first contribution in
 #4518
 Plus a ton of returning contributors:
 @ahdriel
@@ -1341,129 +1393,6 @@ There was an error while loading.
 Please reload this page
 .
 All reactions
-v4.0.0
-v4.0.0
-Compare
-Choose a tag to compare
-Sorry, something went wrong.
-Filter
-Loading
-Sorry, something went wrong.
-Uh oh!
-There was an error while loading.
-Please reload this page
-.
-No results found
-View all tags
-jdorn
-released this
-09 Jul 02:51
-v4.0.0
-1422a4a
-This commit was created on GitHub.com and signed with GitHub’s
-verified signature
-.
-GPG key ID:
-B5690EEEBB952194
-Verified
-Learn about vigilant mode
-.
-Release Highlights
-GrowthBook MCP Server
-AI tools like Cursor can now interact with GrowthBook via our new MCP server. Create feature flags, check the status of running experiments, clean up stale code, and more.
-Safer Rollouts
-Building upon our Safe Rollouts release last version, we added gradual traffic ramp up, auto rollback, a smart update schedule, and a time series view of results. All of these combine to add even more safety around your feature releases.
-Decision Criteria
-You can now customize the shipping recommendation logic for experiments. Choose from a “Clear Signals” model, a “Do No Harm” model, or define your own from scratch.
-Search Filters
-We’ve revamped the search experience within GrowthBook to make it easier to find feature flags, metrics, and experiments. Easily filter by project, owner, tag, type, and more.
-Insights Section
-We added a brand new left nav section called “Insights” with a bunch of tools to help you learn from your past experiments.
-The
-Dashboard
-shows velocity, win rate, and scaled metric impact by project.
-Learnings
-is a searchable knowledge base of all of your completed experiments.
-The
-Experiment Timeline
-shows when experiments were running and how they overlapped with each other.
-Metric Effects
-lists the experiments that had the biggest impact on a specific metric.
-Metric Correlations
-let you see how two metrics move in relation to each other.
-SQL Explorer
-We launched a lightweight SQL console and BI tool to explore and visualize your data directly within GrowthBook, without needing to switch to another platform like Looker.
-Managed Warehouse
-GrowthBook Cloud now offers a fully managed ClickHouse database that is deeply integrated with the product. It’s the fastest way to start collecting data and running experiments on GrowthBook. You still get raw SQL access and all the benefits of a warehouse native product, without the setup and maintenance cost.
-Feature Flag Usage
-See analytics about how your feature flags are being evaluated in your app in real time. This is built on top of the new Managed Warehouse on GrowthBook Cloud and is a game changer for debugging and QA.
-Vercel Flags SDK
-GrowthBook now has an official provider for the Vercel Flags SDK. This is now the easiest way to add server-side feature flags to any Next.js project. We have an even deeper Vercel integration coming soon to make this experience even more seamless.
-Official Framer Plugin
-You can now easily run GrowthBook experiments inside of your Framer projects. Assign visitors to different versions of your design (like layouts, headlines, or calls to action), track results, and confidently choose the best experience for your audience.
-Personalized Landing Page
-There’s a new landing page when you first log into GrowthBook. Quickly see any features or experiments that need your attention, pick up where you left off, and learn about advanced GrowthBook functionality to get the most out of the platform.
-Experimentation Left Nav
-There’s a new “Experimentation” section in the left nav. Experiments and Bandits now live within this section, along with our Power Calculator, Experiment Templates, and Namespaces. We’ll be expanding this section soon with Holdouts and more, so stay tuned!
-REST API Updates
-Filter the listFeatures endpoint by clientKey
-Support partial rule updates in the putFeature endpoint
-New Queries endpoint to retrieve raw SQL queries and results from an experiment
-Added Custom Field support to feature and experiment endpoints
-New endpoints for getting feature code refs
-New endpoint to revert a feature to a specific revision
-Performance Improvements
-We’ve drastically improved the CPU and memory usage when self-hosting GrowthBook at scale. On GrowthBook Cloud, we’ve seen a roughly 50% reduction during peak load, leading to lower latency and virtually eliminating container failures in production.
-New Contributors
-@paigeruppel-upstart
-made their first contribution in
-#3992
-@jrnold
-made their first contribution in
-#4056
-@devcodes9
-made their first contribution in
-#4109
-@kabam-blambert
-made their first contribution in
-#4070
-@matttenenbaum-qz
-made their first contribution in
-#4172
-@edisonmoy
-made their first contribution in
-#4266
-Plus a ton of returning contributors:
-@ahdriel
-@gazzdingo
-@Auz
-@lukesonnet
-@tzjames
-@mknowlton89
-@lukebrawleysmith
-@jdorn
-@romain-growthbook
-@natasha-growthbook
-@Kevin-Chant
-@royalfig
-@august-growthbook
-@msamper
-@bryce-fitzsimons
-@Hephaest
-@madhuchavva
-Full Changelog
-:
-v3.6.0...v4.0.0
-Contributors
-Auz, jrnold, and 21 other contributors
-Assets
-2
-Loading
-Uh oh!
-There was an error while loading.
-Please reload this page
-.
-All reactions
 Previous
 1
 2
@@ -1475,7 +1404,7 @@ Next
 Previous
 Next
 Footer
-© 2026 GitHub, Inc.
+© 2027 GitHub, Inc.
 Footer navigation
 Terms
 Privacy

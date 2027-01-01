@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Sign up and get started with Confidence today!
 Create your account
 Confidence Documentation
@@ -58,14 +61,90 @@ Get Started
 MCP Servers
 Copy page
 Copy page
-Overview of the experimental Confidence MCP servers: what each server does, its endpoint and authentication, and how to connect your AI assistant.
+How to connect your AI assistant to Confidence MCP, with endpoints and setup for the individual servers.
 Copy page
 Copy page
 Model Context Protocol (MCP) servers expose Confidence operations as tools that an AI assistant can call. This page lists the public Confidence MCP servers and shows how to connect them. For a guided setup, see
 Set Up Confidence for Your AI Assistant
 .
-The Confidence MCP servers are experimental. Tools and their parameters can change.
+Connect to Confidence MCP
+New
+Confidence MCP gives your AI assistant one connection to your Confidence workspace. Explore experiment results from your AI assistant. If you use Confidence outside Spotify, you can also inspect feature flags and find session recordings. As Confidence adds tools, you can use them through the same connection.
+Use the streamable HTTP endpoint
+https://mcp.confidence.dev/v2/mcp
+. Sign in with your
+Confidence account
+when your assistant prompts you.
+Claude Code
+Codex
+Cursor
+VS Code
+claude
+mcp
+add
+--transport
+http
+confidence
+https://mcp.confidence.dev/v2/mcp
+In Claude Code, run
+/mcp
+, select
+confidence
+, and sign in.
+codex
+mcp
+add
+confidence
+--url
+https://mcp.confidence.dev/v2/mcp
+codex
+mcp
+login
+confidence
+Add the
+confidence
+entry to
+.cursor/mcp.json
+in your project or
+~/.cursor/mcp.json
+for all projects. Keep any existing server entries.
+{
+"mcpServers"
+: {
+"confidence"
+: {
+"url"
+:
+"https://mcp.confidence.dev/v2/mcp"
+}
+}
+}
+Open MCP settings in Cursor and connect the server to sign in.
+Add the
+confidence
+entry to
+.vscode/mcp.json
+in your workspace. Keep any existing server entries.
+{
+"servers"
+: {
+"confidence"
+: {
+"type"
+:
+"http"
+,
+"url"
+:
+"https://mcp.confidence.dev/v2/mcp"
+}
+}
+}
+Start the server from the configuration file and sign in when prompted.
+To check the connection, ask your assistant to list recent Confidence experiments and tell you which workspace it used.
 Servers
+The Flags and Experiments servers are legacy. Use Confidence MCP for new setups. If a migration guide names a specific server, follow that guide.
+The other entries provide documentation-only access.
 All servers use streamable HTTP as the transport.
 Server
 URL
@@ -375,6 +454,7 @@ github
 linkedin
 On this page
 Back to top
+Connect to Confidence MCP
 Servers
 MCP Servers and the Confidence Agent
 Integration Setup
@@ -382,6 +462,3 @@ Set Up the Documentation MCP Server
 Set Up the Flags MCP Server
 Set Up the Experiments MCP Server
 Next Steps
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

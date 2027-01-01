@@ -22,12 +22,13 @@ University
 Classic Experience
 Feature Management & Experimentation
 New to FME?
-Start FME in Harness
-Key Concepts
+Overview & Key Concepts
 Get Started
+What's Supported
 SDKs and Customer-Deployed Components
 Versioning Policy
 Validate Your SDK Setup
+Use Split Manager to get a list of feature flags
 Client-side SDKs
 Client-side SDK Suites
 Client-side Agents
@@ -41,6 +42,7 @@ Troubleshooting
 Use FME
 Feature Management
 Config Management
+AI Configs
 Release Monitoring
 Cloud Experimentation
 Warehouse Native Experimentation
@@ -49,15 +51,12 @@ Management & Administration
 API Keys
 Audit Logs
 Automated Feature Flag Cleanup
-Dashboards
-LIMITED GA
 Environments
 Groups
 Integrations
 My Work
 Owners
 Permissions
-Pipeline-gated changes
 Pipelines
 Policies
 Projects
@@ -67,7 +66,6 @@ Usage Data
 Admin Best Practices
 API best practices
 Troubleshooting & Resources
-What's Supported
 Harness FME's approach to statistics
 Split to Harness Migration
 Harness Support
@@ -272,11 +270,11 @@ off
 Server-side example (Java pseudo-code):
 Give feedback
 Previous
-Manage the Feature Flag Lifecycle
+What's Supported
 Next
 Versioning Policy
 Last updated
-29 days ago
+15 days ago
 Was this helpful?
 Resources
 Sign up

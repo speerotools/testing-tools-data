@@ -1,8 +1,8 @@
 # https://launchdarkly.com/pricing
 LaunchDarkly Pricing | Compare Plans & Features
-Meet us at AWS re:Invent and learn to automate your releases - Booth 1645
+[Live workshop] Hands-on with Automated Releases, Dec 17
 —
-Learn more
+Save my seat
 Skip to:
 Home
 Content
@@ -77,84 +77,96 @@ every stage
 Developer
 One platform for features, agents, observability, and experiments.
 Get started free
+14-day trial of everything, then pick a plan
 $0
 per mo, forever
 No credit card required
 Features include:
-Unlimited seats, no per-seat fees
+Unlimited seats, no per-seat
+fees
 No per-seat pricing. Invite your whole team; pricing is based on usage.
-Unlimited flags with targeting
+Unlimited flags with targeting and
+evaluations
 Create as many feature flags as you need and target them by user, segment, or rule.
-Agent configs & LLM-as-judge evals
-Configure, evaluate, roll out, and observe your AI end to end.
-Observability for apps & LLMs
+Agent configs & online/offline
+evaluations
+Configure, evaluate, roll out, and observe your AI end to end. Change prompts and models without a redeploy, and score responses automatically.
+Observability for apps &
+LLMs
 Session replays, errors, logs, and traces for your apps and the LLM calls inside them.
-A/B tests & multi-armed bandits
-No limit on experimentation.
+A/B tests on flags &
+configs
+No limit on experimentation usage.
 New
 Release Autopilot
 Release Autopilot
 New
-Your agents write the code. Autopilot ships it safely, and rolls it back if it breaks.
+Your agents write the code. Autopilot ships it safely and rolls it back if it breaks.
 See all capabilities
 Usage limits and rates
 Usage included, free every month
 Release Autopilot
 Release Autopilot
 New
-Your agents write the code. Autopilot ships it safely, and rolls it back if it breaks.
+Your agents write the code. Autopilot ships it safely and rolls it back if it breaks.
 See all capabilities
 Included
 Service connections
-One server-side SDK connected to one environment, counted by time and averaged over the month. Every replica, worker and dev or staging environment counts.
+One server-side SDK connected to one environment, counted by time and averaged over the month. Every replica, worker, and dev or staging environment counts.
 5
-free
+free / month
 Client-side MAU
 Each unique client-side user or device counts as one monthly active user.
 1K
-free
-AgentControl AI runs
-One AI run is one LLM call your app makes through an AgentControl config, or one judge evaluation. Tokens and traces don’t count. An online eval scores a live response, so it uses two runs.
+free / month
+AI runs
+One LLM call tracked through an Agent config, or one judge score. Billed per call, not per token.
 5K
-free
+free / month
 Session replays
 Recordings of real user visits to your web or mobile app, captured by the LaunchDarkly observability SDK.
 5K
-free
+free / month
 Errors captured
 Exceptions and crashes thrown by your own application code and sent to LaunchDarkly through the observability SDK or OpenTelemetry.
 5K
-free
+free / month
 Trace spans
 Distributed traces from your services, sent through OpenTelemetry.
 10M
-free
+free / month
 Log lines
 Log records your application sends to LaunchDarkly through the observability SDK or an OpenTelemetry collector, so you can read them next to flag changes.
 10M
-free
+free / month
 Never billed. Upgrade when you hit a
 limit.
 Foundation
 Ship features and agents to production. Scale both without hitting a ceiling.
 Pay as you go
+14-day trial of everything, then pick a plan
 Pay as you go
 Everything in Developer, plus:
-Flag & experiment approval requests
-Request a review before a change applies, with 1 to 5 reviewers. Making approvals mandatory requires Enterprise.
-Unlimited projects & environments
+Flag & experiment approval
+requests
+Request a review before a change applies.
+Unlimited projects &
+environments
 Organize flags across as many projects and environments as you need.
-Pay as you go past the free limits
+Pay as you go past the free
+limits
 Keep going past the free amounts and pay only for the usage you add.
-Discounted annual billing
+Discounted annual
+billing
 Save 17% on usage rates when you bill yearly instead of monthly.
-AWS/Vercel Marketplace billing available
+AWS/Vercel Marketplace billing
+available
 Pay for LaunchDarkly through your AWS Marketplace or Vercel Marketplace account.
 New
 Release Autopilot
 Release Autopilot
 New
-Your agents write the code. Autopilot ships it safely, and rolls it back if it breaks.
+Your agents write the code. Autopilot ships it safely and rolls it back if it breaks.
 See all capabilities
 Usage limits and rates
 Usage included, then pay as you go
@@ -162,12 +174,12 @@ Billed yearly
 Release Autopilot
 Release Autopilot
 New
-Your agents write the code. Autopilot ships it safely, and rolls it back if it breaks.
+Your agents write the code. Autopilot ships it safely and rolls it back if it breaks.
 See all capabilities
 Free
 until Feb 1, 2027
 Service connections
-One server-side SDK connected to one environment, counted by time and averaged over the month. Every replica, worker and dev or staging environment counts.
+One server-side SDK connected to one environment, counted by time and averaged over the month. Every replica, worker, and dev or staging environment counts.
 5
 free
 , then
@@ -182,8 +194,8 @@ free
 $8.33
 /1K
 billed yearly ($10/1K billed monthly)
-AgentControl AI runs
-One AI run is one LLM call your app makes through an AgentControl config, or one judge evaluation. Tokens and traces don’t count. An online eval scores a live response, so it uses two runs.
+AI runs
+One LLM call tracked through an Agent config, or one judge score. Billed per call, not per token.
 5K
 free
 , then
@@ -233,38 +245,43 @@ Get custom pricing
 Get Enterprise trial
 Custom pricing
 Everything in Foundation, plus:
-SCIM provisioning & IdP team sync
+SCIM provisioning & IdP team
+sync
 Provision, update, and deprovision members, and sync teams, from your identity provider.
-Custom roles & unlimited audit history
+Custom roles & unlimited audit
+history
 Write your own roles with resource-level policies, group members into teams, and keep an unlimited history of who changed what.
-Required approvals, scheduling, & workflows
+Required approvals, scheduling, &
+workflows
 Make approvals mandatory per environment or by tag, add teams as reviewers, route through ServiceNow or custom approval integrations, schedule changes, and build release workflows.
-Bulk targeting & code references
-Bulk targeting plus large list-based and synced segments, and see where each flag lives in your code.
-CSM & premium support
+Bulk targeting & code
+references
+Bulk edit targets, build large list-based and synced segments, and see where each flag lives in your code.
+CSM & premium
+support
 A named customer success manager, plus Silver support with Gold or Platinum available.
 New
 Release Autopilot
 Release Autopilot
 New
-Your agents write the code. Autopilot ships it safely, and rolls it back if it breaks.
+Your agents write the code. Autopilot ships it safely and rolls it back if it breaks.
 See all capabilities
 Usage limits and rates
 Volume discounts, sized in your contract
 Release Autopilot
 Release Autopilot
 New
-Your agents write the code. Autopilot ships it safely, and rolls it back if it breaks.
+Your agents write the code. Autopilot ships it safely and rolls it back if it breaks.
 See all capabilities
 Custom
 Service connections
-One server-side SDK connected to one environment, counted by time and averaged over the month. Every replica, worker and dev or staging environment counts.
+One server-side SDK connected to one environment, counted by time and averaged over the month. Every replica, worker, and dev or staging environment counts.
 Custom
 Client-side MAU
 Each unique client-side user or device counts as one monthly active user.
 Custom
-AgentControl AI runs
-One AI run is one LLM call your app makes through an AgentControl config, or one judge evaluation. Tokens and traces don’t count. An online eval scores a live response, so it uses two runs.
+AI runs
+One LLM call tracked through an Agent config, or one judge score. Billed per call, not per token.
 Custom
 Session replays
 Recordings of real user visits to your web or mobile app, captured by the LaunchDarkly observability SDK.
@@ -278,9 +295,8 @@ Custom
 Log lines
 Log records your application sends to LaunchDarkly through the observability SDK or an OpenTelemetry collector, so you can read them next to flag changes.
 Custom
-Includes architecture mapping, security review, &
+Includes architecture mapping, security review, and
 POCs.
-.
 Before your contract is sized, our team maps your architecture, reviews your security needs, and runs a proof of concept with you.
 Compare all features
 Expand all
@@ -299,57 +315,67 @@ Feature
 Developer
 Foundation
 Enterprise
-AI Runs / month
-5000 / mo
-5000 / mo + overages
-Custom (contracted)
-Data / trace retention
-14 days
-30 days
-100+ days
-Config delivery latency (SLO)
-<300ms
-<200ms
-<200ms
-Overage behavior
-Ingestion stops at 5K
-$5 / 1000
-Contracted true-up
-Add-on AI Run blocks
-Not included
-$5 / 1000
-Volume discounts available
-Service Connections (SCs)
-Limited (free tier)
-SC-based billing
-SC-based billing
-Client-side MAU
-Limited (free tier)
-$10 / mo per 1K MAU
-Custom
-Projects & environments
+Projects and environments
+:
+Projects separate products or business goals in one account. Each project has environments, like development, staging, and production, that share the same flags but can have their own targeting.
 1 project & 3 environments
 Unlimited
 Unlimited
-Agent configuration
-Agent configuration features by plan
-Feature
-Developer
-Foundation
-Enterprise
-Prompts & model configs
+MCP server and agent skills
+:
+Let your coding agent manage flags, Agent configs, guarded rollouts, metrics, and experiments, and investigate observability data, without leaving your editor.
 Included
 Included
 Included
-Prompt Snippets
+REST API, CLI, and MCP server
+:
+Manage flags and other resources through the REST API with access tokens. The CLI signs in with an access token or a login link, and the hosted MCP server connects your AI client with OAuth.
 Included
 Included
 Included
-Tools Library
+SDKs
+:
+30+ SDKs across web, mobile, server, and edge: JavaScript, React, iOS, Android, Flutter, React Native, Node.js, Python, Go, Java, .NET, Ruby, PHP, Rust, and more, plus Cloudflare, Vercel, Akamai, and Fastly at the edge, and OpenFeature providers.
 Included
 Included
 Included
-Agent Graphs
+Targeting and segments
+:
+Serve variations by any attribute of a user, anonymous visitor, device, or organization, with operators like semantic version and regex. Target individuals or segments, and check which variation a context gets before you save.
+Included
+Included
+Included
+Bulk targeting and large segments
+:
+Bulk edit individual targets for groups of users at once. Build list-based segments of up to 1 million users per CSV import, or sync segments from your data platform.
+Not included
+Not included
+Included
+Rollouts and kill switches
+:
+Roll a change out to as little as 0.001% of users and ramp up, with each user keeping the same variation. Turn a feature off instantly with a kill switch.
+Included
+Included
+Included
+Approvals
+:
+Request or require a review before a change to a flag, segment, Agent config, or experiment takes effect.
+Not included
+Included
+,
+Approval requests only
+Included
+,
+Approval requests and required approvals
+Private attributes
+:
+Mark sensitive attributes, such as email, as private in your SDK. LaunchDarkly can still use them in targeting rules and segments, but doesn't store their values.
+Included
+Included
+Included
+Relay Proxy
+:
+Run the Relay Proxy in your own infrastructure to connect to LaunchDarkly's streaming API and pass that connection to SDKs in your network. Set up automatic configuration to pick up new environments and SDK key changes without a restart.
 Included
 Included
 Included
@@ -359,188 +385,36 @@ Feature
 Developer
 Foundation
 Enterprise
-Boolean feature flags
+Boolean and multivariate flags
+:
+Create on/off flags that serve true or false, or flags that serve two or more string, number, or JSON variations. Start from kill switch, experiment, or migration flag templates.
 Unlimited
 Unlimited
 Unlimited
-Multivariate flags
-Unlimited
-Unlimited
-Unlimited
-User / account / device targeting
+Flag lifecycle and history
+:
+Mark flags temporary or permanent, spot stale flags, and archive them when you're done. See every change made to a flag, who made it, and when.
 Included
 Included
 Included
-Segments & percentage rollouts
+Scheduled changes and workflows
+:
+Schedule a targeting change for a future date, and build multi-step workflows that apply flag changes in order. Set individual or segment targets to be removed automatically on a date.
+Not included
+Not included
 Included
-Included
-Included
-Flag history
-Included
-Included
+Prerequisite flags
+:
+Make a flag depend on another flag, so it serves its targeting only when the prerequisite flag serves the variation you choose.
+Not included
+Not included
 Included
 Code references
+:
+See where each flag lives in your code, so you can remove it safely.
 Not included
 Not included
 Included
-Flag scheduling
-Not included
-Not included
-Included
-Workflows & approval (flag-level)
-Not included
-Not included
-Included
-Evaluation & quality
-Evaluation & quality features by plan
-Feature
-Developer
-Foundation
-Enterprise
-Playground
-Included
-Included
-Included
-Offline Evals (Datasets + Batch)
-Included
-Included
-Included
-Online Evals (LLM-as-judge)
-Included
-Included
-Included
-Custom Judges
-Included
-Included
-Included
-Datasets
-Included
-Included
-Included
-Experimentation
-Experimentation features by plan
-Feature
-Developer
-Foundation
-Enterprise
-A/B/n testing (configs)
-Included
-Included
-Included
-A/B/n testing (feature flags)
-Included
-Included
-Included
-Full-stack experimentation
-Included
-Included
-Included
-Bayesian and frequentist analysis
-Included
-Included
-Included
-CUPED variance reduction
-Included
-Included
-Included
-Sequential testing
-Included
-Included
-Included
-Sample ratio mismatch (SRM) detection
-Included
-Included
-Included
-A/A validity testing
-Included
-Included
-Included
-Multi-armed bandits
-Included
-Included
-Included
-Confidence and credible interval reporting
-Included
-Included
-Included
-Flexible metric design: click, pageview, numeric, conversion, custom event, groups
-Included
-Included
-Included
-Warehouse-native integration (Snowflake, Redshift, Databricks, BigQuery and more)
-Included
-Included
-Included
-Metrics import: API, integrations, SDK-level
-Included
-Included
-Included
-Metric measurement window
-Included
-Included
-Included
-Custom SQL metric definitions
-Included
-Included
-Included
-Mutual exclusion and layered experiments
-Included
-Included
-Included
-Holdouts
-Included
-Included
-Included
-Audience definitions and segment targeting
-Included
-Included
-Included
-Results filtering by audience attributes
-Included
-Included
-Included
-Experiment lifecycle stages
-Included
-Included
-Included
-Experiment Approvals
-Not included
-Not included
-Included
-Observability
-Observability features by plan
-Feature
-Developer
-Foundation
-Enterprise
-AI Insights dashboard
-Included
-Included
-Included
-LLM Observability (traces)
-Included
-Included
-Included
-Data export (AI traces & metrics)
-Not included
-Included
-Custom
-Session Replays
-5K / mo
-Scalable
-Custom
-Application Logs
-10M / mo
-Scalable
-Custom
-Application Traces
-10M / mo
-Scalable
-Custom
-Error monitoring
-Limited
-Scalable
-Custom
 Release management
 Release management features by plan
 Feature
@@ -550,276 +424,484 @@ Enterprise
 Release automation
 LaunchDarkly GitHub app
 :
-Reviews every PR, recommends a flag and a release plan, and applies both after one approval. Acts as the PR author and can be a required check before merge.
+Reviews every PR, recommends a flag and release plan, and applies both after one approval. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Change classifier
 (
 Beta
 )
 :
-Decides whether a change needs a flag, with a risk score, from a PR or your coding agent.
+Decides whether a change needs a flag and scores its risk, from a PR or your coding agent. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Auto-flagging
 (
 Beta
 )
 :
-Wraps a change in a feature flag and creates the flag in LaunchDarkly, from your coding agent or the PR. Undo with one command, and bring your own model key.
+Wraps a change in a feature flag and creates the flag for you, from your coding agent or the PR. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Auto-release
 :
-Takes a flag from merge to fully released in every environment, following deploy signals and its release plan. Available through the API, CLI and MCP.
+Takes a flag from merge to fully released in every environment, following its release plan. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Release plans
 :
-Define your release path once (environments, deploy signals, approvals) and reuse it across flags.
+Define your release path once and reuse it across flags. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Auto-cleanup
 :
-Checks that a flag is safe to remove, then opens a PR that deletes the dead code.
+Checks that a flag is safe to remove, then opens a PR that deletes the dead code. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Auto-archival
 (
 Beta
 )
 :
-Archives finished flags automatically, after a grace period and a heads-up to the maintainer.
+Archives finished flags automatically after a grace period. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Release agent
 :
-Chat with our agent to change how a PR is flagged or released.
+Chat with our agent to change how a PR is flagged or released. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Release safety
 Guarded releases
 :
-Roll out gradually while watching guardrail metrics, and roll back automatically on a regression. Set your own steps, with sample-ratio checks at each one, or choose notify-only.
+Roll out gradually, watch guardrail metrics, and roll back automatically on a regression. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Multi-phase releases
 :
-Release to lower-risk audiences first, with a regression check before each phase moves on.
+Release to lower-risk audiences first, with a regression check before each phase. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Auto-fix
 :
-When a guarded release rolls back, see the errors it introduced and open a PR that fixes them.
+When a guarded release rolls back, see the errors it introduced and open a PR that fixes them. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
-Adaptive triggers
+Adaptive triggers (flags)
 :
-Switch a flag or AI config to a safe variation automatically when a metric crosses its threshold.
+Switch a flag to a safer variation automatically when a metric crosses its threshold. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Flag audiences
 :
-See who got each variation of a flag, with their session replays. Filter by context, attribute, variation, date or release stage. Data is kept for 30 days.
+See who got each variation of a flag, with their session replays. Data is kept for 30 days. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
 Release dashboard
 :
-See every active release in a project, its current stage and its health.
+See every active release in a project, its current stage, and its health. Available with Release Autopilot.
 Included
-,
-Free (limited)
 Included
-,
-Free until Feb 2027
 Included
-Safety & guardrails
-Safety & guardrails features by plan
+Agent management
+Agent management features by plan
 Feature
 Developer
 Foundation
 Enterprise
-AI Guardrails & Blocklists
-Basic
-Enhanced
-Advanced
-PII Redaction
-Not included
-Not included
+Prompts, snippets, and tools
+:
+Manage prompts, instructions, and model settings in Agent configs outside your code. Reuse versioned prompt snippets, and define versioned tools your configs can call.
 Included
-Integrations
-Integrations features by plan
+Included
+Included
+Agent graphs
+:
+Model multi-step agent workflows and see the prompts, models, and tools each step uses.
+Included
+Included
+Included
+Playground
+:
+Try prompts, models, and parameters, compare variations, and run evaluations before deployment, using your own provider API key or LaunchDarkly-provided model access.
+Included
+Included
+Included
+Offline and online evals
+:
+Run offline evaluations on datasets of known inputs before you release, and online evaluations in production with judges that score responses for accuracy, relevance, and toxicity.
+Included
+Included
+Included
+Custom judges and datasets
+:
+Create custom judges that score responses on signals you define, beyond the built-in judges. Build datasets of inputs and expected outputs to reuse across offline evaluation runs.
+Included
+Included
+Included
+Model providers and frameworks
+:
+Use built-in models or add your own model configurations from providers such as OpenAI, Anthropic, Google Gemini, and Amazon Bedrock.
+Included
+Included
+Included
+Adaptive triggers (configs)
+:
+Switch a config to a safer variation automatically when a metric crosses its threshold.
+Included
+Included
+Included
+Agent optimization
+(
+Beta
+)
+:
+Test changes to an Agent config's instructions and parameters across the models you allow, and score the results with judges and acceptance criteria.
+Included
+Included
+Included
+AI guardrails
+:
+Judges score Agent config responses for accuracy, relevance, and toxicity. Use those scores in guarded rollouts to pause or revert a release when quality drops.
+Included
+Included
+Included
+Model restrictions
+:
+Choose which models can be used in a project's configs.
+Included
+Included
+Included
+Experimentation
+Experimentation features by plan
 Feature
 Developer
 Foundation
 Enterprise
-Model providers
-All providers
-All providers
-All providers
-Agent frameworks
+A/B/n and full-stack experiments
+:
+Turn any existing feature flag into an experiment with two or more variations, and run it anywhere your flags run: server, client, mobile, or edge. Choose its primary and secondary metrics.
 Included
 Included
 Included
-API Controls
+AI experiments
+:
+Run experiments on Agent config variations to compare prompts, models, and parameters against the metrics you choose.
 Included
 Included
 Included
-Slack, Microsoft Teams, & Trello
+Multi-armed bandits
+:
+Shift traffic toward better-performing variations automatically while the test runs.
 Included
 Included
 Included
-Governance
-Governance features by plan
+Holdouts, mutual exclusion, and layers
+:
+Hold back a percentage of your audience from a set of experiments to measure their overall impact. Keep concurrent experiments from overlapping, so each user is in only one experiment per layer.
+Included
+Included
+Included
+Bayesian and frequentist analysis
+:
+Choose a Bayesian or frequentist approach for each experiment, and see credible or confidence intervals on every metric. Set a threshold probability to beat control, or a significance level.
+Included
+Included
+Included
+CUPED and stratified sampling
+:
+Use CUPED, which draws on pre-experiment data, to reduce variance in results. Use stratified sampling to re-randomize with pre-experiment data, balancing groups and cutting false positives and false negatives.
+Included
+Included
+Included
+Sequential testing and multiple comparisons correction
+:
+Enable sequential testing for frequentist experiments to act on results at any time, not after a set sample size. Correct for multiple comparisons with Bonferroni or Benjamini-Hochberg to reduce false positives.
+Included
+Included
+Included
+Validity checks (SRM and A/A tests)
+:
+Experiment health checks warn you about a sample ratio mismatch (SRM) and other setup problems. Run an A/A test to confirm traffic splits as expected and your metrics are stable before a real experiment.
+Included
+Included
+Included
+Sample size calculator
+:
+Estimate the sample size and run time an experiment needs before you launch it.
+Included
+Included
+Included
+Metric types and groups
+:
+Build click, page view, conversion, numeric, percentile, and custom metrics, or use autogenerated web vitals. Group them into standard or funnel groups to reuse in experiments and guarded rollouts.
+Included
+Included
+Included
+Custom SQL metrics
+:
+Create metric data sources from your warehouse tables, or write a SQL query across several tables or views, for warehouse-native metrics.
+Not included
+Data Export add-on
+Data Export add-on
+Metric creation
+:
+Create metrics in the UI or with the REST API from the events your SDKs send. Aggregate by sum or average, set a measurement window, and cap outliers with winsorization.
+Included
+Included
+Included
+Warehouse-native experimentation
+:
+Run experiments using metric events from your own BigQuery, Databricks, Redshift, ClickHouse, or Snowflake warehouse, including unique-count metrics and, on Snowflake, ratio metrics.
+Not included
+Data Export add-on
+Data Export add-on
+Analyze-only and historical analysis
+:
+Analyze experiments that didn't run on a LaunchDarkly flag, including ones that already finished. Point LaunchDarkly at a warehouse table that records who got which variation and when, and get the full results analysis.
+Not included
+Data Export add-on
+Data Export add-on
+Audiences and randomization units
+:
+Target experiment audiences with flag targeting rules or segments. Randomize by user, account, device, or any other context kind, so a user keeps the same variation before and after they log in.
+Included
+Included
+Included
+Results reports and breakdowns
+:
+Download a PDF of an experiment's results to share. Break results down by attribute, see metric results and effect size over time, and export exposures as a CSV.
+Included
+Included
+Included
+Lifecycle stages
+:
+Track each experiment from draft to running to finished, with each iteration in the change history. Clone experiments, add metrics while they run, and filter them by status and tag.
+Included
+Included
+Included
+Observability
+Observability features by plan
 Feature
 Developer
 Foundation
 Enterprise
-SSO / SAML
--- (2FA included)
--- (2FA included)
+Session replay
+:
+Record user sessions and replay them to see what users did, with click heatmaps and rage-click detection. Control which sessions are kept with ingestion filter rules.
 Included
-SCIM
-Not included
-Not included
 Included
-Audit Logging
-Not included
-Not included
 Included
-Advanced RBAC / Custom roles
-Not included
-Not included
+Errors captured
+:
+Capture exceptions and crashes from your app, with stack traces, through the observability SDK or OpenTelemetry. See each error next to the traces, logs, and session replays around it.
 Included
-Approvals (governance-level)
-Not included
-Not included
 Included
-Security & Compliance (SOC2 / ISO)
-Not included
-Not included
 Included
-AI & agentic access
-AI & agentic access features by plan
+Trace spans
+:
+Follow requests across your services with distributed traces sent through OpenTelemetry.
+Included
+Included
+Included
+Log lines
+:
+Send logs from your app through the observability SDK or an OpenTelemetry collector. Search them by severity and attribute, and read them next to flag changes.
+Included
+Included
+Included
+Alerts
+:
+Get alerts in Slack, by email, or by webhook when errors, logs, traces, or metrics cross a threshold you set.
+Included
+Included
+Included
+AI insights and LLM traces
+:
+See cost, usage, and quality across Agent configs, models, and providers, plus tokens, latency, errors, and satisfaction per variation. Record LLM spans to capture prompts, completions, tokens, and tool calls.
+Included
+Included
+Included
+AI run and trace retention
+:
+AI run data stays available in the app for this long before it ages out.
+14 days
+30 days
+100 days
+Data and integrations
+Data and integrations features by plan
 Feature
 Developer
 Foundation
 Enterprise
-MCP Server
+Data Export
+:
+Stream flag evaluation, custom, and experimentation events to your warehouse or event pipeline, such as Snowflake, BigQuery, Kinesis, or Pub/Sub.
+Not included
+Add-on
+Add-on
+AI trace and metric export
+:
+Export Agent config monitoring metrics and evaluator scores as a CSV for analysis outside LaunchDarkly.
 Included
 Included
 Included
-Support
-Support features by plan
+Collaboration integrations
+:
+Get flag changes and approvals in Slack and Microsoft Teams, send flag changes to Zapier, and link flags to Jira, Trello, and GitHub.
+Included
+Included
+Included
+Monitoring integrations and webhooks
+:
+Send flag changes to Datadog, Dynatrace, Splunk, New Relic, PagerDuty, Honeycomb, Grafana, and Elastic. Send flag change events to any other URL with webhooks.
+Not included
+Included
+Included
+IDE plugins and Terraform
+:
+See and change flags from VS Code and IntelliJ. Manage flags and environments as code with the Terraform integration.
+Not included
+Included
+Included
+Enterprise integrations
+:
+Route approvals through ServiceNow or a custom approvals integration. Turn flag targeting on or off from third-party tools with flag triggers, and evaluate flags at the edge with Cloudflare, Akamai, or Fastly.
+Not included
+Not included
+Included
+Security and governance
+Security and governance features by plan
 Feature
 Developer
 Foundation
 Enterprise
-Support Response
-Discord Community (1 business day outage)
-Discord Community (1 business day outage)
-1 business day (8 hours outage)
-Support Level
-Bronze
-Bronze
-Silver (Gold/Platinum Available)
-Upgrade Available
-Not included
-Not included
-Available
-Product Uptime
-Not included
-Not included
-Gold/Platinum (99.99%)
-Customer Success Managers
-Not included
-Not included
-Included
-Professional Services
-Not included
-Available
-Recommended
-Advisory Sessions
-Not included
-Available
-Included
-LaunchDarkly Academy
+SAML SSO
+:
+Sign in to LaunchDarkly through your identity provider with SAML 2.0 single sign-on.
 Included
 Included
 Included
-Guided Onboarding Program
+SCIM and IdP team sync
+:
+Let your identity provider create, update, and deactivate members with SCIM, and turn on team sync to mirror IdP groups as LaunchDarkly teams.
 Not included
-Available
+Not included
 Included
-LaunchDarkly Certifications
+Roles
+:
+Assign built-in roles such as Reader, Writer, Admin, and Owner. Create your own roles from policies that allow or deny actions on resources such as flags, environments, and projects.
+Built-in roles
+Built-in roles
+Built-in and custom roles
+Audit log
+:
+See who changed what and when across flags, experiments, segments, and settings, with API access.
+30 days
+30 days
+Unlimited
+SOC 2, ISO 27001, GDPR, and encryption
+:
+LaunchDarkly undergoes an annual SOC 2 Type II audit, holds an ISO 27001 certification, and offers a Data Processing Agreement to support our customer's compliance requirements. Data is encrypted in transit with TLS and encrypted at rest. For customers with federal requirements, FIPS 140-3 validated encryption in transit is supported through LaunchDarkly's federal environment.
 Included
 Included
 Included
+HIPAA BAA
+:
+Sign a Business Associate Agreement (BAA) with LaunchDarkly to send protected health information in contexts and flag targeting rules. Subject to eligibility requirements.
+Not included
+Not included
+Included
+FedRAMP and EU data residency
+:
+Accounts run on our US commercial instance by default. If you need EU data residency, you can choose our EU instance, hosted in AWS Frankfurt. If you need FedRAMP compliance, our federal instance is available. Some features and integrations aren't available on the EU and federal instances. Subject to eligibility requirements.
+US
+US
+US, EU, or US Federal
+Privacy controls
+:
+Mark attributes as private so LaunchDarkly doesn't store their values or include them in events. Session replay offers SDK primitives to obfuscate and redact sensitive data, so it isn't sent to LaunchDarkly. Admins can turn off LaunchDarkly generative AI features for the whole account from Security settings. AI for Support tickets has a separate setting.
+Included
+Included
+Included
+Support and services
+Support and services features by plan
+Feature
+Developer
+Foundation
+Enterprise
+Discord community
+:
+Ask questions, share tips, and get help from other LaunchDarkly users in our Discord community.
+Included
+Included
+Included
+Support requests
+:
+Open a support ticket from the app or by email, or reach our support team in Slack where your plan includes it.
+In-app, Email
+In-app, Email
+In-app, Email, Slack
+Uptime SLA
+:
+Our monthly uptime commitment for the LaunchDarkly service.
+Not included
+Not included
+Available with paid support
+Customer success manager
+:
+A customer success manager owns your onboarding and success plan.
+Not included
+Not included
+Included
+Professional services
+:
+Our global team of experts helps you implement, migrate to, and scale LaunchDarkly, from onboarding your first teams to designing your release process.
+Not included
+Add-on
+Included
+LaunchDarkly Academy and certifications
+:
+Learn at your own pace with LaunchDarkly Academy's learning paths and courses, from feature flag basics to Experimentation and Agent configs.
+Included
+Included
+Included
+Frequently asked questions
+How much does LaunchDarkly cost?
+LaunchDarkly has three plans. Developer is free every month. Foundation includes the same free usage, then charges $10 per service connection and $8.33 per 1,000 client-side monthly active users (MAU) a month billed yearly, or $12 and $10 billed monthly. Enterprise pricing is custom and sized in your contract.
+Is there a free version of LaunchDarkly?
+Yes. The LaunchDarkly Developer plan is free every month and is never billed. It includes unlimited seats and flags, 5 service connections, 1,000 client-side MAU, and 5,000 AI runs. It also includes 5,000 session replays, 5,000 errors, 10 million trace spans, and 10 million log lines. Upgrade to Foundation when you hit a limit.
+How much does LaunchDarkly cost for a small team?
+On the LaunchDarkly Foundation plan, 10 service connections and 2,000 client-side MAU cost $58.33 a month billed yearly, or $70 a month billed monthly. That's 5 connections over the free 5 at $10 each billed yearly or $12 each billed monthly, plus 1,000 MAU over the free 1,000 at $8.33 billed yearly or $10 billed monthly. Seats and flags are unlimited at no extra cost.
+Does LaunchDarkly charge per seat?
+No. Every LaunchDarkly plan includes unlimited seats with no per-seat fees, so you can invite your whole team. Pricing is based on usage, such as service connections and client-side monthly active users, not on how many people use LaunchDarkly.
+What is LaunchDarkly pricing based on?
+LaunchDarkly pricing is based on usage: service connections and client-side monthly active users (MAU), plus AI runs and observability data above the free amounts. Seats, flags, and flag evaluations aren't billed, and experiments on SDK events have no extra charge. Warehouse-native experiments need the Data Export add-on.
+What is a service connection?
+A service connection is one server-side SDK connected to one environment, averaged over the month. Every replica, worker, and staging environment counts.
+Do local development and CI count as LaunchDarkly service connections?
+Not if you use the LaunchDarkly CLI's dev server. It serves flags from a local process, so laptops and CI pipelines pointed at it don't add service connections. Without it, every development or CI environment that connects to LaunchDarkly counts as a service connection.
+What counts as a client-side monthly active user (MAU)?
+Each unique user or device that a LaunchDarkly client-side or mobile SDK evaluates flags for in a month counts as one client-side MAU. Developer includes 1,000 free. On Foundation, extra MAU cost $8.33 per 1,000 a month billed yearly, or $10 monthly.
+What is an AI run in LaunchDarkly?
+An AI run is one LLM call your app makes through a LaunchDarkly Agent config, or one judge evaluation. Tokens and traces don't count, and an online eval uses two runs because it scores a live response. Developer includes 5,000 free runs a month, and Foundation charges $5 per 1,000 after that.
+Does LaunchDarkly include observability?
+Yes. Every LaunchDarkly plan includes session replay, error monitoring, logs, and distributed traces for your apps and the LLM calls inside them. Developer includes 5,000 session replays, 5,000 errors, 10 million trace spans, and 10 million log lines free each month. Data is kept for your plan's retention period, and you can extend it.
+How much does LaunchDarkly observability cost past the free amounts?
+On LaunchDarkly Foundation, after the free amounts, session replays start at $2.92 per 1,000 and errors at $0.25 per 1,000, billed yearly, with lower rates at higher volume. Trace spans and log lines cost $1.25 per million billed yearly, or $1.50 monthly.
 Resources to get started.
 Check out the blog.
 Blog
@@ -874,7 +956,6 @@ Docs home
 Feature flags Quickstart
 AgentControl Quickstart
 API docs
-Flagship engineering blog
 Take control of your code and agents at runtime.
 Control releases, experiments, and AI behavior in prod.
 Free trial

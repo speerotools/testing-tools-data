@@ -1,55 +1,16 @@
 # https://docs.monetate.com/docs/integrations
-Integrations Documentation | Monetate KB
+Integrations
+For AI agents: the docs index is at https://docs.monetate.com/llms.txt. Append .md to any documentation page URL to get its markdown version.
+Jump to Content
+Guides
+Guides
 Release Notes
 Developer Hub
 Support
 Monetate Platform
-Monetate Knowledge Base
-Home
-Account Maintenance & Support
-Settings
-Refine
-Getting Started with Monetate
-Platform Introduction
-Monetate Experiences
-Supplemental Resources
-Search, Discovery, & Merchandising
-Product Recommendations
-Personalized Search
-Dynamic Bundles
-Product Finder
-Social Proof
-Product Badging
-Testing & Personalization
-A/B Testing
-Dynamic Testing
-Automated Personalization
-Platform Capabilities
-Building Actions
-Targeting Customers
-Identifying Audiences
-Content Manager
-Content Builder
-Custom Variables
-Feature Flags
-MONET AI
-Data & Reporting
-Customer Data
-Product Data
-Analytics
-Measuring Events
-Account Maintenance & Support
-Settings
-Support
-Certifications Training
-Platform Foundations Training
-Builders Expert Training
-Merchandiser Training
-Master Monetate in 30 Minutes
-Release Notes
-Archives
-Home
-Glossary
+Jump to Content
+Guides
+Integrations
 Getting Started with Monetate
 Platform Introduction
 Types of Implementations
@@ -322,9 +283,13 @@ Custom Variables
 Custom Variables Overview
 Define a Custom Context Variable
 Feature Flags
+Feature Flags Overview
+Create a Feature Flag
+Enable a Flagged Feature
 MONET AI
 MONET Assistant
 Getting the Most Out of the MONET Assistant
+MONET Assistant Usage Policy
 Data & Reporting
 Customer Data
 Onboarding Customer Data
@@ -344,10 +309,10 @@ Update a Customer Dataset via SFTP
 Update Customer Data via the Data API
 Customer Datasets FAQ
 ID Collectors and Customer View
-Configure a Customer View
 ID Synchronization
-Cross-Device Testing
+Configure a Customer View
 Client-Side ID Collectors
+Cross-Device Testing
 Create an ID Collector
 ID Collectors and Customer View FAQ
 Consumer Data Privacy
@@ -447,7 +412,6 @@ Install Monetate Inspector
 Configure Single Sign-On
 Manage First-Party Proxies
 Connect Shopify Checkout Extensibility to Monetate
-Integrate with AgilOne
 Markets
 Markets Overview
 Create a Market
@@ -482,7 +446,6 @@ Build an Automated Personalization Experience
 Build a Full-Page Test Experience
 Build a Full-Page Test Experience for Redirect with Persistent Parameters
 Build a Multivariate Test Experience
-Experience Design Webinar
 Section 4: Analytics & Reporting
 Real-Time Counts
 Dynamic Testing Experience Results
@@ -559,7 +522,7 @@ Review and Analyze
 Iterate
 Section 21: Platform Foundations Knowledge Assessment & Certification
 Take the Platform Foundations Knowledge Assessment
-Platform Essentials Practical Assessment Training Video
+Platform Essentials Practical Assessment
 Builders Expert Training
 Section 1: HTML Elements
 Commonly Used HTML Tags
@@ -716,26 +679,20 @@ Archives
 2019
 2018
 2017
-Home
+Powered by
 Account Maintenance & Support
 Settings
 Integrations
-Articles
 Integration Tools
-The Integration page in the Monetate platform settings contains several tools to help you get started. Click the settings icon and then select Integration to access it. Third-Party Analytics In addition to the analytics ...
 Install Monetate Inspector
-Recent updates to Safari Intelligent Tracking Prevention (ITP) block third-party cookies on your website. This update means that Preview Mode and the Monetate Inspector may not work in Safari. Monetate has developed an alternative ap...
 Configure Single Sign-On
-There are many reasons why your company may want to use your in-house identity provider (IDP) to authenticate users in the Monetate platform, most of which focus on security initiatives: It allows for different permission levels in...
 Manage First-Party Proxies
-You must have the Administrator or Experience Manager role in the Monetate platform to access the First-Party Proxy tab. As ad-blocking browser extensions, such as Adblock Plus and Ghostery, and browsers' native ad-blockin...
 Connect Shopify Checkout Extensibility to Monetate
-This content is for Monetate clients that are also Shopify Plus clients. Shopify has announced that on August 13, 2024, it will no longer support its checkout.liquid layout on its clients' information, shipping, and paymen...
-Integrate with AgilOne
-Within the Monetate platform you can use a wizard to upload a CSV file and determine various field types to create a customer dataset schema, after which you can then upload a full file to create the dataset. When you integrate your...
-Employee Login
-Copyright © 2025 Monetate. All Rights Reserved |
-Terms & Conditions
-|
-Website Privacy Policy
-|
+Updated
+6 days ago
+Settings
+Integration Tools
+Did this page help you?
+Yes
+No
+Copy Page

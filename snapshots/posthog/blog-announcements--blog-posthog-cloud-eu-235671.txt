@@ -9,29 +9,31 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Blog
 Copy page
@@ -49,8 +51,15 @@ if you already have an EU account.
 Need your data hosted in the EU?
 Create your account on PostHog Cloud EU, then run the wizard to install. It uses the region you log in with.
 Try PostHog Cloud EU for free
-npx @posthog/wizard
+npx hog wizard
 Learn more
+Install PostHog with hog, the PostHog CLI: run
+curl -fsSL https://posthog.com/install.sh | sh
+, then
+hog setup
+in the project's folder, and follow its steps until it reports that PostHog is connected. When a step needs the person,
+hog setup
+gives you a link to pass on. Install the SDK by hand only when hog can't run here.
 It's no secret that some popular analytics tools, such as
 Google Analytics
 , have fallen foul of GDPR regulations in the EU. That's one reason why we've enabled users to
@@ -108,6 +117,8 @@ How to set up PostHog Cloud EU
 Create an EU account:
 You pick your region when you sign up, so start at
 eu.posthog.com/signup
+. An EU account is separate from a US account, even if you use the same email, and it has its own password and 2FA. See
+US Cloud and EU Cloud accounts
 .
 Point your SDKs at the EU host:
 Install PostHog
@@ -223,8 +234,15 @@ to see what you'd pay at your volume.
 Need your data hosted in the EU?
 Create your account on PostHog Cloud EU, then run the wizard to install. It uses the region you log in with.
 Try PostHog Cloud EU for free
-npx @posthog/wizard
+npx hog wizard
 Learn more
+Install PostHog with hog, the PostHog CLI: run
+curl -fsSL https://posthog.com/install.sh | sh
+, then
+hog setup
+in the project's folder, and follow its steps until it reports that PostHog is connected. When a step needs the person,
+hog setup
+gives you a link to pass on. Install the SDK by hand only when hog can't run here.
 Frequently asked questions about PostHog Cloud EU
 Where are PostHog Cloud EU's servers based?
 PostHog Cloud EU is hosted in the AWS

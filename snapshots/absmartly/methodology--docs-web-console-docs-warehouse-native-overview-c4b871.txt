@@ -30,6 +30,16 @@ Product Documentation
 Warehouse Native
 Warehouse Native Overview
 On this page
+For AI agents: this page is available as Markdown at
+https://docs.absmartly.com/docs/web-console-docs/warehouse-native/overview.md
+. The full documentation index is at
+https://docs.absmartly.com/llms.txt
+.
+Copy page
+Copy page as Markdown
+View as Markdown
+Open in Claude
+Open in ChatGPT
 Warehouse Native
 ABsmartly's Warehouse Native mode lets you run experiment analysis directly inside your own data warehouse. Instead of sending event data to ABsmartly's cloud for processing, you point ABsmartly at your existing warehouse tables and it computes results where your data already lives.
 Why Warehouse Native?
@@ -48,6 +58,9 @@ With Warehouse Native, ABsmartly handles experiment assignment, management, stat
 You configure a
 data source
 that connects ABsmartly to your warehouse, map your tables to ABsmartly's expected schema, and set a refresh schedule. ABsmartly then queries your warehouse on that schedule to compute experiment results.
+When the built-in metric types can't express what you need, you can write a
+Custom SQL metric
+: your own query, run on your connected warehouse.
 Two modes: Hybrid and Fully
 ​
 Warehouse Native comes in two flavors, depending on how much of your data you want to keep in your own warehouse:
@@ -105,6 +118,9 @@ two modes
 Get Started guide
 to connect your warehouse, map your tables, and configure data freshness.
 Edit this page
+Last updated
+on
+Dec 23, 2026
 Previous
 Creating an experiment using the ABsmartly LaunchPad
 Next

@@ -5,6 +5,7 @@ Get Started
 Products
 Admin
 Developers
+Early Access
 Search docs…
 ⌘ K
 /
@@ -74,9 +75,14 @@ company_id
 is to reduce load on your customer support team. The support team can more easily track which accounts have which features enabled. Either way, make sure the Stable Unit Treatment Value Assumption (
 SUTVA
 ) holds for whatever bucketing unit you choose to best ensure inference.
+Early Access
+This feature is in Early Access. During this time, aspects of the functionality may still be developed, and this documentation may not always be up to date. If you have any questions, contact
+Amplitude Support
+.
+Early Access
 If your organization has purchased the
-Accounts add-on,
-you may perform bucketing and analysis on groups rather than users.
+Accounts add-on
+, you can perform bucketing and analysis on groups rather than users.
 Allocate users
 After you create your variants, decide how many of your users receive them. You can roll your experiment out to your entire user base, or to a fraction of them. Specify how many users in your experiment receive the control experience and how many receive your variants. You can define specific user segments to include or exclude from your experiment, and you can even choose a specific experience for individual user or device IDs.
 Activate your experiment
@@ -130,26 +136,11 @@ Decide who receives the variant
 Allocate users
 Activate your experiment
 Analyze your results
-Products
-Data
-Analytics
-Session Replay
-Zoning Insights
-Heatmaps
-Amplitude AI
-Agent Analytics
-Wave
-AI Assistant
-Web Experiment
-Feature Experiment
-Guides and Surveys
-More
 Get Started
+Products
 Admin
 Developers
-SDKs
-APIs
-CLI
+Early Access
 Overview
 Get Started
 Overview

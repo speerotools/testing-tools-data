@@ -1,0 +1,204 @@
+# https://docs.kameleoon.com/developer-docs/apis/automation-api-rest/quick-reference
+Automation API quick reference - Kameleoon Documentation
+Documentation Index
+Fetch the complete documentation index at:
+/llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
+Kameleoon Documentation
+home page
+Welcome
+User manual
+Developer docs
+MCP
+SDKs
+APIs
+Integrations
+Log In
+Kameleoon login
+Kameleoon login
+Search...
+Navigation
+API reference
+Automation API quick reference
+Search...
+⌘
+K
+Kameleoon Academy
+Slack Community
+Product updates
+Kameleoon Academy
+Slack Community
+Product updates
+APIs
+Overview
+Activation API JS
+Automation API REST
+Get started
+Kameleoon application file integrity
+API reference
+Quick reference
+Account
+Audience
+Custom data
+Data API request stats
+Experiment
+Feature flag
+Goal campaign
+Goal
+Health checks
+Image
+Key moment
+Key page
+MTU
+Personalization
+Personalization rule
+Project theme config
+Raw Export
+Recommender block
+Referrer
+Data
+Segment
+Site
+Studio recommender block
+Widget studio
+Tag
+Takeaway
+Takeaway comment
+Targeting rule
+Widget
+Theme
+Variation
+Widget studio template
+Widget template setting
+Tutorials
+Versioning
+Changelog
+Data API REST
+Product recommendation API REST
+English
+API reference
+Automation API quick reference
+Copy page
+Copy page
+Key facts, setup, rate limits, common mistakes, and guides for the Kameleoon Automation API.
+Copy page
+Copy page
+The Automation API is a REST API that performs nearly every action available in the Kameleoon app from your own software. Your code can manage experiments, goals, segments, and feature flags, and it can read experiment results.
+Key facts
+Type
+REST API, following REST conventions.
+Base URL
+https://api.kameleoon.com
+Authentication
+OAuth 2.0, with the client credentials flow or the authorization code flow. See
+Authentication
+.
+Rate limits
+Applied per user access token. See
+Rate limiting
+.
+Status codes
+See
+HTTP status codes
+.
+Changes
+Kameleoon might change endpoints and parameters in new versions. Follow the
+changelog
+for planned changes.
+When to use it
+Use the Automation API when
+Your software creates or changes Kameleoon objects, such as experiments, goals, segments, or feature flags.
+Your code connects Kameleoon to a Git repository to manage variation code.
+You build a custom dashboard that shows experiment results.
+Don't use the Automation API when
+You make high-frequency calls for every visitor on your website. The API doesn’t support high request volumes. Use the
+Data API
+for per-visitor data instead.
+Setup
+1
+Get your credentials
+Get your
+client_id
+and
+client_secret
+from
+API credentials
+.
+2
+Get an access token
+Send your credentials to
+https://api.kameleoon.com/oauth/token
+to get an access token. See
+Client credentials flow
+.
+3
+Send requests with the token
+Send the access token as a Bearer token in the
+Authorization
+header of each request. Use HTTPS for every request.
+Common mistakes
+Migrated personalization changes don't reach the public script
+A
+PATCH
+request to a variation of a migrated personalization returns
+200
+, but Kameleoon doesn’t regenerate the public script.
+Fix:
+Save the personalization in the Kameleoon app. Manage migrated personalizations in the app until the API supports them. See the
+Get started
+warning for details.
+A token request returns 401 Unauthorized
+Your code sends a
+client_id
+and
+client_secret
+that Kameleoon rejects, even for an account with the Admin role.
+Fix:
+Copy the
+client_id
+and
+client_secret
+again from
+API credentials
+. If the secret is wrong, click
+Generate a new Client-Secret key
+and use the new value.
+A request returns 403 Forbidden when it changes a feature flag
+Each set of API credentials belongs to a Kameleoon user account. The request runs with that user’s roles, and the user lacks the permission for the change.
+Fix:
+Give the user a role that allows the change. Managing flag configuration needs the Admin, Technical, or Production role. Turning a flag on or off needs the Admin or Production role. See
+User roles
+.
+A script gets 429 responses across many experiments
+A script makes requests in a tight loop, which exceeds the rate limits.
+Fix:
+Space out the requests, cache the responses, and reuse your access token, which stays valid for 2 hours. See
+Rate limiting
+.
+What you can do with the Automation API
+Each guide covers one task with the Automation API.
+Create a new experiment
+Create a multivariate experiment
+Create a segment to target visitors by page URL
+Add and edit JavaScript in a variation
+Retrieve experiment results
+Manage feature flags and rollout rules
+Filter results with paramsIO
+Get feature flag activity logs
+Create multiple accounts at once
+Was this page helpful?
+Yes
+No
+⌘
+I
+On this page
+Back to top
+Key facts
+When to use it
+Setup
+Common mistakes
+What you can do with the Automation API

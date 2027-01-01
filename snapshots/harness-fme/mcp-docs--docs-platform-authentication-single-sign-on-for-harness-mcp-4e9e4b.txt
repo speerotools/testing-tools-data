@@ -40,11 +40,15 @@ Platform Access Control
 Delegates
 Secrets
 Connectors
+HarnessID
+LIMITED GA
 Governance
 Status Portal
 Pipelines
 Variables & Expressions
 Notifications, Alerts, & Banners
+Log streaming
+NEW
 Triggers
 Tags
 Security
@@ -106,8 +110,6 @@ SSO
 Mcp
 Single Sign-On (SSO) for Harness MCP
 Learn how to add an additional ACS URL or redirect URI in your Identity Provider to enable Harness MCP login via SAML or OIDC.
-Manual
-Interactive
 Sign in to the
 Okta Admin Console
 .
@@ -184,8 +186,6 @@ to set this up if needed.
 Administrative access to your Identity Provider.
 Configure SAML for Harness MCP
 Before you update your Identity Provider, retrieve the MCP ACS URL from your Harness SAML configuration.
-Manual
-Interactive
 Sign in to Harness.
 Go to
 Account Settings
@@ -211,8 +211,6 @@ Okta
 Ping Identity
 and add the MCP ACS URL.
 Microsoft Entra ID (Azure AD)
-Manual
-Interactive
 Sign in to the Azure portal.
 Go to
 Microsoft Entra ID
@@ -251,7 +249,7 @@ and add each additional endpoint with an index value. Each URL must have a uniqu
 Index
 , and the MCP URL must use a higher index than your Harness platform login URL.
 Manual
-Interactive
+OIN app
 Sign in to the
 Okta Admin Console
 .
@@ -326,6 +324,58 @@ Additional Reply URL for MCP
 Copy from Harness SAML config
 Harness MCP login
 Both URLs are required. Removing the SAML Endpoint URL disables Harness platform login. Removing the MCP URL disables MCP login.
+If your Okta app was added from the Okta Integration Network (OIN) catalog instead of built manually, your app uses
+Additional ACS URL
+fields under
+Advanced Sign-on Settings
+instead of
+Other Requestable SSO URLs
+.
+Sign in to the
+Okta Admin Console
+.
+Go to
+Applications
+>
+Applications
+.
+Select your Harness OIN app.
+On the
+Sign On
+tab, select
+Edit
+next to
+Advanced Sign-on Settings
+.
+Leave
+Additional ACS URL 1
+unchanged. For now, this field keeps your app's own SSO URL and is still required for SP-initiated sign-in to the Harness platform.
+In
+Additional ACS URL 2
+, enter the
+Additional Reply URL for MCP
+value copied from Harness.
+Select
+Save
+.
+Do not select
+Add Entity Id
+on the Harness SAML provider to set a custom SP entity ID for the OIN app. Harness MCP login through the HarnessIDP broker expects the default entity ID,
+app.harness.io
+. Setting a custom entity ID, including one copied from Okta, causes Okta to reject the MCP sign-in request with a
+400
+error.
+After configuration, your Okta OIN app has the following URLs:
+Field
+Value
+Purpose
+Additional ACS URL 1
+Your existing Okta app SSO URL
+SP-initiated sign-in to the Harness platform
+Additional ACS URL 2
+Additional Reply URL for MCP, copied from Harness
+Harness MCP login
+Additional ACS URL 1 is required for now. A future change to the Harness login flow may remove this requirement; this page will be updated when that change ships.
 Troubleshooting
 If MCP sign-in through Okta returns a
 404
@@ -351,6 +401,26 @@ Index
 The MCP URL exactly matches the
 Additional Reply URL for MCP
 value displayed in Harness.
+If MCP sign-in through Okta returns a
+400
+, the cause is a mismatched SP entity ID on the Harness SAML provider. In Harness, go to
+Account Settings
+>
+Security and Governance
+>
+Authentication
+, open your SAML provider, and confirm
+Add Entity Id
+is cleared. If it is selected, clear it or set the value to
+app.harness.io
+.
+If you use the OIN app, also confirm the MCP URL is entered in
+Additional ACS URL 2
+under
+Advanced Sign-on Settings
+.
+Other Requestable SSO URLs
+does not apply to OIN apps.
 Ping Identity (PingOne)
 PingOne supports multiple ACS URLs for a single SAML application and automatically selects the appropriate URL during authentication.
 Sign in to the
@@ -383,8 +453,6 @@ Do not modify any other SAML settings, including certificates, Entity IDs, signi
 Configure OIDC for Harness MCP
 This section explains how to add the MCP redirect URI to your Identity Provider for OIDC authentication.
 If your Harness account uses OpenID Connect (OIDC), add the MCP redirect URI to your Identity Provider.
-Manual
-Interactive
 Sign in to Harness.
 Go to
 Account Settings
@@ -403,8 +471,6 @@ Copy the value from
 Additional Reply URL for MCP (Optional)
 .
 Microsoft Entra ID (Azure AD)
-Manual
-Interactive
 Sign in to the Azure portal.
 Go to
 Microsoft Entra ID
@@ -497,18 +563,27 @@ to a higher value, such as
 1
 .
 Why does MCP sign-in return a 400 Bad SAML request in Okta?
-Okta can reject the MCP sign-in request with a
-400 Bad Request
-and the message
-Bad SAML request
-. The cause is not confirmed. In the Okta Admin Console, go to
-SAML Settings
-and confirm that:
+This is caused by a mismatched SP entity ID. If your Harness SAML provider has
+Add Entity Id
+selected with a custom value, Okta rejects the AuthnRequest sent by the HarnessIDP broker with a 400. In Harness, go to
+Account Settings
+>
+Security and Governance
+>
+Authentication
+, open your SAML provider, and clear
+Add Entity Id
+so the entity ID reverts to the default,
+app.harness.io
+.
+If the entity ID is already set to the default, confirm that:
 Allow this app to request other SSO URLs
-is enabled.
-The MCP URL under
-Other Requestable SSO URLs
-exactly matches the
+is enabled (manual app), or, for an OIN app, that
+Additional ACS URL 2
+under
+Advanced Sign-on Settings
+is set.
+The MCP URL exactly matches the
 Additional Reply URL for MCP
 value displayed in Harness.
 If the error persists after these checks, contact Harness Support and include the time of the failed sign-in attempt and your Okta SAML settings.
@@ -532,7 +607,7 @@ Single Sign-On (SSO) with OpenID Connect (OIDC)
 Next
 Two-factor authentication
 Last updated
-22 days ago
+1 day ago
 Was this helpful?
 Resources
 Sign up

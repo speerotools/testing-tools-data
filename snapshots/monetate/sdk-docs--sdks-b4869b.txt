@@ -1,21 +1,93 @@
 # https://developer.monetate.com/sdks
-Get Started with Monetate SDKs - Monetate SDKs
+Getting Started with Monetate SDKs
+For AI agents: the docs index is at https://developer.monetate.com/llms.txt. Append .md to any documentation page URL to get its markdown version.
+Jump to Content
+Guides
+API Reference
+Guides
+Release Notes
 Knowledge Base
 Support
-Monetate Platform Login
-Home
+Monetate Platform
+Jump to Content
+Guides
+API Reference
+Getting Started with Monetate SDKs
 Get to Know Monetate
+Monetate Core Components
+Types of Implementations
+Browser Privacy and Monetate
 JavaScript API
+Getting Started with the JavaScript API
+Baseline Implementation
+Baseline API Call Matrix
+Test an Implementation
+ID Workaround for Safari Intelligent Tracking Protection
+Page Retracks
+Troubleshooting an 'Unknown' Track
+Integrate with Third-Party Analytics
+Code Samples for Third-Party Analytics Integrations
+Method Calls
+Method Calls and Monetate Features Unlocked
+Example Implementations by Page Type
+trackData
+setPageType
+addCategories
+addBreadcrumbs
+addProducts
+addProductDetails
+addCartRows
+addPurchaseRows
+addConversionRows
+setCustomVariables
+trackEvent
+addPollForElement
+addSearch
+setDebug
+removeDebug
+addCruiseSearch
+addCruiseReview
+addCruiseBooking
+addHotelSearch
+addHotelReview
+addHotelBooking
+addFlightSearch
+addFlightReview
+addFlightBooking
+Getting Started with the Monetate Travel API
+Programmatically Download Session Stream Files
+Making Use of Session Stream Data
+Getting Started with Feature Flags
+Create a Feature Flag
+Enable a Flagged Feature
+Integrate with Shopify
+Connect Shopify Checkout Extensibility to Monetate
+Monetate JavaScript API FAQ
 Engine API
+Getting Started with the Engine API
+Calling the Engine API
+Request Requirements
+User Identity Persistence in Requests
+Context vs Events for Analytics
+Managed Impressions
+Request Filtering
+Annotated Example Engine API Request
+Engine API and Caching Rules
+Implement Third-Party Analytics
+Target, Event, & Condition Mapping
+WHO Targets in Omnichannel Experiences
+Preview an Omnichannel Experience
+Omnichannel Recommendations Action Requests
+Omnichannel Recommendations Reporting Requests
+Omnichannel Personalized Search Action Request
+Omnichannel Dynamic Bundle Action Request
+Omnichannel Product Badging Action Request
+Omnichannel Social Proof Action Requests
+Best Practices for Omnichannel Experiences
+Programmatically Download Session Stream Files
+Making Use of Session Stream Data
+Connect Monetate and Tealium AudienceStream
 SDKs
-Personalized Search API
-Auth API
-Data API
-Metadata API
-Data Privacy APIs
-Navigate through spaces
-Search
-K
 Getting Started with Monetate SDKs
 SDK Version updates
 Install the Monetate SDKs
@@ -33,38 +105,59 @@ React Web Event Code Samples
 React Native Event Code Samples
 iOS Event Code Samples
 Android Event Code Samples
-Actions
 Create a Banner Message Action
 Create an Image-Based Badging Action
 Create a Recommendations Action
 Create Social Proof Actions
 Create a Data Collection Action
 Create a No Action Handler
-Docs powered by
-Archbee
+Personalized Search API
+Getting Started with the Personalized Search API
+Calling the Personalized Search API
+Auto-Suggestions
+Personalized Site Search Queries
+Personalized Category Page Queries
+Retrieve and Apply Facets
+URL Redirects
+Analytics
+Auth API
+Monetate Auth API
+Introduction
+Token
+Refresh a Token
+Metadata API
+Get Interpretable Values with the Metadata API
+Monetate Metadata API
+Metadata
+List Custom Targets
+Get Custom Target Details
+List Page Events
+Get Page Event Details
+List Experience Details
+Get Experience Details
+List Experience Summaries
+Get Experience Summary Details
+List Accounts
+Get Account
+Data Privacy APIs
+Consumer Data Access API
+Consumer Data Privacy API
+Powered by
+SDKs
 Getting Started with Monetate SDKs
-Copy
 The Monetate SDK allows you to easily utilize the capabilities of the
 Engine API
-﻿
 . Using methods that simplify the API calls, you can create and run your experience quickly and with minimal effort. The SDK can be used for any channel, including Web, mobile apps, and single-page applications.
 In a traditional
 Monetate tag–based implementation
-﻿
 , Monetate is running in the browser and can directly manipulate the site by inserting, editing, or removing content via reusable actions. Monetate tag–based integrations are easy to deploy but can't be implemented in some channels such as mobile apps.
 The Engine API is a RESTful API that serves as a direct entry point to Monetate's decision engine. It can be used to access the decision engine in any channel. Passing and collecting data requires specific API calls and might be complicated for some applications.
 The Monetate SDK simplifies the API calls by acting as a translation layer to the Monetate decision engine. The SDK provides easy-to-use methods that send event data directly to the decision engine and receive the experience to serve. SDK implementations can be used in the same channels as Engine API implementations.
 Updated
-29 Apr 2026
-NEXT
+18 days ago
+Connect Monetate and Tealium AudienceStream
 SDK Version updates
-Docs powered by
-Archbee
-Docs powered by
-Archbee
-Copyright © 2025 Monetate. All Rights Reserved |
-Terms & Conditions
-|
-Website Privacy Policy
-|
-Release Notes
+Did this page help you?
+Yes
+No
+Copy Page

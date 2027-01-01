@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -76,7 +79,8 @@ Create a project
 Manage your projects
 Consent management
 Kai
-Kai
+Kai overview
+Use Kai with other MCP servers
 AI opportunity detection
 Get started
 Audiences — Key metrics
@@ -98,7 +102,7 @@ Enable AI Targeting on your goals to train a machine learning model that predict
 This article guides you through enabling AI Targeting for new or existing goals, selecting the right triggers for your audience, and tracking the initial learning phase of your model.
 Enable AI Targeting on an existing goal
 Click
-Settings
+Analytics
 >
 Goals
 .
@@ -119,7 +123,7 @@ Save
 .
 Enable AI Targeting when creating a new goal
 Click
-Settings
+Analytics
 >
 Goals
 .
@@ -184,8 +188,8 @@ After you enable AI Targeting, Kameleoon begins a learning phase before predicti
 7 days
 of data
 100,000 visits
-Both conditions must be met. For example, if your site receives 100,000 visits in a single day, the model still needs a full week of data. If your site receives 50,000 visits per week, training takes two weeks.
-Once training completes, the model activates on day 7 (D+7) and predictions become available on day 8 (D+8), after one day of prediction data has accumulated.
+Both conditions must be met. For example, if your site receives 100,000 visits in a single day, the model still needs a full week of data. If your site receives 50,000 visits per week, training takes 2 weeks.
+Once training completes, the model activates on day 7 (D+7) and predictions become available on day 8 (D+8), after 1 day of prediction data has accumulated.
 After activation, the model keeps learning: Kameleoon retrains it every 10 minutes as it collects new data points and analyzes more visits and conversions. To learn more, see
 How often the model and scores update
 .
@@ -235,6 +239,3 @@ Example: on-site personalization after cart abandonment
 Learning phase
 AI model status badges
 Next step
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

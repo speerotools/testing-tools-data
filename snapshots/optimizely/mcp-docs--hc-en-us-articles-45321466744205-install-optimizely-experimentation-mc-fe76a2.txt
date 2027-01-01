@@ -1,5 +1,6 @@
 # https://support.optimizely.com/hc/en-us/articles/45321466744205-Install-Optimizely-Experimentation-MCP-server
 Install Optimizely Experimentation MCP server - Experimentation Strategy docs
+llms.txt
 Search
 K
 Ask AI
@@ -20,7 +21,7 @@ Experimentation strategy
 ...
 Experimentation MCP server
 Install Optimizely Experimentation MCP server
-30 min
+36 min
 Copy
 Optimizely Web Experimentation
 Optimizely Personalization
@@ -42,8 +43,27 @@ Use of the Experimentation MCP server does not consume
 Mark credits
 ﻿
 .
-An AI client that supports remote MCP.
+A supported AI client. See
+Supported clients
+﻿
+.
 The MCP server is hosted by Optimizely. Authentication runs through OAuth 2.0 in your browser the first time you use an Optimizely tool.
+Supported clients
+The MCP server accepts connections only from AI clients whose OAuth callback (redirect) URL Optimizely has approved. A client that supports remote MCP fails to connect when its callback URL is not approved.
+Optimizely supports the following clients:
+Claude Code
+Claude Desktop
+Claude.ai
+Cursor
+Codex
+Visual Studio Code and GitHub Copilot
+Windsurf
+Amazon Quick (US East region only)
+The MCP server does not accept a manually configured client ID and client secret, such as credentials from a registered app. Use the default OAuth option of your client, which registers the client automatically.
+For a client that is not listed, see
+Other clients
+﻿
+.
 Claude Desktop (macOS or Windows)
 Open MCP configuration
 In Claude Desktop, go to
@@ -217,10 +237,38 @@ Verify
 Ask Windsurf,
 List my Optimizely projects.
 If you see your projects listed, configuration is complete.
-Other clients
-Any AI client that supports remote MCP can connect using the same server URL and OAuth flow. For clients not listed above (ChatGPT, OpenAI Codex, JetBrains IDEs, and others), follow your client's documentation for adding a custom remote MCP server and use:
+Amazon Quick (Quick Suite)
+Add the Optimizely server
+In Amazon Quick, add an MCP connector and enter the MCP server URL.
 https://exp.mcp.opal.optimizely.com/mcp
 ﻿
+Authenticate
+Select the
+Default OAuth app
+option and sign in with your Opti ID credentials. Amazon Quick registers itself with the Optimizely authorization server. You do not need an Optimizely API key, client ID, or user ID.
+Note
+Optimizely approved the Amazon Quick callback URL for the US East (N. Virginia) region only:
+https://us-east-1.quicksight.aws.amazon.com/sn/oauthcallback
+. If your Amazon Quick account uses a different Amazon Web Services (AWS) region, see
+Request support for a client
+﻿
+.
+Other clients
+A client that is not in the list of supported clients connects only after Optimizely approves its callback URL. Follow your client's documentation for adding a custom remote MCP server and use the following URL.
+https://exp.mcp.opal.optimizely.com/mcp
+﻿
+If the connection fails with an
+invalid_redirect_uri
+error, request support for your client.
+Request support for a client
+To request support for a client or an additional region, open a support case with
+Optimizely Support
+. Include the following information:
+The client name.
+The exact OAuth callback (redirect) URL the client uses. Optimizely matches URLs exactly, so wildcard patterns such as
+https://*.example.com/callback
+are not accepted. List the exact URL for each region or environment you need.
+Your Optimizely organization name.
 Remove the MCP server
 To disconnect the Experimentation MCP server from your AI client, remove the entry you added during configuration.
 Claude Code
@@ -281,12 +329,24 @@ Tools prefixed with
 exp_
 do not display
 This usually means authentication did not complete. Try invoking any Optimizely query to re-trigger the OAuth flow. If you have already authenticated but tools are still missing, remove and re-add the server, then authenticate again.
+The authorization fails with
+invalid_redirect_uri
+The error message reads
+redirect_uri ... does not match any allowed pattern
+. The MCP authorization server accepts registration only from callback URLs that Optimizely approved. The callback URL of your client is not on that list. This is expected behavior, not a configuration error.
+To resolve the error, see
+Request support for a client
+﻿
+.
+The authorization fails with
+Unknown client_id
+The MCP server does not accept a manually configured client ID and client secret. Remove them and use the default OAuth option of your client, which registers the client automatically.
 Queries return no results or an access error
 Confirm that your Optimizely account has access to at least one Feature Experimentation or Web Experimentation project. The MCP server only returns data for projects your account can access in the Optimizely UI. If your access is correct and queries still fail, contact
 Optimizely Support
 .
 Updated
-05 Nov 2026
+03 Dec 2026
 PREVIOUS
 Optimizely Experimentation MCP server quickstart
 NEXT

@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -35,6 +38,7 @@ Kameleoon MCP server
 Set up
 Set up MCP clients
 Connect Kameleoon to Claude and ChatGPT
+Agent skills
 Ask questions about Kameleoon
 Use Kameleoon documentation with AI
 Set up the Kameleoon Slack agent
@@ -71,6 +75,10 @@ Connect Kameleoon to Claude and ChatGPT
 .
 Step-by-step setup for each client is on
 Set up MCP clients
+. To combine the Kameleoon server with another MCP server, such as Airtable or Notion, in your own AI assistant, see the
+Airtable export guide
+and the other export guides. To use third-party tools in Kai, see
+Use Kai with other MCP servers
 .
 What you can do
 After you connect the server, your AI agent can interact with Kameleoon to:
@@ -384,6 +392,3 @@ Confirm changes that affect live traffic
 Data that takes time to prepare
 Token usage and plan considerations
 Rate limits
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

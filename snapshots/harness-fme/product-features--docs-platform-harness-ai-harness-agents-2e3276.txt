@@ -32,11 +32,15 @@ Platform Access Control
 Delegates
 Secrets
 Connectors
+HarnessID
+LIMITED GA
 Governance
 Status Portal
 Pipelines
 Variables & Expressions
 Notifications, Alerts, & Banners
+Log streaming
+NEW
 Triggers
 Tags
 Security
@@ -212,6 +216,11 @@ analysis succeeded, or false if it failed.
 connector
 :
 account.harnessLlm
+budget
+:
+"
+1
+"
 mcp
 :
 -
@@ -280,6 +289,16 @@ agent.with.max_turns
 Optional limit on agent iterations. Supply a string, such as
 "40"
 .
+agent.with.budget
+Optional per-run dollar budget for estimated model usage. Supply a string, such as
+"10"
+. Harness dynamically holds back the greater of 10% of the budget or the estimated cost of one final turn. When estimated spend reaches
+budget - reserve
+, Harness finishes in-flight work and makes one final tool-free model call before ending with
+budget_exceeded
+. The final agent result and output metadata remain available. Final estimated spend can slightly exceed the configured budget. Go to
+Set a per-run dollar budget
+to configure the budget.
 agent.with.output
 Not required for named pipeline variables. Tell the agent in
 Instructions
@@ -313,7 +332,7 @@ Worker Agent in Pipeline
 Next
 Release Agent
 Last updated
-29 days ago
+16 days ago
 Was this helpful?
 Resources
 Sign up

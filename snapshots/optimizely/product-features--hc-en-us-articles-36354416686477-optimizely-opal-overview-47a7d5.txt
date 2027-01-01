@@ -1,5 +1,6 @@
 # https://support.optimizely.com/hc/en-us/articles/36354416686477-Optimizely-Opal-overview
 Optimizely Mark overview - Mark (Agent Platform) docs
+llms.txt
 Search
 K
 Ask AI
@@ -28,6 +29,7 @@ Build
 Agents
 Skills
 Tools
+Agent SDK
 Quality
 Use
 Optimizely Mark chat
@@ -49,6 +51,7 @@ Secure
 Get started with Optimizely Mark for administrators
 Enable Optimizely Mark for non-Opti ID users
 Input guardrails
+Export Mark telemetry with OpenTelemetry
 Troubleshoot
 Agent activity logs
 Specialized agent logs
@@ -63,7 +66,7 @@ Optimizely Mark overview
 Copy
 Mark (Optimizely Agent Platform)
 ﻿
-is an agent orchestration platform that helps you work smarter across Optimizely One. Whether you create content, manage experiments, or analyze data, you can use
+is an agent orchestration platform that helps you work smarter across Optimizely One. Whether you create content, manage experiments, or analyze data, use
 Mark
 ﻿
 to automate tasks, surface insights, and guide decision-making.
@@ -99,9 +102,10 @@ uses
 Mark credits
 ﻿
 .
-What you can do with
+What
 Mark
 ﻿
+does
 Most interactions happen through
 Mark chat
 ﻿
@@ -115,7 +119,7 @@ Mark
 adapts to your role and needs. Use natural language to ask questions, generate content, or request help.
 Mark
 ﻿
-responds in real-time and remembers threads so you can pick up where you left off.
+responds in real-time and remembers threads so you pick up where you left off.
 ﻿
 The following are some examples of what
 Mark
@@ -240,7 +244,7 @@ Mark
 often presents the response in a canvas or in the
 Mark
 ﻿
-UI, where you can interact with and manage generated content or executed actions.
+UI. Interact with and manage generated content or executed actions there.
 ﻿
 Benefits of
 Mark
@@ -261,7 +265,7 @@ Simplify complexity
 – Let
 Mark
 ﻿
-manage workflows so you can focus on strategy.
+manage workflows while you focus on strategy.
 See
 Mark and AI features
 ﻿
@@ -328,7 +332,9 @@ Turn generative AI off across Optimizely applications
 ﻿
 .
 Updated
-01 Dec 2026
+11 Dec 2026
+NEXT
+Optimizely Mark and AI features
 Docs powered by
 Archbee
 Docs powered by

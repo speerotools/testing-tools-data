@@ -1,7 +1,7 @@
 # https://www.growthbook.io/platform/ai-native-development
 GrowthBook | Agent-Ready Feature Flags and Experimentation
-Live Group Demo | Led by a GrowthBook technical expert →
-Choose Your Date
+Live Jan 21: How Breeze Airways scaled experimentation with AI →
+Save your spot
 Products
 Product
 Experimentation
@@ -60,141 +60,125 @@ Start for Free
 Sign In
 Book a Demo
 Start for Free
-AI-Native Development
 AI-Native Feature Flags & Experimentation
-Now your agents can create flags, run experiments, and ship rollouts inside the same controls your team already uses. Works with Claude Code, Cursor, Codex, or any agent that speaks MCP, Agent Skills, or HTTP.
-Start for Free
-Request a Demo
+Go agent-native with GrowthBook
+Run GrowthBook from Claude Code, Cursor, Codex, or any agent that speaks MCP or HTTP. Agents create flags, run experiments, and ship winners through the same approvals, permissions, and audit log as your team.
+npx @growthbook/wizard
+Add GrowthBook to your project in one command
 Trusted by 4,000+ companies worldwide
-Connect any agent to GrowthBook in minutes
-View Agent Docs
-Read API Docs
+Work in GrowthBook from wherever you build
+Same backend, same permissions, same audit trail. The MCP server and Agent Skills are open source and use the same playbooks, so you can choose based on your setup, not what you need them to do.
+MCP Server
+Sign in with OAuth to our hosted server, or run it locally. Works in any MCP client, including chat apps without a terminal.
+MCP Server
+Agent Skills
+Open-source playbooks for Claude Code, Cursor, Codex, and any agentskills.io agent. Your agent runs GrowthBook the way our team would, with best practices built in and nothing to host.
+Browse Skills
+REST API
+Call GrowthBook from your own code. Build CI checks, internal tools, Slackbots, and custom agents that manage flags and experiments.
+API Docs
+Run the whole experiment loop from your agent
+The MCP server and Agent Skills give your agent GrowthBook's workflows, with guardrails built in. Describe the task, and it picks the right one.
+Browse All Skills on GitHub
 01
-Get a GrowthBook API Key
-Sign up for a free account or connect to your self-hosted instance. Generate an API key from account settings.
+Build behind a flag
+Wrap new code in a feature flag, with targeting and a rollout plan.
+Create a feature flag for the new search ranking algorithm, off by default.
 02
-Connect your agent
-Add the MCP server or install our skills so your agent runs guardrailed GrowthBook workflows out of the box.
-npx skills add growthbook/skills
+Launch an A/B test
+Design the test, pick metrics from your catalog, and start it.
+Design and launch an A/B test on the search ranking flag, measuring searches per user.
 03
-Prompt or script
-Ask your AI assistant to create flags, check experiments, analyze past experiments. No switching tabs.
-Use your agents from idea to clean-up
-Start for Free
-01
-Create feature flags and experiments
-Create a feature flag for the new search ranking algorithm.
-02
-Configure rollouts
-Add a 1% to 100% ramp schedule over two weeks to the search ranking flag.
-03
-Query your analytics
-Show me how DAU changed after the new search ranking launched, broken down by plan tier.
+Read the results
+Results are computed from your warehouse data.
+What are the results of the search ranking experiment? Should we ship the winner?
 04
-Decide and ship winners
+Ship the winner
+Conclude the test and roll the winning variation out to everyone.
 Conclude the search experiment with variation B as the winner and roll the flag to 100% B.
 05
-Clean up stale code
-Show me which feature flags are stale right now.
-Ship with AI speed your team can trust
-Your team and agents, in one place
-Agent drafts land in your team's review queue. Team rollouts show up in agent status checks. A single backend and source of truth means no reconciliation or drift.
-See Feature Flags
+Learn and clean up
+Check what past experiments found before the next one, and remove flags you no longer need.
+What have past search experiments taught us? Then show me which flags are stale.
+Proof
+Teams running experiments with agents
+How Fyxer used AI-powered experimentation to grow from $1M to $35M ARR
+“Experimentation is core to how Fyxer runs. GrowthBook gives us a way to measure what’s happening, learn from wins and losses, and avoid shipping every risky idea to 100%.”
+Kameron Tanseli, Head of Growth Engineering
+Read the Fyxer story
+Khan Academy uses GrowthBook to improve AI tutoring
+“A/B testing GenAI features has been an absolute game changer. Small changes can shift LLM output dramatically, and experiments are how we climb toward better quality. Experimentation went from feeling like a speed bump to becoming a safety net.”
+Kelli Hill, Ph.D., Senior Director, Data Insights
+Read the Khan Academy story
 The same guardrails for humans and agents
-Every agent action goes through the same approval workflows, role-based permissions, environment scoping, and audit logs your team already uses. No need to maintain a second guardrail system.
-See Approval Flows
-The full lifecycle, from wherever you work
-Create flags, configure ramps, run experiments, query analytics, conclude winners, and clean up stale code. Every stage works from the GrowthBook app, from your editor with MCP or skills, or from any HTTP client over REST.
-See Experimentation
-One warehouse-native platform for modern product development
-Experimentation
-Add rigorous experimentation to any feature flag in minutes.
-See Experimentation
-Feature Flags
-Ship features instantly, ramp safely rollout, scale without lag.
+Agents follow the same rules as your team. Every change they make goes through the permissions, approvals, and audit log you already use.
+Human in the Loop
+Agents handle routine work on their own. For the actions you pick, like publishing to production, they propose the change and a person approves it in GrowthBook.
+Changes start as drafts
+GrowthBook's Agent Skills put each flag change in a draft your team can review before it goes live. If you require approvals, agent drafts wait in the same queue as everyone else's.
+Know who asked
+Revision history, reviews, and webhooks show what an agent did and which teammate it acted for.
+Scoped, expiring access
+Give tokens fewer permissions than their owners, set expiration rules, and turn off a member's tokens.
+Use cases
+What teams do with agents in GrowthBook
+Ship AI-written code safely
+Wrap every new feature in a flag, ramp it gradually, and turn it off without a deploy.
 See Feature Flags
-Product Analytics
-Turn data into insights anyone can explore, act on, and share.
-See Product Analytics
-Customer testimonials
-“GrowthBook was a game-changer for our speed. We can launch new test iterations without code changes or app releases, and that has dramatically increased our experimentation velocity.”
-Alejandro Martí
-Engineering Manager, Lingokids
-“GrowthBook gave us a modern experimentation and release platform that actually fits how Dropbox works. We can run analytics directly on our data lake, roll features out safely in stages, and support teams across different stacks without duplicating data or tooling.”
-Alex Kalish
-Engineering Manager, Dropbox
-GrowthBook gives us a way to standardize experimentation while respecting the way Wikimedia projects actually work: open source, self-hosted, privacy-first, and deeply integrated with our existing data infrastructure.
-Adam Baso
-Principal Engineer, Wikimedia
-"A/B testing GenAI features has been an absolute game changer. Experimentation went from feeling like a speed bump to becoming a safety net."
-Kelli Hill, Ph.D.
-Senior Director, Data Insights, Khan Academy
-“People only see the wins, but there’s actually greater value in avoiding losses. We’ve stopped changes that could have cost millions.”
-Merritt Aho
-Digital Analytics Lead at Breeze Airways
-“GrowthBook has changed the way we think about experiments... It allowed us to uplevel our code, speed up decision-making, and focus on what we do best.”
-Diego Accame
-Director of Engineering, Upstart
-GrowthBook is the only platform that lets us automate analysis at this level. It gives us the flexibility to measure accurately and the speed to help teams learn every day.
-Andy Thäger
-Founder of Creatistas (toom partner)
-"Experimentation is core to how Fyxer runs. GrowthBook gives us a way to measure what’s happening, learn from wins and losses, and avoid shipping every risky idea to 100%."
-Kameron Jenkins
-Head of Growth Engineering, Fyxer
-“Experimentation showed what customers actually do rather than what we assume they’ll do.”
-Marek Maciusowicz
-Head of Engineering, Treatwell
-“Being able to turn a feature on and off with a flip of a switch is fantastic... That’s so much easier than having to do a deploy or a roll-back.”
-John Resig
-Chief Software Architect, Khan Academy
-“We don’t need any code changes, we don’t need an app release. We just configure the new tests and launch right away.”
-Filipa Batista
-Product Manager, Lingokids
-"We are always experimenting now. It’s a natural part of product development. This is due to GrowthBook and the ease of usage both in the UX and in the seamless integration with Snowflake/DWH."
-Fredrik Jørgensen
-Head of Insight, Retail Platform, Oda
-"GrowthBook's results speak for themselves. Every time we do a test, we see benefits for our audiences and our partners. These posters are our one shot, and we wouldn't want to fly blind."
-Senior Director
-Head of Insight, TodayTix
-“GrowthBook lets us build experiments exactly how we want. The ability to target based on culture and geography, as granular as needed, is a major win for us.”
-Eslam Samy
-Data Scientist, Floward
-“GrowthBook was a game-changer for our speed. We can launch new test iterations without code changes or app releases, and that has dramatically increased our experimentation velocity.”
-Alejandro Martí
-Engineering Manager, Lingokids
-GrowthBook gives us a way to standardize experimentation while respecting the way Wikimedia projects actually work: open source, self-hosted, privacy-first, and deeply integrated with our existing data infrastructure.
-Adam Baso
-Principal Engineer, Wikimedia
-GrowthBook is the only platform that lets us automate analysis at this level. It gives us the flexibility to measure accurately and the speed to help teams learn every day.
-Andy Thäger
-Founder of Creatistas (toom partner)
+Prove what AI-built features move
+Agents ship faster than teams can judge. Run every change as an experiment and measure it on your warehouse data.
+See Experimentation
+Test models and prompts on real metrics
+A/B test LLM providers, prompts, and model versions on user metrics, combined with trace data from Langfuse or Arize Phoenix (beta).
+See AI Software
+Plan with your whole experiment history
+Ask your agent to analyze past experiments and surface what won, what lost, and why.
+See Learnings
+Keep flag debt from piling up
+Let an agent find stale flags, remove them from your code, and archive them.
+Read the Cleanup Guide
+One platform for the whole loop
+Warehouse-native experimentation, feature flags, and product analytics in one place, for your team and your agents.
+See the Platform
+How it fits your stack
+See All Integrations
+Every path runs through one API, so agents get the same permissions and approvals as your team.
 FAQs
-What can my team and agents do with GrowthBook?
-GrowthBook is built agent-ready from the API up. Anything your team can do in the GrowthBook app, your agents can do through the MCP server or REST API. That includes creating and updating feature flags, managing revisions and approvals, configuring ramp schedules and targeting, setting up experiments from your org's templates, monitoring running experiments through the Decision Framework, querying product metrics and dashboards through MCP or REST, concluding experiments and shipping winners, and finding and archiving stale flags.
-What does "agent-native" mean for GrowthBook?
-An agent-native platform exposes the same surface to agents that it exposes to humans, with the same permissions and audit trail behind both. GrowthBook does that through an open MCP server and REST API that connect to the same backend as the visual app. Your agents are not a side channel. They are first-class users of the platform.
-Which AI tools are supported?
-Any AI tool that supports the Model Context Protocol works with the GrowthBook MCP server, including Claude Code, Cursor, VS Code, and Codex. For tools without MCP support, custom agents you build yourself, or any HTTP client, the REST API exposes the same functionality.
-What is MCP?
-MCP (Model Context Protocol) is a standard that connects AI models with external software, databases, workflows, and tools. GrowthBook launched the first open-source production MCP server for experimentation and product development in early 2025. It brings feature flags and testing into AI development environments so engineering teams can measure what they ship without breaking flow.
+How do I keep AI agents safe in production?
+GrowthBook applies the same controls to AI agents that it applies to your team: role-based permissions, scoped API keys, approval workflows, environment limits, and audit logs. Every agent action goes through these guardrails automatically. With human-in-the-loop mode, agents can propose risky changes, and a person approves them in GrowthBook before they go live.
+Can AI agents create feature flags and experiments in GrowthBook?
+Yes. Agents like Claude Code, Cursor, and Codex can create flags, add targeting, and turn a flag into an experiment through GrowthBook's MCP server and agent skills. Your agent can wrap new code in a flag as it writes it, so every feature ships behind one.
+Do I need the GrowthBook UI if my team works in Claude or Cursor?
+No, but it's there when you need it or if you’re running human-in-the-loop mode where a person must approve certain agent changes before they go live. Agents and the app share one backend, so a flag or experiment an agent creates shows up in GrowthBook right away. Engineers can work in their editor while PMs and analysts review the same flags and results in the browser.
+How does GrowthBook handle data privacy with AI development tools?
+GrowthBook takes privacy and security seriously. You can connect AI tools to GrowthBook in two ways, and both talk only to your GrowthBook instance:
+1. Remote MCP server (GrowthBook Cloud):
+Add the hosted URL to your AI tool and sign in with OAuth. You never put an API key in a config file. When you connect, you choose what the AI tool can do: read only, require your approval for risky changes, full access, or custom permissions.
+2. Local MCP server:
+Run the server on your machine with an API key or personal access token. Self-hosted teams can also run the official Docker image as their own remote endpoint on infrastructure they control.
+In both cases, the MCP server only sees the GrowthBook API calls your AI tool makes. The REST API works the same way. Your prompts and source code stay between you and the AI tool you connect, so review that tool's privacy policy separately.
 ‍
-What is the difference between the MCP server and the REST API?
-The MCP server works with agentic clients that support the Model Context Protocol, like Claude Code, Cursor, VS Code, and Codex. The REST API works with any programmatic method, including scripts, CI jobs, internal tools, and custom agents you build yourself. Both hit the same backend with the same permissions, approval flows, and audit trail. Most teams use both: the MCP server lives in their editor, and the REST API powers their automation.
 Does AI-native development work with self-hosted GrowthBook?
-Yes, both the MCP server and the REST API work with self-hosted GrowthBook. Point your API key at your instance URL instead of api.growthbook.io, and the same code that runs in the cloud runs on your hardware. See the
+Yes, both the MCP server and the REST API work with self-hosted GrowthBook. Point your API key at your instance URL instead of
+api.growthbook.io
+, and the same code that runs in the cloud runs on your hardware. See the
 self-hosting guide
 .
-How do I keep agents from doing the wrong thing?
-GrowthBook applies the same controls to AI agents that it applies to your team: role-based permissions, scoped API keys, approval workflows, environment limits, and audit logs. Every agent action through GrowthBook's MCP server or REST API goes through these guardrails automatically, with no extra configuration.
-What about data privacy and AI-native development with GrowthBook?
-GrowthBook takes privacy and security seriously. The GrowthBook MCP server runs locally on your machine. It connects only to your GrowthBook instance using your API key, with no telemetry and no third-party calls. The REST API works the same way. Your prompts and source code stay between you and the AI tool you connect, so review that tool's privacy policy separately.
-Do I need GrowthBook set up before I connect to AI tools?
-Yes. The MCP server connects to your GrowthBook instance, Cloud or self-hosted, to create and manage feature flags and experiments.
-Sign up free, then visit our
-MCP server docs
-for tool-specific setup instructions.
+What is the difference between the MCP server and the REST API?
+The MCP server works with agentic clients that support the Model Context Protocol, like Claude Code, Cursor, VS Code, and Codex. The REST API works with any programmatic method, including scripts, CI jobs, internal tools, and custom agents you build yourself. Both hit the same backend with the same permissions, approval flows, and audit trail. Many teams use both: the MCP server lives in their editor, and the REST API powers their automation.
+How do I see what my AI agents changed in GrowthBook?
+Changes an agent makes are recorded in GrowthBook's audit log, just like changes made in the app: what changed and when. Who it's credited to depends on how the agent connects. If it uses the hosted MCP or a personal access token, changes are recorded under your name. If it uses a shared organization API key, changes are recorded under the key's name, not a person. To trace every change back to the right person, give each person their own connection instead of sharing one key.
+‍
+Which AI tools are supported?
+Any AI tool that supports the Model Context Protocol works with the GrowthBook
+MCP server
+, including Claude Code, Cursor, VS Code, and Codex. For tools without MCP support, custom agents you build yourself, or any HTTP client, the REST API exposes the same functionality.
+What does "agent-native" mean for GrowthBook?
+An agent-native platform exposes the same surface to agents that it exposes to humans, with the same permissions and audit trail behind both. GrowthBook does that through an open-source MCP server and REST API that connect to the same backend as the visual app. Your agents are first-class users of the platform.
+Can we customize the AI skills for my team’s process?
+Yes. GrowthBook's agent skills are open source, so you can customize any skill and add your own steps, such as naming rules, required metrics, or a review checklist. Many teams build their own skills on top of GrowthBook's, then use them alongside the MCP server in Claude Code or Cursor.
 Ready to ship faster?
-No credit card required. Start with feature flags, experimentation, and product analytics — free.
+No credit card required. Start free with feature flags, experimentation, and product analytics.
 Get Started
 Book a Demo
 GrowthBook is the warehouse-native platform for experimentation, feature flags, and product analytics trusted by AI-native product teams at 4,000+ companies worldwide.
@@ -235,6 +219,7 @@ Slack Community
 Insights
 Customer Stories
 Get Started for Free
+GrowthBook Answers
 Company
 About
 Careers

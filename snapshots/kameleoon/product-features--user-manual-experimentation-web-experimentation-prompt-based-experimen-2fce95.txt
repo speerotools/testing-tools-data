@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -49,6 +52,7 @@ Best practices and safeguards
 Import designs from Figma
 Contentsquare X PBX integration
 PBX Ideate
+PBX Automate
 Graphic-based experiments
 Code-based experiments
 Configure and launch
@@ -94,7 +98,8 @@ Create a project
 Manage your projects
 Consent management
 Kai
-Kai
+Kai overview
+Use Kai with other MCP servers
 AI opportunity detection
 Get started
 Audiences — Key metrics
@@ -113,15 +118,16 @@ Copy page
 Copy page
 PBX Build
 is Kameleoon’s AI-powered experiment editor. You can use it to create AI-powered experiments in minutes by writing a simple prompt, with no coding needed.
-For a guided tour of prompt-based experimentation in Kameleoon, click
-here
+For a guided tour of prompt-based experimentation in Kameleoon, open the
+interactive demo
 .
+To have Kameleoon plan the goals, segment, trigger, and traffic split as well as the variation from one description, use
+PBX Automate
+in Kai instead. PBX Build keeps you in the PBX editor, step by step.
 Access the creation flow
-In the Kameleoon app, go to
-Experiences
->
-A/B Test
->
+In the Kameleoon app, click
+A/B test
+, and then click
 New experiment
 .
 If you use the Starter or Trial plan, the prompt-based interface opens automatically.
@@ -131,7 +137,11 @@ By Prompt
 You can’t use the Graphic editor to edit a variant that PBX generates. For more information, see the
 FAQ
 .
-Enter the required information and click
+Enter the required information. Optionally, write a hypothesis in the
+Hypothesis
+field. See
+Write a hypothesis
+. Then click
 Create
 .
 If you use PBX without the Kameleoon script installed, refer to the
@@ -251,7 +261,9 @@ The pasted content appears as native Figma layers.
 The copied layers work well for simple, mostly static variations. Variations with heavy interactive elements may not transfer cleanly. PBX captures only the component you built, not the full surrounding page.
 You can also start this flow from the experiment card in the
 Experiments dashboard
-.
+, which you open by clicking
+A/B test
+in the left sidebar.
 Undo a prompt
 Each prompt’s output includes an
 Undo
@@ -420,6 +432,3 @@ Preview on different devices
 Share your experiment
 Finalize the experiment
 FAQ
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

@@ -20,7 +20,7 @@ Statsig blog post on sample ratio mismatch
 for background.
 SRM is a signal that there may be unknown bias in the test. Unknown bias is a significant problem because, without a clear diagnosis of the imbalance, it's difficult to know how much the bias affects your results.
 SRM checks
-Statsig runs SRM checks on all experiments and feature gates as part of Health Checks (refer to
+Statsig runs SRM checks on all experiments and Feature Gates as part of Health Checks (refer to
 Health Checks
 ). Statsig uses a Chi-squared test to identify whether the split of users between groups indicates a sample ratio mismatch.
 Statsig automatically analyzes data by common dimensions that the Statsig SDK logs to identify potential drivers of SRM. These include sdk_type, sdk_version, reason, is_bot, browser_name, browser_version, os, os_version, and region. When the check reports an imbalance, select
@@ -100,6 +100,8 @@ Control Panel
 Early Access
 Data & Metrics
 Tutorials
+Build Your First Feature
+Create your first Dynamic Config
 Parameterizing your Code
 Device-Level Experiments
 Using Custom ID Types
@@ -142,5 +144,5 @@ Pets
 Terms
 Privacy Policy
 Contact Us
-© 2026 Statsig, LLC
+© 2027 Statsig, LLC
 Hello from Bellevue, WA

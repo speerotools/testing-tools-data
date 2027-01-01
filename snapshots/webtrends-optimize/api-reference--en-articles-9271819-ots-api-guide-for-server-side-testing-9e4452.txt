@@ -1,10 +1,10 @@
 # https://docs.webtrends-optimize.com/en/articles/9271819-ots-api-guide-for-server-side-testing
 OTS API Guide for Server Side testing | Webtrends Optimize Help Centre
 Copyright (c) 2023, Intercom, Inc. (
-[email protected]
+legal@intercom.io
 ) with Reserved Font Name "Montserrat". This Font Software is licensed under the SIL Open Font License, Version 1.1.
 Copyright (c) 2023, Intercom, Inc. (
-[email protected]
+legal@intercom.io
 ) with Reserved Font Name "Montserrat". This Font Software is licensed under the SIL Open Font License, Version 1.1.
 Skip to main content
 Raise a support ticket
@@ -557,10 +557,10 @@ POST https://ots.wtopt.io/control/[domainid]-[projectalias]
 You can, in this scenario, use the Server-Side option in the UI. This will remove the option for Project Location, which will be redundant.
 If you would like to request multiple experiments in a single API call, continue to use the Web Page option with a location. This can be a real URL or a fake/virtual one, whichever best keeps your response clean and limited to only the server-side experiments (so you're not artificially increasing pageview counts for your client-side experiments).
 Related Articles
-Available methods in the Web Client API (CAPI)
 Full Stack / Server-Side
 Mobile App Testing - Full Guide
 Server-side Testing in Optimize - An Introduction
+Tag Configuration overview
 Server Side 1.3
 Did this answer your question?
 Disappointed Reaction

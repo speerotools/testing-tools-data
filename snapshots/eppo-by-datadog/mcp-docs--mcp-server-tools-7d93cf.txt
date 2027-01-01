@@ -43,7 +43,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Sensitive Data Scanner
 Infrastructure
 Applications
@@ -51,7 +51,6 @@ Data
 Logs
 Security
 Outpace AI-powered attacks with unified security and observability
-Learn More
 Code Security
 Code Security
 Software Composition Analysis
@@ -74,7 +73,7 @@ AI & Data Security
 AI Guard
 Sensitive Data Scanner
 Digital Experience
-Optimize front-end performance and enhance user experiences
+Unify product and engineering insights around the journeys that matter most
 Digital Experience
 Product Analytics
 Experiments
@@ -237,6 +236,7 @@ Datadog Operator
 Dashboards
 Database Monitoring
 Datadog
+Supported Browsers
 Datadog Site
 DevSecOps
 Incident Management
@@ -291,6 +291,8 @@ Creating Access Policies
 Sharing Across Organizations
 Example Implementations
 Learning Center
+Course Catalog
+Learning Paths
 Support
 Glossary
 Standard Attributes
@@ -401,6 +403,14 @@ Feature Compatibility
 Instrument Your Applications
 DDOT SDKs
 Upstream OpenTelemetry SDKs
+Automatic Injection on Kubernetes
+Manually Managed SDKs
+Code-Based Instrumentation
+Instrumentation Libraries
+SDK Configuration
+Migrate Existing Instrumentation
+Mixed OpenTelemetry and Datadog Instrumentation
+Troubleshoot Instrumentation
 Send Data to Datadog
 DDOT Collector
 Upstream OpenTelemetry Collector
@@ -554,6 +564,7 @@ Status Graphs
 Status Events
 Monitor Settings
 Monitor Quality
+Baseline Monitors
 Guides
 Service Level Objectives
 Monitor-based SLOs
@@ -615,6 +626,11 @@ Campaigns and Plans
 Upgrade Instructions and Memories
 Bits Release
 Bits Security Analyst
+Setup
+Investigate Signals
+Knowledge Sources
+Respond
+API and MCP
 Bits AI Settings
 Skills Library
 AI Credit Limits
@@ -622,6 +638,7 @@ Internal Developer Portal
 Catalog
 Set Up
 Entity Model
+Catalog Manager
 Troubleshooting
 Scorecards
 Scorecard Configuration
@@ -685,6 +702,7 @@ Guides
 Change Tracking
 Change Types
 Feature Flags
+Investigate with Relevant Changes
 Event Management
 Ingest Events
 Pipelines and Processors
@@ -799,6 +817,8 @@ Track Workflows
 Limits
 MCP Tools
 Apps
+Build and Develop Apps
+App Development Reference
 Embed Apps
 App Builder
 Build Apps
@@ -846,7 +866,7 @@ Infrastructure
 Cloudcraft
 Overlays
 Infrastructure
-Observability
+Agent
 Security
 Cloud Cost Management
 Monitors
@@ -863,6 +883,7 @@ End User Device Monitoring
 Setup
 macOS
 Windows
+Command Center
 Hosts
 Host List
 Containers
@@ -948,7 +969,7 @@ Azure Functions
 Azure Logic Apps
 Google
 Cloud Run Containers
-Cloud Run Jobs (Preview)
+Cloud Run Jobs
 Cloud Run Functions
 Cloud Run Functions (1st generation)
 Libraries & Integrations
@@ -987,10 +1008,6 @@ Monitors
 Guides
 Terms and Concepts
 L1 to L7 Map
-Storage Management
-Amazon S3
-Google Cloud Storage
-Azure Blob Storage
 Cloud Cost
 Cloud Cost
 Datadog Costs
@@ -1000,8 +1017,11 @@ AWS
 Azure
 Google Cloud
 Oracle
+Nebius Cloud
+Alibaba Cloud
 SaaS and AI Costs
 Custom
+Agent in Cloud Cost Only Mode
 Tags
 Tag Explorer
 Multisource Querying
@@ -1159,7 +1179,6 @@ Connecting DBM and Traces
 Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
-Database Monitoring PR Reviews
 Role Observability
 Troubleshooting
 Guides
@@ -1168,12 +1187,12 @@ Setup
 Kafka Console
 Setup
 Monitors and Automation
-Schema Tracking
 Dead Letter Queues
 Metrics and Tags
 Data Observability
 Data Observability Overview
 Data Catalog
+Data Products, Domains, and Glossary
 Lineage
 Quality Monitoring
 Data Warehouses
@@ -1183,6 +1202,7 @@ BigQuery
 Redshift
 ClickHouse Cloud
 Microsoft Fabric Warehouse
+Azure Synapse
 Data Lakes
 AWS Glue
 Amazon Athena Query History
@@ -1214,6 +1234,7 @@ Spark on Amazon EMR
 Spark on Google Dataproc
 AWS Glue
 Azure Data Factory
+Fivetran
 Custom Jobs (OpenLineage)
 Datadog Agent for OpenLineage Proxy
 Monitors
@@ -1230,64 +1251,49 @@ Status
 Details Report
 Roles and Permissions
 Real User Monitoring
-Application Monitoring
-Browser
-Android and Android TV
-Apple Platforms
-Flutter
-Kotlin Multiplatform
-C / C++
-React Native
-Electron
-Roku
-Unity
-.NET MAUI
-Platform
-Dashboards
-Monitors
-Generate Custom Metrics
-Exploring RUM Data
-Search RUM Events
-Search Syntax
-Group
-Visualize
-Events
-Export
-Saved Views
-Watchdog Insights for RUM
-Correlate RUM with Other Telemetry
-Correlate LLM with RUM
-Correlate Logs with RUM
-Correlate Profiling with RUM
-Correlate Synthetics with RUM
-Correlate Traces with RUM
-Feature Flag Tracking
-Setup
-Using Feature Flags
-Error Tracking
-Explorer
-Issue States
-Track Browser Errors
-Track Mobile Errors
-Error Grouping
-Monitors
-Identify Suspect Commits
-Troubleshooting
-Bits in RUM
-Optimize Performance
-Investigate Regressions
-Bits Chat in RUM
-RUM Without Limits
-Metrics
-Retention Filters
-Retention Quotas
-Operations Monitoring
-Managed Archive
-Export Pipelines
-Ownership of Views
+RUM Terms and Concepts
+Set Up RUM
+Create a RUM Application
+Install the Datadog SDK
+Enable the Datadog RUM Module
+Collect Session Replays
 Remote Configuration
-Guides
+Additional Plugins and Integrations
+Data Collected
+Enrich RUM Data
+Add Custom Context
+Track Users and Accounts
+Modify or Drop RUM Events Client-Side
+Track Navigation Across Web Views
+Track Frontend-to-Backend Traces
+Collect Frontend Profiles
+Track Feature Flags
+Define View Owners
+Enable GeoIP Enrichment
+Measure Health with Metrics
+Out-of-the-Box Metrics
+Create Custom Metrics
+Retain and Recover Valuable Sessions
+Configure Retention Filters
+Control Volumes with Quotas
+Recover Sessions from Managed Archive
+Investigate Problems
+Explore Retained Data
+Triage Errors and Crashes
+Troubleshoot with AI
+Track Critical Operations
+Administer and Extend RUM
+Use RUM Dashboards
+Set Up Monitors
+Configure Permissions
+Correlate RUM with Other Telemetry
+Export Pipelines
+Reference
+External Resources
+SDK Performance Impact
+Troubleshooting
 Data Security
+Guides
 Synthetic Testing and Monitoring
 API Testing
 HTTP
@@ -1393,6 +1399,7 @@ Retention
 Analytics
 Dashboards
 Dashboard Reporter Agent
+Alerts
 Segments
 Action Management
 Managing Profiles
@@ -1410,6 +1417,7 @@ Privacy Options
 Developer Tools
 Playlists
 Heatmaps
+Usability
 Impact on App Performance
 Troubleshooting
 Guides
@@ -1524,9 +1532,11 @@ Flag History
 Flag Key Obfuscation
 Monthly Flag Configuration Requests
 Permissions and Access Control
+Rollout Step Durations
 Saved Filters
 Scheduled Rollouts
 Stale Flags
+Subject Authorization
 Targeting Attributes
 Targeting Rules and Filters
 Traffic Splitting and Randomization
@@ -1616,6 +1626,7 @@ Investigator
 Group Signals into Cases
 Respond and Report
 Security Operational Metrics
+Bits Security Analyst
 Guides
 Data Security
 Code Security
@@ -1663,7 +1674,7 @@ Troubleshooting
 Guides
 Cloud Security
 Setup
-Supported Deployment Types
+Coverage and Data Collection Methods
 Agentless Scanning
 Deploy the Agent
 Container Image Scanning in CI/CD
@@ -1804,10 +1815,12 @@ Automation Rules
 Data Governance
 Data Access Control
 Lapdog
+MCP Servers
 Guides
 GPU Monitoring
 Setup
 Dynamic Resource Allocation
+AMD GPUs
 Summary
 Explorer
 Capacity Planning
@@ -1851,6 +1864,7 @@ Amazon Data Firehose
 Amazon S3
 Azure Event Hubs
 Cloudflare Logpush
+CrowdStrike FDR
 Datadog Agent
 Datadog Lambda Extension
 Datadog Lambda Forwarder
@@ -1859,15 +1873,16 @@ Fluent
 Google Pub/Sub
 HTTP Client
 HTTP Server
-OpenTelemetry
-Prometheus
 Kafka
 Logstash
 MySQL
 Okta
+OpenTelemetry
+Prometheus
 Socket
 Splunk HEC
 Splunk TCP
+SQL Server
 Sumo Logic Hosted Collector
 Syslog
 WebSocket
@@ -1907,7 +1922,7 @@ ClickHouse
 CrowdStrike NG-SIEM
 Databricks (Zerobus)
 Datadog Archives
-Datadog BYOC Logs
+Datadog BYOC for Logs
 Datadog Logs
 Datadog Metrics
 Elasticsearch
@@ -2012,39 +2027,18 @@ Guides
 Data Security
 Troubleshooting
 Live Tail
-BYOC Logs
+Bring Your Own Cloud
+BYOC
+BYOC for Logs
 Introduction
-Architecture
-Network
-Supported Features
 Quickstart
 Install
-AWS EKS
-Azure AKS
-GCP GKE
-Docker (Local)
-Datadog Operator
 Ingest
-Datadog Agent
-Observability Pipelines
-REST API
 Configure
-Indexes
-Ingress
-Lambda Search Offloading
 Operate
-Sizing
-Object Storage Request Estimation
-Autoscaling
-Monitoring
-Search Logs
-Production Best Practices
-Disk Buffer Durability
-Releases and Updates
-Troubleshooting
-Rename a Cluster
 Guides
 Release Notes
+BYOC for APM
 Administration
 Account Management
 Organization Topology
@@ -2066,6 +2060,7 @@ Permissions
 Data Access
 Request Access
 MCP Access
+Login Troubleshooting
 SSO with SAML
 Configuring SAML
 Renewing SAML Certificates
@@ -2077,7 +2072,7 @@ Google
 LastPass
 Okta
 SafeNet
-Troubleshooting
+SAML Troubleshooting
 Delete Data
 SCIM
 Okta
@@ -2091,6 +2086,8 @@ Provision with GitHub
 Provision with ServiceNow
 Governance Console
 Controls
+Insights
+Telemetry Rules
 Multi-Factor Authentication
 Audit Trail
 Events
@@ -2129,6 +2126,7 @@ Multi-org Accounts
 Organization Groups
 Guides
 Workload Identity Federation
+Custom OAuth Clients
 Disaster Recovery
 Recommended Settings for DNS Failover
 Data Security
@@ -2283,6 +2281,7 @@ Manage Monitors
 Monitor Status
 Monitor Settings
 Monitor Quality
+Baseline Monitors
 Guides
 Service Level Objectives
 Monitor-based SLOs
@@ -2355,6 +2354,7 @@ Troubleshooting
 Guides
 Change Tracking
 Change Types
+Investigate with Relevant Changes
 Event Management
 Ingest Events
 Pipelines and Processors
@@ -2412,6 +2412,8 @@ Track Workflows
 Limits
 MCP Tools
 Apps
+Build and Develop Apps
+App Development Reference
 Embed Apps
 App Builder
 Build Apps
@@ -2449,6 +2451,7 @@ Setup
 Guides
 End User Device Monitoring
 Setup
+Command Center
 Hosts
 Host List
 Containers
@@ -2477,10 +2480,6 @@ Network Device Monitoring
 NetFlow Monitoring
 Network Path
 L1 to L7 Map
-Storage Management
-Amazon S3
-Google Cloud Storage
-Azure Blob Storage
 Cloud Cost
 Cloud Cost
 Datadog Costs
@@ -2527,19 +2526,18 @@ Connecting DBM and Traces
 Database Investigations in Bits Chat
 Bits Database Optimization
 Database Monitoring Workbench
-Database Monitoring PR Reviews
 Role Observability
 Troubleshooting
 Guides
 Data Streams Monitoring
 Setup
 Kafka Console
-Schema Tracking
 Dead Letter Queues
 Metrics and Tags
 Data Observability
 Data Observability Overview
 Data Catalog
+Data Products, Domains, and Glossary
 Lineage
 Quality Monitoring
 Data Warehouses
@@ -2558,6 +2556,7 @@ Spark on Amazon EMR
 Spark on Google Dataproc
 AWS Glue
 Azure Data Factory
+Fivetran
 Custom Jobs (OpenLineage)
 Monitors
 CI/CD
@@ -2573,21 +2572,17 @@ Status
 Details Report
 Roles and Permissions
 Real User Monitoring
-Application Monitoring
-Platform
-Exploring RUM Data
-Correlate RUM with Other Telemetry
-Feature Flag Tracking
-Error Tracking
-Bits in RUM
-RUM Without Limits
-Operations Monitoring
-Managed Archive
-Export Pipelines
-Ownership of Views
-Remote Configuration
+RUM Terms and Concepts
+Set Up RUM
+Data Collected
+Enrich RUM Data
+Measure Health with Metrics
+Retain and Recover Valuable Sessions
+Investigate Problems
+Track Critical Operations
+Administer and Extend RUM
+Reference
 Guides
-Data Security
 Synthetic Testing and Monitoring
 API Testing
 Multistep API Testing
@@ -2627,6 +2622,7 @@ Guides
 Product Analytics
 Charts
 Dashboards
+Alerts
 Segments
 Action Management
 Managing Profiles
@@ -2642,6 +2638,7 @@ Privacy Options
 Developer Tools
 Playlists
 Heatmaps
+Usability
 Impact on App Performance
 Troubleshooting
 Guides
@@ -2717,6 +2714,7 @@ Ingest and Enrich
 Detect and Monitor
 Triage and Investigate
 Respond and Report
+Bits Security Analyst
 Guides
 Data Security
 Code Security
@@ -2783,6 +2781,7 @@ Improve
 Configure
 Data Governance
 Lapdog
+MCP Servers
 Guides
 GPU Monitoring
 Setup
@@ -2831,21 +2830,17 @@ Migration
 Guides
 Data Security
 Troubleshooting
-BYOC Logs
-Introduction
-Quickstart
-Install
-Ingest
-Configure
-Operate
-Guides
-Release Notes
+Bring Your Own Cloud
+BYOC
+BYOC for Logs
+BYOC for APM
 Administration
 Account Management
 Organization Topology
 Switching Between Orgs
 Organization Settings
 Access Control
+Login Troubleshooting
 SSO with SAML
 Delete Data
 SCIM
@@ -2862,6 +2857,7 @@ Billing
 Multi-org Accounts
 Guides
 Workload Identity Federation
+Custom OAuth Clients
 Disaster Recovery
 Recommended Settings for DNS Failover
 Data Security
@@ -2898,7 +2894,7 @@ are available. To enable product-specific tools, include the
 toolsets
 query parameter at the end of the endpoint URL you use to connect to the Datadog MCP Server. Use
 toolsets=all
-to enable all generally available toolsets (best for clients that support tool filtering to reduce context window usage). Tools in Preview are not included in
+to enable all generally available toolsets (best for clients that support tool filtering to reduce context window usage). Toolsets and individual tools in Preview are not included in
 toolsets=all
 .
 For example, based on your selected
@@ -2924,7 +2920,7 @@ and
 toolsets
 your workflows need.
 Core tools
-The default toolset for logs, metrics, traces, dashboards, monitors, incidents, hosts, services, events, and notebooks.
+The default toolset for logs, metrics, traces, dashboards, monitors, incidents, hosts, services, events, notebooks, and skills.
 search_datadog_events
 Toolset:
 core
@@ -3116,22 +3112,6 @@ List CPU-related metrics for our infrastructure.
 Find metrics tagged with
 service:api
 .
-search_datadog_entities
-Toolset:
-core
-Permissions Required:
-Service Catalog Read
-Searches Datadog’s Catalog for service identity, ownership and upstream and downstream dependencies.
-Find services related to payment processing.
-List services owned by the platform team.
-Show me all upstream services that call the checkout service.
-What downstream services does the payment API depend on?
-search_datadog_services
-and
-search_datadog_service_dependencies
-tools are deprecated, use
-search_datadog_entities
-instead.
 search_datadog_spans
 Toolset:
 core
@@ -3154,6 +3134,23 @@ Show me request counts for the payments service in 5-minute buckets over the las
 Count errors grouped by endpoint and status code for
 service:web-store
 .
+get_change_stories
+Toolsets:
+core
+,
+apm
+Permissions Required:
+Built-in Features
+or
+Events
+Retrieves
+Change Tracking
+changes for an APM service over a time range, such as deployments, feature flag changes, Kubernetes and scaling events, database changes, and configuration changes. Use it to correlate changes with performance issues, errors, or incidents.
+Show me recent deployments and changes for the payments service.
+What changed on the checkout service around the time of this latency spike?
+Find feature flag and configuration changes for
+service:api
+in the last hour.
 analyze_datadog_logs
 Toolset:
 core
@@ -3284,6 +3281,38 @@ Notebooks Write
 Replaces the definition of one widget in a notebook and leaves the rest of the notebook unchanged.
 Change the error rate graph in notebook 12345678 to group by service.
 Switch the latency widget in the incident notebook to show the last 24 hours.
+list_datadog_skills
+Toolsets:
+core
+,
+skills
+Permissions Required: None for Datadog-provided skills.
+MCP Read
+for skills from your organization’s Skills Library.
+Lists the skills available to your agent. Results include skills provided by Datadog and skills enabled for you in the
+Skills Library
+. Skills Library skills are listed as
+skills-library/<SLUG>
+, where
+<SLUG>
+is the skill’s slug. Optionally, filter with a fuzzy search query or include a one-line description of each skill.
+What Datadog skills are available for investigating slow traces?
+List my Skills Library skills with their descriptions.
+load_datadog_skill
+Toolsets:
+core
+,
+skills
+Permissions Required: None for Datadog-provided skills.
+MCP Read
+for skills from your organization’s Skills Library.
+Loads a skill into your agent’s context by name. Can also preview a skill’s summary, related skills, and bundled resources, or load a single bundled resource. Use
+list_datadog_skills
+first to find the exact skill name.
+Load the Datadog skill for querying logs, then find the top error patterns in the checkout service.
+Load
+skills-library/deploy-runbook
+and follow it to check my latest deployment.
 Agent Builder
 Tools for
 Bits Agent Builder
@@ -3457,16 +3486,18 @@ Retrieve the response from the latest agent run.
 Show the tool calls and results from this investigation.
 Check whether this conversation has a final response or an application error.
 Alerting
-Tools for validating monitors, searching monitor groups, and retrieving monitor templates.
-validate_datadog_monitor
+Tools for validating and creating monitors, searching monitor groups, retrieving monitor templates, finding monitoring gaps, recommending monitor thresholds and notification messages, and searching, creating, and updating SLOs.
+validate_monitor_definition
 Toolset:
 alerting
 Permissions Required:
 Monitors Read
+and
+Logs Read Data
 Validates a monitor definition for correctness before creating or updating it.
 Validate this monitor definition before I create it.
 Check if my monitor query syntax is correct.
-get_datadog_monitor_templates
+get_monitor_templates
 Toolset:
 alerting
 Permissions Required:
@@ -3474,7 +3505,7 @@ Monitors Read
 Retrieves available monitor templates to help you create monitors.
 Show me the available monitor templates.
 What templates can I use to create a new monitor?
-search_datadog_monitor_groups
+monitor_groups_search
 Toolset:
 alerting
 Permissions Required:
@@ -3495,15 +3526,47 @@ List all SLOs tagged with
 team:backend
 .
 List SLOs for the payments service.
+create_datadog_slo
+Toolset:
+alerting
+Permissions Required:
+SLOs Write
+Creates a single Datadog SLO. Supports metric-based SLOs, monitor-based SLOs, and time slice SLOs. Use
+search_datadog_slos
+to check for an existing SLO before creating one. The tool requires explicit confirmation before it creates the SLO.
+Create a 30-day metric SLO with a 99.9% target for successful requests to the checkout service.
+Create a monitor-based SLO from monitor
+12345
+with a 99.5% target over seven days.
+Create a time slice SLO that tracks p95 latency under 500 ms for the payments API with a 99.99% target over seven days.
+update_datadog_slo
+Toolset:
+alerting
+Permissions Required:
+SLOs Read
+and
+SLOs Write
+Updates a single existing SLO by ID. Supports changing the name, description, tags, SLI definition, timeframe, and target and warning thresholds. Use
+search_datadog_slos
+to find the SLO ID and its current configuration. The tool requires explicit confirmation before it applies changes.
+Raise the target of the checkout availability SLO to 99.95%.
+Rename SLO
+abc123
+to
+Checkout availability
+.
+Change the timeframe of the API latency SLO from seven days to 30 days.
 create_datadog_monitor
 Toolset:
 alerting
 Permissions Required:
 Monitors Write
+and
+Logs Read Data
 Creates a Datadog monitor in draft mode. Monitors created with this tool do not send notifications and are set to priority 5 (low). Use
-validate_datadog_monitor
+validate_monitor_definition
 to check the definition before creating and
-get_datadog_monitor_templates
+get_monitor_templates
 for query syntax examples. After creation, publish the monitor in the Datadog UI.
 Create a metric alert monitor for high CPU usage on the web service.
 Set up a log alert monitor for error spikes in the payments service.
@@ -3523,6 +3586,39 @@ What monitoring gaps exist for
 host:web-01
 ?
 Find services that are missing error rate monitors.
+Note
+: This tool is not available to organizations that require HIPAA-compliant tools.
+recommend_monitor_threshold
+Toolset:
+alerting
+Permissions Required:
+Monitors Read
+Recommends a threshold value for a metric monitor query. Returns the recommended threshold, the source of the recommendation, a confidence score, and whether the value passed bounds validation. Supports
+metric alert
+and
+query alert
+monitors.
+What threshold should I use for a CPU monitor on
+service:checkout
+?
+Recommend an alert threshold for this metric monitor query.
+generate_monitor_message
+Toolset:
+alerting
+Permissions Required:
+Monitors Read
+Uses AI to draft a
+notification message
+for a monitor from its query, with What’s Happening, Impact, and Links sections. Accepts an existing message to use as a starting point. Supports
+metric alert
+and
+query alert
+monitors, but not anomaly, forecast, outlier, or change monitors.
+Write a notification message for my high CPU monitor on the web service.
+Improve the message for this metric alert monitor.
+Draft a monitor message that explains the impact of high p95 latency on checkout.
+Note
+: This tool is not available to organizations that require HIPAA-compliant tools.
 Amazon ECS
 Tools for searching and describing
 Amazon ECS
@@ -3703,17 +3799,7 @@ revision that no task has run in that time may not be available.
 APM
 Tools for
 APM
-, including investigating errors and latency across services and traces, finding optimization opportunities, and reviewing ingestion and retention configuration.
-Tools marked
-Preview
-require Preview access and are not included in
-toolsets=all
-. To use them, add
-apm
-to the
-toolsets
-parameter by name.
-Sign up for access.
+, including investigating errors and latency across services and traces, finding optimization opportunities, and reviewing and changing sampling, retention, and service remapping configuration.
 apm_get_service_health
 Toolset:
 apm
@@ -3858,7 +3944,8 @@ inferred service?
 apm_get_primary_tag_keys
 Toolset:
 apm
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 APM Read
 Retrieves the primary tag keys configured for the organization.
@@ -3866,7 +3953,6 @@ What are my organization’s primary tag keys?
 create_apm_sampling_rule
 Toolset:
 apm
-(Preview)
 Permissions Required:
 APM Remote Configuration Read
 and
@@ -3885,7 +3971,6 @@ resource on the payments service in staging.
 update_apm_sampling_rule
 Toolset:
 apm
-(Preview)
 Permissions Required:
 APM Remote Configuration Read
 and
@@ -3898,7 +3983,6 @@ Lower the sample rate for the checkout service’s health check endpoint to 1%.
 delete_apm_sampling_rule
 Toolset:
 apm
-(Preview)
 Permissions Required:
 APM Remote Configuration Read
 and
@@ -3907,10 +3991,55 @@ Permanently deletes a remote sampling rule, identified by its service, environme
 Remove the sampling rule for
 GET /health
 on the checkout service in prod.
+create_apm_retention_filter
+Toolset:
+apm
+Permissions Required:
+APM Retention Filters Write
+Creates a
+retention filter
+that indexes a share of the spans matching a search query, so they stay searchable in the Trace Explorer. This changes which spans are indexed and affects your indexed span usage. New filters are evaluated after existing filters, so a span that already matches an earlier filter is kept at that filter’s rate. The tool requires explicit confirmation before it creates the filter.
+Keep 100% of error spans from the checkout service in prod.
+Index 10% of
+POST /payments
+spans on the payments service, with their full traces.
+update_apm_retention_filter
+Toolset:
+apm
+Permissions Required:
+APM Retention Filters Read
+and
+APM Retention Filters Write
+Updates a retention filter’s name, query, rates, or enabled state. Fields you don’t specify keep their current values. Lowering a rate, narrowing the query, or disabling the filter stops indexing spans the filter indexes today. Default filters can’t be renamed. The tool requires explicit confirmation before it applies changes.
+Lower the retention rate for the checkout service’s health check filter to 1%.
+Disable the
+staging-debug
+retention filter.
+reorder_apm_retention_filters
+Toolset:
+apm
+Permissions Required:
+APM Retention Filters Read
+and
+APM Retention Filters Write
+Sets the execution order of all retention filters in your organization. A span is kept at the rate of the first filter it matches, so the order determines which rate applies when a span matches more than one filter. The tool requires explicit confirmation before it applies changes.
+Move the checkout errors retention filter ahead of the catch-all filter.
+delete_apm_retention_filter
+Toolset:
+apm
+Permissions Required:
+APM Retention Filters Read
+and
+APM Retention Filters Write
+Permanently deletes a retention filter by ID. New spans that only this filter matched are no longer indexed, and recreating the filter doesn’t restore spans dropped in the meantime. Spans the filter already indexed don’t change. To pause a filter instead, disable it with
+update_apm_retention_filter
+. Default filters can’t be deleted. The tool requires explicit confirmation before it deletes the filter.
+Delete the
+staging-debug
+retention filter.
 create_apm_service_remapping_rule
 Toolset:
 apm
-(Preview)
 Permissions Required:
 APM Read
 and
@@ -3931,7 +4060,6 @@ web-store
 update_apm_service_remapping_rule
 Toolset:
 apm
-(Preview)
 Permissions Required:
 APM Read
 and
@@ -3952,7 +4080,6 @@ storefront
 reorder_apm_service_remapping_rules
 Toolset:
 apm
-(Preview)
 Permissions Required:
 APM Read
 and
@@ -3964,7 +4091,6 @@ remapping rule ahead of the generic database rule.
 delete_apm_service_remapping_rule
 Toolset:
 apm
-(Preview)
 Permissions Required:
 APM Read
 and
@@ -4165,7 +4291,8 @@ Document the root cause analysis findings on this case.
 attach_file_to_datadog_case
 Toolset:
 cases
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cases Write
 and
@@ -4176,7 +4303,8 @@ Upload this screenshot of the error to the checkout latency work item.
 get_datadog_case_attachment
 Toolset:
 cases
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cases Read
 Lists the attachments on a work item (case), or retrieves the contents of a specific attachment by ID.
@@ -4185,7 +4313,8 @@ Show me the screenshot attached to the database migration case.
 link_jira_issue_to_datadog_case
 Toolset:
 cases
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cases Write
 Link the Jira ticket for the infrastructure migration to this case so we can track both together.
@@ -4242,7 +4371,8 @@ Is there a project related to security in Work Management?
 get_datadog_case_project
 Toolset:
 cases
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cases Read
 Retrieves details for a specific project by ID.
@@ -4250,7 +4380,8 @@ What project is this work item part of?
 create_datadog_case_project
 Toolset:
 cases
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cases Write
 Creates a
@@ -4363,7 +4494,9 @@ Cloudcraft
 . Resource lookup uses the
 Resource Catalog
 and covers AWS, Azure, Google Cloud, and OCI. Diagrams cover AWS, Azure, Google Cloud, OCI, vSphere, Nutanix, and network devices.
-Tools marked
+Tools with a
+Tool status
+of
 Preview
 are available only when you request
 cloud-resources
@@ -4394,7 +4527,8 @@ Which targets sit behind this load balancer?
 get_cloud_infrastructure_diagram_scope
 Toolset:
 cloud-resources
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cloudcraft Read
 Gets the scope of an interactive architecture diagram: accounts, regions, resource types, tags, and grouping. Resolves account names to account IDs. Also takes highlights, stories, an overlay, or a design when determining the scope. The diagram is shown in your conversation, with a link to open diagrams of your infrastructure in
@@ -4410,7 +4544,8 @@ Draw my Azure subscription prod.
 get_cloud_infrastructure_overlay_data
 Toolset:
 cloud-resources
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cloudcraft Read
 and the permission for the requested overlay (for example, one of:
@@ -4431,7 +4566,8 @@ Which resources in prod have the most critical security findings?
 design_cloud_infrastructure
 Toolset:
 cloud-resources
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Cloudcraft Read
 (also
@@ -4866,6 +5002,158 @@ Retrieves full details of a specific Data Observability recommendation by ID, in
 Get the details of recommendation
 abc123
 .
+Data Streams Monitoring
+Tools for
+Data Streams Monitoring
+, including inspecting Kafka topic, broker, and client configurations; browsing Schema Registry schemas; reading messages; and creating, updating, and deleting topics.
+To use these tools, set up
+Kafka Console
+. The
+read_kafka_messages
+,
+create_kafka_topic
+,
+update_kafka_topic_config
+, and
+delete_kafka_topic
+tools run actions on your Kafka cluster through the Datadog Agent. To use them, follow the steps in
+Enable Kafka actions
+.
+list_kafka_topic_configs
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+Lists Kafka topic configuration overrides for a cluster, such as
+cleanup.policy
+,
+retention.ms
+, and
+max.message.bytes
+. You can optionally filter to a single topic. Use this to check whether topic-level settings explain producer or consumer behavior.
+Show me the topic config for
+checkout-orders
+.
+What is the retention setting on the orders Kafka topic?
+Compare
+max.message.bytes
+across all topics in the payments cluster.
+list_kafka_broker_configs
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+Lists Kafka broker-level configuration for a cluster, optionally filtered to a single broker. Use this to inspect broker tuning when consumers across multiple topics are affected.
+Show me the broker configs for my Kafka cluster.
+What’s the
+num.io.threads
+setting on broker 3?
+Compare broker configs between two clusters.
+get_kafka_client_configs
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+Returns Kafka client (producer and consumer) configurations for a cluster, including consumer-group settings and client-side tuning.
+Show me the consumer config for service
+checkout-api
+on the payments cluster.
+What’s the
+session.timeout.ms
+for consumer group
+orders-processor
+?
+Compare producer configs across services on my Kafka cluster.
+list_all_kafka_schemas
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+Lists all subjects for a cluster’s Schema Registry. Use this when you don’t know which subject name to inspect.
+List all Schema Registry subjects.
+What schemas are registered for the orders topic?
+get_subject_kafka_schemas
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+Returns all schema versions for a single Schema Registry subject (schema body, ID, version, and references). Use this after
+list_all_kafka_schemas
+to inspect the version history of a specific subject.
+Show every version of the
+orders-value
+schema.
+What changed in the latest version of the
+payments-key
+schema?
+Get the schema body for
+checkout-orders-value
+version 7.
+read_kafka_messages
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+and
+Data Streams Monitoring Capture Messages
+Reads messages from a Kafka cluster and topic, optionally from a single partition, through the Datadog Agent. The tool sends the request to the Agent through Remote Configuration and waits for the response. This tool is rate-limited to 10 calls per minute per user. Use this to inspect message payloads when investigating poison messages or stuck consumer offsets.
+What are the last messages on topic
+checkout-orders
+?
+Show me the most recent payloads produced to the orders Kafka topic.
+Read the message at offset 12345 on partition 3 of the
+payments
+topic.
+create_kafka_topic
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+and
+Data Streams Monitoring Kafka Create Topic
+Creates a Kafka topic on a cluster through the Datadog Agent, with the partition count, replication factor, and optional topic-level settings that you specify, such as retention and cleanup policy. Settings you don’t specify use the broker defaults. The tool summarizes the request and requires explicit confirmation before it creates the topic. Requires Datadog Agent 7.78 or later.
+Create a topic named
+orders-v2
+on the payments cluster with 6 partitions and replication factor 3.
+Create a compacted topic
+user-profiles
+with 7-day retention.
+update_kafka_topic_config
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+and
+Data Streams Monitoring Kafka Configure Topic
+Changes topic-level settings on an existing Kafka topic through the Datadog Agent, such as
+retention.ms
+,
+cleanup.policy
+, and
+max.message.bytes
+. Settings you don’t specify keep their current values. Lowering retention or changing the cleanup policy can delete messages. The tool requires explicit confirmation before it applies the change. Requires Datadog Agent 7.84 or later.
+Set the retention on
+checkout-orders
+to 7 days.
+Change the cleanup policy of
+user-profiles
+to
+compact
+.
+delete_kafka_topic
+Toolset:
+data-streams
+Permissions Required:
+APM Read
+and
+Data Streams Monitoring Kafka Delete Topic
+Permanently deletes a Kafka topic and all of its messages through the Datadog Agent. This action cannot be undone. The tool requires explicit confirmation of the exact topic and cluster before it deletes anything. Requires Datadog Agent 7.78 or later.
+Delete the topic
+legacy-events
+on the payments cluster.
+Remove the unused
+orders-test
+topic.
 Database Monitoring
 Tools for interacting with
 Database Monitoring
@@ -5225,7 +5513,9 @@ if it exists.
 Documentation
 Tools for searching and reading published Datadog documentation, with source URLs your agent can cite.
 search_datadog_documentation
-Toolset:
+Toolsets:
+core
+,
 documentation
 Permissions Required: None
 Searches published Datadog documentation and returns up to 10 matching passages with links to their source pages. Returns source passages, not a generated answer. Supports English, French, Japanese, Korean, and Spanish. Other languages return no results. Search uses AI models to match by meaning. If your organization has
@@ -5235,7 +5525,9 @@ How do I write a Grok parsing rule in a Datadog log pipeline? Cite the docs.
 What’s the difference between a metric monitor and an anomaly monitor?
 Which Datadog Agent settings control container log collection?
 read_datadog_documentation
-Toolset:
+Toolsets:
+core
+,
 documentation
 Permissions Required: None
 Reads a full Datadog documentation page from a
@@ -6151,12 +6443,47 @@ gpu_monitoring_rank_gpu_kernels
 . Returns, for each time bucket, the launches, duration percentiles (p50, p95, p99, max), and summed time, with launches of 10 seconds or more counted separately.
 Has this attention kernel gotten slower over the past day?
 Show me the p99 duration of this kernel over time.
+Internal Developer Portal
+Tools for the
+Internal Developer Portal
+, including searching the entities in Datadog’s Catalog and discovering the entity kinds, attributes, and relationships that each kind supports.
+get_datadog_entity_schema
+Toolset:
+idp
+Permissions Required:
+Service Catalog Read
+Lists the entity kinds in Datadog’s Catalog that you can search, or describes one kind’s attributes, relationships, and supported filters. Use it before
+search_datadog_entities
+to find the exact field and relationship names to query.
+What kinds of entities can be searched in the catalog?
+What attributes and relationships does the service kind have?
+Which fields can be filtered on for the team kind?
+search_datadog_entities
+Toolsets:
+core
+,
+idp
+Permissions Required:
+Service Catalog Read
+Searches Datadog’s Catalog for service identity, ownership and upstream and downstream dependencies.
+Find services related to payment processing.
+List services owned by the platform team.
+Show me all upstream services that call the checkout service.
+What downstream services does the payment API depend on?
+search_datadog_services
+and
+search_datadog_service_dependencies
+tools are deprecated, use
+search_datadog_entities
+instead.
 Investigations
 Tools for triggering, searching, and steering
 Bits Investigation
-investigations for monitor alerts, incidents, and general troubleshooting, and for managing
-Bits Detection
-scopes that triage and investigate alerts automatically.
+investigations and for searching and retrieving
+Bits Autonomous Operations
+runs. Manage
+Autonomous Ops scopes
+that triage and investigate alerts automatically.
 trigger_bits_ai_investigation
 Toolset:
 investigator
@@ -6241,25 +6568,80 @@ Tell the running investigation to focus on the database layer instead.
 Redirect investigation
 abc-123-def
 to also check recent deployments.
+search_bits_autonomous_ops_runs
+Toolset:
+investigator
+Permissions Required:
+Bits Investigations Read
+Searches Autonomous Ops runs. Each run groups the triage, investigation, and remediation agent runs for an issue. Supports free-text queries, filters such as service, monitor ID, scope ID, and status, and a creation-time range. Returns run summaries, newest first, with IDs, statuses, tags, timestamps, and summaries of their agent runs. Use
+get_bits_autonomous_ops_run
+with a result’s
+id
+to retrieve additional run metadata and artifact IDs.
+Supported
+status
+filter values are
+in_progress
+,
+needs_review
+,
+resolved
+, and
+required_no_action
+.
+Show Autonomous Ops runs for
+service:checkout
+from the past 24 hours.
+Find Autonomous Ops runs with
+status:needs_review
+.
+Find Autonomous Ops runs containing an investigation for monitor
+12345
+.
+get_bits_autonomous_ops_run
+Toolset:
+investigator
+Permissions Required:
+Bits Investigations Read
+Retrieves an Autonomous Ops run’s status, active agent run, timestamps, tags, and its triage, investigation, and remediation agent runs. Provide the run’s UUID as
+autonomous_ops_run_id
+.
+This tool returns run metadata and summaries. For detailed investigation or remediation results, call
+get_bits_ai_investigation
+with
+investigation_id
+set to the agent run’s
+artifact_id
+, not the Autonomous Ops run ID or a triage run ID.
+The
+resolved
+and
+required_no_action
+statuses indicate that all agent runs in the Autonomous Ops run have finished, including any that failed or were canceled. They don’t mean that the underlying issue is fixed.
+Show the status and agent runs for Autonomous Ops run
+<AUTONOMOUS_OPS_RUN_ID>
+.
+Which agent is active in this Autonomous Ops run?
+Retrieve the investigation findings for this Autonomous Ops run.
 list_bits_detection_scopes
 Toolset:
 investigator
 Permissions Required:
 Bits Investigations Read
-Lists the Bits Detection scopes that triage alerts, including each scope’s query and triage policy. Optionally checks whether a specific alert is covered by an existing scope without returning the full scope list.
-List the Bits Detection scopes in my organization.
+Lists the Autonomous Ops scopes that triage alerts, including each scope’s query and triage policy. Optionally checks whether a specific alert is covered by an existing scope without returning the full scope list.
+List the Autonomous Ops scopes in this organization.
 get_bits_detection_scope
 Toolset:
 investigator
 Permissions Required:
 Bits Investigations Read
-Retrieves a Bits Detection scope’s query and triage policy. Use
+Retrieves an Autonomous Ops scope’s query and triage policy. Use
 list_bits_detection_scopes
 to find the scope’s ID.
-Show me the details of the Bits Detection scope for the
+Show the details of the Autonomous Ops scope for the
 payments
 team.
-What is the triage policy for this Bits Detection scope?
+What is the triage policy for this Autonomous Ops scope?
 preview_bits_detection_scope
 Toolset:
 investigator
@@ -6270,7 +6652,7 @@ Monitors Read
 Previews which existing monitors match a scope query, along with the number of alerts from the past seven days. This tool does not save a scope. Use it before
 enable_bits_detection_scope
 to confirm what a scope matches.
-Preview which monitors a Bits Detection scope for
+Preview which monitors an Autonomous Ops scope for
 team:payments
 would match.
 How many alerts did monitors tagged
@@ -6285,7 +6667,7 @@ Bits Investigations Read
 Bits Investigations Write
 , and
 Monitors Write
-Creates a Bits Detection scope that triages and automatically investigates alerts from a Slack channel or from monitors that match specific tags. Use
+Creates an Autonomous Ops scope that triages and automatically investigates alerts from a Slack channel or from monitors that match specific tags. Use
 preview_bits_detection_scope
 first to confirm what the scope matches, and
 resolve_bits_detection_slack_channel
@@ -6305,10 +6687,10 @@ Bits Investigations Read
 Bits Investigations Write
 , and
 Monitors Write
-Replaces a Bits Detection scope’s query and triage policy. Fields you omit reset to their defaults, so include any existing policy settings you want to keep. Use
+Replaces an Autonomous Ops scope’s query and triage policy. Fields you omit reset to their defaults, so include any existing policy settings you want to keep. Use
 get_bits_detection_scope
 to read the current settings first.
-Update the Bits Detection scope for
+Update the Autonomous Ops scope for
 team:payments
 to also triage alerts from monitors tagged
 team:billing
@@ -6322,11 +6704,11 @@ Bits Investigations Read
 Bits Investigations Write
 , and
 Monitors Write
-Deletes a Bits Detection scope and its triage configuration.
+Deletes an Autonomous Ops scope and its triage configuration.
 Stop triaging alerts from the
 #checkout-alerts
 Slack channel.
-Remove the Bits Detection scope for monitors tagged
+Remove the Autonomous Ops scope for monitors tagged
 team:legacy-api
 .
 This tool deletes the scope's configuration. Confirm the scope before your agent disables it.
@@ -6335,7 +6717,7 @@ Toolset:
 investigator
 Permissions Required:
 User Access Read
-Resolves a Slack channel name to its Datadog notification handle for use as a Bits Detection notification destination. If the channel name exists in more than one Slack workspace, the tool returns all matching handles.
+Resolves a Slack channel name to its Datadog notification handle for use as an Autonomous Ops notification destination. If the channel name exists in more than one Slack workspace, the tool returns all matching handles.
 Find the Datadog notification handle for the
 #checkout-alerts
 Slack channel.
@@ -7141,6 +7523,82 @@ Notebooks Write
 Creates a copy of a notebook, including its content, time frame, template variables, and tags. The copy has the same access settings as the original unless you make it private. Copying a template creates a regular notebook from that template.
 Make a copy of notebook 12345678 for this week’s review.
 Create a private copy of the incident response template notebook.
+Notebooks folders
+Tools for organizing notebooks and nested folders with
+Notebooks folders
+. These tools use the
+notebooks
+toolset.
+The tools for Notebooks folders are in Preview, are not included in
+toolsets=all
+, and are available only to organizations with Notebooks folders enabled. Contact
+Datadog support
+to request access. After your organization has access, add
+notebooks
+to the
+toolsets
+parameter.
+search_datadog_folders
+Toolset:
+notebooks
+Permissions Required:
+Notebooks Read
+(also
+Teams Read
+when filtering by team)
+Searches Notebooks folders by name and filters such as author, team, starred status, or contained notebook. Returns folder metadata, ancestor breadcrumbs, and counts of notebooks and subfolders.
+Find Notebooks folders with “incident” in the name.
+Which folders were created by members of the platform team?
+Find the folder that contains notebook 12345678.
+get_datadog_folder
+Toolset:
+notebooks
+Permissions Required:
+Notebooks Read
+Retrieves a folder’s metadata and the notebooks and subfolders you have access to. By default, it returns only direct contents, but it can retrieve nested contents up to five levels deep. It doesn’t return the content of the notebooks.
+List the notebooks and subfolders directly inside folder abc12345-ab12-ab12-ab12-abcdef123456.
+Show the contents of this folder and its immediate subfolders.
+create_notebook_folder
+Toolset:
+notebooks
+Permissions Required:
+Notebooks Read
+and
+Notebooks Write
+Creates a Notebooks folder. You can add existing notebooks or nest existing folders during creation.
+Create a folder named “Checkout investigations” with notebooks 12345678 and 23456789.
+Create a folder named “Service runbooks” and nest the existing Payments and Checkout folders inside it.
+move_resources_to_folder
+Toolset:
+notebooks
+Permissions Required:
+Notebooks Read
+and
+Notebooks Write
+Moves existing notebooks or folders into a destination folder. Moving an item that belongs to another folder removes it from the source folder. Moving a folder also moves its contents. The tool asks for confirmation before moving items out of another folder.
+Move notebook 12345678 into the Checkout investigations folder.
+Move the Payments runbooks folder and all its contents into the Service runbooks folder.
+remove_items_from_datadog_folder
+Toolset:
+notebooks
+Permissions Required:
+Notebooks Read
+and
+Notebooks Write
+Removes selected notebooks or subfolders from a folder without deleting them. A removed subfolder keeps its contents and becomes a top-level folder. The tool asks for confirmation before removing items.
+Remove notebook 12345678 from the Checkout investigations folder without deleting the notebook.
+Remove the Payments subfolder from Service runbooks and keep its contents.
+delete_datadog_folder
+Toolset:
+notebooks
+Permissions Required:
+Notebooks Read
+and
+Notebooks Write
+Deletes a folder without deleting its notebooks or subfolders. Unlike the default deletion flow in the UI, this tool does not move the folder’s contents to its parent. Notebooks become unfiled. Subfolders keep their contents and become top-level folders. The tool asks for confirmation before deletion.
+Delete the Deprecated runbooks folder without deleting its notebooks.
+Delete folder abc12345-ab12-ab12-ab12-abcdef123456.
+A deleted folder cannot be restored. Confirm the folder name and ID before using this tool.
 Observability Pipelines
 Tools for
 Observability Pipelines
@@ -7799,9 +8257,19 @@ Set up a new GCS-backed reference table called
 customer_tiers
 with automatic sync enabled.
 Remote Actions
-Tools for running read-only diagnostics on hosts instrumented with the Datadog Agent. Commands reach the host through the Private Action Runner (PAR) using a
+Tools for inspecting and remediating hosts and Kubernetes clusters instrumented with the Datadog Agent, through the Private Action Runner (PAR).
+Read-only shell commands use a
 restricted shell interpreter
-. All commands run as safe Go builtins with no write access, no external binary execution, and no network egress. The allowed command list is controlled per Agent version from the Datadog backend.
+that runs safe Go builtins, with no write access, no external binary execution, and no network egress.
+Remediation shell commands can change the state of the host.
+Agent status, configuration, diagnostics, and DogStatsD context dumps run through the Agent’s co-located PAR.
+Kubernetes resource and event reads go through the Datadog Cluster Agent’s PAR.
+The allowed command list is controlled per Agent version from the Datadog backend.
+Of the tools in this section, the PAR allows only the read-only shell, Agent status, Agent configuration, and Agent diagnostics actions by default. To use the other tools, add their actions to
+private_action_runner.actions_allowlist
+on the Agent or Cluster Agent. For details, see
+Change the allowlist
+.
 datadog_remote_action_restricted_shell_run_command
 Toolset:
 remote-actions
@@ -7850,6 +8318,154 @@ Get the contents of
 /etc/datadog-agent/datadog.yaml
 on host
 prod-worker-07
+.
+datadog_remote_action_restricted_shell_run_remediation_command
+Toolset:
+remote-actions
+Tool status:
+Preview
+Permissions Required:
+Connections Resolve
+and
+Private Action Runner Contribute
+Runs a remediation shell command on a host through the Private Action Runner, for commands that change the state of the host, such as restarting a service, deleting a file, or applying a configuration change. Returns the command’s exit code, standard output, and standard error.
+The command runs in the same sandbox as the read-only tool: only the commands and paths allowed by the Datadog backend, narrowed by any local allowlists on the Agent. The PAR does not allow this action by default. Add
+com.datadoghq.remoteaction.rshell.runRemediationCommand
+to
+private_action_runner.actions_allowlist
+to enable it. Datadog does not ask for confirmation before it runs the command. The tool is marked as destructive, so your MCP client can ask you to confirm each call.
+Restart the
+datadog-agent
+service on host
+prod-web-01
+.
+Apply the updated
+log_level
+setting by restarting the Agent on host
+db-replica-3
+.
+datadog_remote_action_kube_get_resource_command
+Toolset:
+remote-actions
+Tool status:
+Preview
+Permissions Required:
+Connections Resolve
+and
+Private Action Runner Contribute
+Gets a Kubernetes resource through the Datadog Cluster Agent running in the cluster, and returns the resource manifest. Use an empty namespace for cluster-wide resources and an empty group for core Kubernetes resources. Requires
+com.datadoghq.kubernetes.customresources.getCustomObject
+in the Cluster Agent’s
+private_action_runner.actions_allowlist
+.
+Get the
+deployment
+named
+web
+in the
+prod
+namespace in cluster
+prod-us1
+.
+Show the manifest for the
+node
+named
+ip-10-0-1-5
+in cluster
+prod-us1
+.
+datadog_remote_action_kube_get_event_command
+Toolset:
+remote-actions
+Tool status:
+Preview
+Permissions Required:
+Connections Resolve
+and
+Private Action Runner Contribute
+Gets a Kubernetes event through the Datadog Cluster Agent running in the cluster, and returns the event manifest. Provide the event’s namespace; events about cluster-scoped resources, such as nodes, are usually in the
+default
+namespace. Requires
+com.datadoghq.kubernetes.core.getEvent
+in the Cluster Agent’s
+private_action_runner.actions_allowlist
+.
+Get the Kubernetes event
+web-5f8-evicted
+in the
+prod
+namespace in cluster
+prod-us1
+.
+datadog_remote_action_agent_get_status
+Toolset:
+remote-actions
+Tool status:
+Preview
+Permissions Required:
+Connections Resolve
+and
+Private Action Runner Contribute
+Returns the status of the Datadog Agent on a host, through its co-located Private Action Runner. You can restrict the output to a single status section.
+Show the Datadog Agent status on host
+prod-web-01
+.
+Get the
+collector
+status section for the Agent on host
+db-replica-3
+.
+datadog_remote_action_agent_get_diagnose
+Toolset:
+remote-actions
+Tool status:
+Preview
+Permissions Required:
+Connections Resolve
+and
+Private Action Runner Contribute
+Runs the Datadog Agent’s diagnose suites (read-only self-checks such as connectivity and configuration) on a host, through its co-located Private Action Runner.
+Run the Agent diagnostics on host
+prod-web-01
+.
+Diagnose Agent connectivity problems on host
+db-replica-3
+.
+datadog_remote_action_agent_get_config
+Toolset:
+remote-actions
+Tool status:
+Preview
+Permissions Required:
+Connections Resolve
+and
+Private Action Runner Contribute
+Returns the resolved configuration of the Datadog Agent on a host, through its co-located Private Action Runner. Returns the full configuration, or a single value when a key is provided.
+Show the full Agent configuration on host
+prod-worker-07
+.
+What is
+log_level
+set to for the Agent on host
+prod-web-01
+?
+dump_datadog_agent_dogstatsd_contexts
+Toolset:
+remote-actions
+Tool status:
+Preview
+Permissions Required:
+Connections Resolve
+and
+Private Action Runner Contribute
+Writes the Agent’s active DogStatsD contexts to a compressed file in the Agent’s run directory and returns the full path of the file on the host. The tool does not return the file contents. Requires
+com.datadoghq.remoteaction.datadogagent.dumpDogstatsdContexts
+in
+private_action_runner.actions_allowlist
+.
+The dump can contain sensitive tag values, and DogStatsD metric processing pauses briefly while the dump runs.
+Dump the active DogStatsD contexts on host
+prod-web-01
 .
 RUM
 Tools for
@@ -7915,7 +8531,7 @@ operation_id
 and
 application_id
 . Operations observed only through the SDK have no ID.
-List the RUM operations on the “checkout-web” application.
+List the operations on the “checkout-web” application.
 Find the operation ID for the “checkout-flow” operation.
 get_rum_operation_summary
 Toolset:
@@ -8237,7 +8853,7 @@ Toolset:
 security
 Permissions Required:
 Security Monitoring Rules Read
-Returns the authoring reference and schema for detection rules. Covers supported rule types, detection methods, query syntax, tag conventions, and valid search facets. Use this before authoring or querying detection rules. Currently supported rule types: log detection, API security, and AppSec.
+Returns the reference and schema for detection rules. Covers supported rule types, detection methods, query syntax, tag conventions, and valid search facets. Use it to explain, check, update, or query detection rules. Currently supported rule types: log detection, API security, and AppSec.
 What fields and options are available when creating a threshold detection rule?
 Show me the schema for sequence detection rules.
 What tag conventions and query syntax does the detection rules API use?
@@ -8268,14 +8884,13 @@ Toolset:
 security
 Permissions Required:
 Security Monitoring Rules Write
-Creates a new detection rule. Call
-get_datadog_security_detection_rules_schema
-first to fetch the payload grammar, then supply a complete rule payload. On success, returns the full rule including its server-assigned ID.
-Create a threshold detection rule that fires when more than 10 failed logins occur from the same IP in 5 minutes.
-Author a new log detection rule for CloudTrail that alerts on IAM privilege escalation.
-Create a detection rule for
-source:nginx
-that generates a signal when error rate exceeds 100 per minute.
+Creates a new detection rule from a complete rule payload that you supplied or reviewed. To draft a rule from a description, use
+propose_datadog_security_detection_rule
+. On success, returns the full rule including its server-assigned ID.
+Create this detection rule:
+<JSON rule>
+.
+Create the detection rule I just reviewed, but keep it disabled.
 update_datadog_security_detection_rule
 Toolset:
 security
@@ -8312,7 +8927,8 @@ Remove these three test detection rules I created earlier.
 propose_datadog_security_detection_rule
 Toolset:
 security
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Security Monitoring Rules Write
 Proposes a Cloud SIEM detection rule from a natural-language description, or translates one from a Splunk SPL query. Doesn’t create the rule. Returns a
@@ -8326,10 +8942,15 @@ Translate this Splunk rule into a Cloud SIEM detection rule:
 <SPL query>
 .
 Propose a detection rule that alerts when a user logs in to the AWS console from 3 or more IPs in 10 minutes.
+Draft a CloudTrail detection rule that alerts on IAM privilege escalation.
+Propose a detection rule for
+source:nginx
+that generates a signal when error rate exceeds 100 per minute.
 get_datadog_security_detection_rule_proposal
 Toolset:
 security
-(Preview)
+Tool status:
+Preview
 Permissions Required:
 Security Monitoring Rules Read
 Retrieves a detection rule proposal by
@@ -8749,7 +9370,7 @@ Delete IaC custom rule “custom-terraform-aws-open-bucket”.
 Session Replay
 Tools for searching
 Session Replay
-recordings and summarizing session activity.
+recordings, summarizing session activity, and linking to specific moments in a replay.
 search_replays
 Toolset:
 session-replay
@@ -8772,6 +9393,22 @@ Summarize what happened in session
 abc-123-def
 .
 Give me a play-by-play of the replay for the user who reported a checkout error.
+get_replay_link
+Toolset:
+session-replay
+Permissions Required:
+RUM Apps Read
+and
+RUM Session Replay Read
+Returns links that open a session replay at specific moments. Each moment can be an offset from the start of the replay (such as a chapter from
+get_replay_summary
+), the timestamp of an event in the session (such as an error, click, or request found in RUM events), or the start of a visit to a view. Accepts up to 20 moments per call. If no moments are provided, returns a link to the start of the replay. Moments outside the recording are moved to the start or end of the recording.
+Show me exactly where checkout fails in
+john@example.com
+’s replay from yesterday.
+Give me links to both visits to
+/pricing
+in this session.
 Sheets
 Tools for creating, reading, updating, and deleting
 Datadog spreadsheets
@@ -8863,6 +9500,111 @@ first to find spreadsheet IDs.
 Delete spreadsheet “ABC”.
 Remove my last created spreadsheet.
 Remove spreadsheet with ID “abee1403-badb-445f-acd5-38a2b8e17f78”.
+Signals
+Tools for retrieving Watchdog stories and monitor alert histories for a service.
+get_signals_for_scope
+Toolset:
+signals
+Permissions Required:
+Events Read
+,
+Timeseries Query
+, and
+Monitors Read
+Retrieves Watchdog stories and monitor alert histories for one service. Results cover only that service, not its upstream or downstream services. Specify
+service
+, and optionally filter by
+env
+and additional
+tags
+.
+Show Watchdog stories and monitor alert histories for the checkout service in prod over the last hour.
+Investigate the payments service from 09:00 to 10:00 UTC today, filtered by
+team:payments
+.
+Time windows
+:
+from
+and
+to
+accept ISO 8601 or relative times, and default to
+now-4h
+and
+now
+. A past time window returns data as it exists at request time, not as it existed during that window. Stories can include later updates, resolution times, and observations. Stories older than six months aren’t available. Monitor histories can include the preceding alert state, using a one-hour lookback.
+Partial results and access
+: An empty result can mean that a data source failed, not that no signals exist. Check
+stories_error
+and
+monitors_error
+before interpreting empty results. The response includes only monitors you have permission to view, based on each monitor’s current tags. Monitors you can’t view, and their histories, are omitted. If the tool can’t determine whether you can view a monitor, it omits the monitor and sets
+monitors_error
+. Stories built from logs appear only if you can read all of their log indexes and your log access has no restriction queries.
+Output limits
+:
+max_tokens
+sets an approximate token budget for the response. The default is 10,000, and the maximum is 20,000. If the response exceeds the budget,
+metadata.is_truncated
+is
+true
+, and
+stories_omitted
+and
+monitors_omitted
+count the items left out. These counts don’t include monitors omitted for access reasons. To get more results, narrow the service filters or time window, or increase
+max_tokens
+. The tool does not support pagination.
+Skills
+Tools for managing your own private skills in the
+Skills Library
+. The
+skills
+toolset also includes
+list_datadog_skills
+and
+load_datadog_skill
+, which are described in the Core tools section.
+These tools can’t modify Datadog-provided skills or shared Skills Library skills, and can’t change a skill’s visibility. To manage or share a skill with your organization, use the
+Skills Library
+in Datadog.
+create_datadog_skill
+Toolset:
+skills
+Permissions Required:
+MCP Write
+Creates a private skill in the Skills Library that is visible only to you. Requires a name, a unique slug (the skill ID), and a description. Optionally, include tags and the skill’s instructions in Markdown.
+Create a skill called “Deploy runbook” from the deployment steps in this conversation.
+Turn this
+SKILL.md
+file into a Datadog skill with the slug
+incident-summary
+.
+update_datadog_skill
+Toolset:
+skills
+Permissions Required:
+MCP Read
+and
+MCP Write
+Updates the name, description, instructions, or tags of a private skill that you created. New values replace the existing ones, and the agent must confirm the change with you first. You can’t update a skill’s slug.
+Add a rollback section to my
+deploy-runbook
+skill.
+Change the description of my
+incident-summary
+skill to mention severity levels.
+delete_datadog_skill
+Toolset:
+skills
+Permissions Required:
+MCP Read
+and
+MCP Write
+Permanently deletes a private skill that you created. This action cannot be undone, and the agent must confirm the deletion with you first.
+Delete my
+deploy-runbook
+skill.
+Remove the private skill I created for testing.
 Software Delivery
 Tools for interacting with Software Delivery (
 CI Visibility
@@ -9601,6 +10343,8 @@ Investigate Kubernetes health and processes with the Datadog MCP Server
 BLOG
 Build and troubleshoot Observability Pipelines with AI agents
 BLOG
+Troubleshoot Amazon ECS workloads from your AI agent with the Datadog MCP Server
+BLOG
 Language
 English
 English
@@ -9641,9 +10385,9 @@ recover_datadog_notebook
 search_datadog_hosts
 search_datadog_incidents
 search_datadog_metrics
-search_datadog_entities
 search_datadog_spans
 aggregate_spans
+get_change_stories
 analyze_datadog_logs
 search_datadog_logs
 search_datadog_rum_events
@@ -9655,6 +10399,8 @@ edit_datadog_notebook_v2
 append_datadog_notebook
 replace_datadog_notebook_section
 update_datadog_notebook_widget
+list_datadog_skills
+load_datadog_skill
 Agent Builder
 list_datadog_bits_agents
 get_datadog_bits_agent
@@ -9668,12 +10414,16 @@ run_datadog_bits_agent
 list_datadog_bits_agent_conversations
 get_datadog_bits_agent_conversation_events
 Alerting
-validate_datadog_monitor
-get_datadog_monitor_templates
-search_datadog_monitor_groups
+validate_monitor_definition
+get_monitor_templates
+monitor_groups_search
 search_datadog_slos
+create_datadog_slo
+update_datadog_slo
 create_datadog_monitor
 get_monitor_coverage
+recommend_monitor_threshold
+generate_monitor_message
 Amazon ECS
 search_datadog_ecs_resources
 describe_datadog_ecs_resource
@@ -9696,6 +10446,10 @@ apm_get_primary_tag_keys
 create_apm_sampling_rule
 update_apm_sampling_rule
 delete_apm_sampling_rule
+create_apm_retention_filter
+update_apm_retention_filter
+reorder_apm_retention_filters
+delete_apm_retention_filter
 create_apm_service_remapping_rule
 update_apm_service_remapping_rule
 reorder_apm_service_remapping_rules
@@ -9778,6 +10532,16 @@ get_spark_job_health
 get_spark_sql_plan
 list_data_observability_recommendations
 get_data_observability_recommendation
+Data Streams Monitoring
+list_kafka_topic_configs
+list_kafka_broker_configs
+get_kafka_client_configs
+list_all_kafka_schemas
+get_subject_kafka_schemas
+read_kafka_messages
+create_kafka_topic
+update_kafka_topic_config
+delete_kafka_topic
 Database Monitoring
 find_datadog_database_instances
 get_datadog_database_calling_services
@@ -9885,6 +10649,9 @@ gpu_monitoring_get_inference_forward_pass_profile
 gpu_monitoring_find_inference_forward_pass_traces
 gpu_monitoring_rank_gpu_kernels
 gpu_monitoring_get_gpu_kernel_trend
+Internal Developer Portal
+get_datadog_entity_schema
+search_datadog_entities
 Investigations
 trigger_bits_ai_investigation
 trigger_general_investigation
@@ -9893,6 +10660,8 @@ search_investigations
 get_investigations_from_incident_id
 get_bits_ai_investigation
 steer_bits_ai_investigation
+search_bits_autonomous_ops_runs
+get_bits_autonomous_ops_run
 list_bits_detection_scopes
 get_bits_detection_scope
 preview_bits_detection_scope
@@ -9953,6 +10722,13 @@ list_autonomous_system_statuses
 run_network_path
 Notebooks
 clone_datadog_notebook
+Notebooks folders
+search_datadog_folders
+get_datadog_folder
+create_notebook_folder
+move_resources_to_folder
+remove_items_from_datadog_folder
+delete_datadog_folder
 Observability Pipelines
 list_observability_pipelines
 describe_observability_pipeline
@@ -10013,6 +10789,13 @@ upsert_reference_table_rows
 create_reference_table
 Remote Actions
 datadog_remote_action_restricted_shell_run_command
+datadog_remote_action_restricted_shell_run_remediation_command
+datadog_remote_action_kube_get_resource_command
+datadog_remote_action_kube_get_event_command
+datadog_remote_action_agent_get_status
+datadog_remote_action_agent_get_diagnose
+datadog_remote_action_agent_get_config
+dump_datadog_agent_dogstatsd_contexts
 RUM
 search_rum_applications
 get_rum_summary
@@ -10089,6 +10872,7 @@ delete_datadog_security_iac_custom_rule
 Session Replay
 search_replays
 get_replay_summary
+get_replay_link
 Sheets
 upsert_datadog_spreadsheet
 get_datadog_spreadsheet_reference
@@ -10097,6 +10881,12 @@ get_datadog_spreadsheet
 get_datadog_spreadsheet_tab_data
 move_datadog_spreadsheet_tab
 delete_datadog_spreadsheet
+Signals
+get_signals_for_scope
+Skills
+create_datadog_skill
+update_datadog_skill
+delete_datadog_skill
 Software Delivery
 search_datadog_ci_pipeline_events
 aggregate_datadog_ci_pipeline_events
@@ -10194,7 +10984,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Security
 Code Security
 Code Security
@@ -10300,7 +11090,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Digital Experience
 Digital Experience
 Product Analytics
@@ -10392,6 +11182,13 @@ Services & Enablement
 Certification
 Open Source
 Architecture Center
+Free Tools
+Bits Testing
+Cloud Capacity
+Explain Plan Visualizer
+Instance Explorer
+Lapdog
+Updog
 Blog
 The Monitor
 Engineering
@@ -10422,7 +11219,7 @@ Japanese
 Korean
 Español
 Spanish
-© Datadog 2026
+© Datadog 2027
 Terms
 |
 Privacy
@@ -10430,4 +11227,3 @@ Privacy
 Cookies
 Request a personalized demo
 ×
-Get Started with Datadog

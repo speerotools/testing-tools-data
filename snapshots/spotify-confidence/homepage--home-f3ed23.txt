@@ -57,7 +57,9 @@ Documentation
 Blog
 — Articles on experimentation and statistical rigour
 Glossary
-— 131 experimentation and statistics terms
+—
+136
+experimentation and statistics terms
 Comparisons
 — side-by-side platform comparisons
 RFP guides
@@ -114,7 +116,6 @@ Ready to clean up the stale flag?
 Clean up flag
 Learn and iterate
 Session Replay
-BETA
 Can't reproduce is over.
 The sessions behind the stats.
 Clicked "Get started"
@@ -123,7 +124,6 @@ Scrolled past pricing
 Selected Free plan
 Signup complete
 Analytics
-BETA
 Get the answer, and the cause.
 How are our active users trending in EU?
 Thought for 1 min, checked 10 sources
@@ -199,6 +199,7 @@ res
 Built for developers
 Start from your terminal
 Most of Confidence works without opening a browser.
+Confidence for developers
 Setup wizard
 One command logs you in, hooks up your AI assistant and creates your first flag.
 Confidence CLI
@@ -207,8 +208,6 @@ MCP server
 Ask your coding assistant to create or remove a flag. Works with Claude Code, Codex, Cursor and VS Code.
 API & SDKs
 OpenFeature SDKs for 14 languages and frameworks. A REST API for everything else.
-Confidence for developers
-Read the docs
 Cloud or warehouse-native?
 Confidence supports two ways to run the data layer behind your experiments.
 Setup

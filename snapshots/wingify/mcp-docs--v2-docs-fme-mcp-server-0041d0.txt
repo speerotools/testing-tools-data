@@ -43,6 +43,7 @@ Storage Service
 Integrations
 Event Batching
 Proxy URL (bypassing Firewall)
+User Consent
 Java
 Installing the SDK
 Initialization
@@ -91,6 +92,7 @@ Integrations
 Event Batching
 Proxy URL (bypassing Firewall)
 Shutdown
+SDK Status
 Ruby
 Installing the SDK
 Initialization
@@ -129,6 +131,8 @@ Integrations
 Event Batching
 Cache Settings
 Impact Analysis
+User Consent
+User Feedback Survey Pre-Segmentation
 Flutter/Dart
 Installing the SDK
 Initialization
@@ -154,6 +158,8 @@ Integrations
 Event Batching
 Cache Settings
 Impact Analysis
+User Consent
+User Feedback Survey Pre-Segmentation
 React Native
 Installing the SDK
 Initialization
@@ -178,6 +184,7 @@ Storage Service
 Integrations
 Cache Settings
 Proxy URL / Prevent Ad-blockers
+User Consent
 React(web)
 Installing the SDK
 Initialization
@@ -192,6 +199,7 @@ Integrations
 Cache Settings
 Proxy URL / Prevent Ad-blockers
 Testing SDK Hooks and Provider
+User Consent
 Next.js
 Expo(React-Native)
 Capacitor(JavaScript)
@@ -206,6 +214,8 @@ Node Provider
 PHP Provider
 Python Provider
 Go Provider
+Android Provider
+iOS Provider
 Unified Experimentation
 Overview
 Cross-System Identity Synchronization
@@ -451,7 +461,7 @@ orchestrator
 Flags are created/updated in the Wingify dashboard, and integration code is directly injected into the user’s codebase.
 graph TD A[Developer/AI Agent in IDE] --> B{Feature intent detected} B -->|Yes, use VWO SDK| C[MCP Plugin] C --> D[Detect project context: language and structure] D --> E[Generate IDE rules for Cursor] C --> F[Call VWO API to create or update flag] F --> G[VWO FE Dashboard] C --> H[Generate SDK code: getFlag and getVariable] H --> I[Insert integration code into codebase] %% Assign classes class C project class G dashboard class I code %% Define styles classDef project fill:#ff9,stroke:#333,stroke-width:1px,color:#000 classDef dashboard fill:#bbf,stroke:#333,stroke-width:1px,color:#000 classDef code fill:#cfc,stroke:#333,stroke-width:1px,color:#000
 Updated
-5 months ago
+6 months ago
 Github Action
 Developer Tools / IDE
 Did this page help you?

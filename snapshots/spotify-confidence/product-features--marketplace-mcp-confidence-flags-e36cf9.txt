@@ -134,15 +134,15 @@ Migrate feature flags from Statsig to Confidence
 onboard-confidence
 Create Confidence accounts and onboard users
 Related plugins
-Databricks Genie
-Ask Databricks Genie questions about your workspace's data in plain language.
-Mixpanel
-Query events, funnels, flows, and retention in Mixpanel, and manage dashboards, cohorts, experiments, and feature flags.
-Google Analytics
-Run GA4 reports and manage property configuration.
-snowflake-cortex-code
-Automatically route Snowflake prompts from Claude Code to Cortex Code for execution.
-snowflake
-Connect Cursor to Snowflake for Cortex Search, Cortex Analyst, SQL execution, Cortex Agents, and custom tools
-Power BI
-Browse Microsoft Power BI workspaces and render report pages.
+VinAudit
+VinAudit vehicle data in Cursor. Decode VINs, search cars for sale and sold in the United States and Canada, see a VIN's listing history, and get retail, trade-in and wholesale values. Sign in with your VinAudit API key.
+BlazeSQL
+Query your SQL database in plain English. Works with Microsoft SQL Server (MSSQL), Azure SQL, Oracle, SAP HANA, MariaDB, MySQL, PostgreSQL, Amazon Redshift, AWS Athena, Snowflake, Google BigQuery, Databricks and ClickHouse. Explore schemas, reuse saved reports, and add charts to dashboards. Queries are read-only.
+Enterpret
+Enterpret helps teams understand what customers are saying across support tickets, sales calls, app reviews, surveys, Slack, and more. Ask natural-language questions to find complaint trends, feature requests, segment-specific patterns, and direct customer quotes. Results are grounded in your customer context graph and include links back to source records.
+data4ai
+Look up read-only professional esports data including match scores, win probabilities, Elo team rankings, and tournaments across CS2, League of Legends, Valorant, Dota 2, and more.
+HallesX
+French wholesale prices for fresh produce (official RNM / FranceAgriMer market reports), organic producers, EGalim suppliers and sourced guides. Read-only remote MCP server and a skill, no account.
+Next Big
+Look up which US searches are rising, cooling or fading, with the numbers behind each and a link to its page on nextbig.io.

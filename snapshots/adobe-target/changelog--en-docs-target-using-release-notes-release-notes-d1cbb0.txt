@@ -4,12 +4,83 @@ Documentation
 Target
 Target Guide
 Target release notes (current)
-Last update: December 1, 2026
+Last update: December 15, 2026
 Topics:
 Implementation
 Administration and configuration
 Explore the latest features, enhancements, and fixes in Adobe Target. These release notes also cover updates to Target APIs, SDKs, the Adobe Experience Platform Web SDK, at.js, and other platform components when applicable.
 The issue numbers, such as TGT-12345, are for internal Adobe use.
+Target Standard/Premium 26.12.2 (December 11, 2026)
+Actionable priorities added to the Activities menu
+The new
+Actionable priorities
+page centralizes the situations in your Target account that require a decision or an action, which removes the need to review each activity individually. Target analyzes the data of your account daily and displays each situation detected as a card that describes it and recommends the next step.
+The
+Needs attention
+tab identifies the live tests that are ready for a decision, that are trending to a winner, or that are unlikely to produce a conclusive result.
+The
+Test Candidates
+tab identifies high-traffic locations that no activity uses, and personalization capabilities that your account does not use yet.
+The
+Cleanup
+tab lists the saved audiences that are no longer modified or used, so that you can reuse or delete them.
+From the cards, you can diagnose a test, design a test, or review the unused audiences with Coworker.
+To access this page, select
+Activities
+>
+Actionable priorities
+.
+For more information, refer to
+Actionable priorities page
+.
+Issue reference: TGT-56868
+Recommendations added to AI Insights banner
+The
+Activity status
+banner on the
+AI Insights
+tab of eligible manual A/B activities now shows the status of the activity, recommendations, and warnings to help you decide what to do next.
+The advice is informational only. Target does not stop an activity or deploy an experience automatically.
+For more information, refer to
+AI Insights page
+.
+Issue reference: TOP-6063
+Test Connection and upload error messaging added to Recommendations feeds
+Target now provides more detailed feedback on Recommendations feed uploads. When an upload fails or is only partially imported, the Target UI indicates the cause of the issue and the recommended next step, which helps you resolve feed problems before they affect your recommendations.
+A
+Test Connection
+button checks that Target can reach the feed before it is saved.
+The Feed details show the last upload attempt, the failed items of a partial import with the reason for each failure, and the upload history of the feed.
+If your organization has access to Coworker,
+Ask coworker for help
+helps you fix the error.
+For more information, refer to
+Find out why a feed failed
+.
+Issue reference: TAPER-8762
+Area
+Change
+Issue
+Reports
+Segments overlap in the side panel of automated segment reports
+Fixed an issue where the segment details in the side panel of the automated segments report overlapped, which made them unreadable.
+TGT-56780
+Target Standard/Premium 26.12.1 (December 3, 2026)
+Coworker menu added to the Audiences and Offers libraries
+If your organization has access to Coworker, each audience in the
+Audiences
+library and each code offer in the
+Offers
+library now has an
+Ask Coworker
+menu. Choose a question to open Coworker with a prompt about the selected audience or offer, or choose the last item to start a chat with the audience or offer as context.
+For audiences created in Target, the menu helps you explain the rules of an audience, create an improved copy, find duplicate or overlapping audiences, and check where an audience is used. For more information, refer to
+Use Coworker from the Audiences list
+.
+For code offers, the menu helps you check an offer for errors, write A/B test variants, personalize an offer for your audiences, copy an offer to another workspace, and check where an offer is used. For more information, refer to
+Use Coworker from the Code Offers library
+.
+Issue reference: TGT-56798
 Target Standard/Premium 26.11.1 (November 12, 2026)
 Coworker entry points added to the Activities list
 If your organization has access to Coworker, the
@@ -23,7 +94,6 @@ For more information, refer to the
 Activities list
 .
 Issue reference: TGT-56536
-Target Standard/Premium 26.10.2 (October 15, 2026)
 Safari support added to Adobe Target
 Target is now supported in the Safari browser. Note that Visual Experience Composer and Enhanced Experience Composer are not supported in Safari. As a result, an overlay now appears in the VEC to notify users that they must switch to Chrome to use the editor.
 For more information, refer to the
@@ -71,10 +141,14 @@ Time-sensitive updates you need to know
 time-sensitive
 IMPORTANT
 For time-sensitive updates related to Adobe Target and your implementation, Adobe provides detailed release notes and documentation through Experience League. Review the following key highlights, which are relevant to your implementation.
-Target UI version toggle deprecation
-For more information, see
-Target UI update FAQs
+New capabilities and enhancements from the latest releases.
+[New]{class="badge positive"}
+Safari support added to Adobe Target
+Use Target in the Safari browser. Visual Experience Composer and Enhanced Experience Composer still require Chrome, and an overlay in the VEC now guides users to switch.
+For more information, refer to the
+browser requirements
 .
+Release 26.10.2 | October 15, 2026
 Additional resources
 Resource
 Details

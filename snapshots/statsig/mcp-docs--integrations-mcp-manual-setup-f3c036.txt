@@ -49,6 +49,32 @@ owner has enabled Personal Console API Keys creation for your role in
 organization settings
 .
 Using API key instead of OAuth
+OAuth is the recommended setup, but you can also authenticate with your Console API key. Add the following configuration to your MCP client's configuration file:
+json
+Copy
+{
+"mcpServers"
+: {
+"statsig"
+: {
+"command"
+:
+"npx mcp-remote https://api.statsig.com/v3/mcp --header statsig-api-key:${AUTH_TOKEN}"
+,
+"env"
+: {
+"AUTH_TOKEN"
+:
+"console-YOUR-CONSOLE-API-KEY"
+}
+}
+}
+}
+Replace
+console-YOUR-CONSOLE-API-KEY
+with your actual Statsig Console API key, which you can retrieve from the
+API keys page
+. Ensure your API key has the right permissions: read-only keys can view data, while write keys can make changes to your project.
 Verification
 After adding the configuration:
 Restart your tool to apply the changes.
@@ -145,6 +171,8 @@ Control Panel
 Early Access
 Data & Metrics
 Tutorials
+Build Your First Feature
+Create your first Dynamic Config
 Parameterizing your Code
 Device-Level Experiments
 Using Custom ID Types
@@ -187,5 +215,5 @@ Pets
 Terms
 Privacy Policy
 Contact Us
-© 2026 Statsig, LLC
+© 2027 Statsig, LLC
 Hello from Bellevue, WA

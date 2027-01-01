@@ -1,0 +1,140 @@
+# https://docs.kameleoon.com/mcp/agent-skills
+Agent skills - Kameleoon Documentation
+Documentation Index
+Fetch the complete documentation index at:
+/llms.txt
+Use this file to discover all available pages before exploring further.
+Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
+Kameleoon Documentation
+home page
+Welcome
+User manual
+Developer docs
+MCP
+SDKs
+APIs
+Integrations
+Log In
+Kameleoon login
+Kameleoon login
+Search...
+Navigation
+Set up
+Agent skills
+Search...
+⌘
+K
+Kameleoon Academy
+Slack Community
+Product updates
+Kameleoon Academy
+Slack Community
+Product updates
+Home
+Kameleoon MCP server
+Set up
+Set up MCP clients
+Connect Kameleoon to Claude and ChatGPT
+Agent skills
+Ask questions about Kameleoon
+Use Kameleoon documentation with AI
+Set up the Kameleoon Slack agent
+Tool reference
+Experiment tools
+Feature flag tools
+Goal tools
+Idea and learning tools
+Site tools
+Segment tools
+Trigger tools
+Targeting rule tools
+Tutorials
+Ship a winning variation to production
+Run a weekly experiment review
+Third-party tools
+Troubleshooting
+MCP troubleshooting
+English
+Set up
+Agent skills
+Copy page
+Copy page
+Instructions that the Kameleoon MCP server gives AI assistants for experiment review, web experiment authoring, targeting, goals, feature flag rollouts, and SDK code.
+Copy page
+Copy page
+An agent skill is a set of instructions that an AI assistant loads when a task matches it. Each Kameleoon skill names the tools to call, the order to call them in, and what to check before the assistant answers. Your assistant loads the matching skill by itself when a task needs it, so you don’t need to select one.
+Available skills
+Skill
+What it does
+Example prompt
+Experiment review
+Checks what is running, which variation wins, whether the result is reliable and the experiment is healthy, and what to do next. Covers web experiments and feature flag experiments.
+”Which running experiments on the main site are winning, and can the results be trusted?”
+Web experiment authoring
+Builds a new A/B test from start to finish, or changes an existing experiment’s variation code, CSS, redirection, goals, traffic split, or status. Every change is shown before it is saved.
+”In the draft homepage test, change the CTA button text of Variation 1 to ‘Get a free demo’.”
+Targeting
+Shows or changes who sees an experiment, using segments, triggers, and targeting rules. Reuses existing segments and triggers before it creates new ones.
+”Who does the checkout experiment target?”
+Goal tracking
+Chooses, creates, fixes, or checks goals, and explains why a goal does not convert.
+”Why does the ‘Book a demo’ goal have no conversions?”
+Feature flag rollout
+Audits flags, sets up rollouts with targeted, progressive, or experimentation rules, and enables or disables a flag in each environment.
+”Which flags are on in production but have no rules?”
+Implement in code
+Installs a Kameleoon SDK, evaluates a flag in your code, or ports a winning variation into your codebase behind a feature flag.
+”Add a Kameleoon SDK to this service, and serve the new checkout when the new_checkout flag is on.”
+Use a skill by name
+Claude Code shows each skill with the name of the server as a prefix. For a server named
+kameleoon
+, the skills appear as
+kameleoon:kameleoon-experiment-review
+and
+kameleoon:kameleoon-targeting
+. You can also name a skill in your prompt, for example: “Use the Kameleoon experiment review skill to check the running tests.”
+Get the skills
+Skills load only in a session that starts after the connection is made. Start a new session after you connect, because a session that was already open doesn’t load skills.
+Claude Code
+Use Claude Code 2.1.331 or later, and connect to the Kameleoon MCP server directly over HTTP. For the steps, see
+Set up MCP clients
+.
+claude.ai
+The organization must allow skills from MCP servers. An organization administrator turns on
+Skills over MCP
+in
+Organization settings
+>
+Connectors
+.
+If skills don’t appear
+Check the Claude Code version. It must be 2.1.331 or later, because older versions don’t load skills from MCP servers.
+Check the connection. A server connected through
+mcp-remote
+doesn’t load skills, so
+reconnect it directly over HTTP
+.
+Start a new session. A session that was open before you connected doesn’t load skills.
+Ask your organization administrator to check the setting. For Claude Code, the managed setting
+disableDirectMcpSkills
+must be
+false
+. For claude.ai,
+Skills over MCP
+must be on.
+Was this page helpful?
+Yes
+No
+⌘
+I
+On this page
+Back to top
+Available skills
+Use a skill by name
+Get the skills
+Claude Code
+claude.ai
+If skills don’t appear

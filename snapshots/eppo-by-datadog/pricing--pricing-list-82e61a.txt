@@ -40,7 +40,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Sensitive Data Scanner
 Infrastructure
 Applications
@@ -245,7 +245,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Sensitive Data Scanner
 Security
 Overview
@@ -702,7 +702,7 @@ Per % of spend, per month
 Per % of spend, per month
 2
 %
-3
+2
 %
 3
 %
@@ -1006,9 +1006,9 @@ $
 12
 $
 15
-Cloud SIEM
-Per 1M analyzed events, per month
-Per 1M analyzed events, per month
+Cloud SIEM ****
+Per GB analyzed, per month
+Per GB analyzed, per month
 $
 5
 $
@@ -1480,6 +1480,7 @@ $
 * For existing customers, please refer to your latest billing agreement for included allotments of this product.
 ** 40k LLM spans are free.
 *** Experiment retention is 3 months with annual or month-to-month commitment, otherwise 15 days.
+**** Logs ingestion is waived for logs that are analyzed by Cloud SIEM
 Product
 Observability
 Infrastructure
@@ -1507,7 +1508,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Security
 Code Security
 Code Security
@@ -1613,7 +1614,7 @@ Log Management
 Audit Trail
 Observability Pipelines
 Error Tracking
-Bring Your Own Cloud Log Management
+Bring Your Own Cloud for Logs
 Digital Experience
 Digital Experience
 Product Analytics
@@ -1705,6 +1706,13 @@ Services & Enablement
 Certification
 Open Source
 Architecture Center
+Free Tools
+Bits Testing
+Cloud Capacity
+Explain Plan Visualizer
+Instance Explorer
+Lapdog
+Updog
 Blog
 The Monitor
 Engineering
@@ -1741,5 +1749,3 @@ Request a personalized demo with a Datadog engineer
 ×
 I'd like Datadog to share the latest news about Datadog services and related offerings with me by email or telephone. You may unsubscribe at any time by following the instructions in the communications received from Datadog.
 Start Your Free Datadog Trial Now
-Get Started with Datadog
-×

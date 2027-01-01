@@ -9,29 +9,31 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Warehouse
 Product
@@ -50,8 +52,15 @@ Contact sales
 Read the docs
 Install with AI in a single prompt
 Paste into your terminal or code editor and make AI do the work.
-npx @posthog/wizard
+npx hog wizard
 Learn more
+Install PostHog with hog, the PostHog CLI: run
+curl -fsSL https://posthog.com/install.sh | sh
+, then
+hog setup
+in the project's folder, and follow its steps until it reports that PostHog is connected. When a step needs the person,
+hog setup
+gives you a link to pass on. Install the SDK by hand only when hog can't run here.
 MCP
 •
 Watch a demo
@@ -142,7 +151,7 @@ Which HubSpot lead sources turn into accounts that stick around?
 ”
 Works with other PostHog tools
 Use Warehouse with these other PostHog apps to maximize shareholder value.
-Product Analytics
+Graphs & trends
 Break down funnels, trends, and retention by plan, MRR, or deal stage
 Experiments
 Measure experiments on revenue, not just clicks
@@ -151,6 +160,7 @@ Send warehouse-enriched data to the rest of your stack
 Endpoints
 Turn any warehouse query into an API
 And the rest of PostHog:
+Product Analytics
 Session Replay
 Error Tracking
 Web Analytics
@@ -165,6 +175,7 @@ Tracing
 Heatmaps
 Replay Vision
 No-code A/B Testing
+Product Analytics
 Session Replay
 Error Tracking
 Web Analytics
@@ -222,7 +233,7 @@ Salesforce
 ✓
 Postgres CDC
 Row-level changes in near real time
-Alpha
+✓
 ✓
 ✓
 ✓

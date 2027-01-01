@@ -1,0 +1,379 @@
+# https://www.growthbook.io/product-updates/human-in-the-loop-for-agents
+Human in the Loop for GrowthBook agents
+Live Jan 21: How Breeze Airways scaled experimentation with AI →
+Save your spot
+Products
+Product
+Experimentation
+Feature Flags
+Product Analytics
+Platform
+Warehouse Native
+Deployment Options
+Integrations
+AI-Native Development
+Security & Compliance
+MCP Server
+SDKs
+AI Visual Editor
+New
+Explore
+GrowthBook 5.2: Interleaving experiments and Human in the Loop for agents
+Solutions
+By Role
+Engineering
+Product Teams
+Data Teams
+Growth Teams
+By Industry
+Fintech
+Healthtech
+Edtech
+AI Software
+Explore
+Dropbox uses GrowthBook to safely drive AI product development
+Resources
+Resources
+Blog
+Customer Stories
+Podcast
+Games
+Events
+Guides
+Product Updates
+New
+Compare
+Why GrowthBook
+GrowthBook vs Others
+ROI Calculator
+Ecosystem
+Community
+Partners
+Explore
+The Optimizely hack and what it means for experimentation platform security
+Pricing
+Docs
+Sign In
+Book a Demo
+Start for Free
+-
+Sign In
+Book a Demo
+Start for Free
+Back to Product Updates
+AI Platform
+Confirm risky agent changes with Human in the Loop
+November 3, 2026
+Agents that work through a personal access token or the hosted MCP server can now propose a risky change and wait for a person to confirm it in GrowthBook. Routine work, such as creating drafts, keeps running without a stop, so the agent stays fast where the stakes are low. Human in the Loop adds a safety check to GrowthBook's
+AI-native feature flags and experimentation
+.
+How a held change works
+With Human in the Loop enabled, GrowthBook doesn't run a covered write right away. It holds the request and answers with a link to a confirmation page. You open the link, review the change, and confirm or reject it, optionally with a note for the agent.
+By default, the recommended actions wait for you. They include:
+Publishing, archiving, and deleting
+Starting, stopping, or changing live experiments and ramps
+Skipping checks, such as ignoreWarnings
+Editing settings, members, teams, environments, Projects, SDK Connections, metrics, segments, and similar configuration
+Your confirmation rules can cover all actions instead, so every write waits, including creates and drafts. Reads never wait. A held request expires after an hour, and a confirmed request runs once with the token's permissions. Each decision is recorded in the audit log with the person who made it.
+Confirming is not a review approval. A change that needs approval under your existing workflow still needs that approval.
+Controls for the credentials agents use
+GrowthBook 5.2 also adds controls for the credentials themselves:
+You can set a key or token to expire after a preset period of up to 365 days, on a date you pick, or never. Admins can require keys and personal access tokens to expire within a maximum lifetime.
+Under
+Customize
+, you pick a base role and limit it by Project or environment, so a token can do less than its owner. Plans with only the admin role offer Full access alone.
+When an integration names the teammate who requested a change, you can see what the agent did and who it acted for in revision history, reviews, and webhooks.
+Getting started
+Human in the Loop requires an Enterprise plan. Open Personal Access Tokens from your user menu, create a token, and choose
+Human-in-the-Loop
+under Permissions. For the hosted MCP server, choose it on the consent page when you sign in. The
+API keys for agents documentation
+covers confirmation rules, expiration policies, and who can confirm a held request.
+The Uplift
+Monthly Newsletter
+Stay ahead on testing and AI-native development
+Share
+Similar updates
+See All Updates
+Feature Flags
+Get alerts when your GrowthBook Proxy stops receiving updates
+December 8, 2026
+Experimentation
+Set a decrease goal on funnel metrics
+December 8, 2026
+Experimentation
+Adjusted p-values stay consistent across filtered results
+December 8, 2026
+Experimentation
+Update only newly added metrics with the experiment snapshot API
+December 8, 2026
+Integrations
+Product Analytics
+Run a separate Event Forwarder for each environment
+December 8, 2026
+SDKs
+Feature Flags
+Use Remote Groups from Python, Go, Ruby, PHP, C#, Swift, Kotlin, and Flutter
+December 8, 2026
+SDKs
+Async evaluation and non-blocking sticky bucketing in the Java SDK
+December 7, 2026
+SDKs
+Kotlin SDK 10.3.0 shows where your feature definitions came from
+December 1, 2026
+Feature Flags
+Remote Groups Redis loader adds cluster options and out-of-memory recovery
+November 24, 2026
+SDKs
+Go SDK 0.8.0 adds a handler for feature refresh outcomes
+November 20, 2026
+SDKs
+The Swift SDK moves from CocoaPods to Swift Package Manager
+November 18, 2026
+Experimentation
+Integrations
+Read experiment health and decisions through the REST API
+November 18, 2026
+Experimentation
+Feature Flags
+Tune contextual bandits with period weighting and exploration
+November 18, 2026
+SDKs
+C# SDK 2.1.0 adds a multi-user GrowthBookClient
+November 17, 2026
+Key Feature
+SDKs
+Run type-safe feature flags from your TypeScript repo
+November 16, 2026
+SDKs
+Integrations
+Evaluate GrowthBook flags through OpenFeature in Kotlin and Swift
+November 6, 2026
+Key Feature
+Feature Flags
+Target lists with millions of IDs using Remote Saved Groups
+November 3, 2026
+Key Feature
+Experimentation
+Compare ranking algorithms with interleaving experiments (private beta)
+November 3, 2026
+Integrations
+Event Forwarder adds a free tier on Starter plans
+November 3, 2026
+Feature Flags
+Integrations
+Roll back ramp-ups from Datadog alerts
+November 3, 2026
+Integrations
+Expanded REST API coverage in GrowthBook 5.2
+November 3, 2026
+Integrations
+Sync dbt semantic layer metrics to GrowthBook
+November 3, 2026
+Experimentation
+Personalize AI Visual Editor variations with contextual bandits
+November 3, 2026
+Integrations
+Redesigned data source setup for connecting your warehouse
+November 3, 2026
+Experimentation
+Create threshold and active days metrics and preview the results
+November 3, 2026
+Experimentation
+Redesigned experiment page with inline editing and a To Do tab
+November 3, 2026
+Experimentation
+See what drives warehouse usage on each data source
+November 3, 2026
+Experimentation
+Inspect experiment exposure logs on the Health tab
+November 3, 2026
+Key Feature
+SDKs
+Evaluate multiple Java feature flags in one call
+October 15, 2026
+Key Feature
+Product Analytics
+Inspect warehouse query statistics and audit records
+October 12, 2026
+Key Feature
+Product Analytics
+See how analysis adjustments affect a metric's results
+October 12, 2026
+Key Feature
+Feature Flags
+Reuse Saved Groups and find broken targeting references
+October 9, 2026
+Key Feature
+Product Analytics
+Connect LLM traces to experiment metrics
+October 5, 2026
+Key Feature
+AI Platform
+Set up GrowthBook SDKs with your coding agent
+September 29, 2026
+Key Feature
+Product Analytics
+Explore user journeys in Product Analytics
+September 22, 2026
+Key Feature
+Product Analytics
+Explore SQL results and turn them into charts
+September 22, 2026
+Key Feature
+Integrations
+New Slack integration
+September 22, 2026
+Key Feature
+AI Platform
+Connect agents to hosted MCP with OAuth
+September 22, 2026
+Key Feature
+Experimentation
+Measure multi-step funnels inside experiments
+September 22, 2026
+Key Feature
+Feature Flags
+Personalize variations with contextual bandits (beta)
+September 22, 2026
+Key Feature
+Product Analytics
+Keep Managed Warehouse event data in the EU
+September 11, 2026
+Key Feature
+Experimentation
+Capture reusable Learnings across experiments
+August 27, 2026
+Key Feature
+Integrations
+Analyze Adobe Experience Platform data in GrowthBook
+August 18, 2026
+Key Feature
+SDKs
+Use typed feature values in Swift and Kotlin
+August 15, 2026
+Key Feature
+Feature Flags
+Share feature flags across projects
+July 24, 2026
+Key Feature
+Feature Flags
+Validate string and number flags with schemas and scoped hooks
+July 23, 2026
+Key Feature
+Integrations
+Connect Databricks with service principal OAuth
+July 22, 2026
+Key Feature
+Product Analytics
+Product Analytics is generally available
+July 20, 2026
+Key Feature
+AI Platform
+Build website variations with the AI Visual Editor
+July 20, 2026
+Key Feature
+AI Platform
+Use the in-app AI Assistant across GrowthBook
+July 20, 2026
+Key Feature
+AI Platform
+Use agent skills and the rebuilt GrowthBook CLI
+July 20, 2026
+Key Feature
+Experimentation
+Create experiment drafts before finishing analysis setup
+July 20, 2026
+Key Feature
+Experimentation
+Apply custom validation before experiment changes
+July 16, 2026
+Key Feature
+Feature Flags
+Scheduled analysis refreshes for monitored ramps
+July 14, 2026
+Key Feature
+SDKs
+Remote evaluation in Python, PHP, and Java
+June 30, 2026
+Key Feature
+Feature Flags
+Review and schedule changes to Saved Groups
+June 29, 2026
+Key Feature
+Feature Flags
+Override selected fields in JSON flag values
+June 19, 2026
+Key Feature
+Product Analytics
+Use incremental refresh with Snowflake
+May 28, 2026
+Key Feature
+Feature Flags
+Run bandits without sticky bucketing
+May 27, 2026
+Key Feature
+Product Analytics
+Run Product Analytics explorations through MCP and REST
+May 27, 2026
+Key Feature
+AI Platform
+Ask the AI Data Analyst about your product metrics
+May 27, 2026
+Key Feature
+Feature Flags
+Plan gradual releases with ramp schedules
+May 27, 2026
+Key Feature
+Experimentation
+Manage the experiment lifecycle through the REST API
+May 27, 2026
+GrowthBook is the warehouse-native platform for experimentation, feature flags, and product analytics trusted by AI-native product teams at 4,000+ companies worldwide.
+Product
+Feature Flags
+Experiments
+Product Analytics
+MCP Server
+Integrations
+Agent-Ready
+AI Visual Editor
+new
+Pricing
+Solutions
+Developers
+Data Analysts
+Product Managers
+Growth Teams
+Fintech
+Healthtech
+Edtech
+AI Software
+Platform
+Warehouse Native
+Self-Hosted
+Security
+Compare
+Why GrowthBook
+Resources
+Docs
+Blog
+Podcast
+Events
+Product Updates
+new
+Games
+Slack Community
+Insights
+Customer Stories
+Get Started for Free
+GrowthBook Answers
+Company
+About
+Careers
+Contact Us
+Swag Shop
+Support
+Legal
+©2026 GrowthBook, Inc.
+Terms of Use
+Privacy Policy

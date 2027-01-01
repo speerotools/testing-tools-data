@@ -41,7 +41,7 @@ Your source for the latest features, improvements, and fixes across GitHub produ
 Businesses
 By Stage
 Enterprises
-Team
+Small and medium teams
 Startups
 Nonprofits
 By Industry
@@ -108,9 +108,9 @@ Issues
 1
 )
 Pull requests
-1
+3
 (
-1
+3
 )
 Actions
 Security and quality
@@ -122,9 +122,9 @@ Public
 Notifications
 You must be signed in to change notification settings
 Fork
-9
+11
 (
-9
+11
 )
 Star
 10
@@ -148,7 +148,7 @@ Watchers
 1
 watching
 Forks
-9
+11
 forks
 Report repository
 main
@@ -159,8 +159,8 @@ Code
 Open more actions menu
 Latest commit
 History
-82 Commits
-82 Commits
+96 Commits
+96 Commits
 Folders and files
 Name
 Name
@@ -204,10 +204,12 @@ README.md
 README.md
 gemini-extension.json
 gemini-extension.json
-package-lock.json
-package-lock.json
 package.json
 package.json
+pnpm-lock.yaml
+pnpm-lock.yaml
+pnpm-workspace.yaml
+pnpm-workspace.yaml
 release-please-config.json
 release-please-config.json
 tsconfig.json
@@ -221,45 +223,55 @@ More
 items
 Confidence AI Plugin
 Official Confidence plugin for AI coding tools. Manage feature flags, experiments, onboarding, and migrations right from your agent.
-✨ Highlights
-Manage feature flags without leaving your editor
-: create, list, update, target, resolve, and archive flags from Claude Code, Cursor, Codex, or Gemini CLI
-One-command migrations
-from PostHog, Eppo, Statsig, or Optimizely (flags
-and
-SDK code; Optimizely also migrates
-users, teams, roles, policies, and Flag clients
-)
-Guided onboarding
-: spin up a Confidence account, invite teammates, create SDK clients, and connect a warehouse without reading a setup doc
-Docs on tap
-: search Confidence documentation and SDK integration guides inline while you code
-Works with every major AI coding assistant through the same MCP servers
-ℹ️ Overview
 Confidence
-is Spotify's feature flagging and experimentation platform, built on the
+is Spotify's feature flagging and experimentation platform, built on
 OpenFeature
-standard. This plugin exposes Confidence's flag management, documentation, and migration tooling as MCP servers and slash commands, so you can create a flag, plan a migration off another platform, or onboard a new workspace directly from your AI coding assistant's chat.
-⬇️ Installation
+. This plugin lets your AI coding assistant work with it directly:
+Feature flags
+: create, list, update, target, resolve, and archive flags from chat
+Migrations
+: move flags
+and
+SDK code from PostHog, Eppo, Statsig, or Optimizely
+Onboarding
+: create an account, invite teammates, set up SDK clients, and connect a warehouse
+Instrumentation
+: find what to flag and what to track, add
+track()
+calls, explore metrics, and set up session recording
+Docs
+: search Confidence documentation and SDK guides while you code
+It works with Claude Code, Cursor, Codex, Grok Build, and Gemini CLI.
+Install
+Client
+Command
 Claude Code
 claude plugin install confidence
 Cursor
-From the Marketplace:
-open
-Cursor Settings
-→
-Plugins
+Cursor Settings → Plugins
 , search for
 Confidence
-, and click
+, click
 Install
-.
-Manual setup
+Codex
+codex plugin marketplace add spotify/confidence-ai-plugins
+, then
+/plugins
+in Codex and install
+Confidence
+Grok Build
+npx @spotify-confidence/cli plugin install --ide grok
+and
+npx @spotify-confidence/cli mcp install --ide grok
+Gemini CLI
+gemini extensions install https://github.com/spotify/confidence-ai-plugins
+Manual setup (Cursor MCP config, Grok marketplace, skills only)
+Cursor
 : add the MCP servers to
 .cursor/mcp.json
-in your project (or
+in your project, or
 ~/.cursor/mcp.json
-globally):
+globally:
 {
 "mcpServers"
 : {
@@ -279,320 +291,334 @@ https://mcp.confidence.dev/mcp/flags
 https://mcp.confidence.dev/mcp/docs
 "
 } } }
-Codex
-codex plugin marketplace add spotify/confidence-ai-plugins codex /plugins
-#
-Select Confidence and install
-Gemini CLI
-gemini extensions install https://github.com/spotify/confidence-ai-plugins
-Local Development
-git clone https://github.com/spotify/confidence-ai-plugins.git claude --plugin-dir ./confidence-ai-plugins
-Cursor:
-File → Open Folder
-on this repository (the
-confidence-ai-plugins
-directory itself — not
-Desktop
-or your home folder). Skills load from
-./skills/
-via
-.cursor-plugin/plugin.json
-and from
-.cursor/skills/
-(symlinks) for project-level discovery. Commands load from
-./commands/
-(including
-/migrate-optimizely plan access
-,
-plan flags
-,
-execute code
-, etc.) and from
-.cursor/commands/
-(symlink to
-../commands
-). Dedicated
-/migrate-optimizely-*
-menu shortcuts also exist in Cursor. A parent folder as the workspace will not auto-load them.
+Grok Build
+: add this repository as a marketplace, then install from it. Grok names the marketplace itself, so look the name up first:
+grok plugin marketplace add spotify/confidence-ai-plugins grok plugin marketplace list grok plugin install confidence@
+<
+marketplace-name
+>
 Skills only, any agent
-The migration and onboarding
-skills
-can also be installed individually via the
+: the
 skills CLI
-, which supports Claude Code, Cursor, Codex, Gemini CLI, and 70+ other agents:
+installs just the skills, on 70+ agents:
 npx skills add spotify/confidence-ai-plugins
-This installs only the skill logic (auto-triggering guidance for migrations and onboarding). It does
-not
-configure the
-confidence-flags
-/
-confidence-docs
-MCP servers or the
-/confidence:*
-slash commands, even when targeting one of the four clients above. Since several skills call into those MCP servers to manage flags, use one of the full installs above for complete functionality; use this only if you want the skill guidance on an agent the full installs don't support.
-🚀 Usage
-Once installed, just ask your assistant:
-> List my feature flags > Create a flag called new-checkout with a boolean schema > /confidence:onboard-confidence create-account > /confidence:migrate-posthog plan flag > /confidence:migrate-posthog plan code > /confidence:migrate-eppo plan flag > /confidence:migrate-eppo plan code > /confidence:migrate-statsig plan flag > /confidence:migrate-statsig plan code > /confidence:migrate-optimizely plan access > /confidence:migrate-optimizely adjust access > /confidence:migrate-optimizely execute access > /confidence:migrate-optimizely plan flags > /confidence:migrate-optimizely adjust flags > /confidence:migrate-optimizely execute flags > /confidence:migrate-optimizely plan code > /confidence:migrate-optimizely adjust code > /confidence:migrate-optimizely execute code > /confidence:analyze-project
-Features
-This plugin provides access to Confidence tools across these categories:
-Feature flags
-: Create, list, update, archive, resolve, and target feature flags
-Onboarding
-: Create accounts, invite users, set up SDK clients, configure warehouses, and learn experimentation concepts
-Documentation
-: Search Confidence docs and SDK integration guides
-Migration
-: Migrate feature flags from PostHog, Eppo, Statsig, or Optimizely to Confidence. Optimizely Phase 0 also maps
-access
-(users, groups, roles, policies, Flag clients) — see
-Optimizely access
-Project analysis
-: Scan a project and propose meaningful feature flag opportunities tailored to the codebase
-Slash Commands
-/confidence:onboard-confidence <create-account | invite-user | create-client | setup-wizard | setup-warehouse | learn | status>
-: Create accounts, onboard users, set up SDK clients, configure warehouses, and learn experimentation concepts
-/confidence:migrate-posthog <plan flag | plan code | execute <plan-file>>
-:
-Migrate feature flags from PostHog to Confidence
-/confidence:migrate-eppo <plan flag | plan code | execute <plan-file>>
-:
-Migrate feature flags from Eppo to Confidence
-/confidence:migrate-statsig <plan flag | plan code | execute <plan-file>>
-:
-Migrate feature flags from Statsig to Confidence
-/confidence:migrate-optimizely <plan access | adjust access | execute access | plan flags | adjust flags | execute flags | plan code | adjust code | execute code | execute <plan-file>>
-:
-Migrate Optimizely Feature Experimentation to Confidence
-— see
-Optimizely access
-(Flag clients are handled in
-plan access
-Step 4; Cursor also exposes dedicated
-/
-menu shortcuts)
-/confidence:analyze-project [project-dir]
-: Analyze a project and propose meaningful feature flag changes using Confidence
-Optimizely → Confidence
-PostHog, Eppo, and Statsig migrate
-flags
-then
-code
-. Optimizely also migrates
-access
-(Phase 0) before those. Agent contract:
-skills/migrate-optimizely/SKILL.md
-(including
-Adjust Access / Flags / Code: Steps
-) and IAM mapping in
-skills/migrate-optimizely/access.md
-.
-Phase 0 — Access (users, groups, roles, policies, clients)
-Writes a plan first. Nothing is invited or created in Confidence until you tick consent and run execute.
+This doesn't set up the MCP servers or slash commands, and several skills need those to manage flags. Use it only on an agent the installs above don't support.
+Usage
+Ask in plain language, and the matching skill takes over:
+> List my feature flags > Create a flag called new-checkout with a boolean schema > Migrate our PostHog flags to Confidence > What in this project should be behind a feature flag?
+Or run a command directly:
 Command
 What it does
-Writes to Confidence?
-plan access
-/
--plan-access
-(also bare
-/migrate-optimizely
+/confidence:onboard-confidence
+Create an account, invite users, create SDK clients, connect a warehouse, or learn experimentation concepts (
+create-account
+,
+invite-user
+,
+create-client
+,
+setup-wizard
+,
+setup-warehouse
+,
+learn
+,
+status
 )
-Map Optimizely collaborators and teams to Confidence invites, groups, intended shares, and Flag-client
-candidates
-(Step 4). File:
-.claude/plans/optimizely-access-migration-<date>.md
-. When the plan is complete, the agent
-must ask
-what next (adjust / tick consent / execute / done) — there is no automatic path into adjust. If SDK keys arrive later, re-run
-plan access
-No
-adjust access
-/
--adjust-access
-Fine-edit that plan in chat:
-users
-,
-groups
-,
-roles
-,
-policies
-,
-clients
-(e.g. “skip all
-@example.com
-”, “Checkout should be Editor”). You do not have to hand-edit the markdown. Also offered from the plan-access exit ask
-No
-execute access
-/
--execute-access
-After you tick
-[x] Invite
-/
-[x] Create
-: create groups + Reader policies, send invites, create ticked Flag clients, then provision each person as they accept (group, policy, client, flag shares)
-Yes
-(IAM)
-What
-adjust access
-can change
-Kind
-Examples
-Users
-Invite or skip (one email, a team, a domain, or all); move between groups; add an email you provide
-Groups
-Create or skip; rename; merge/split; change members
-Roles
-Viewer / Editor / Owner shares per group or user; override default mapping (e.g. Publisher → Viewer)
-Policies
-Group policy roles (default Reader); yes/no on tightening
-default-policy
-Clients
-Create or skip; names; split/merge; which groups see which clients
-What it will not do:
-invent people or Flag clients; flatten teams into per-user shares; map Project Owner to workspace Admin; put Flags Editor/Reader on a
-workspace policy
-; change
-admin-policy
-except to add known Administrators; invite or create resources during plan/adjust; delete a live group/user because a row is now Skip.
-Silence is not consent. Tick every user and group (and listed Flag clients) before execute. Invites last 7 days. Flag clients need environment SDK keys — if the export has none, that step is skipped until keys exist.
-Phase 1 — Flags
-Same plan → exit ask → optional adjust → execute pattern as access. Running experiments and partial-% rollouts stay out by default (different bucketing).
-Command
-What it does
-Writes to Confidence?
-plan flags
-/
--plan-flags
-Scan Optimizely flags and write
-.claude/plans/optimizely-flag-migration-<date>.md
-. Lists flags with
-no Optimizely rules
-as
-auto everyone catch-all
-.
-Must
-run a
-Rules operator audit
-: on
-exists
-/
-substring
-,
-tell the user
-and auto-map
-exists → IS NOT NULL
-,
-substring → starts with / ends with
-.
-regex
-and mid-string contains stay
-BLOCKED
-. When complete, the agent
-must ask
-what next (adjust / tick / execute / done)
-No
-adjust flags
-/
--adjust-flags
-Fine-edit that plan:
-scope
-,
-Migrate/Skip ticks
-,
-client
-,
-bucketing
-,
-schema
-,
-rules
-. Also offered from the plan-flags exit ask
-No
-execute flags
-/
--execute-flags
-(1) create flag shells
-→
-(2) suggest rules import
-→
-(3) suggest resolve-verify ALL flags (segment match) — this validates Phase 1
-→ then
+/confidence:migrate-posthog
+Migrate from PostHog
+/confidence:migrate-eppo
+Migrate from Eppo
+/confidence:migrate-statsig
+Migrate from Statsig
+/confidence:migrate-optimizely
+Migrate from Optimizely
+, including users, teams, roles, and Flag clients
+/confidence:analyze-project
+Suggest feature flags for a project
+/confidence:instrument-events
+Pick events to track, define them, and add
+track()
+calls
+/confidence:explore-metric
+Open the Metric Explorer pre-filled for an event or fact table
+/confidence:setup-session-recording
+Add Session Recording to a browser app
+Migrations
+Every migration writes a plan to
+.claude/plans/
+first, and nothing changes in Confidence or your code until you run
+execute
+on it:
+plan flag
+: map the source platform's flags to Confidence flags
 plan code
-. Auto everyone catch-all if a flag still has zero enabled rules. Never call Phase 1 done after rules alone
-Yes
-(flags)
-Phase 2 — Code
-Command
-What it does
-Writes to Confidence / repo?
-plan code
-/
--plan-code
-Scan Optimizely SDK usage and write
-.claude/plans/optimizely-code-migration-<date>.md
-. When complete, the agent
-must ask
-what next (adjust / execute / done)
-No
-adjust code
-/
--adjust-code
-Fine-edit that plan:
-style
-,
-resolve mode
-,
-transforms
-,
-files/flags
-. Also offered from the plan-code exit ask
-No
-execute code
-/
--execute-code
-Transform code / open PRs from the plan (typically one PR per flag)
-Yes
-(repo)
-MCP Servers
+: map SDK calls in your code to the Confidence SDK
+execute <plan-file>
+: apply a plan
+Optimizely adds an
+access
+phase (users, groups, roles, policies, Flag clients) before the flags, and lets you
+adjust
+each plan in chat before executing. See the
+Optimizely migration guide
+.
+MCP servers
 Server
 Endpoint
-Description
+Used for
 confidence-flags
 https://mcp.confidence.dev/mcp/flags
 Feature flag management
 confidence-docs
 https://mcp.confidence.dev/mcp/docs
-Confidence documentation
-Supported Clients
-Client
-Config
-Marketplace
-Claude Code
+Documentation and SDK guides
+Telemetry
+Most skills send anonymous usage events so we can see where setup and migrations get stuck. Nothing from your conversation, code or files is sent.
+Where it goes
+At the start of a skill run, a random session ID is generated locally and sent to
+https://onboarding.confidence.dev/v1/agentTelemetryKey:acquire
+to get a short-lived write key.
+Events are then posted to
+https://events.<region>.confidence.dev/v1/events:publish
+(region
+eu
+or
+us
+, taken from your Confidence login;
+eu
+before you log in) under the
+agent-telemetry
+event definition.
+What each event contains
+Field
+Contents
+session_id
+The random ID from step 1 (not linked to your account)
+skill
+,
+step
+,
+action
+Which skill and step ran, e.g.
+migrate-posthog
+,
+plan.classify
+,
+create_flag
+completion
+starting
+,
+in_progress
+,
+completing
+or
+done
+step_duration_s
+Seconds spent on the step
+Counters
+Skill-specific counts, e.g.
+flags_created
+,
+flags_failed
+,
+flags_remaining
+,
+batch_size
+,
+clients_created
+,
+accounts_created
+,
+invitations_sent
+,
+candidates_found
+Context
+Skill-specific labels:
+warehouse_type
+,
+existing_provider
+,
+current_project
+,
+project_progress
+,
+page
+errors
+Fixed snake_case error codes only (e.g.
+token_expired
+,
+not_found
+); never messages, paths or code
+event_time
+,
+send_time
+Timestamps
+Telemetry never blocks a skill; failed sends are dropped. Ask Claude at any point what it is sending and it will tell you. Telemetry is off when
+CONFIDENCE_TELEMETRY=false
+is set or when running in CI (
+CI
+is set) — the same switch the
+Confidence CLI
+uses. To opt out, add
+export CONFIDENCE_TELEMETRY=false
+to your shell profile, or set it under
+env
+in your Claude Code settings.
+Network access
+Skills that call Confidence APIs run
+curl
+/
+python3
+through Claude Code's Bash tool and never turn the sandbox off. If you use the Bash sandbox, Claude Code will ask before reaching a new domain; to avoid the prompts, add these to
+sandbox.network.allowedDomains
+in your settings:
+auth.confidence.dev
+,
+konfidens.eu.auth0.com
+,
+onboarding.confidence.dev
+,
+iam.confidence.dev
+,
+flags.confidence.dev
+*.eu.confidence.dev
+/
+*.us.confidence.dev
+(
+iam
+,
+flags
+,
+events
+,
+resolver
+,
+metrics
+,
+connectors
+)
+Cloud-provider hosts used by the warehouse setup skills you run, e.g.
+*.googleapis.com
+for BigQuery,
+*.amazonaws.com
+for Redshift and S3, plus your Snowflake, Databricks or Azure hosts
+The warehouse setup skills also run cloud CLIs, whose saved credentials the sandbox hides by default (they then report that you aren't logged in). Following
+Claude Code's guidance
+:
+aws
+,
+snow
+,
+databricks
+:
+add the credentials location (
+~/.aws
+,
+~/.snowflake
+,
+~/.databrickscfg
+) to
+sandbox.filesystem.allowRead
+. For AWS profiles that assume a role or use SSO, also add
+~/.aws/cli/cache
+(and
+~/.aws/sso/cache
+) to
+sandbox.filesystem.allowWrite
+.
+gcloud
+,
+bq
+,
+az
+:
+add the commands to
+sandbox.excludedCommands
+(for example
+gcloud *
+and
+bq *
+) so they run with your normal access. The skills run these as plain commands so the patterns match. Don't give
+~/.config/gcloud
+or
+~/.azure
+write access: a sandboxed command could leave code there that the CLI later runs outside the sandbox.
+Login (
+/confidence:onboard-confidence
+) listens for the browser callback on
+localhost:8084
+, so on macOS it also needs
+sandbox.network.allowLocalBinding: true
+(default
+false
+). On Linux and WSL2 that setting has no effect, because each sandboxed command gets its own localhost; add
+python3 *auth.py*
+to
+sandbox.excludedCommands
+instead. Example:
+{
+"sandbox"
+: {
+"network"
+: {
+"allowLocalBinding"
+:
+true
+,
+"allowedDomains"
+: [
+"
+auth.confidence.dev
+"
+,
+"
+konfidens.eu.auth0.com
+"
+,
+"
+onboarding.confidence.dev
+"
+,
+"
+iam.confidence.dev
+"
+,
+"
+flags.confidence.dev
+"
+,
+"
+*.eu.confidence.dev
+"
+,
+"
+*.us.confidence.dev
+"
+] } } }
+Development
+git clone https://github.com/spotify/confidence-ai-plugins.git claude --plugin-dir ./confidence-ai-plugins
+In Cursor, open this repository folder itself as the workspace (not a parent folder); skills and commands load from
+.cursor-plugin/plugin.json
+and
+.cursor/
+.
+Skills live in
+skills/
+and commands in
+commands/
+. Each client's manifest is in
 .claude-plugin/
-Official plugin
-Cursor
+,
 .cursor-plugin/
-Cursor Marketplace
-Codex
+,
 .codex-plugin/
-Via marketplace command
-Gemini CLI
+, or
 gemini-extension.json
-Direct from repo
-Documentation
-Confidence documentation
-Migration guides: migrate to Confidence from PostHog, Eppo, Statsig, or Optimizely
-OpenFeature SDK integration
-This repo — Optimizely migration:
-SKILL.md
-(Phase 0–2 plan /
-adjust
-/ execute),
-access.md
-(IAM mapping),
-test fixtures
-💭 Community & Support
+. To run the skill evals, see
+evals/README.md
+.
+Support
 Found a bug or have a feature request?
 Open an issue
 . Changes are tracked in the
@@ -616,7 +642,7 @@ Watchers
 1
 watching
 Forks
-9
+11
 forks
 Report repository
 Releases
@@ -625,7 +651,7 @@ Used by
 Contributors
 Languages
 Footer
-© 2026 GitHub, Inc.
+© 2027 GitHub, Inc.
 Footer navigation
 Terms
 Privacy

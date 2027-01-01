@@ -1,0 +1,330 @@
+# https://docs.statsig.com/agent-experimentation/overview
+Agent Experimentation Overview | Statsig Docs
+Docs
+Product Docs
+Warehouse Native
+SDKs & APIs
+Management & Integrations
+Search docs…
+⌘ K
+/
+Full width
+Statsig Console
+Product Docs
+/
+Agent Experimentation Overview
+Agent Experimentation Overview
+Overview of Statsig Agent Experimentation for evaluating the prompts and models behind AI applications with offline and online evaluators.
+Statsig Agent Experimentation serves the prompts and models behind your AI app or agent, and grades their output before and after release. Each LLM task's model, prompt messages, and parameters live in a config. A config here is an Agent Experimentation config, not a
+Dynamic Config
+. Your app fetches the config at runtime, so you can change a prompt or model without deploying code. Evaluators score output from 0 to 1, on test datasets before a release and on a sample of live traffic after it.
+Use Agent Experimentation to find out whether a new prompt or model gives better answers. To measure whether the change also moves product metrics, such as retention, create an experiment from the config. For details, go to
+Use configs with gates, experiments, and analytics
+.
+Parts of Agent Experimentation
+Agent Experimentation has these parts:
+Part
+What it does
+AI Configs
+Store the model, prompt messages, and parameters for one LLM task, in versions. Your app serves the Live version.
+Playground
+Runs up to 10 prompts side by side on the same inputs. You can promote the prompts to a new config.
+Datasets
+Hold test cases for runs to grade, such as user questions and expected answers.
+Evaluators
+Score output from 0 to 1 with an LLM judge, Python code, a string comparison, or a text similarity function. Evaluators live in one catalog, so every config and run can reuse them.
+Offline evaluation
+Run config versions on every dataset row and grade the outputs. Compare versions before you promote one to Live.
+Runs
+List every offline run in one table, from configs, your code, or the
+Runs
+page. Grade outputs you upload, such as answers from your own agent, and track scores across runs.
+Online evaluation
+Grade a sample of production traffic about one minute after your app sends each span.
+AI Traces
+Lists the LLM spans your app sends, with their messages, model, tokens, cost, and evaluator scores. You can save spans to a dataset.
+The
+Node
+,
+Python
+, and
+Java
+AI SDKs connect your app to Agent Experimentation. They fetch configs, send model calls to AI Traces as spans, and log grades that your own code computes.
+How the parts fit together
+A typical workflow uses the parts in this order:
+Try prompts and models in the Playground, then promote the best prompts to a config.
+Add a dataset and evaluators to the config. Start an offline run of each version, then promote the best version to Live.
+Fetch the config in your app with a Statsig AI SDK, and trace its model calls.
+Add online rules to your evaluators to grade production traffic.
+Review spans on the
+AI Traces
+page. Add spans with poor answers to a dataset, so the next offline run tests them.
+For a step-by-step walkthrough, go to
+Set up Agent Experimentation
+.
+Offline and online grading
+Offline runs of a config and runs on the
+Runs
+page grade every row of a dataset, so an evaluator can compare the output with an expected answer from the dataset. Production traffic has no expected answer. Online evaluation therefore uses evaluators that score each answer on its own, such as LLM judges and Python evaluators. Each evaluator's targeting rules decide where the evaluator runs. For details, go to
+Choose where an evaluator runs
+.
+Use configs with gates, experiments, and analytics
+Configs work with the rest of Statsig:
+Feature Gates
+: To release an AI feature to some users first, check a
+Feature Gate
+in your code before you fetch the config. To serve a different config to users who match a rule, click
+Edit Targeting Rules
+in the config's header.
+Experiments
+: To measure how config versions affect product metrics, click
+Create Experiment
+in the config's header. You need at least two versions that are Live or Candidate. Statsig creates the experiment in the config's layer, gives each version a group, and splits traffic evenly across the groups. Statsig also adds a primary metric for each evaluator on the config. Each metric averages the scores that your code logs with
+logEvalGrade
+under the evaluator's name. Online grades don't feed these metrics. For the steps, go to
+Create an experiment from a config
+.
+Analytics
+: Statsig logs online grades and
+logEvalGrade
+grades as
+statsig::eval_result
+events in your project. For the event's fields, go to
+Grade events in your project
+.
+LLM as a judge
+Some checks follow a fixed rule. For example, when an answer must be High, Medium, or Low, a String Comparison evaluator checks for an exact match. Other checks need judgment. "Your ticket has been escalated" and "This ticket has been escalated" mean the same thing, but an exact match scores them as different.
+An LLM as a Judge evaluator sends the output and your judge prompt to a model. The model returns a score from 0 to 1 with its reasoning. For example, the prompt can ask the model to score how close the answer is to an ideal answer. A judge can be wrong, but it applies the same prompt to every output and needs no human reviewers. Judges make it practical to compare versions across many outputs.
+A judge can use any provider and model in the evaluator's
+Evaluation Model
+list, such as OpenAI, Anthropic, or Google models. New evaluators use OpenAI
+gpt-6.1-terra
+. To choose a model and write a judge prompt, go to
+Choose the evaluation model
+.
+Credits and API keys
+Included Credits are for getting started. To keep using Agent Experimentation after they run out, add your own API keys for the model providers you use. Statsig doesn't meter calls that use your own keys.
+What Included Credits cover
+These activities use Included Credits when your project has no API key for the provider they call:
+Activity
+Model calls that use credits
+Previews of config output and evaluator scores
+The model of the config version or of the judge
+Offline runs from a config, including scheduled runs
+The version's model for each dataset row, and evaluators that call a provider
+Runs you create on the
+Runs
+page
+Evaluators that call a provider
+Online evaluation
+Evaluators that call a provider
+Playground runs
+The model of each prompt
+Two kinds of evaluator call a provider. LLM as a Judge evaluators call the provider in
+Evaluation Model
+. Text Similarity evaluators that use Cosine call OpenAI for
+text-embedding-3-large
+embeddings. String Comparison, Python, and the other Text Similarity functions run inside Statsig at no cost. Config versions with a custom workflow call your own endpoint, so they don't use credits. For a summary by evaluator type, go to
+Evaluator costs
+.
+Calls on Statsig's keys accept a Max tokens value of at most 16,384. This limit applies to Playground runs, previews of config output, and offline runs from a config, including scheduled runs. Judge calls don't have this limit. To use a higher value, add your own API key for the provider. Otherwise, Statsig rejects the call with "Max tokens above 16384 need your own [provider] API key. Add one in Settings → Products → General, or lower max tokens." A scheduled run with a higher value doesn't start.
+Track Included Credits
+The
+Included Credits
+indicator next to the tabs on each config page and each playground shows what percentage of the Included Credits your organization has used. Hover over the indicator to find the
+Add API key
+link. The indicator disappears when your project has an API key for every provider in
+AI Provider API Keys
+: OpenAI, Anthropic, Google, and Meta.
+When a model uses a provider that has no API key, a notice with an
+Add API key
+link also appears in these places:
+The
+Model
+section of a config's
+Setup
+tab
+Under
+Evaluation Model
+on an evaluator's
+Setup
+tab, and in the
+Create evaluator
+and
+Edit evaluator
+drawers
+Above the prompts on a playground's
+Setup
+tab
+Add your own API keys
+API keys belong to a project, and only admins can add them.
+Go to
+Settings > Product Configuration > General
+. Console messages call this page
+Settings > Products
+.
+In the
+AI Provider API Keys
+row, click
+Edit
+.
+In the
+Edit AI Provider API Keys
+dialog, click
+Add API Key
+.
+Choose a
+Provider
+, enter the key in
+API Key
+, and click
+Add API Key
+. Repeat for each provider that your configs, evaluators, and playgrounds use.
+Click
+Save
+.
+After you save, Statsig uses your key for every call to that provider. The provider bills your account for those calls.
+When Included Credits run out
+When your organization's Included Credits run out, Statsig stops making calls on its own provider keys. Work that doesn't need those keys keeps running: calls on your own API keys, config versions with a custom workflow, and evaluators that call no provider.
+Offline work
+: Statsig blocks previews, offline runs, runs you create on the
+Runs
+page, and Playground runs that call a provider without an API key. The console shows "Included Credits have run out" and names the provider that needs a key. Statsig also skips scheduled runs that need credits.
+Online evaluation
+: Statsig keeps running evaluators that use your own API keys and evaluators that call no provider, such as Python evaluators. Statsig skips the other evaluators. When Statsig skips every evaluator for a span, the trace drawer says that the Included Credits ran out and names the providers that need a key.
+Console API and MCP
+:
+Start Prompt Version Evaluation Job
+and
+Create Eval Run
+return a 402 error that names the provider that needs a key. The MCP tools that start runs return the same error.
+Judges that use other providers
+Statsig calls LLM as a Judge evaluators that use a provider other than OpenAI through Statsig's model gateway. If your project has an API key for that provider, the gateway call uses your key, and Statsig doesn't meter it. Without a key, the call uses Statsig's key and spends Included Credits.
+Data residency
+Statsig processes traces for online evaluation in the US only. Statsig plans to support EU data residency.
+Was this helpful?
+For AI agents: a documentation index is available at
+/llms.txt
+. Append .md to any page URL for markdown, or send Accept: text/markdown.
+On this page
+Parts of Agent Experimentation
+How the parts fit together
+Offline and online grading
+Use configs with gates, experiments, and analytics
+LLM as a judge
+Credits and API keys
+What Included Credits cover
+Track Included Credits
+Add your own API keys
+When Included Credits run out
+Judges that use other providers
+Data residency
+Copy Markdown
+On this page
+Parts of Agent Experimentation
+How the parts fit together
+Offline and online grading
+Use configs with gates, experiments, and analytics
+LLM as a judge
+Credits and API keys
+What Included Credits cover
+Track Included Credits
+Add your own API keys
+When Included Credits run out
+Judges that use other providers
+Data residency
+More
+Product Docs
+Warehouse Native
+SDKs & APIs
+Management & Integrations
+Get Started
+Start Here
+Statsig Platform Overview
+Support Options
+Experiments
+Overview
+Create & Implement
+Read Results
+End An Experiment
+Experiment Types
+Layers
+Holdouts
+Configure Stats Engine
+Feature Management
+Feature Flags
+Dynamic Config
+Segments
+Release Pipelines
+Smart Gate
+Early Access
+Analytics
+Product Analytics
+Infra Analytics
+Alerts
+Web Analytics
+Agent Experimentation
+Overview
+Setup
+AI Configs
+Evaluators
+Datasets
+Runs
+Playground
+Offline Evaluation
+Online Evaluation
+AI Traces
+Other Features
+Low-Code Experiments
+Session Replay
+Statsig + AI
+Control Panel
+Early Access
+Data & Metrics
+Tutorials
+Build Your First Feature
+Create your first Dynamic Config
+Parameterizing your Code
+Device-Level Experiments
+Using Custom ID Types
+Environment-based Evaluation
+Ingesting Open Telemetry Data
+Testing your Gates/Experiments
+Migration Guides
+FAQ
+Platform
+Feature Management
+Experimentation
+Data Warehouse
+Product Analytics
+Session Replay
+Marketing Experiments
+Web Analytics
+Test Drive Now
+Why Statsig
+Product Observability
+How It Works
+Build vs Buy
+Pricing
+Customer Stories
+Testimonials
+Resources
+Docs
+Code
+Blog
+Product Updates
+A/B Test Calculator
+Integrations
+Join Community
+Events
+Feedback
+Status
+Company
+About Us
+Careers
+Pets
+Terms
+Privacy Policy
+Contact Us
+© 2027 Statsig, LLC
+Hello from Bellevue, WA

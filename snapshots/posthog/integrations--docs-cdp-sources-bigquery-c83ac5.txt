@@ -9,34 +9,37 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Data Pipelines
 Product
 Pricing
 Docs
+Learn
 Data pipelines
 Overview
 Setup
@@ -64,7 +67,7 @@ Copy page
 Linking BigQuery as a source
 Let AI connect your sources for you
 Skip the manual setup — run this in your project and the wizard auto-detects your databases and APIs and connects them to PostHog.
-npx @posthog/wizard warehouse
+npx hog wizard warehouse
 Learn more
 Let AI connect your sources for you
 You can connect your BigQuery tables to PostHog by configuring it as a source. You must grant a limited set of permissions so the connector can create, query, and delete temporary tables without exposing your entire BigQuery environment.

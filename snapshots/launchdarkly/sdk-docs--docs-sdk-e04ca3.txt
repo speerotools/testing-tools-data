@@ -51,19 +51,23 @@ Supported features
 SDKs
 This topic lists the available LaunchDarkly SDKs.
 Developer
-This topic lists the available LaunchDarkly SDKs.
+This topic lists the available LaunchDarkly
+.
 You must create a LaunchDarkly account before you set up an SDK for the first time
 A LaunchDarkly account is required to configure any LaunchDarkly SDK. To create an account, sign up for a trial. Your 14-day free trial begins as soon as you sign up.
 Start a trial.
 Getting started with LaunchDarkly SDKs
-The SDK types have different security considerations, as well as behavioral and architectural differences. They handle flag evaluations differently, utilize different kinds of SDK keys, and support different languages. Consider your use case carefully before you decide which SDKs to use.
+The SDK types have different security considerations, as well as behavioral and architectural differences. They handle
+differently, utilize different kinds of SDK keys, and support different languages. Consider your use case carefully before you decide which SDKs to use.
 To learn more, read
 Getting started with SDKs
 .
-The SDKs are designed to evaluate feature flags in your application. If you want to interact programmatically with the LaunchDarkly product, for example to create or update account members, projects, or environments, or to search for existing flags, you’ll need to use the
+The SDKs are designed to evaluate feature flags in your application. If you want to interact programmatically with the LaunchDarkly product, for example to create or update account members,
+, or
+, or to search for existing flags, you’ll need to use the
 LaunchDarkly API
 . To learn more about the differences between these offerings, read
-Comparing LaunchDarkly SDKs and REST API
+Comparing LaunchDarkly’s REST API and SDK
 .
 Available SDKs
 If you already know which SDKs you want to use, choose from the list of supported SDKs below.
@@ -144,7 +148,8 @@ Getting all flags
 Hooks
 3.6
 10.0
-Inline contexts in custom events
+Inline
+in custom
 3.6
 2.4
 Migration flags
@@ -166,8 +171,8 @@ Private attributes
 2.9
 1.0
 Reading flags from a file
-Relay Proxy in daemon mode
-Relay Proxy in proxy mode
+Relay Proxy: daemon mode
+Relay Proxy: proxy mode
 1.5.6
 1.0
 1.0
@@ -306,8 +311,8 @@ Private attributes
 2.10
 1.0
 Reading flags from a file
-Relay Proxy in daemon mode
-Relay Proxy in proxy mode
+Relay Proxy: daemon mode
+Relay Proxy: proxy mode
 1.0
 1.0
 1.0
@@ -454,14 +459,14 @@ Reading flags from a file
 4.4
 3.0
 4.5
-Relay Proxy in daemon mode
+Relay Proxy: daemon mode
 5.2
 1.2
 1.0
 2.0
 1.0
 1.0
-Relay Proxy in proxy mode
+Relay Proxy: proxy mode
 1.0
 1.0
 1.0
@@ -613,13 +618,13 @@ Reading flags from a file
 3.5
 6.6
 5.4.1
-Relay Proxy in daemon mode
+Relay Proxy: daemon mode
 1.0
 1.0
 1.0
 2.0
 2.0
-Relay Proxy in proxy mode
+Relay Proxy: proxy mode
 1.0
 1.0
 1.0
@@ -701,7 +706,8 @@ Tracking custom events
 0.1
 1.2
 Expand AI SDKs
-AI SDKs are designed to interact with AgentControl configs. Configs provide management of your AI prompts and model configurations.
+AI SDKs are designed to interact with
+. Configs provide management of your AI prompts and model configurations.
 This table lists the minimum SDK versions required of AI SDKs to support the listed features:
 Feature
 .NET AI SDK

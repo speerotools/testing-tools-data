@@ -9,34 +9,37 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Data Pipelines
 Product
 Pricing
 Docs
+Learn
 Data pipelines
 Overview
 Setup
@@ -69,7 +72,7 @@ Copy page
 Link a source
 Let AI connect your sources for you
 Skip the manual setup — run this in your project and the wizard auto-detects your databases and APIs and connects them to PostHog.
-npx @posthog/wizard warehouse
+npx hog wizard warehouse
 Learn more
 Let AI connect your sources for you
 Sources enables you to move data from anywhere to anywhere, including bringing data into PostHog so you can query it alongside your product data. This includes external data from tools like your CRM, payment processor, or database.
@@ -78,6 +81,21 @@ Data pipeline page
 and select the
 Sources
 tab.
+Connect sources found in your code
+When the
+Wizard
+or
+hog setup
+scans your app, the
+connect page
+lists the tools that your code uses, such as Stripe or Supabase. Select the sources, then click
+Connect source
+. You connect each source on its own page, and then PostHog returns you to the list for the next one. To stop, click
+Skip the rest
+.
+If the page finds no sources, click
+Browse all sources
+to pick a source from the full list.
 Managed sources
 Provide your credentials and PostHog handles the entire extract and load process. Data syncs automatically from your source to PostHog's storage.
 100ms
@@ -394,6 +412,7 @@ Fathom
 Featurebase
 FieldPulse
 File upload
+FileMaker
 Fillout
 Finage
 Financial Modeling Prep
@@ -431,6 +450,7 @@ FusionAuth
 G2 (G2.com, Inc.)
 Gainsight CS
 Gainsight PX
+Gauge
 Gcore
 Genesys Cloud
 Gerrit
@@ -455,6 +475,7 @@ Google Ads
 Google Analytics
 Google Cloud Platform (Cloud Billing)
 Google Cloud Storage
+Google Gemini
 Google PageSpeed Insights
 Google Play Console
 Google Search Console
@@ -472,6 +493,7 @@ GrowthBook
 Gumroad
 Guru
 Gusto
+Hail
 Harness
 Harvest
 Harvey
@@ -546,6 +568,7 @@ Katana
 Kernel
 Kestra
 Kickscale
+Kirora
 Kisi
 Klarna
 Klaus
@@ -603,6 +626,7 @@ Mailgun
 Mailjet
 Mailosaur
 Mailtrap
+Manus
 Marketo
 Marketstack
 Matomo
@@ -745,6 +769,7 @@ Plausible
 Plivo
 Plunk
 Pluralsight Flow
+PocketBase
 Polar
 Polymarket
 Poplar
@@ -785,6 +810,7 @@ Redshift
 ReferralHero
 Render
 RentCast
+Rentvine
 Replicate
 Reply.io
 Resend
@@ -807,6 +833,7 @@ RubyGems.org
 RudderStack
 Ruddr
 RunPod
+SafeBase
 SafetyCulture
 Sage HR
 Sage Intacct
@@ -840,6 +867,7 @@ ServiceM8
 ServiceNow
 sevDesk (sevDesk GmbH)
 SFTP
+ShapelessAI
 SharePoint
 Shipmail
 Shippo
@@ -1369,6 +1397,7 @@ Was this page useful?
 Helpful
 Could be better
 Jump to:
+Connect sources found in your code
 Managed sources
 Files and object storage
 Where synced rows are written

@@ -5,6 +5,7 @@ Get Started
 Products
 Admin
 Developers
+Early Access
 Search docs…
 ⌘ K
 /
@@ -117,11 +118,15 @@ Tools
 Refer to
 Amplitude MCP Tools
 .
+search_docs
+,
 get_page
 ,
 list_pages
+,
+amplitude_implementation_planner
 , and
-search_docs
+send_docs_mcp_feedback
 .
 Supported clients
 MCP-capable clients such as Cursor, Claude, ChatGPT, Codex, and Gemini. Refer to
@@ -328,6 +333,66 @@ US server
 or the
 EU server
 .
+Add the server for your user account, so it's available in every Claude Code session:
+shell
+Copy
+claude
+mcp
+add
+--transport
+http
+--scope
+user
+Amplitude
+https://mcp.amplitude.com/mcp
+To share the server with everyone who works in a repository, use
+--scope project
+instead. That writes a
+.mcp.json
+file at the repository root that you can commit:
+json
+Copy
+{
+"mcpServers"
+: {
+"Amplitude"
+: {
+"type"
+:
+"http"
+,
+"url"
+:
+"https://mcp.amplitude.com/mcp"
+}
+}
+}
+Start
+claude
+, run
+/mcp
+, select Amplitude, and complete the OAuth flow. Claude Code asks each user to approve a project-scoped server the first time it loads.
+Add the server with the Codex CLI:
+shell
+Copy
+codex
+mcp
+add
+amplitude
+--url
+https://mcp.amplitude.com/mcp
+The command writes this block to
+~/.codex/config.toml
+and starts the OAuth flow in your browser. You can also add the block to the file yourself:
+toml
+Copy
+[mcp_servers.amplitude]
+url = "https://mcp.amplitude.com/mcp"
+If you edit the file directly or your sign-in expires, run
+codex mcp login amplitude
+to complete the OAuth flow. The Codex IDE extension reads the same
+config.toml
+file.
 Authentication and regions
 OAuth sign-in
 : The client opens an Amplitude sign-in page the first time it connects. Sign in to only one Amplitude organization during the flow. Being signed in to several organizations can cause the flow to fail.
@@ -382,6 +447,8 @@ Replit
 Replit workspace AI, with one-click install available.
 Lovable
 Lovable AI chat for product builders.
+v0 by Vercel
+v0 chat for product builders, with an Amplitude preset and OAuth sign-in.
 Figma Make
 Figma Make connector for design workflows.
 Kiro
@@ -575,30 +642,17 @@ Common issues
 Getting help
 Send feedback
 Technical specifications
-Products
-Data
-Analytics
-Session Replay
-Zoning Insights
-Heatmaps
-Amplitude AI
-Agent Analytics
-Wave
-AI Assistant
-Web Experiment
-Feature Experiment
-Guides and Surveys
-More
 Get Started
+Products
 Admin
 Developers
-SDKs
-APIs
-CLI
+Early Access
 Overview
 Global Agent
 Global Agent Overview
 Agent modes
+Canvas
+Early Access
 Agent Skills
 Adding Context
 MCP Connectors
@@ -617,6 +671,7 @@ Set up Agent Analytics
 Render agent artifacts
 Analyze agent results
 Evaluators
+Evaluator models
 Reference
 FAQ and troubleshooting
 MCP Analytics
@@ -707,7 +762,7 @@ English
 Japanese (日本語)
 Korean (한국어)
 ©
-2012–2026
+2012–2027
 Amplitude, Inc.
 .
 All rights reserved.

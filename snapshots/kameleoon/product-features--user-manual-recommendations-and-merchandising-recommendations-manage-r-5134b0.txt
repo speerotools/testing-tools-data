@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -85,7 +88,8 @@ Create a project
 Manage your projects
 Consent management
 Kai
-Kai
+Kai overview
+Use Kai with other MCP servers
 AI opportunity detection
 Get started
 Audiences — Key metrics
@@ -107,7 +111,7 @@ This is a premium feature. Contact your Customer Success Manager to enable it on
 Access recommendation strategies
 To access your strategies:
 In the left sidebar, click
-Settings
+Assets
 >
 Recommendations
 .
@@ -125,9 +129,9 @@ Overview
 The
 All blocks
 view shows an overview of your strategies, including:
-Name, description, and code — use the code when calling the API.
-Tags — filter strategies in the list.
-Status — displays
+Name, description, and code: use the code when calling the API.
+Tags: filter strategies in the list.
+Status: displays
 Paused
 ,
 Not installed
@@ -137,8 +141,8 @@ In use
 Kameleoon shows
 Not installed
 when it has not yet detected the strategy on your website.
-Click-through rate (CTR) — shows the ratio of clicks to views.
-Fill rate — indicates how effectively the strategy displays products.
+Click-through rate (CTR): shows the ratio of clicks to views.
+Fill rate: indicates how effectively the strategy displays products.
 Green: The strategy consistently displays the maximum number of products you set (for example, 10/10).
 Yellow, Orange, Red: The strategy displays fewer products than intended, often because of restrictive rules. The color’s intensity reflects how many products are missing.
 Performance
@@ -175,7 +179,7 @@ Rules
 and
 Templates
 sections. For more information, see
-this article
+configure and add a recommendation block
 .
 Was this page helpful?
 Yes
@@ -189,6 +193,3 @@ Overview
 Performance
 Preview
 Edit your strategy
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

@@ -9,29 +9,31 @@ More
 Get started – free
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Home
 MCP
-Self-driving
+CLI
+Scalability
 Pricing
-Docs
+Learn
 Demo
 Talk to a human
 About us
-Changelog
 Company handbook
-Store
+Newsletter
 Careers
+Store
 Trash
 Select...
 Select...
@@ -40,6 +42,245 @@ RSS
 and
 Markdown
 .
+December 2026
+Wrap existing AI clients
+December 26, 2026
+· AI Observability Team
+· AI observability
+AI observability
+can instrument existing OpenAI, Azure OpenAI, Anthropic, and Google GenAI clients with new wrapper functions. This avoids subclass-specific setup and keeps wrapped clients compatible with their original SDK types.
+Read the docs
+Track MCP client capabilities
+December 18, 2026
+· MCP Analytics Team
+· MCP Analytics
+MCP analytics events now record the capabilities a client declares for each request, making it easier to understand the client features behind your traffic.
+JavaScript: records declared capabilities across instrumented MCP events.
+Python: records the same request-level capabilities across instrumented MCP events.
+Capture AI media with OpenTelemetry
+December 18, 2026
+· Client Libraries Team
+· AI observability
+AI observability
+OpenTelemetry capture includes media when full AI capture is enabled. Oversized spans are trimmed instead of causing the whole export request to fail.
+Read the docs
+Action-triggered React Native surveys
+December 17, 2026
+· Client Libraries Team
+· SDKs
+Surveys
+in React Native can appear after users complete matching in-app actions or events, including property filters. Web-only action criteria stay on the web.
+Read the docs
+Keep native state across reloads
+December 17, 2026
+· Client Libraries Team
+· SDKs
+React Native plugin setups retain native identity, consent, session, replay settings, and push identity after a JavaScript reload. OTA updates and CodePush reloads no longer leave native tracking behind.
+Read the docs
+Protect sensitive React Native autocapture
+December 17, 2026
+· Client Libraries Team
+· SDKs
+React Native autocapture removes credit card numbers and Social Security numbers from element text and captured attributes. The tap is still recorded, just not the secrets.
+Read the docs
+Protect sensitive React Native autocapture
+December 17, 2026
+· Client Libraries Team
+· SDKs
+React Native autocapture removes credit card numbers and Social Security numbers from element text and captured attributes. The tap is still recorded, just not the secrets.
+Read the docs
+Keep replays active without clicks
+December 17, 2026
+· Client Libraries Team
+· Session replay
+Session Replay
+can stay active when your app has user activity without DOM input, such as a voice-first interface. Call markUserActivity() rather than faking a click.
+Read the docs
+Flush Node events on exit
+December 17, 2026
+· Client Libraries Team
+· SDKs
+Short-lived Node scripts automatically flush queued events, logs, metrics, and traces when they exit naturally. No more remembering shutdown() just to save three events.
+Read the docs
+React Native SDK 5.0
+December 10, 2026
+· Client Libraries Team
+· SDKs
+posthog-react-native 5.0 aligns feature flag APIs and event delivery with the native SDKs, adds current flag hooks, and moves replay to the v3 React Native plugin. It is a major-version upgrade, so check the migration guide before updating.
+Read the docs
+Next.js SDK v1
+December 10, 2026
+· Client Libraries Team
+· SDKs
+The @posthog/next 1.0 release updates project token configuration, middleware handling, pageview defaults, consent behavior, and privacy controls. Server-side behavior is aligned with posthog-node v6.
+Read the docs
+Laravel Rust integration
+December 10, 2026
+· Client Libraries Team
+· SDKs
+The Rust SDK plugs into Laravel Rust with request context, server-side feature flag evaluation, exception capture, and optional request and job analytics. It also includes setup checks and a test fake for application tests.
+Read the docs
+Batch email delivery in posthog-node
+December 10, 2026
+· Client Libraries Team
+· Workflows
+Send one email to up to 100 recipients with a single posthog-node call. Per-recipient idempotency keys make retrying a partial failure less risky.
+Read the docs
+Schedule transactional emails from code
+December 10, 2026
+· Client Libraries Team
+· Workflows
+Server SDKs can queue an email for delivery at a specified future time on PostHog Cloud.
+Python, Go, Ruby, PHP, .NET, Elixir, and Rust SDKs add scheduled sends.
+Node adds scheduled delivery through its email send API.
+Read the docs
+Batch transactional email sends
+December 10, 2026
+· Client Libraries Team
+· Workflows
+Send up to 100 individualized transactional emails in one request instead of managing a loop yourself.
+Python, Go, Ruby, PHP, .NET, Elixir, and Rust SDKs add batch sending with a result for each recipient.
+Read the docs
+Let respondents skip questions
+December 10, 2026
+· Client Libraries Team
+· Surveys
+Surveys
+show a clear Skip action for optional questions, so people can move on without inventing an answer.
+Web and React Native surveys add Skip actions and translated button text.
+iOS, Android, and Flutter surveys add the same explicit skip control.
+Read the docs
+Record MCP input choices
+December 10, 2026
+· Client Libraries Team
+· MCP Analytics
+MCP analytics
+records the questions a tool asks and whether a user accepts, declines, or cancels. Typed responses and pre-filled values stay out of the event.
+Read the docs
+Spot failing AI tools
+December 10, 2026
+· AI Observability Team
+· AI observability
+The
+AI observability
+Tools tab now breaks down failures, failure rates, result counts, and calls to tools that were never defined. A missing denominator stays neutral rather than pretending to know the percentage.
+Read the docs
+More accurate AI event costs
+December 10, 2026
+· AI Observability Team
+· AI observability
+AI event costs now use the gateway catalog, including service tiers and long-context pricing. This corrects pricing for more models and ambiguous model names.
+Read the docs
+Triage online evaluations faster
+December 10, 2026
+· AI Observability Team
+· AI observability
+The
+AI observability
+evaluations overview has quick filters that also scope charts and stats, plus drawers for inspecting suggestions, traces, and reports without leaving the page.
+Read the docs
+Capture Apple Foundation Models
+December 10, 2026
+· AI Observability Team
+· AI observability
+The iOS SDK captures turns from Apple Foundation Models in
+AI observability
+, including token usage, latency, errors, and tool calls. Add
+postHog:
+when creating a
+LanguageModelSession
+; calls otherwise work as they did.
+Read the docs
+Stateful Rust client
+December 4, 2026
+· Client Libraries Team
+· SDKs
+Rust applications can persist an anonymous identity and queued events across restarts with the new feature-gated stateful client. It handles local storage, batching, retries, flushes, and shutdowns without making you build that plumbing yourself.
+Read the docs
+Remote mobile replay masking
+December 4, 2026
+· Client Libraries Team
+· Session replay
+Session Replay
+mobile masking settings can now be enabled remotely, including for already-released apps. Server settings can add text and image masking without overriding an app's local masking choices.
+iOS
+Android
+Flutter
+Read the docs
+Mobile replay trigger groups
+December 4, 2026
+· Client Libraries Team
+· Session replay
+Session Replay
+can gate mobile recording with version 2 trigger groups, using event, screen, flag, and property conditions alongside sampling and minimum-duration rules.
+iOS
+Android
+Flutter
+Read the docs
+Email headers and tags
+December 4, 2026
+· Workflows Team
+· Workflows
+Code-based email sends can include custom headers and tags for downstream delivery and organization.
+.NET, Elixir, Go, Node, PHP, Python, Ruby, and Rust
+Read the docs
+MCP sessions follow conversations
+December 4, 2026
+· MCP Analytics Team
+· MCP Analytics
+MCP analytics
+now recognizes conversation IDs from major MCP clients, so calls from one conversation are grouped in the same session rather than fragmented.
+ChatGPT, Codex, and VS Code support in Python and Ruby.
+Claude, Cursor, and OpenAI MCP support in Go, Python, Ruby, and Rust.
+Go MCP packages can group calls and record the session-ID source.
+Read the docs
+MCP sessions follow conversations
+December 4, 2026
+· MCP Analytics Team
+· MCP Analytics
+MCP analytics
+now recognizes conversation IDs from major MCP clients, so calls from one conversation are grouped in the same session rather than fragmented.
+ChatGPT, Codex, and VS Code support in Python and Ruby.
+Claude, Cursor, and OpenAI MCP support in Go, Python, Ruby, and Rust.
+Go MCP packages can group calls and record the session-ID source.
+Read the docs
+Cloud compute now uses AI credits
+December 4, 2026
+· Surfaces Team
+· PostHog AI
+When you @mention PostHog in Slack, the agent runs the task in its own cloud sandbox. That covers things like drafting a PR, answering a data question, or summarizing a thread into a spec. Until now we only charged for the tokens. Now the sandbox's compute uses AI credits too, based on how long the task runs.
+A task typically uses a few cents of compute, which is a tiny fraction of its token cost. You still get 500 free AI credits ($5) a month, so you pay nothing until your tokens and compute together go over that.
+The new PostHog AI agent, launching soon, will be billed the same way.
+See AI credits pricing →
+Read the docs
+React Native Plugin 3.0
+December 3, 2026
+· Client Libraries Team
+· SDKs
+React Native Plugin 3.0 moves to the latest native SDKs, loads as a TurboModule on the New Architecture, and adds native event filtering. It raises platform and toolchain requirements and changes how native events are sent, so read the migration guide before upgrading.
+Read the docs
+Better offline experiment scoring
+December 3, 2026
+· AI Observability Team
+· AI observability
+Offline experiments can be scored and compared as a whole, rather than by hunting across individual results.
+Build weighted experiment-level scores from item scorer statistics, with version history preserved for earlier runs.
+Compare up to 50 experiments with a baseline, including coverage and score regressions or improvements.
+Create and manage experiment scorers, formulas, and suite assignments through our various SDKs.
+Read the docs
+Open linked distributed traces
+December 3, 2026
+· AI Observability Team
+· AI observability
+On generations and spans, you can open the linked distributed trace directly in the app, removing the need to manually switch between products.
+Read the docs
+Close inactive inbox reports
+December 3, 2026
+· Self-Driving Team
+· Self-driving
+Self-driving
+can automatically close reports that have been inactive for 14 days, including pull requests it opened itself. Switch it on in Inbox settings; reports with a person's active claim stay open.
+Read the docs
 November 2026
 Use PostHog from C and C++
 November 27, 2026
@@ -855,7 +1096,7 @@ Read the docs
 Ten new warehouse sources
 October 19, 2026
 · Warehouse Pipelines Team
- · Data pipelines
+· Data pipelines
 Data Warehouse
 can now pull in data from ten more services.
 Auth0: tenant users, logs, organizations, roles, and more
@@ -1126,7 +1367,6 @@ MCP clients using non-rotating refresh tokens stay connected as long as they kee
 Read the docs
 Use date interval placeholders in HogQL batch exports
 October 1, 2026
-· Batch Exports Team
 · Batch exports
 HogQL queries powering a batch export can now include
 {data_interval_start}
@@ -1140,7 +1380,6 @@ For scheduled batch exports, the schedule automatically populates the placeholde
 Read the docs
 Set HogQL modifiers for batch export queries
 October 1, 2026
-· Batch Exports Team
 · Batch exports
 HogQL-model batch exports can now use their own HogQL modifiers when you create or update them, instead of inheriting every setting from the team. Include a
 hogql_modifiers
@@ -1148,7 +1387,6 @@ key in your request to keep them fixed without needing to change modifiers for a
 Read the docs
 Export events with person IDs
 October 1, 2026
-· Batch Exports Team
 · Batch exports
 Event batch exports may now include
 person_id
@@ -1269,7 +1507,6 @@ Python MCP SDK
 Read the docs
 HogQL-model batch exports are now in closed beta
 September 25, 2026
-· Batch Exports Team
 · CDP
 Batch exports now support a new "hogql" model which is powered by a HogQL query: Users can now export the results of any SELECT HogQL query to any supported batch exports destination. For batch exports that trigger on a schedule, the optional placeholders
 {data_interval_start}
@@ -1325,7 +1562,6 @@ Request a stamphog review
 Read the docs
 Use standard Parquet file names
 September 24, 2026
-· Batch Exports Team
 · Batch exports
 New Parquet batch exports to object storage use
 .parquet
@@ -1379,7 +1615,6 @@ Cover the full height of growing text fields.
 Read the docs
 More reliable file download exports
 September 18, 2026
-· Batch Exports Team
 · Batch exports
 File download exports
 now split into roughly 1 GB files by default, so large downloads are less likely to expire mid-transfer. Completed exports also report their row count.
@@ -1558,7 +1793,6 @@ Suggested scouts are prepared in the background for eligible projects, so a fres
 Read the docs
 Snowflake exports use integrations
 September 10, 2026
-· Batch Exports Team
 · Batch exports
 New Snowflake batch exports must use an integration instead of inline credentials. Existing exports were migrated automatically.
 Read the docs
@@ -1711,7 +1945,7 @@ Inbox data and report details load faster, particularly in Desktop.
 Read the docs
 19 new MCP tools
 September 3, 2026
-· Batch Exports Team
+· Developer Experience Team
 · MCP
 Nineteen tools landed in PostHog's
 MCP server
@@ -1747,7 +1981,6 @@ List governed metrics
 Read the docs
 created_at field added to Databricks batch exports
 September 3, 2026
-· Batch Exports Team
 · Batch exports
 Databricks event batch exports now include
 created_at
@@ -1756,7 +1989,6 @@ Note that new fields will not be added to destination tables automatically; they
 Read the docs
 Filter batch export runs by status
 September 3, 2026
-· Batch Exports Team
 · Batch exports
 It is now possible to filter batch export runs by
 status
@@ -1764,7 +1996,6 @@ status
 Read the docs
 Role-based authentication for AWS Redshift batch exports
 September 3, 2026
-· Batch Exports Team
 · Batch exports
 Redshift batch exports can now use short-lived temporary credentials obtained by assuming an AWS role configured for PostHog to assume. With this authentication method, long-lived credentials no longer need to be stored in PostHog.
 For Redshift batch exports using COPY, separate roles may be used for the S3 bucket we stage the files in, and for Redshift itself.
@@ -1788,14 +2019,12 @@ Read the docs
 August 2026
 Redshift short-lived credentials for batch exports
 August 28, 2026
-· Batch Exports Team
 · Batch exports
 Batch exports
 can now utilize Redshift short-lived credentials from an assumed AWS role. This is the preferred method of authentication for new batch exports, as it avoids having to share long-lived credentials. For Redshift COPY batch exports, an assumed AWS role is also supported for S3 authentication.
 Read the docs
 Long-running AWS exports
 August 28, 2026
-· Batch Exports Team
 · Batch exports
 S3 and file-download batch exports using short-lived AWS role authentication refresh their credentials while they run. This avoids any timeouts caused by short-lived credentials expiring. This will help some of the more longer running batch exports to successfully complete.
 Read the docs
@@ -2048,7 +2277,6 @@ trend charts can use a custom Y-axis range. Set the bounds when the default scal
 Read the docs
 Slack alerts for batch exports
 August 20, 2026
-· Batch Exports Team
 · Batch exports
 Batch exports can send a Slack notification when they fail. Keep up with batch export alerts directly on your Slack channel of choice.
 Read the docs
@@ -2062,7 +2290,6 @@ Add a per-series least-squares line of best fit, including on logarithmic axes.
 Read the docs
 Person properties in every export
 August 14, 2026
-· Batch Exports Team
 · Batch exports
 Batch exports now include
 person_properties
@@ -2070,7 +2297,6 @@ by default across destinations, so your exported events carry the person context
 Read the docs
 More complete session batch exports
 August 14, 2026
-· Batch Exports Team
 · Batch exports
 Batch exports pick up late-arriving sessions more reliably. An increase in the number of session model exported rows is expected, as we now catch more updates. This is mostly affecting users with late-arriving events.
 Read the docs
@@ -2082,7 +2308,6 @@ Advanced activity logs can be polled in a stable order and returned in OCSF form
 Read the docs
 S3 exports use integrations
 August 14, 2026
-· Batch Exports Team
 · Batch exports
 New AWS S3 and S3-compatible batch exports must use a team-scoped integration for their credentials. Existing exports were migrated automatically. Integrations support additional authentication methods, like role-based authentication for AWS S3.
 Read the docs
@@ -2605,7 +2830,6 @@ July 30, 2026
 Create a Scout with AI guidance or fill out the prompt, schedule, and Slack destination yourself. Daily schedules can run at a chosen time in your project timezone.
 Retries for batch exports with less duplicates
 July 30, 2026
-· Batch Exports Team
 · Batch exports
 Batch Exports
 resume interrupted reads from staging storage at the last completed batch, rather than restarting the file and potentially duplicating rows at the destination.
@@ -2877,7 +3101,7 @@ stay tied to the session that triggered them. An un-dismissed survey will not fo
 Read the docs
 Estimate reach for URL targeting
 July 24, 2026
- · Surveys
+· Surveys
 URL targeting in the full
 Survey
 editor now shows an estimated audience size, matching the wizard. You can sanity-check how many people a condition may reach before publishing.
@@ -4217,7 +4441,6 @@ May 15, 2026
 pganalyze is now a signal source. Actionable Postgres findings – missing indexes, vacuum lag, schema problems – get routed into the same signals grouping and report pipeline alongside your customer-facing sources like Zendesk, Linear, and GitHub.
 File download batch export API
 May 15, 2026
-· Batch Exports Team
 · CDP
 Batch Exports
 now has a dedicated API for programmatic file downloads on demand. Three new endpoints let you create a run, check its status, and download the resulting file – without needing to set up a recurring batch export or a destination.
@@ -4683,7 +4906,6 @@ Insights can now automatically generate names and descriptions with AI. Click th
 Read the docs
 History tab for batch exports
 April 3, 2026
-· Batch Exports Team
 · CDP
 Batch Exports
 now have a
@@ -5549,7 +5771,6 @@ repo
 and add the browser extension.
 Databricks batch exports in beta
 January 29, 2026
-· Batch Exports Team
 · CDP
 Databricks
 officially in open beta for
@@ -5596,7 +5817,6 @@ for all users. You can add tags to dashboards, insights, actions, and even featu
 Read the docs
 Schedule batch exports
 January 29, 2026
-· Batch Exports Team
 · CDP
 Batch exports
 can now be scheduled. You can set the timezone and start time for daily exports, or choose a weekly schedule with a specific day and hour.
@@ -5746,7 +5966,6 @@ Stop stashing SQL in Typescript comments. Save materialized queries as code inst
 Read the docs
 Azure Blob Storage available in Batch Exports
 January 16, 2026
-· Batch Exports Team
 · CDP
 Azure Blob Storage
 is now available as a Batch Exports destination, with built-in validation and connection testing to help you configure exports confidently.
@@ -6313,450 +6532,180 @@ November 2025
 Surveys tab persons profiles
 November 27, 2025
 · Surveys
-Adds a new
-Surveys
-tab on individual
-persons profiles
-, so it’s easier to find survey responses from an individual.
-Read the docs
 Dive deeper section
 November 27, 2025
 · Product analytics
-New dive deeper section introduced below insights.
-Use the recommended related insights to explore and understand your data better.
-Read the docs
 Add session properties column to activity
 November 27, 2025
 · Events & actions
-You can now add session properties as a column in your
-activity feed
-.
-Read the docs
 Bing ads support
 November 27, 2025
 · Analytics Team
 · Web analytics
-You can now add
-Bing Ads
-as a new data source for CDP.
-Read the docs
 Share PostHog AI conversations
 November 27, 2025
 · PostHog AI
-You can now copy a read-only link to any PostHog AI conversation to share with teammates. The link opens a new window of PostHog AI and displays the conversation.
-These links aren't public, users still need access to the organization to view the conversation.
-Read the docs
 Allow semicolon at end of select statement
 November 27, 2025
 · Warehouse Team
 · HogQL
-It works. It doesn’t throw an error. That’s it.
-SELECT
-'hell_yeah'
-AS
-can_i_semicolon
-;
-(You can finally add
-;
-in PostHog SQL)
-Read the docs
 Project feed
 November 27, 2025
 · Replay Team
 · PostHog AI
-Introduced a new
-Feed
-tab
-in the left-hand navigation. In your feed, you’ll find:
-AI powered discoveries, like suggested insights, dashboards, experiment summaries, and more.
-Updates from your team, like new dashboards, events, experiments, feature flag roll outs, and more.
-Filter for specific changes, by event type or by author. Use feed to stay up to date with your team’s changes in your PostHog projects.
-Read the docs
 Evaluation timestamp for feature flags
 November 27, 2025
 · Feature Flags Team
 · Feature flags
-Feature flag responses now include an
-$feature_flag_evaluated_at
-timestamp to make debugging timing-related issues much easier.
-Read the docs
 Introducing PostHog AI agent modes
 November 26, 2025
 · PostHog AI
-PostHog AI now automatically selects special agent modes for analytics, SQL, and session replay.
-You can expect better, faster and more accurate responses in these specialized modes.
-Try asking PostHog AI a question like,
-show me pageview data in SQL
-.
-Read the docs
 Summarize experiment results with PostHog AI
 November 26, 2025
 · Experiments
-Don’t understand Bayesian statistics or the frequentist method? Summarize experiments with PostHog AI to help you understand the results and make informed decisions.
-Ask
-PostHog AI
-to summarize an experiment, or read about boring maths in the
-experiments docs
-Read the docs
 Create feature flags with natural language
 November 25, 2025
 · PostHog AI
-You can now create feature flags with the power of your mind!
-Read the docs
 PostHog AI is here
 November 25, 2025
 · PostHog AI
-PostHog AI
-just hit general availability. We opened it up to everyone because productivity at this scale is simply too good to keep locked up.
-Search and filter
-: Find insights, filter session recordings, search the docs (it's basically Cmd+F for PostHog and your data)
-Write SQL
-: Generate and debug queries without switching tabs (PostHog AI knows your event names, properties, and actions)
-Create and modify
-: Build dashboards, create insights, set up surveys, feature flags and funnels (get complex outputs from simple instructions)
-You get 2,000 free credits every month to use AI features in PostHog ($20 value).
-P.S. In beta we called it "Max AI" which is kind of like calling Godzilla "Larry." We fixed this.
-Read the docs
 Create experiments with natural language
 November 25, 2025
 · PostHog AI
-PostHog AI can now create experiments for you, just explain what your experiment should look like, then relax and let the AI cook your variants for you.
-Read the docs
 Custom LLM analytics dashboards
 November 21, 2025
 · AI Observability Team
 · AI observability
-You can now customize your
-LLM analytics dashboard
-just like any other dashboard. This means you can:
-Add custom text cards and labels
-Import custom insights
-Reuse this dashboard across the platform
-Read the docs
 AI summaries for LLM traces
 November 21, 2025
 · AI Observability Team
 · PostHog AI
-Quickly understand LLM trace behavior with AI-generated summaries that provide actionable insights at a glance. Choose minimal mode for 3-5 bullet points or detailed mode for 5-10 comprehensive points with ASCII flow diagrams.
-Summaries include:
-Clickable line references that jump directly to specific lines in the text view
-Highlighting of interesting patterns, errors, or unusual behavior
-Read the docs
 React Native error tracking
 November 21, 2025
 · Error Tracking Team
 · Error tracking
-You can now monitor and debug errors in your React Native applications with automatic crash reporting and stack traces for JavaScript and native errors.
-Enable error tracking with a single configuration flag in the
-React Native SDK
-.
-Read the docs
 GitLab source linking
 November 21, 2025
 · Error Tracking Team
 · Error tracking
-You can now link to GitLab sources when
-creating releases
-in error tracking. Click the
-view commit
-button in your stack traces to see the referenced file in GitLab.
-Read the docs
 Create events directly from the PostHog app
 November 21, 2025
 · Dashboards
-Create event definitions directly in the PostHog dashboard before any events are captured. Define the event name, add an optional description, assign an owner, and add tags to organize your events. First seen and last seen timestamps will be automatically set when the first actual event is ingested.
-Read the docs
 Custom position for survey feedback button
 November 21, 2025
 · Surveys
-Customize where your feedback button appears on your pages. Feedback button surveys now support multiple position options beyond the default right side placement.
-Read the docs
 Deleting things in the side bar
 November 21, 2025
 · Platform UX Team
 · Uncategorized
-You can now delete stuff right in the product OS sidebar. Try right-clicking or selecting the kebab menu beside an item, and hitting
-Delete
-. Most deletes allow you to click
-Undo
-if you change your mind.
-(This action can be irreversible, so please don’t delete anything important)
 Define schemas events
 November 21, 2025
 · Events & actions
-You can now define schemas for your PostHog event properties, enabling you to:
-Define events upfront
-: Create event definitions before implementing instrumentation to get type safety from day one.
-Label groups of properties
-: Name groups by their purpose (e.g., "E-commerce Properties", "User Context").
-Make your analytics more maintainable
-: Avoid breaking your analytics implementation by adding type safety to your queries.
-Event schemas are optional and builds guardrails around your critical events. You can still define arbitrary events during capture.
-Read the docs to learn more
-Read the docs
 Archive survey responses
 November 21, 2025
 · Surveys
-Have any outdated, unhelpful, or irrelevant survey responses laying around? Archive them to reduce noise. You can also un-archive them later or show archived results, nothing’s lost.
-Read the docs
 View releases in error tracking
 November 21, 2025
 · Error Tracking Team
 · Error tracking
-Releases
-are versions of your application that have been deployed. These contain git metadata such as the commit SHA, branch, and repository URL, which helps you track down the source of errors.
-They are automatically created when you upload source maps to PostHog.
-You can now find a record of all your releases in your
-error tracking settings
-.
-Read the docs
 Pin and compare logs
 November 21, 2025
 · APM Team
 · Uncategorized
-You can now pin logs to easily compare them side by side. Remember to enable prettify JSON to make logs easier to read.
 Quick filters in session replay
 November 21, 2025
 · Replay Team
 · Session replay
-In the overview properties of a session replay, you can click the filter icon beside a property to search for other sessions with a common property.
-This lets you quickly filter for sessions with similar referrers, belonging to the same user, and more.
-Read the docs
 Navigation buttons don’t trigger rage clicks
 November 21, 2025
 · Replay Team
 · Session replay
-The web SDK can now automatically ignore rage clicks on buttons and links for navigation. This includes elements with aria-label that contain
-next
-,
-previous
-,
-prev
-,
->
-,
-<
-.
-To enable this on your projects, update your configuration defaults to
-like this:
-posthog
-.
-init
-(
-'<ph_project_api_key>'
-,
-{
-api_host
-:
-'<ph_client_api_host> '
-,
-defaults
-:
-' '
-,
-}
-)
-You can still manually configure more ignores using the
-rageclick configs
-Read the docs
 Schedule your workflows
 November 14, 2025
 · Workflows Team
 · Workflows
-You can now schedule workflows to be triggered for a later date and time.
-Read the docs
 Copy web analytics data
 November 14, 2025
 · Analytics Team
 · Web analytics
-You can copy web analytics data directly to your clipboard in multiple formats, including CSV, JSON, and XLS.
-Read the docs
 Code variables in error tracking
 November 14, 2025
 · Error Tracking Team
 · Error tracking
-In error tracking, you can use
-code variables
-to see the state of variables in each stack frame. This makes it much easier to understand the exact state your application was in when the exception occurred and eliminates the need to reproduce errors locally.
-Read our
-docs
-for more details.
-Read the docs
 Plot specific time periods in retention insights
 November 14, 2025
 · Product analytics
-You can now plot specific time periods in retention insights. Select individual weeks or months to visualize and quickly see how retention is improving over time.
-Read the docs
 Sessions model for batch exports
 November 14, 2025
-· Batch Exports Team
 · CDP
-The sessions model for batch exports is now generally available. You can now export session-level data to destinations like S3, Snowflake, Postgres, BigQuery, and more.
-Read the docs
 Save email as templates
 November 14, 2025
 · Workflows Team
 · Workflows
-In the workflows email editor, you can now save any email you’re working on as a reusable template at any time.
-Read the docs
 Pause managed migrations
 November 14, 2025
 · Ingestion Team
 · Migration
-You can now pause and resume managed migrations, giving you more control and flexibility to deal with rate limits as you bring data over from S3, Mixpanel, or Amplitude.
-Check out the
-docs
-to learn more about managed migrations.
-Read the docs
 Velocity stats
 November 14, 2025
 · Experiments Team
 · Experiments
-We’ve added velocity stats to your experiments to help keep track of your launch cadence. Stats for your stats!
-Read the docs
 Filter event definitions by tags
 November 14, 2025
 · People & properties
-Filter your event definitions by specific tags for easier, more streamlined event management.
-Read the docs
 Custom time brackets for retention insights
 November 14, 2025
 · Product analytics
-You can now define custom time brackets for retention insight, enabling you to specify your own intervals for analyzing user engagement.
-Read the docs
 Improved session replay filters
 November 14, 2025
 · Replay Team
 · Session replay
-We’ve updated the UI for session replay filters and added new shortcuts that let you instantly filter by email, user ID, path name, and URL.
-Read the docs
 Import opt-out lists from Customer.io
 November 14, 2025
 · Workflows Team
 · Workflows
-You can now import opt-out or unsubscribe lists from Customer.io into PostHog, making it easier to migrate your messaging setup without losing your users’ existing communication preferences.
-Read the docs
 Create experiments with PostHog AI
 November 14, 2025
 · PostHog AI
-PostHog AI can now create experiments and multivariate feature flags. You can have a fully configured experiment running in seconds.
-Try asking PostHog AI to “
-set up an A/B test with a 70/30 split for testing a new red button on the homepage
-.”
-Read the docs
 View related experiments
 November 14, 2025
 · Feature Flags Team
 · Feature flags
-You can now see which experiments are linked to a feature flag. You can also search for experiment keys directly from the feature flags list.
-Read the docs
 Workflows is now in beta
 November 12, 2025
 · Workflows Team
 · Workflows
-Workflows let you kick off automations based on the actions of your users. Here are some examples of what it can do:
-Can be triggered by a PostHog event, webhook, or by tracking pixel. Can also be fired manually or on a schedule.
-Send emails, from simple notifications to full
-drip campaigns
-Trigger Slack messages or webhooks based on live product events
-Add delays, conditions, and branches to control when and how actions fire
-Update user properties, trigger events, and kick off other workflows
-Read the
-full announcement
-,
-workflows documentation
-, or
-build your first workflow
-.
-Read the docs
 Pin tabs
 November 7, 2025
 · Platform UX Team
 · Uncategorized
-You can now pin a tab in PostHog by right clicking a tab, then
-Pin tab
-.
 Issues and LLM traces in group feeds
 November 7, 2025
 · Platform UX Team
 · Groups
-In your
-group feeds
-, you can see error tracking issues impacting and LLM traces generated by the group’s member users.
-If you haven’t created any groups in your project yet,
-learn more about group analytics in the docs
-.
-Read the docs
 Flutter SDK now supports error tracking (beta)
 November 7, 2025
 · Error Tracking Team
 · Error tracking
-The Flutter SDK now supports error tracking. Add error tracking to your Flutter projects by following the
-installation guide
-.
-This is an early beta release of error tracking for Flutter with many features planned for later releases. If you have any questions or feedback, we’d love to
-hear from you
-.
-Read the docs
 Heatmaps get a major upgrade
 November 7, 2025
 · Replay Team
 · Session replay
-Heatmaps are now better than ever with a long list of improvements:
-You can now save and filter heatmaps.
-There are now 3 types of heatmaps: screenshot, iframe, and recording (only from session replays).
-View the same heatmap across 7 different mobile and desktop screen widths.
-Export heatmaps as PNGs.
-Try
-creating a new heatmap
-and filtering through your
-saved heatmaps
-.
-Read the docs
 Audit logs for personal API keys and logins
 November 7, 2025
 · Platform Features Team
 · Configuration
-Keep track of personal API keys being created by developers in your organization in your
-audit logs
-.
-You’ll also be able to see logs when a member logs in or out.
 Import saved insights into notebooks
 November 7, 2025
 · Product analytics
-You can now (finally) import a saved insight into your notebooks.
-Try it by typing
-/
-into your notebook, select
-Insight
-, and click the
-+
-button to add it to your notebook.
-Read the docs
 Organization-level default to anonymize IPs
 November 7, 2025
 · Growth Team
 · Configuration
-Adds an organization-level setting to
-discard customer IP data
-. When enabled, all
-new
-projects will default to discarding IPs on captured events. This is particularly useful for complying with
-GDPR
-.
-Remember, this is a default for new projects. You can still configure each project individually in their
-project settings
-.
-Read the docs
 Streamer mode available in the toolbar
 November 7, 2025
 · Growth Team
 · Toolbar
-Building in public and streaming your progress?
-Don’t leak customer data on stream. You can now hide PII with the
-PostHog toolbar
-.
-Read the docs
 October 2025
 Email MFA confirmation for new logins
 October 31, 2025
@@ -7371,7 +7320,6 @@ February 5, 2025
 · Product analytics
 Property filters added for batch exports
 February 5, 2025
-· Batch Exports Team
 · CDP
 Web Vitals on toolbar
 February 1, 2025
@@ -7383,7 +7331,6 @@ January 29, 2025
 · Configuration
 Key-pair authentication now available for Snowflake batch exports
 January 29, 2025
-· Batch Exports Team
 · CDP
 Independent filters on retention insights
 January 29, 2025
@@ -7452,7 +7399,6 @@ January 15, 2025
 · Experiments
 S3 batch exports can now split files by size
 January 15, 2025
-· Batch Exports Team
 · Uncategorized
 Improved detail overview for replays
 January 15, 2025
@@ -8732,3 +8678,4 @@ Aug
 Sep
 Oct
 Nov
+Dec

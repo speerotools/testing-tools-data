@@ -5,6 +5,9 @@ Fetch the complete documentation index at:
 /llms.txt
 Use this file to discover all available pages before exploring further.
 Skip to main content
+Assistant
+Responses are generated using AI and may contain mistakes.
+Contact support
 Kameleoon Documentation
 home page
 Welcome
@@ -82,7 +85,8 @@ Create a project
 Manage your projects
 Consent management
 Kai
-Kai
+Kai overview
+Use Kai with other MCP servers
 AI opportunity detection
 Get started
 Audiences — Key metrics
@@ -133,7 +137,7 @@ to apply Winsorization to.
 Set limits to replace the outliers. For example, if you use 95% Winsorization, Kameleoon sets any data point below the 2.5 percentile to the value at the 2.5 percentile, and any data point above the 97.5 percentile to the value at the 97.5 percentile.
 To set the bounds, first open the goal’s Results page:
 Click
-Settings
+Analytics
 >
 Goals
 to open the Goals page.
@@ -206,6 +210,3 @@ Technical considerations
 Scope of thresholds
 Recompute schedule
 Behavior over time
-Assistant
-Responses are generated using AI and may contain mistakes.
-Contact support

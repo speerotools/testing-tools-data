@@ -3,7 +3,49 @@ Amplitude Changelog
 https://amplitude.com/releases
 Every feature we've shipped to Amplitude, with release notes.
 en-us
-Wed, 02 Dec 2026 01:36:22 GMT
+Fri, 01 Jan 2027 14:50:05 GMT
+Weekly Slack Notifications for Data Assistant
+https://amplitude.com/releases/weekly-slack-notifications-for-data-assistant
+Weekly Slack notifications to promote deeper engagement and early adoption of Data Assistant for data governance.
+Cassie Peretore
+Data
+https://amplitude.com/releases/weekly-slack-notifications-for-data-assistant
+Thu, 17 Dec 2026 19:30:20 GMT
+Revamped Guides & Surveys tabs on User Profiles
+https://amplitude.com/releases/revamped-guides-surveys-tabs-on-user-profiles
+The Guides and Surveys tabs on User Profiles have been overhauled so you can inspect a user’s full interaction history, read their survey answers inline, and jump straight to their Guides & Surveys events in the Activity timeline.
+Thomas Kainrad
+Guides and Surveys
+https://amplitude.com/releases/revamped-guides-surveys-tabs-on-user-profiles
+Fri, 11 Dec 2026 12:08:06 GMT
+Portfolio view for Guides, Surveys, and Themes
+https://amplitude.com/releases/portfolio-view-for-guides-surveys-and-themes
+Portfolio projects in Guides & Surveys now render cross-project tables for Guides, Surveys, and Themes across all source projects a user has access to, replacing the old empty state.
+Thomas Kainrad
+Guides and Surveys
+https://amplitude.com/releases/portfolio-view-for-guides-surveys-and-themes
+Fri, 11 Dec 2026 10:45:03 GMT
+Mobile Checklists in Guides & Surveys
+https://amplitude.com/releases/mobile-checklists-in-guides-surveys
+Checklists are now available on iOS, Android, React Native, and Flutter! Customers can bring the checklist experience they already use on web into their mobile apps, helping users work through tasks and track progress toward a goal.
+Bianca Curutan
+Guides and Surveys
+https://amplitude.com/releases/mobile-checklists-in-guides-surveys
+Thu, 10 Dec 2026 21:13:47 GMT
+Prioritization
+https://amplitude.com/releases/prioritization
+Prioritization is now generally available, bringing enhanced views and controls to manage guides and surveys quickly.
+Matthew Beaty
+Guides and Surveys
+https://amplitude.com/releases/prioritization
+Mon, 30 Nov 2026 17:36:07 GMT
+Custom event changes in the Trust Center audit log
+https://amplitude.com/releases/custom-event-changes-in-the-trust-center-audit-log
+Creating, renaming, updating and deleting custom events now writes an entry to the Trust Center audit log. Admins can review custom event changes in the same place as the rest of their org’s activity, with who made the change, when, in which project, and what changed.
+Shaili Gandhi
+Data
+https://amplitude.com/releases/custom-event-changes-in-the-trust-center-audit-log
+Tue, 24 Nov 2026 17:31:29 GMT
 Taxonomy MCP — Rename or hide property values
 https://amplitude.com/releases/taxonomy-mcp-rename-or-hide-property-values
 Rename or hide event and user property values through an AI assistant, with a preview before applying changes across your project.
@@ -513,13 +555,6 @@ Thomas Kainrad
 Guides and Surveys
 https://amplitude.com/releases/trigger-delay
 Wed, 20 May 2026 18:37:54 GMT
-Search volume for AI Visibility [Beta]
-https://amplitude.com/releases/search-volume-for-ai-visibility
-We added Search Volume to AI Visibility so customers can prioritize topics and prompts based on real demand, not just visibility.
-Enzo Avigo
-AI
-https://amplitude.com/releases/search-volume-for-ai-visibility
-Tue, 19 May 2026 18:44:01 GMT
 Ask Amplitude AI button in Slack Previews
 https://amplitude.com/releases/ask-amplitude-ai-button-in-slack-previews
 Introducing the Ask Amplitude AI button in Slack previews to enhance user interaction with Amplitude AI features directly from Slack.
@@ -991,13 +1026,6 @@ Joe Pollock
 Session Replay
 https://amplitude.com/releases/session-replay-quick-duration-filter
 Wed, 04 Feb 2026 22:03:54 GMT
-AI Visibility report generation stability improvements
-https://amplitude.com/releases/ai-visibility-report-generation-stability-improvements
-Improvements to AI Visibility report generation leading to close to 100% completion rate and better handling of missing data.
-Leo Jiang
-AI
-https://amplitude.com/releases/ai-visibility-report-generation-stability-improvements
-Wed, 04 Feb 2026 19:43:27 GMT
 Shareable Agents
 https://amplitude.com/releases/shareable-agents
 Users can now set existing agents as discoverable across the org so that others can see the insights and reports being generated.
@@ -1358,31 +1386,3 @@ Matthew Beaty
 Guides and Surveys
 https://amplitude.com/releases/improved-themes-preview-ux-for-guides-and-surveys
 Fri, 19 Sep 2025 17:53:50 GMT
-Content alignment for Guides and Surveys
-https://amplitude.com/releases/content-alignment-for-guides-and-surveys
-Easily align your guide or survey step title + body to the left, center, or right. Also works seamlessly with right-to-left languages like Arabic!
-Matthew Beaty
-Guides and Surveys
-https://amplitude.com/releases/content-alignment-for-guides-and-surveys
-Fri, 05 Sep 2025 14:39:45 GMT
-Testing Status for Guides and Surveys
-https://amplitude.com/releases/testing-status-for-guides-and-surveys
-Introduces a new "Testing" status that bridges the gap between Draft and Published for guides and surveys. This allows admins to test their content with specific users and cohorts without fully publishing, similar to the testing workflow for Feature Flags.
-Wes Feller
-Guides and Surveys
-https://amplitude.com/releases/testing-status-for-guides-and-surveys
-Thu, 04 Sep 2025 11:05:20 GMT
-Version History for Guides and Surveys
-https://amplitude.com/releases/version-history-for-guides-surveys
-Guides & Surveys users will now be able to see what changes have been made as well as when the changes were made and who made them.
-Alex Baumhoer
-Guides and Surveys
-https://amplitude.com/releases/version-history-for-guides-surveys
-Wed, 03 Sep 2025 11:04:14 GMT
-Group Cohort Targeting for Guides and Surveys
-https://amplitude.com/releases/group-cohorting-targeting-guides-and-surveys
-Guides and Surveys user targeting now supports group cohorts, aligned with the Experiment feature.
-Thomas Kainrad
-Guides and Surveys
-https://amplitude.com/releases/group-cohorting-targeting-guides-and-surveys
-Wed, 03 Sep 2025 08:06:41 GMT

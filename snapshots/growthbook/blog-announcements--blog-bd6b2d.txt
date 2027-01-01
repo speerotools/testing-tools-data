@@ -1,7 +1,7 @@
 # https://www.growthbook.io/blog
 The Uplift - Modern Product Development Blog | GrowthBook
-Live Group Demo | Led by a GrowthBook technical expert →
-Choose Your Date
+Live Jan 21: How Breeze Airways scaled experimentation with AI →
+Save your spot
 Products
 Product
 Experimentation
@@ -63,91 +63,105 @@ Start for Free
 The Uplift Blog
 Subscribe
 Experiments
-The Optimizely hack and what it means for experimentation platform security
-On November 16, attackers injected malicious Javascript into the Optimizely snippets running on some of the biggest websites in the world.
+GitHub Actions are unsafe by default
+A pull request can run before anyone reviews it. Jeremy Dorn walks through the GitHub settings that protect production secrets, code reviews, and cloud access.
 Jeremy Dorn
-Nov 18, 2026
+Dec 11, 2026
 x
 min read
-On November 16, attackers injected malicious Javascript into the Optimizely snippets running on some of the biggest websites in the world.
-The BBC, CNN, Zoom, Salesforce, and GitLab were all
-reported as affected
+GitHub Actions is an amazing tool.
+With just a simple yaml file that lives alongside your code, you can seamlessly run full
+CI/CD pipelines
+. One of the most common workflows is to deploy code to production after a successful merge to main. However, the default settings make this incredibly dangerous and ripe for attack.
+The
+recent HashiCorp attack
+is a good example of how this works:
+An attacker compromises an employee or bot that has write access to GitHub repos
+The attacker pushes a new malicious GitHub Actions workflow file up to a branch
+This workflow runs automatically and can extract all of the repository secrets, including ones used in the production deploy workflow
+In HashiCorp's case, two compromised bot accounts did this across about a dozen repos in a matter of hours. The workflows made off with cloud credentials, publishing tokens, and credentials for the release signing service.
+Even if you follow best practices around required PR approvals, it doesn't matter. All the attacker had to do was push a branch and open a PR. They didn't need to get it approved or merged to main first.
+GitHub Actions
+can be
+made safe, but it requires combining a bunch of settings that are off by default. Miss any single one of them and you'll be wide open for attacks.
+How to make your GitHub Actions safe
+Scope secrets to environments
+First, make sure only code in select branches can access your secrets by
+scoping secrets to environments
+. For example, only workflows that run on
+main
+should be able to access your deploy secrets. Secrets are wide open by default.
+If you miss it:
+This is the HashiCorp attack. The attacker pushes a branch with a ten-line workflow that runs on every push. It dumps
+${{ toJSON(secrets) }}
+, base64 encodes the output to get around GitHub's log masking, and prints it to the job log. Every secret in the repo is gone before anyone has looked at a single line of code.
+Creating the environment isn't enough on its own, either. If you don't also limit the environment's deployment branches to
+main
+, the attacker adds one line to their workflow,
+environment: production
+, and gets the secrets anyway.
+Who can change a production flag?
+A flag change can reach users long after the deploy job finishes. See how to assign flag owners and control who can change production settings.
+Read the Flag Governance Guide
+Require human approval before code lands in protected branches
+Next, make sure that before code lands in protected branches it must first be reviewed and approved by another human:
+Add a ruleset
+for each protected branch with several settings (none enabled by default):
+Enforcement status = "Active"
+If you miss it:
+The ruleset sits in your settings looking official and enforces nothing. The attacker pushes straight to
+main
+and your own deploy workflow ships their code to production.
+Require a pull request before merging
+If you miss it:
+No PR means no review. The attacker commits a change to the deploy workflow directly on
+main
+. Since it's running on
+main
+, it gets all of those carefully scoped environment secrets.
+Required approvals (at least 1)
+If you miss it:
+The default is zero. The attacker opens a PR and clicks the merge button themselves. Technically, they followed the process.
+Require approval of the most recent reviewable push
+If you miss it:
+The attacker finds a teammate's open PR, pushes a malicious commit to that branch, and then approves the PR from the compromised account. They aren't the PR author, so GitHub counts it as a valid approval. Or they get an innocent PR of their own approved, then push the malicious commit right before merging.
+In
+GitHub Action settings
+, uncheck "Allow GitHub Actions to create and approve pull requests" and grant read permission only for good measure.
+If you miss it:
+The attacker doesn't need a second human. A workflow on their branch uses the built-in
+GITHUB_TOKEN
+to approve their own PR as
+github-actions[bot]
+, and that counts as the one required approval. As for the read permission, without it any compromised third-party action in your workflows gets a token that can push commits and cut releases. If your org was created before February 2023, read and write is still your default.
+Add AI code reviewers on every push
+Third, use
+AI code reviewers on all pushes
+to all PRs. This doesn't replace human reviewers, but does give you another set of eyes that can spot malicious code buried in an otherwise legitimate PR. If you can afford the tokens, use multiple AI reviewers with different models and prompts.
+If you miss it:
+The attacker opens a 3,000-line "dependency upgrade" PR from the compromised account of an engineer everyone trusts. Buried in the middle is a small change to a build script that sends environment variables to a server they control. The human reviewer sees a wall of lockfile changes from a coworker, skims it, and approves. An AI reviewer doesn't get bored on line 2,400.
+The "all pushes" part matters too. If the AI only reviews when a PR is first opened, the attacker opens a clean PR, waits for the green checkmark, and then pushes the bad commit.
+Replace shared secrets with trust relationships
+Lastly, use
+trust relationships instead of shared secrets
+whenever possible to limit the blast radius in case an attacker gets past all of your other layers of defenses.
+If you miss it:
+A long-lived AWS access key only has to leak once. The attacker copies it to their own machine and keeps using it for weeks, from anywhere, long after you've closed the PR and deleted the branch.
+With a trust relationship like OIDC, there is no stored secret to steal. Your cloud provider hands out a credential that expires within the hour, and only when GitHub vouches that the workflow is running from
+main
 .
-The code skimmed credit cards, swapped crypto wallet addresses, stole cookies, and served iOS exploit kits. Security researcher Scott Helme
-found it in 188 snippets across 178 organizations
-, and that's only the ones he was able to check. It was live for most of a day.
-The worst part is that it came from Optimizely's own CDN. Browsers trusted it. So did every allowlist.
-Optimizely is a competitor of ours, and I'm not writing this to gloat. An attack like this is the nightmare scenario for every
-feature flagging
-and
-A/B testing
-vendor, GrowthBook included. I want to walk through how we think about it and the architectural choices we've made to limit the damage if something goes wrong.
-SOC2 is not enough
-Every vendor in this space is SOC2 compliant. Optimizely is. We are too. Everyone claims to follow security best practices.
-And yet attacks like this are happening more often, not less.
-A SOC2 report tells you a vendor has processes. It doesn't tell you what an attacker can do when one of those processes fails. That part comes down to architecture - what exists to be compromised, and how far a single compromise can reach.
-What we know about the attack
-Optimizely says an attacker exploited a vulnerability in the Experimentation account signup flow and used it to add malicious Javascript to customer projects. The code went into "Project Javascript", a field meant for customers to add their own custom code to every page.
-What they haven't explained is how a bug in signup gave someone write access to hundreds of existing, unrelated customer accounts. I'm not going to guess.
-Instead, here are the four most likely ways I can think of to get malicious content into an SDK payload for a product like ours, and what we've done about each one.
-1. The application that generates SDK payloads
-This is the big one. The application is where payloads are built, so a bug here can touch everything. Based on what Optimizely has said so far, this is where their attack started.
-GrowthBook is
-open source
-. The application, the SDKs, and the proxy server are all public. Anyone can read the exact code that builds and serves your payload.
-That means a lot of people do. We run regular penetration tests and have an active security research team, but we also get audited by our own customers. GrowthBook is used by some of the most security-conscious companies on the planet, in industries like banking, healthcare, and AI. Their security teams don't have to take our word for anything.
-Open source doesn't make code bug-free. It does mean bugs get found by more people, sooner.
-2. The CDN
-A lot of vendors run custom code at the edge to evaluate flags and build per-user responses. It's fast, but it's also another place where code runs, with its own deploy pipeline and its own secrets.
-Our CDN is boring on purpose. It caches JSON and serves it. There are no edge workers and no custom scripts, so there's nowhere for injected code to live.
-If you want
-remote evaluation
-, you run it yourself in your own infrastructure, using the same open-source proxy.
-3. A compromised employee
-Support tools are a favorite target. If a vendor's employees can log into customer accounts and make changes, then one phished employee is all it takes.
-GrowthBook employees do not have write access to customer accounts. Even if one of us is compromised, the attacker can't modify your experiments or your SDK payloads.
-4. API keys with write access
-This one is on the customer's side, and it's growing fast. Coding agents need API keys. Those keys end up in config files, CI systems, and chat logs.
-In GrowthBook, both Secret Keys and Personal Access Tokens can be locked down in two ways:
-Read-only
-- every write is blocked
-Human-in-the-Loop
-- risky changes like publishing a feature or starting an experiment are held until a person reviews and confirms them in the GrowthBook UI
-With the second option, your agent can still do all of the prep work. It just can't ship anything without you. A rogue agent, or someone who steals its key, is stuck waiting for an approval that never comes.
-Keys can also be set to expire and can be rotated without downtime.
-Where we're not immune
-No vendor can promise this will never happen to them, and I won't either.
-Most of what GrowthBook serves is data, not code. A feature flag payload is JSON, and our SDKs never execute it. Someone who gets write access to your account could still flip your flags, which is bad, but they can't run a card skimmer on your checkout page.
-The exception is our Visual Editor. It has a custom Javascript option, which is the same kind of feature that was abused in this attack. If you use it, your payload can contain code.
-You have a few ways to shut that down:
-Set
-disableJsInjection
-in the SDK. Experiments with custom Javascript are skipped.
-Leave visual experiments out of your SDK payload entirely if you don't use them.
-Don't allow
-unsafe-inline
-in your Content Security Policy. Injected scripts won't run without it.
-Require approvals, so no single account can publish a change on its own.
-That CSP point applies to every vendor. Helme found that about
-15% of the affected sites
-had a policy strict enough to block the payload. Those sites loaded the infected snippet and nothing happened.
-And if you don't want to trust us at all, you can self-host. Same code, your servers, your network.
-What to do this week
-Whichever vendor you use:
-If you run Optimizely Web, check your Project Javascript for anything you didn't write.
-StepSecurity has the specifics
-.
-List every third-party script on your site and ask what it could do if the vendor was compromised.
-Tighten your CSP. It's the one defense that worked here without anyone having to notice the attack first.
-Audit your API keys. Delete the ones nobody uses and make the rest read-only wherever you can.
-Ask your vendors if their employees can make changes in your account.
-Compliance reports are table stakes. The question worth asking is what happens when something breaks anyway.
-If you want to see how we answer that,
-the code is on GitHub
-. Stay safe out there!
-Questions about experiment security?
-Talk with our experimentation team about what your SDK can run, who can publish changes, and where to put approvals.
-Get in Touch
+You do have to
+scope that trust tightly
+. If your cloud role trusts the whole repo instead of a specific branch or environment, a workflow on the attacker's branch can assume it too. The HashiCorp attacker tried exactly this, requesting OIDC tokens for AWS, Azure, and GCP.
+The bare minimum
+There are many more layers of security you can put in place (for example, preventing a employee from getting compromised in the first place), but I would consider the above the bare minimum for any serious production repository.
+Unfortunately, GitHub does not make this easy to set up. Many organizations have to learn this the hard way. Turn this unfortunate HashiCorp situation into an opportunity to audit your own GitHub repos. That's exactly what we did at
+GrowthBook
+this week and actually ended up discovering and fixing a few holes before an attacker had the chance to exploit them.
+It's a scary world out there, stay safe.
+Test both sides of a feature flag
+Once a feature is behind a flag, both code paths can reach production. See how to test each state in CI and monitor the rollout.
+Explore Rollout Practices
 Filter results
 Featured
 All Topics...
@@ -164,6 +178,116 @@ Product Updates
 Clear Filters
 Thank you! Your submission has been received!
 Oops! Something went wrong while submitting the form.
+Experiments
+Data Science
+AI
+Should you randomize by thread or by user in AI chat experiments?
+Hampus Poppius
+December 31, 2026
+Topics
+Experiments
+Data Science
+AI
+Release
+Experiments
+Data Science
+AI
+Featured
+true
+The Edge Podcast
+What would you do if this loses? Jonathan Zegers on testing with humility at Preferred Hotels
+Ashley Stirrup
+December 21, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+The Edge Podcast
+Show the team price, not the seat price: Ksenia Apolonskaya's playbook for pricing experiments
+Ashley Stirrup
+December 17, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+The Edge Podcast
+Activity is not value: How Glean tests AI when agents do the clicking
+Ashley Stirrup
+December 15, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+Experiments
+GitHub Actions are unsafe by default
+Jeremy Dorn
+December 11, 2026
+Topics
+Experiments
+Release
+Experiments
+Featured
+true
+The Edge Podcast
+Inside Instacart's $1 billion ads machine: Why learning faster wins
+Ashley Stirrup
+December 10, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+The Edge Podcast
+Where experimentation matters most: Lessons from HealthEquity’s Manash Bhattacharjee
+Ashley Stirrup
+December 8, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+true
+The Edge Podcast
+Testing for million-dollar buyers: How RB Global's Isaac Hamlin runs experimentation
+Ashley Stirrup
+December 2, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
+Experiments
+Data Science
+Interleaving experiments: how they fit into your optimization strategy
+Hampus Poppius
+Luke Sonnet
+December 2, 2026
+Topics
+Experiments
+Data Science
+Release
+Experiments
+Data Science
+Featured
+true
+The Edge Podcast
+When ordering dinner takes too many messages
+Ashley Stirrup
+December 1, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
 Feature Flags
 See GrowthBook flag changes on your Datadog monitors
 Bryce Fitzsimons
@@ -187,6 +311,16 @@ Analytics
 Platform
 Featured
 true
+The Edge Podcast
+Experimenting with trust: How Creditspring's Douglas Chan turns A/B tests into long-term growth
+Ashley Stirrup
+November 30, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
 Experiments
 Data Science
 Long-term effects: what I learned from trying the surrogate index
@@ -230,6 +364,16 @@ Release
 GrowthBook
 Featured
 true
+The Edge Podcast
+From Meta to Airwallex: What makes experiments work
+Ashley Stirrup
+November 24, 2026
+Topics
+The Edge Podcast
+Release
+The Edge Podcast
+Featured
+false
 Experiments
 Feature Flags
 Everything you can do with GrowthBook for free
@@ -283,13 +427,14 @@ Release
 The Edge Podcast
 Featured
 false
+Feature Flags
 Building a type-safe SDK with the Register pattern
 Jeremy Dorn
 November 17, 2026
 Topics
-No items found.
+Feature Flags
 Release
-No items found.
+Feature Flags
 Featured
 true
 The Edge Podcast
@@ -528,17 +673,20 @@ Release
 Experiments
 Featured
 true
-Compare
 Platform
-Why migrate from LaunchDarkly to GrowthBook
+Experiments
+AI
+Leaving LaunchDarkly: Three teams on experimentation, flag debt, and AI agents
 Elyse Fox
 October 28, 2026
 Topics
-Compare
 Platform
+Experiments
+AI
 Release
-Compare
 Platform
+Experiments
+AI
 Featured
 true
 The Edge Podcast
@@ -1138,195 +1286,6 @@ Feature Flags
 Guides
 Featured
 true
-5.0
-Experiments
-Product Updates
-Experimentation friction changes as you grow. GrowthBook keeps pace.
-Scott Bailey
-July 24, 2026
-Topics
-5.0
-Experiments
-Product Updates
-Release
-5.0
-Experiments
-Product Updates
-Featured
-true
-Feature Flags
-Featured
-Product Updates
-5.0
-Feature flag governance — GrowthBook 5.0
-Alyssa Nicoll
-July 23, 2026
-Topics
-Feature Flags
-Featured
-Product Updates
-5.0
-Release
-Feature Flags
-Featured
-Product Updates
-5.0
-Featured
-true
-5.0
-Analytics
-Releases
-GrowthBook 5.0: Product Analytics is now generally available
-Jeremy Dorn
-July 22, 2026
-Topics
-5.0
-Analytics
-Releases
-Release
-5.0
-Analytics
-Releases
-Featured
-true
-5.0
-AI
-Releases
-Experiments
-Featured
-AI Visual Editor: opening up experimentation for growth and marketing teams
-Graham McNicoll
-July 21, 2026
-Topics
-5.0
-AI
-Releases
-Experiments
-Featured
-Release
-5.0
-AI
-Releases
-Experiments
-Featured
-Featured
-true
-5.0
-AI
-Product Updates
-Featured
-Your agents can operate GrowthBook now
-Jeremy Dorn
-July 20, 2026
-Topics
-5.0
-AI
-Product Updates
-Featured
-Release
-5.0
-AI
-Product Updates
-Featured
-Featured
-true
-Releases
-5.0
-Featured
-GrowthBook 5.0: Build, ship, and improve at scale
-Jeremy Dorn
-July 20, 2026
-Topics
-Releases
-5.0
-Featured
-Release
-Releases
-5.0
-Featured
-Featured
-true
-Experiments
-Featured
-Lessons learned from Ronny Kohavi and Luke Sonnet: running trustworthy experiments
-Ashley Stirrup
-July 17, 2026
-Topics
-Experiments
-Featured
-Release
-Experiments
-Featured
-Featured
-true
-Compare
-7 Best LaunchDarkly alternatives & competitors (2026)
-Ashley Stirrup
-July 17, 2026
-Topics
-Compare
-Release
-Compare
-Featured
-false
-The Edge Podcast
-Kargo shows how to shift the mindset on losing experiments
-Ashley Stirrup
-July 16, 2026
-Topics
-The Edge Podcast
-Release
-The Edge Podcast
-Featured
-false
-Product Updates
-Experiments
-AI
-1.0
-Featured
-AI Visual Editor: from idea to live experiment in minutes
-Elyse Fox
-July 16, 2026
-Topics
-Product Updates
-Experiments
-AI
-1.0
-Featured
-Release
-Product Updates
-Experiments
-AI
-1.0
-Featured
-Featured
-true
-AI
-Experiments
-Featured
-AI coding agents and A/B testing: how to automate the experiment lifecycle
-Ashley Stirrup
-July 15, 2026
-Topics
-AI
-Experiments
-Featured
-Release
-AI
-Experiments
-Featured
-Featured
-true
-The Edge Podcast
-Diligent reveals the PM's most costly mistake in experimentation
-Ashley Stirrup
-July 14, 2026
-Topics
-The Edge Podcast
-Release
-The Edge Podcast
-Featured
-false
 Next
 1 / 3
 Subscribe to the Uplift newsletter
@@ -1373,6 +1332,7 @@ Slack Community
 Insights
 Customer Stories
 Get Started for Free
+GrowthBook Answers
 Company
 About
 Careers
